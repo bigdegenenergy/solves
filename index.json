@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T20:41:06Z",
+  "fetched_at": "2026-12-08T21:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 460,
+  "count": 463,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
@@ -1499,6 +1499,28 @@
       ]
     },
     {
+      "problem_id": "mo-184818",
+      "title": "A 1-D random variable from a random distribution",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/229223",
+      "pr_number": 229223,
+      "merged_at": "2026-12-08T20:51:16.641112+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T21:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-184818.lean",
+          "bytes": 8969,
+          "sha256": "e305f367370062d74c5553849773a50dd7f7c4a669e6c37a1ddbe44969fd199a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-186599",
       "title": "stein structure of cotangent bundles",
       "polarity": "proof",
@@ -2049,6 +2071,50 @@
           "path": "proofs/mo-218328.lean",
           "bytes": 8941,
           "sha256": "ebdffce5ef2e4c3b64d2fdcdf6c2eb9be36ac2e44187d18f069effe44e1451f6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-218345",
+      "title": "Problem on differential inclusion",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227294",
+      "pr_number": 227294,
+      "merged_at": "2026-12-08T15:56:17.36605+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T21:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-218345.lean",
+          "bytes": 509,
+          "sha256": "21dd79f821a3edd8595ba270821dc4e98270b908dc4f2352592c67a3d142dfab"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-221238",
+      "title": "A (non-convex) minimization quadratic programming problem with d constraints",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227757",
+      "pr_number": 227757,
+      "merged_at": "2026-12-08T16:20:51.92239+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T21:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-221238.lean",
+          "bytes": 11080,
+          "sha256": "6fbb764cb60fc8680dad9fc00a89446c59edab985cf8e1602cb0b601a7a35bc0"
         }
       ]
     },
