@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T21:41:04Z",
+  "fetched_at": "2026-12-08T22:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 463,
+  "count": 466,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
@@ -801,6 +801,28 @@
           "path": "proofs/mo-130123.lean",
           "bytes": 41573,
           "sha256": "44ff2519ad12e6a1b62a3a78cc0986e0faa16af6e623fc639bfeba77c3f71e0e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-133905",
+      "title": "classification of rank $2$ $\\mathbb{Z}/p^n\\mathbb{Z}$-algebra with invertible discriminant",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/229681",
+      "pr_number": 229681,
+      "merged_at": "2026-12-08T22:26:54.584952+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T22:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-133905.lean",
+          "bytes": 5217,
+          "sha256": "9c89c827a3c115efd6b5a1509f2c1b56bcb2a3cbf16fe78bff5feac0e0ac8a10"
         }
       ]
     },
@@ -2183,6 +2205,28 @@
       ]
     },
     {
+      "problem_id": "mo-222768",
+      "title": "Closed field lines in the plane",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "antigravity2",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228713",
+      "pr_number": 228713,
+      "merged_at": "2026-12-08T19:17:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T22:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-222768.lean",
+          "bytes": 33598,
+          "sha256": "23024101eb2fcf4b9d68c2d2115655a42fa68e5b376ce862c216fe4a29cf3105"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-227229",
       "title": "Is the Wave Function a \"Smooth\" Function of the Potential?",
       "polarity": "proof",
@@ -2281,6 +2325,28 @@
           "path": "proofs/mo-230541.lean",
           "bytes": 6319,
           "sha256": "f7263be841966c20ed13f1d5e1c28373a875e7e93aa050420300d757a2726473"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-230591",
+      "title": "Christoffel symbols of a moduli of smooth curves",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/229461",
+      "pr_number": 229461,
+      "merged_at": "2026-12-08T22:22:19.080881+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T22:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-230591.lean",
+          "bytes": 1506,
+          "sha256": "418d134388596d91907d16213ed797e742ec6c0035ac4246de425f95969221d6"
         }
       ]
     },
