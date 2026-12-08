@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T13:41:10Z",
+  "fetched_at": "2026-12-08T14:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 427,
+  "count": 432,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H4",
@@ -963,6 +963,28 @@
       ]
     },
     {
+      "problem_id": "mo-172825",
+      "title": "A question on existence of solutions of a linear ODE system",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/226154",
+      "pr_number": 226154,
+      "merged_at": "2026-12-08T12:48:21.903296+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T14:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-172825.lean",
+          "bytes": 8087,
+          "sha256": "3ffb13d35dea212048b1afde164e5b715c4be3de8cdfcb5a83159ce35bc15ee9"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-173207",
       "title": "Relative isotopy of simple curves in a disk",
       "polarity": "disproof",
@@ -1019,6 +1041,28 @@
           "path": "proofs/mo-177018.lean",
           "bytes": 84118,
           "sha256": "22b9f94b0eb0ef1c0f607aa5396bfcab7e72abda1a6d41e2051fb8a96d7d0190"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-178664",
+      "title": "Stability of convergence in distribution under randomization",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227357",
+      "pr_number": 227357,
+      "merged_at": "2026-12-08T12:59:54.082667+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T14:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-178664.lean",
+          "bytes": 5508,
+          "sha256": "17c07ab7243c39e9375b586381551e7d8ce3349555f4329e14dfd5831917896f"
         }
       ]
     },
@@ -1243,6 +1287,28 @@
       ]
     },
     {
+      "problem_id": "mo-194247",
+      "title": "Equalizer in Free groups",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227452",
+      "pr_number": 227452,
+      "merged_at": "2026-12-08T13:54:54.476041+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T14:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-194247.lean",
+          "bytes": 5055,
+          "sha256": "fb28ef115d53f105a3098f36415fad5e9c480469998817b6ec92684d18274e1c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-194664",
       "title": "Question on the local existence theory for the classical solution for the incompressible fluid dynamics equation",
       "polarity": "proof",
@@ -1279,6 +1345,28 @@
           "path": "proofs/mo-195056.lean",
           "bytes": 278,
           "sha256": "ef7fee261bff4d213292b60bf725be6997ba8871b6cf8b5713a4ed864aa2cd68"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-195190",
+      "title": "\"Prime\" fusion rings",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/226990",
+      "pr_number": 226990,
+      "merged_at": "2026-12-08T11:52:12.83435+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T14:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-195190.lean",
+          "bytes": 3090,
+          "sha256": "66a9e0acdf487d74f20f8be877580b56781ce5e21d6accb9f01a501e1436e1f4"
         }
       ]
     },
@@ -1341,6 +1429,28 @@
           "path": "proofs/mo-19933.lean",
           "bytes": 42510,
           "sha256": "a2ac2792af444ef79f22e5c489df989ca2092857350a19b3e6e9abb0a65a6f05"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-20135",
+      "title": "Counting graphs whose vertex induced subgraphs are members of a fixed set",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/226708",
+      "pr_number": 226708,
+      "merged_at": "2026-12-08T11:47:33.771145+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T14:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-20135.lean",
+          "bytes": 1988,
+          "sha256": "70221a61014927b97271246a0378f2ea05c0e6cd4254e7c537fc4b615003b4e9"
         }
       ]
     },
