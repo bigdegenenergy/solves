@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T19:41:04Z",
+  "fetched_at": "2026-12-08T20:41:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 455,
+  "count": 460,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
@@ -1071,6 +1071,28 @@
       ]
     },
     {
+      "problem_id": "mo-149612",
+      "title": "Is Eisenstein's map from binary cubic forms really injective when $\\Delta > 0$?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/229005",
+      "pr_number": 229005,
+      "merged_at": "2026-12-08T19:49:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T20:41:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-149612.lean",
+          "bytes": 1822,
+          "sha256": "e6b372a1bb9b18d186f84989a749be81ee997eb37ce423d983f3137bb1f10592"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-157983",
       "title": "Isometric representation semisimple?",
       "polarity": "proof",
@@ -1329,6 +1351,28 @@
           "path": "proofs/mo-173389.lean",
           "bytes": 1359,
           "sha256": "e53d05a655c2e8a928ab0e0b4c57ff5a71d12ec12957a2aa43ca96f78977e0df"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-176720",
+      "title": "BMO spaces on the torus",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227501",
+      "pr_number": 227501,
+      "merged_at": "2026-12-08T18:43:36.628021+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T20:41:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-176720.lean",
+          "bytes": 6020,
+          "sha256": "3b61b359b02b0d9227e81e9f8b8af6b30a8e97a0bc4eb7e7297d48f686005758"
         }
       ]
     },
@@ -1679,6 +1723,28 @@
       ]
     },
     {
+      "problem_id": "mo-195585",
+      "title": "A difficult integral which the Risch algorithm shows is not elementary",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228855",
+      "pr_number": 228855,
+      "merged_at": "2026-12-08T19:17:08.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T20:41:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-195585.lean",
+          "bytes": 6276,
+          "sha256": "14f902659eb0d5c1d5e1005a4e1037e3e7fa9cf4ba39c0c591b3d02434e45aad"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-196018",
       "title": "Galois descent for a non-Galois extension",
       "polarity": "proof",
@@ -1763,6 +1829,28 @@
       ]
     },
     {
+      "problem_id": "mo-20326",
+      "title": "Lacunar series with an interesting (in-formula) symmetry.",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228206",
+      "pr_number": 228206,
+      "merged_at": "2026-12-08T15:48:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T20:41:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-20326.lean",
+          "bytes": 4283,
+          "sha256": "1de760c5494447f4893c7cd0012bafa3b318e91a33bb42d2f29ca92b3f6a5d4f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-20626",
       "title": "Generating functions for certain statistics on Coxeter groups of type B",
       "polarity": "disproof",
@@ -1839,6 +1927,28 @@
           "path": "proofs/mo-208336.lean",
           "bytes": 14566,
           "sha256": "f5489e93ba2363d87028547d5b57709af590eeec0732d81092fdb54bc5a9f472"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209190",
+      "title": "Open problems in hyperplane/subspace arrangements?",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228250",
+      "pr_number": 228250,
+      "merged_at": "2026-12-08T16:17:37.192729+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T20:41:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-209190.lean",
+          "bytes": 1244,
+          "sha256": "ce42a2dfd4b0c2e119adf4c0d58df75c22645d886ef455ad7714e068ef0cd2dd"
         }
       ]
     },
