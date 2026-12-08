@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T16:41:03Z",
+  "fetched_at": "2026-12-08T17:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 444,
+  "count": 449,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
@@ -115,6 +115,72 @@
       ]
     },
     {
+      "problem_id": "arxiv-2001.04240",
+      "title": "Generalizing the Linearized Doubling approach, I: General theory and new minimal surfaces and self-shrinkers",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228191",
+      "pr_number": 228191,
+      "merged_at": "2026-12-08T15:56:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T17:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2001.04240.lean",
+          "bytes": 1985,
+          "sha256": "e142290d03ecb09711da4cb8163bfedf8f2de74a13c3326cc80c6266fe667737"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2010.10766",
+      "title": "Unstable Stokes waves",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228244",
+      "pr_number": 228244,
+      "merged_at": "2026-12-08T15:59:38.750289+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T17:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2010.10766.lean",
+          "bytes": 1672,
+          "sha256": "1984615b59058a1192f923168629b7d0c95496fc809d1952b046e3f2a7909a6e"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2103.14143",
+      "title": "The insulated conductivity problem, effective gradient estimates and the maximum principle",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228246",
+      "pr_number": 228246,
+      "merged_at": "2026-12-08T15:59:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T17:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2103.14143.lean",
+          "bytes": 4639,
+          "sha256": "576cff521d6935877f04a382afde4de716e358e961ce1208f81ea8b54ad12860"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2111.07595",
       "title": "$q$-Supercongruences from Gasper and Rahman's summation formula",
       "polarity": "proof",
@@ -177,6 +243,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2306.10633",
+      "title": "Area Variations under Legendrian Constraint",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228249",
+      "pr_number": 228249,
+      "merged_at": "2026-12-08T15:59:36.671507+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T17:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2306.10633.lean",
+          "bytes": 3339,
+          "sha256": "5bd2196ef17b4bb2a757cee187df1075bfba436e5961db87c6c968fbaa2a9d89"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2308.09652",
       "title": "Pandharipande-Thomas theory of elliptic threefolds, quasi-Jacobi forms and holomorphic anomaly equations",
       "polarity": "proof",
@@ -193,6 +281,28 @@
           "path": "proofs/arxiv-2308.09652.lean",
           "bytes": 2028,
           "sha256": "a6fdb1e66beb3072e210a9fea05bfe1c8adc5766d79eaf6e77f0ba537312efe1"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2309.12522",
+      "title": "K-stability of Casagrande-Druel varieties",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228248",
+      "pr_number": 228248,
+      "merged_at": "2026-12-08T15:59:36.855096+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T17:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2309.12522.lean",
+          "bytes": 2545,
+          "sha256": "2771facda10633cfe6fcf5b779797794516880a8d8b8f58c2e2a85e26ff21ccd"
         }
       ]
     },
