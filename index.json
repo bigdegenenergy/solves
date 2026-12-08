@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T14:41:03Z",
+  "fetched_at": "2026-12-08T15:02:44Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 432,
+  "count": 436,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H4",
@@ -1635,6 +1635,28 @@
       ]
     },
     {
+      "problem_id": "mo-222175",
+      "title": "Is a G-invariant metric always K\u00e4hler-Einstein?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227507",
+      "pr_number": 227507,
+      "merged_at": "2026-12-08T13:15:49.946163+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T15:02:44Z",
+      "files": [
+        {
+          "path": "proofs/mo-222175.lean",
+          "bytes": 42918,
+          "sha256": "d05c636866eac850323e2284e1a62637893e8c2fd526ed0f1336eb97e0c2040b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-222438",
       "title": "smooth topos as generalized smooth space",
       "polarity": "proof",
@@ -1917,6 +1939,28 @@
           "path": "proofs/mo-238942.lean",
           "bytes": 5717,
           "sha256": "6be0b958b28dae8cbce2cc971d96d2c844296b1f88146e9b5ab2ef8494d8e45e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-241917",
+      "title": "Method of characteristic for a system of first order PDEs",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/226411",
+      "pr_number": 226411,
+      "merged_at": "2026-12-08T11:05:05.894371+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T15:02:44Z",
+      "files": [
+        {
+          "path": "proofs/mo-241917.lean",
+          "bytes": 42532,
+          "sha256": "d0dda4281e21da7058d6b988a02898a65d9966ee01294b6051fb524be110ea0c"
         }
       ]
     },
@@ -2399,6 +2443,28 @@
           "path": "proofs/mo-264454.lean",
           "bytes": 215480,
           "sha256": "b39b849f79cd0e3fd25108003eb899114bbe14e4a1f3a6e9db01373399457bb5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-264852",
+      "title": "Determining whether a Schur complement is invertible",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227512",
+      "pr_number": 227512,
+      "merged_at": "2026-12-08T13:48:10.131594+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T15:02:44Z",
+      "files": [
+        {
+          "path": "proofs/mo-264852.lean",
+          "bytes": 1466,
+          "sha256": "3f03e089ad0fae36407eeb209c12b18bc7612da0481cf992d4809f287ef869f4"
         }
       ]
     },
@@ -3527,6 +3593,28 @@
           "path": "proofs/mo-316740.lean",
           "bytes": 110307,
           "sha256": "8b217779a57d3f57cbb3b4cdad1f0e7fc545b3a0dc86504625c43086c67c91df"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-321868",
+      "title": "Tensor square of duals over a domain",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227462",
+      "pr_number": 227462,
+      "merged_at": "2026-12-08T13:15:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T15:02:44Z",
+      "files": [
+        {
+          "path": "proofs/mo-321868.lean",
+          "bytes": 3215,
+          "sha256": "cdf0f8eb9daecb5509cc831b82949c86b76869bf41a59baeed79258a527258d1"
         }
       ]
     },
