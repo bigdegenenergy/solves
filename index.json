@@ -1,11 +1,33 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T09:41:04Z",
+  "fetched_at": "2026-12-08T11:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 421,
+  "count": 422,
   "problems": [
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H4",
+      "title": "Step H4 of Erdos114.erdos_114.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/226330",
+      "pr_number": 226330,
+      "merged_at": "2026-12-08T10:08:51.85579+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T11:41:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H4.lean",
+          "bytes": 136795,
+          "sha256": "7aff73c21d62db0058aac26acdd9b66dccd3574dfc58f4bb1201846e199162a3"
+        }
+      ]
+    },
     {
       "problem_id": "arxiv-1912.10365",
       "title": "Zero Distribution of $v-$adic Multiple Zeta Values over $\\mathbb{F}_q(t)$",
