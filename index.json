@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T17:41:04Z",
+  "fetched_at": "2026-12-08T18:41:09Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 449,
+  "count": 450,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
@@ -91,6 +91,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H4.lean",
           "bytes": 136795,
           "sha256": "7aff73c21d62db0058aac26acdd9b66dccd3574dfc58f4bb1201846e199162a3"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1806.05168",
+      "title": "Torsion in Khovanov homology of homologically thin knots",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228198",
+      "pr_number": 228198,
+      "merged_at": "2026-12-08T18:03:28.251472+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T18:41:09Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1806.05168.lean",
+          "bytes": 2210,
+          "sha256": "7cf1e892a4d242ba57b3cf816e86e1ed381ce416fe5c004a4a0e61dfd91c38e1"
         }
       ]
     },
