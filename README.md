@@ -4,10 +4,10 @@ Public copies of the Lean files credited to `bigdegenenergy` on [Left to Solve](
 
 The solver of record is the GitHub account that authored the merged pull request. This repo copies those files. It does not replace that credit.
 
-- Source: `https://lefttosolve.com/api/solved` at `2026-12-08T04:41:03Z`
+- Source: `https://lefttosolve.com/api/solved` at `2026-12-08T05:41:03Z`
 - Upstream: `https://github.com/lefttosolve2/open-math-agents`
-- Problems: 414
-- Proofs: 340
+- Problems: 417
+- Proofs: 343
 - Disproofs: 74
 - Each file is the upstream proof named in [index.json](index.json). `merged-pr` rows are the merge commit. `upstream-main` rows are `proofs/<id>.lean` on main.
 
