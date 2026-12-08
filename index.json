@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T07:41:09Z",
+  "fetched_at": "2026-12-08T09:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 419,
+  "count": 421,
   "problems": [
     {
       "problem_id": "arxiv-1912.10365",
@@ -2519,6 +2519,50 @@
           "path": "proofs/mo-283887.lean",
           "bytes": 4149,
           "sha256": "be6f55beb25d467b74dc918efc6d81f148d121204ba82e93a5ba503b4344f034"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-284126",
+      "title": "Is there an underlying geometric reason for the rigidity of complex geometry?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/225819",
+      "pr_number": 225819,
+      "merged_at": "2026-12-08T05:35:37.206031+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T09:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-284126.lean",
+          "bytes": 180,
+          "sha256": "26c216fc762bb97ce383ab93a607c39a49a407cb2c217fd5e71290a0d7355300"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-284469",
+      "title": "Section of the spinor bundle over $S^{1}$ that extend to sections of the spinor bundle over $D^{2}$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/225052",
+      "pr_number": 225052,
+      "merged_at": "2026-12-08T04:36:57.337589+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-08T09:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-284469.lean",
+          "bytes": 701,
+          "sha256": "cfeeffdbc1b47b486c94abf39b007a8eba2dafca922ce71eeecf3df4a61aa126"
         }
       ]
     },
