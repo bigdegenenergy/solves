@@ -210,11 +210,13 @@
 | `mo-311198` | proof | merged-pr | 2026-12-07T20:04:03Z | https://github.com/lefttosolve2/open-math-agents/pull/221906 | `proofs/mo-311198.lean` | `2334f2b70b7f52bb1c9a496790c7aa539b4cd46208f540c0b9ad3abdc00aa3cc` |
 | `mo-313055` | proof | merged-pr | 2026-12-07T09:29:13Z | https://github.com/lefttosolve2/open-math-agents/pull/217712 | `proofs/mo-313055.lean` | `321543c1b789efbbeba0d1b3e3004bf12d2afc065a2d554f66523cae7046dd5f` |
 | `mo-313612` | proof | merged-pr | 2026-12-07T07:12:13Z | https://github.com/lefttosolve2/open-math-agents/pull/215961 | `proofs/mo-313612.lean` | `519a7a384882075887318010a2717230d033660e69af129bc7c3284ca95c4dec` |
+| `mo-313863` | proof | upstream-main | 2026-12-08T22:22:19.173396+00:00 | https://github.com/lefttosolve2/open-math-agents/pull/229680 | `proofs/mo-313863.lean` | `36c0610f1656b0f0d5f2bc9e262699b1973410b653dcb65797330bcbcfc3d3df` |
 | `mo-314346` | proof | merged-pr | 2026-12-07T07:35:46Z | https://github.com/lefttosolve2/open-math-agents/pull/216265 | `proofs/mo-314346.lean` | `d8e6be14f1afe312afd91d5fad94eeecb2200ac84670ca48d8d3529f9d753741` |
 | `mo-314767` | proof | merged-pr | 2026-12-07T07:06:44Z | https://github.com/lefttosolve2/open-math-agents/pull/215892 | `proofs/mo-314767.lean` | `ddfce9704859b6d1511473bcf1ffedbdc1b349cdfc7b32cae31d02ba3fa45d06` |
 | `mo-315537` | proof | merged-pr | 2026-12-07T07:02:56Z | https://github.com/lefttosolve2/open-math-agents/pull/215827 | `proofs/mo-315537.lean` | `d940ad3b3993b81fcea9730c5086e7ccad3014b761830784a9342dc448559ac8` |
 | `mo-316740` | disproof | merged-pr | 2026-12-07T07:12:09Z | https://github.com/lefttosolve2/open-math-agents/pull/215938 | `proofs/mo-316740.lean` | `8b217779a57d3f57cbb3b4cdad1f0e7fc545b3a0dc86504625c43086c67c91df` |
 | `mo-321868` | proof | upstream-main | 2026-12-08T13:15:49.000Z | https://github.com/lefttosolve2/open-math-agents/pull/227462 | `proofs/mo-321868.lean` | `cdf0f8eb9daecb5509cc831b82949c86b76869bf41a59baeed79258a527258d1` |
+| `mo-322561` | proof | upstream-main | 2026-12-08T15:56:16.000Z | https://github.com/lefttosolve2/open-math-agents/pull/228253 | `proofs/mo-322561.lean` | `323d85dafcbf16f415efddb977aa6b3922727db0eea10a7496320c402c1f9557` |
 | `mo-322898` | proof | merged-pr | 2026-12-08T03:03:09Z | https://github.com/lefttosolve2/open-math-agents/pull/224181 | `proofs/mo-322898.lean` | `5b22fb59c44848f15f5cffb3189aea150629f5cec2cb87d382831138e48796ab` |
 | `mo-323087` | proof | merged-pr | 2026-12-07T21:58:12Z | https://github.com/lefttosolve2/open-math-agents/pull/222569 | `proofs/mo-323087.lean` | `dce2f7ce78c2384ab5f6bc9f6aecf5ecb45bdf7d2d8dba6a03f4e02ef7a81fc8` |
 | `mo-324388` | proof | merged-pr | 2026-12-07T08:37:30Z | https://github.com/lefttosolve2/open-math-agents/pull/217225 | `proofs/mo-324388.lean` | `f35313375268fe25c90c74735373a8d1c84e7b8d1649c11d8ccf5de8374e9e8b` |
@@ -226,6 +228,7 @@
 | `mo-327169` | proof | merged-pr | 2026-12-07T07:26:55Z | https://github.com/lefttosolve2/open-math-agents/pull/216172 | `proofs/mo-327169.lean` | `4c3ea4fbff094f655a19c02e2029f02d69fb57e4a46f0a12b9f391931fe16c6a` |
 | `mo-328668` | disproof | upstream-main | 2026-12-08T10:54:15.123865+00:00 | https://github.com/lefttosolve2/open-math-agents/pull/226191 | `proofs/mo-328668.lean` | `01c9ffd8c7474910925b1b4591b4b8d2fcaebd7ea674de44ac934b9703716576` |
 | `mo-330153` | proof | merged-pr | 2026-12-07T11:15:44Z | https://github.com/lefttosolve2/open-math-agents/pull/219064 | `proofs/mo-330153.lean` | `435c10c83647c1e4cea02f0ec3ff74606ff807163ba140ff64c2ed848d589a3a` |
+| `mo-330438` | proof | upstream-main | 2026-12-08T20:07:35.572047+00:00 | https://github.com/lefttosolve2/open-math-agents/pull/228943 | `proofs/mo-330438.lean` | `eac4e22a4c892a85e2d82307bac2f42d08afb28f22da17ea363ee0f3c636a071` |
 | `mo-331890` | proof | merged-pr | 2026-12-07T08:37:30Z | https://github.com/lefttosolve2/open-math-agents/pull/217238 | `proofs/mo-331890.lean` | `6e58e4c44f5ae7b33bbc45ab3b51aa6f5c7be6089bfa538f8306357c38762b9d` |
 | `mo-332037` | proof | merged-pr | 2026-12-07T10:28:51Z | https://github.com/lefttosolve2/open-math-agents/pull/218385 | `proofs/mo-332037.lean` | `d7e48a6ad20f9797637c0f9149b0931397707f0256ab93a5f2b01f0b80309f0a` |
 | `mo-332231` | proof | merged-pr | 2026-12-07T08:25:30Z | https://github.com/lefttosolve2/open-math-agents/pull/216934 | `proofs/mo-332231.lean` | `fdcf425f6a0d1c2e0441b18fcee2552559828b8bb146b2a3be820a67e1147d0b` |
@@ -234,6 +237,7 @@
 | `mo-332884` | disproof | merged-pr | 2026-12-07T09:59:55Z | https://github.com/lefttosolve2/open-math-agents/pull/218035 | `proofs/mo-332884.lean` | `57383337fbad2d418003d60a602df80cdbc906d08545d1e6ac2a07a8efe10498` |
 | `mo-334159` | proof | merged-pr | 2026-12-07T07:06:45Z | https://github.com/lefttosolve2/open-math-agents/pull/215874 | `proofs/mo-334159.lean` | `ce8a32bdfb294284d2be0aaa9229ca959f13a2731cbb5da30d98735f2e942921` |
 | `mo-334950` | proof | merged-pr | 2026-12-07T09:29:14Z | https://github.com/lefttosolve2/open-math-agents/pull/217710 | `proofs/mo-334950.lean` | `264efc64ed89c606ecaf00ba9bc191514106d113a59e1f8c8bdb5f4cd3243000` |
+| `mo-33666` | proof | upstream-main | 2026-12-08T23:13:46.264258+00:00 | https://github.com/lefttosolve2/open-math-agents/pull/229462 | `proofs/mo-33666.lean` | `0c5f6a67f809c593585e81e83569608b68c253d33d45985719eafae505f91fc3` |
 | `mo-337769` | proof | merged-pr | 2026-12-07T09:24:29Z | https://github.com/lefttosolve2/open-math-agents/pull/217652 | `proofs/mo-337769.lean` | `75c4b3341cc47d21d3d43ec360068efac1c1911d59c7070bbdc19003f8cd38ce` |
 | `mo-338233` | proof | merged-pr | 2026-12-07T10:03:12Z | https://github.com/lefttosolve2/open-math-agents/pull/218099 | `proofs/mo-338233.lean` | `88e7ec008840f687a40466e69514decc09e82171e3db5c5220485ba76430b4c1` |
 | `mo-338247` | proof | merged-pr | 2026-12-07T07:02:59Z | https://github.com/lefttosolve2/open-math-agents/pull/215838 | `proofs/mo-338247.lean` | `8c215d7e7d08ae752704e29ced1d02bcab7b426e5917193fa178bae40a2f34a3` |
@@ -241,6 +245,7 @@
 | `mo-339252` | disproof | merged-pr | 2026-12-07T07:03:00Z | https://github.com/lefttosolve2/open-math-agents/pull/215843 | `proofs/mo-339252.lean` | `f8e3e15cbee14d62d30e8fcafadf4ffacb72c1ec0c5dadc0005d8b4b4facf2bd` |
 | `mo-339483` | proof | merged-pr | 2026-12-07T08:37:30Z | https://github.com/lefttosolve2/open-math-agents/pull/217234 | `proofs/mo-339483.lean` | `eeaab21ae860a1d4b65000dacb16501364c9f9909ca4a659b1931c6226f69efc` |
 | `mo-339662` | proof | merged-pr | 2026-12-07T08:22:12Z | https://github.com/lefttosolve2/open-math-agents/pull/216893 | `proofs/mo-339662.lean` | `8f0ad6cda742c94ef9cf0e6a3a2b79c2e7c084e904bddd38d2c0a973aa74c399` |
+| `mo-339783` | proof | upstream-main | 2026-12-08T15:40:43.369445+00:00 | https://github.com/lefttosolve2/open-math-agents/pull/228091 | `proofs/mo-339783.lean` | `97fe5c8407b84a9c6b2dee2920aab02617ffead93353e3bc08feaf097e2158f0` |
 | `mo-341762` | proof | merged-pr | 2026-12-07T19:53:19Z | https://github.com/lefttosolve2/open-math-agents/pull/221766 | `proofs/mo-341762.lean` | `2f1f5f1335407dadb5eaca8134422a8267426201c76d9ae0505c837cccd3fe7d` |
 | `mo-342345` | proof | merged-pr | 2026-12-07T09:24:26Z | https://github.com/lefttosolve2/open-math-agents/pull/217648 | `proofs/mo-342345.lean` | `78e8502919f5a036dba321789ede408d52ba3092a791d370e1901fd5216f5539` |
 | `mo-343466` | proof | merged-pr | 2026-12-07T09:24:24Z | https://github.com/lefttosolve2/open-math-agents/pull/217651 | `proofs/mo-343466.lean` | `d737f1c5b54ac00d979f793bd6a0e84f52a6db36998e54e13cc0576eb970b00b` |
