@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T18:41:05Z",
+  "fetched_at": "2026-12-09T19:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 525,
+  "count": 530,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -1289,6 +1289,28 @@
       ]
     },
     {
+      "problem_id": "mo-133832",
+      "title": "Intermediate $\\mathsf{NP}$-complete problems?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/236456",
+      "pr_number": 236456,
+      "merged_at": "2026-12-09T19:08:55.396413+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T19:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-133832.lean",
+          "bytes": 6059,
+          "sha256": "9020411dd7c02d6f71f8803890377eafad8d70e9c6cf9a9d8fe03ab8d7c848ab"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-133905",
       "title": "classification of rank $2$ $\\mathbb{Z}/p^n\\mathbb{Z}$-algebra with invertible discriminant",
       "polarity": "proof",
@@ -1413,6 +1435,28 @@
           "path": "proofs/mo-135439.lean",
           "bytes": 5073,
           "sha256": "fd3f220a0c8d1a96cfb8c0a57c25d9744d6c7133903f3eee0423a886944b5362"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-136813",
+      "title": "Is there Ultracoproduct-like construction for topological spaces in general?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/236541",
+      "pr_number": 236541,
+      "merged_at": "2026-12-09T19:14:35.548401+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T19:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-136813.lean",
+          "bytes": 6514,
+          "sha256": "fda814c4c0ec91e1fe58ccbfaed27af32203949fb089605704fc5e3fd348e2e6"
         }
       ]
     },
@@ -1979,6 +2023,28 @@
       ]
     },
     {
+      "problem_id": "mo-165280",
+      "title": "When does finite presentability of the associated graded Lie algebra of a group imply the group is finitely presented?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/236583",
+      "pr_number": 236583,
+      "merged_at": "2026-12-09T19:18:31.267996+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T19:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-165280.lean",
+          "bytes": 6831,
+          "sha256": "401eea4682f3c7e9fee68025eff4f140ee7ac8b1f50ebcc285461b671f200b13"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-166031",
       "title": "Bounds on functions pullbacked via exponential map",
       "polarity": "proof",
@@ -2015,6 +2081,28 @@
           "path": "proofs/mo-167541.lean",
           "bytes": 25189,
           "sha256": "47416a5de2a5ec392a3241836961190514575176b53b03617a40781053335289"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-172173",
+      "title": "questions about the \"relative fundamental group\" of SGA 1 Expose XIII",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/235538",
+      "pr_number": 235538,
+      "merged_at": "2026-12-09T15:46:56.77308+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T19:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-172173.lean",
+          "bytes": 1392,
+          "sha256": "46f6f2093820e42ca37714bd523289fafaac9ddb58f6eae267354da0582eb7c3"
         }
       ]
     },
@@ -2119,6 +2207,28 @@
           "path": "proofs/mo-177018.lean",
           "bytes": 84118,
           "sha256": "22b9f94b0eb0ef1c0f607aa5396bfcab7e72abda1a6d41e2051fb8a96d7d0190"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-177663",
+      "title": "symmetric monoidal dagger endofunctor categories",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/236122",
+      "pr_number": 236122,
+      "merged_at": "2026-12-09T17:19:07.967808+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T19:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-177663.lean",
+          "bytes": 13814,
+          "sha256": "e45a6590d5ea8768f9bb1361537aa9d063f7b0c5ca3af68b3aef18b545d23b49"
         }
       ]
     },
