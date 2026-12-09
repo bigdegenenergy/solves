@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-08T23:41:04Z",
+  "fetched_at": "2026-12-09T00:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 471,
+  "count": 476,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
@@ -2865,6 +2865,28 @@
       ]
     },
     {
+      "problem_id": "mo-258033",
+      "title": "Why ask for the co-moment map to preserve brackets?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228852",
+      "pr_number": 228852,
+      "merged_at": "2026-12-08T19:17:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T00:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-258033.lean",
+          "bytes": 2549,
+          "sha256": "ac1551939feeda2e1a2526ae9554fdab965e927b237b6d2815bfc4e9484b84fa"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-260131",
       "title": "Dirichlet series of a lattice $\\sum_{a \\in \\Lambda^*} |\\det(a)|^{-s}$",
       "polarity": "proof",
@@ -3129,6 +3151,28 @@
       ]
     },
     {
+      "problem_id": "mo-265286",
+      "title": "Polynomial equations in many variables have solutions (Lang 1952 paper)",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity3",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230056",
+      "pr_number": 230056,
+      "merged_at": "2026-12-08T23:23:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T00:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-265286.lean",
+          "bytes": 39116,
+          "sha256": "761dfed262e0cba0e35fc673f5e3bb2f5400eaf77366cc29f1006644aa6d731d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-265287",
       "title": "Power Spectral Density from a wavelet transform?",
       "polarity": "proof",
@@ -3165,6 +3209,28 @@
           "path": "proofs/mo-265924.lean",
           "bytes": 7767,
           "sha256": "ebbc9794a0760de8201820aca409ef650b6afc9283520a3a0d125b7e707e8be3"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-266673",
+      "title": "An explicit description of $A_X$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227107",
+      "pr_number": 227107,
+      "merged_at": "2026-12-08T16:17:40.344018+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T00:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-266673.lean",
+          "bytes": 3180,
+          "sha256": "51cad8f6ab81c38b586c1bec7bbf5d8a9747c9b96e5d9d338dfda577d54e4f04"
         }
       ]
     },
@@ -3891,6 +3957,50 @@
           "path": "proofs/mo-299885.lean",
           "bytes": 21349,
           "sha256": "f132d84b68f210d38d5747541dc970d621fef0387ea7bf76d95bd42ff948200e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-300436",
+      "title": "Computing the Euler class of a vector bundle",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/229998",
+      "pr_number": 229998,
+      "merged_at": "2026-12-08T23:24:00.783132+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T00:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-300436.lean",
+          "bytes": 2042,
+          "sha256": "614481cff7ae5d32975f97081a20ff486dbc8ca5d78cbb614a565347b88802ff"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-300559",
+      "title": "Is this \"stretched eigenvector\" studied? (If so, what are its properties?)",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228679",
+      "pr_number": 228679,
+      "merged_at": "2026-12-08T21:19:35.470694+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T00:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-300559.lean",
+          "bytes": 5093,
+          "sha256": "144a395787e86f41ceb0e867beda36b858329c5f4e952119334d3b2471521afa"
         }
       ]
     },
