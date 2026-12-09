@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T13:46:10Z",
+  "fetched_at": "2026-12-09T14:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 514,
+  "count": 516,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -973,6 +973,28 @@
       ]
     },
     {
+      "problem_id": "mo-111457",
+      "title": "Kernel of an \\'etale isogeny of prime degree $\\ell$ between elliptic curves",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/225476",
+      "pr_number": 225476,
+      "merged_at": "2026-12-09T13:58:26.58236+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T14:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-111457.lean",
+          "bytes": 5296,
+          "sha256": "51e57951e7fe72d69de160498a27abefa2cdb1186741dd983408e1ac5df6a6dc"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-115538",
       "title": "derivative of conditional expectation",
       "polarity": "proof",
@@ -1069,6 +1091,28 @@
           "path": "proofs/mo-123254.lean",
           "bytes": 47099,
           "sha256": "cd5a53012309cfdf68c3cece726a0e3393a8554a7cc5ca3915d98584fbf294e8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-126994",
+      "title": "Beck-Chevalley for measures?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227509",
+      "pr_number": 227509,
+      "merged_at": "2026-12-09T13:58:30.55517+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T14:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-126994.lean",
+          "bytes": 1422,
+          "sha256": "02ab4230b1bfce6121c1ec213a0ce578bd7e7ffa12f00dc74ca9e79eae0d63dc"
         }
       ]
     },
