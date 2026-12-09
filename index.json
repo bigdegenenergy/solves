@@ -1,11 +1,33 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T05:41:03Z",
+  "fetched_at": "2026-12-09T06:41:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 496,
+  "count": 501,
   "problems": [
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/232668",
+      "pr_number": 232668,
+      "merged_at": "2026-12-09T06:05:33.777795+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T06:41:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H3.lean",
+          "bytes": 39609,
+          "sha256": "ba6749e2ce7fe6cf5c37486125b95002531f3a31769ba8af4566a3dd814b5f0b"
+        }
+      ]
+    },
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
       "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H3.R1.H1",
@@ -69,6 +91,50 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2.lean",
           "bytes": 16493,
           "sha256": "3d0aa33be2931e834c1f86196d7ab49906aff42558be114c87214475921fff19"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H3.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/232566",
+      "pr_number": 232566,
+      "merged_at": "2026-12-09T05:41:24.825776+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T06:41:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H3.R1.H2.lean",
+          "bytes": 30860,
+          "sha256": "7b19dfcf6c9dce6eb61013b1b1b0684b624e37cdb9e945294d7592f377f0613a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H3.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/232573",
+      "pr_number": 232573,
+      "merged_at": "2026-12-09T05:41:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T06:41:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H3.R1.H3.lean",
+          "bytes": 142429,
+          "sha256": "2ea8de4ee42a54243c706c658181a9f96f812c2fe5bad6ab86fa8ab7fb0fee71"
         }
       ]
     },
@@ -891,6 +957,28 @@
           "path": "proofs/mo-12775.lean",
           "bytes": 1948,
           "sha256": "114f42ac1d2daec34264b0154ae5fa95a936208e6bafd7dd1537e52525351e80"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-128796",
+      "title": "Infinitely many planets on a line, with Newtonian gravity",
+      "polarity": "disproof",
+      "points": 50,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/232938",
+      "pr_number": 232938,
+      "merged_at": "2026-12-09T06:24:02.455856+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T06:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-128796.lean",
+          "bytes": 4251,
+          "sha256": "8402debf7ab2ca3bdb4701bb26955e0f90fdbabd5a74f164a4b01fcd803b885d"
         }
       ]
     },
@@ -2231,6 +2319,28 @@
           "path": "proofs/mo-210741.lean",
           "bytes": 38525,
           "sha256": "6f1d1238b9a88273c6f985d0bb7bdf103c0022d553c65e3530efc14dd4929aa9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-211598",
+      "title": "A class 3 group of order 243",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/232768",
+      "pr_number": 232768,
+      "merged_at": "2026-12-09T06:14:27.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T06:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-211598.lean",
+          "bytes": 106053,
+          "sha256": "a610e8914308c51b10a4835850987eb2cfb26d8cc7e02056849e1bc62cd53c0c"
         }
       ]
     },
