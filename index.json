@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T17:41:04Z",
+  "fetched_at": "2026-12-09T18:41:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 524,
+  "count": 525,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -1913,6 +1913,28 @@
           "path": "proofs/mo-159371.lean",
           "bytes": 33147,
           "sha256": "05fd7c789cf41165f699f80527fd5fc465686cb2b0c25352fccdbfb74ab7993d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-160132",
+      "title": "Given a morphism of schemes, when does bijective + isomorphic tangent spaces = isomorphism?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/235386",
+      "pr_number": 235386,
+      "merged_at": "2026-12-09T14:52:57.754113+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T18:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-160132.lean",
+          "bytes": 3188,
+          "sha256": "bf99494c22fcdb616730f74b39a79523bed89b79cbc9df235e2bc68f25d24422"
         }
       ]
     },
