@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T19:41:04Z",
+  "fetched_at": "2026-12-09T20:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 530,
+  "count": 535,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -2275,6 +2275,50 @@
       ]
     },
     {
+      "problem_id": "mo-180459",
+      "title": "Convergence of maximum likelihood estimator",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/233705",
+      "pr_number": 233705,
+      "merged_at": "2026-12-09T08:33:02.519334+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T20:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-180459.lean",
+          "bytes": 9206,
+          "sha256": "bde51adc760787d6d546bffa47f195e8848136bb241aca70c4b05a8113ed5c23"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-180749",
+      "title": "Normal-like coordinates for weakly differentiable metrics",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/226657",
+      "pr_number": 226657,
+      "merged_at": "2026-12-09T13:58:28.65483+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T20:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-180749.lean",
+          "bytes": 90396,
+          "sha256": "d587643c5d5e30a7a22bffae6eab69ebdd78ce0ef49731f31578656174e73022"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-181460",
       "title": "Differentiability of Nemytskii operator on Sobolev space",
       "polarity": "proof",
@@ -2291,6 +2335,28 @@
           "path": "proofs/mo-181460.lean",
           "bytes": 55102,
           "sha256": "2ba197698a92dfa8bc11839df2f7d473bbdac570d9cf4fafcae64d151d5d55de"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-182841",
+      "title": "Capacity approximations by sets with regular boundary",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/233706",
+      "pr_number": 233706,
+      "merged_at": "2026-12-09T08:32:59.90407+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T20:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-182841.lean",
+          "bytes": 7305,
+          "sha256": "939cdc2141b31b65ce8d44b26f4a3c5d0e9631f0967c7bc8d811418748613b00"
         }
       ]
     },
@@ -2357,6 +2423,28 @@
       ]
     },
     {
+      "problem_id": "mo-185670",
+      "title": "Affine space structure on the space of Hermitian connections",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/233610",
+      "pr_number": 233610,
+      "merged_at": "2026-12-09T07:54:15.605022+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T20:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-185670.lean",
+          "bytes": 2313,
+          "sha256": "a956f27ffe0c7619b289782c459da5ed65f8b0dd2e5815f094557318820b0522"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-186599",
       "title": "stein structure of cotangent bundles",
       "polarity": "proof",
@@ -2373,6 +2461,28 @@
           "path": "proofs/mo-186599.lean",
           "bytes": 4411,
           "sha256": "b99738cf99850ce4c8d2540f470d23609152aaf4efad518070fa945dbb62df66"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-186847",
+      "title": "What is the purpose of the definition of \"metric regularity\"/\"regularity modulus\"?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/235892",
+      "pr_number": 235892,
+      "merged_at": "2026-12-09T17:11:46.300055+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T20:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-186847.lean",
+          "bytes": 4649,
+          "sha256": "46643198957b119808069dd6247182900e3e27b1a487b69243b4d18c378a41e9"
         }
       ]
     },
