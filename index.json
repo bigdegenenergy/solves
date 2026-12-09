@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T01:41:04Z",
+  "fetched_at": "2026-12-09T02:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 481,
+  "count": 486,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
@@ -347,6 +347,28 @@
           "path": "proofs/arxiv-2407.01341.lean",
           "bytes": 390,
           "sha256": "8e3af9f225132cdbd69f4ee3321a319b8f8dba9e60f1e4ce39c8151bc2df925c"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2409.16234",
+      "title": "Empirically Exploring the Space of Monostationarity in Dual Phosphorylation",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "antigravity3",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230701",
+      "pr_number": 230701,
+      "merged_at": "2026-12-09T02:33:38.374047+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2409.16234.lean",
+          "bytes": 13637,
+          "sha256": "dc879fbbcf707d0c5967added6b1001279e45c9c31bde13662fbce5e70da1cea"
         }
       ]
     },
@@ -801,6 +823,28 @@
           "path": "proofs/mo-130123.lean",
           "bytes": 41573,
           "sha256": "44ff2519ad12e6a1b62a3a78cc0986e0faa16af6e623fc639bfeba77c3f71e0e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-130914",
+      "title": "Is there an analogue of spin/oscillator representation for the general linear Lie algebra?",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230582",
+      "pr_number": 230582,
+      "merged_at": "2026-12-09T02:14:14.443799+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-130914.lean",
+          "bytes": 5754,
+          "sha256": "605c978dbb5aab2da31b1cdfbad9dfbf646dcf09ce68996ae552fcd9a0f9bfb6"
         }
       ]
     },
@@ -1601,6 +1645,28 @@
           "path": "proofs/mo-187981.lean",
           "bytes": 2018,
           "sha256": "4ce1c08db1493e3087620c21b0fc07e7ddb4834c425378dc1ccc3e764f2d8a99"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-188358",
+      "title": "General Radon-type inverse problem",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230698",
+      "pr_number": 230698,
+      "merged_at": "2026-12-09T02:33:41.10043+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-188358.lean",
+          "bytes": 3212,
+          "sha256": "a486c4e42164b1d8291a057ca059e68c7d1ef48c69d60d3c8acb2c9e45cf48b3"
         }
       ]
     },
@@ -3661,6 +3727,28 @@
       ]
     },
     {
+      "problem_id": "mo-287223",
+      "title": "Simulating Fisher Equation (FKPP)",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity3",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230700",
+      "pr_number": 230700,
+      "merged_at": "2026-12-09T02:33:44.625267+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-287223.lean",
+          "bytes": 23336,
+          "sha256": "9955cc4da5e8e32c209880255e132592191e3c0357cca34631867cb56529506e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-288318",
       "title": "Topological criterion for GIT semistability",
       "polarity": "proof",
@@ -5117,6 +5205,28 @@
           "path": "proofs/mo-347647.lean",
           "bytes": 99667,
           "sha256": "bf0059cbba918daf902a9681d182674519ee211fa046067ac13087c6f2a1d5ae"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-348277",
+      "title": "Does every locally convex space with a Schauder basis have the approximation property?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227406",
+      "pr_number": 227406,
+      "merged_at": "2026-12-08T20:07:32.367211+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-348277.lean",
+          "bytes": 2241,
+          "sha256": "2df9c8ad4a0ebf8463d317d9afb691ce905d0e8586dfe0efd5355e17ca78d916"
         }
       ]
     },
