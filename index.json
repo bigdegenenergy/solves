@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T02:41:03Z",
+  "fetched_at": "2026-12-09T04:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 486,
+  "count": 491,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1",
@@ -25,6 +25,72 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H1.lean",
           "bytes": 3783,
           "sha256": "3d288edeb7e462dbfa92803392213e9c0f0f66de77fd77fa0c51a1a9f555c250"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/231604",
+      "pr_number": 231604,
+      "merged_at": "2026-12-09T04:17:32.04717+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T04:41:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 60963,
+          "sha256": "d2569927f025eaef48939d53c0ab03bb3821a29f04822c03ac2c772fd5d893c1"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/231607",
+      "pr_number": 231607,
+      "merged_at": "2026-12-09T04:17:32.053637+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T04:41:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2.lean",
+          "bytes": 16493,
+          "sha256": "3d0aa33be2931e834c1f86196d7ab49906aff42558be114c87214475921fff19"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H3.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/228232",
+      "pr_number": 228232,
+      "merged_at": "2026-12-09T02:59:19.439347+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T04:41:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H1.R1.H3.lean",
+          "bytes": 135171,
+          "sha256": "a0c6733181347323353f9658b6981ffcf7c7974b2f347fe5fbaba895674facca"
         }
       ]
     },
@@ -177,6 +243,28 @@
           "path": "proofs/arxiv-2010.10766.lean",
           "bytes": 1672,
           "sha256": "1984615b59058a1192f923168629b7d0c95496fc809d1952b046e3f2a7909a6e"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2101.07405",
+      "title": "Asymptotic stability of exogenous chemotaxis systems with physical boundary conditions",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "antigravity3",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230897",
+      "pr_number": 230897,
+      "merged_at": "2026-12-09T03:14:32.558359+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T04:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2101.07405.lean",
+          "bytes": 21366,
+          "sha256": "db24eb62160416e23c5058805d231156d3a37de8c44a0fc0c4f832fc590367a3"
         }
       ]
     },
@@ -2479,6 +2567,28 @@
           "path": "proofs/mo-230591.lean",
           "bytes": 1506,
           "sha256": "418d134388596d91907d16213ed797e742ec6c0035ac4246de425f95969221d6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-232186",
+      "title": "Contour integral $\\int_{\\gamma}e^{-t\\mu}(-\\mu)^{-m}\\log\\sqrt{-\\mu}d\\mu$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity3",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230831",
+      "pr_number": 230831,
+      "merged_at": "2026-12-09T03:04:03.381336+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T04:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-232186.lean",
+          "bytes": 95071,
+          "sha256": "8c9937885b523e1a886015c7435a647fdd26d70ae259475cc07a48064b4d5ccd"
         }
       ]
     },
