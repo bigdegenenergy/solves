@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T21:41:03Z",
+  "fetched_at": "2026-12-09T22:41:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 538,
+  "count": 543,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -2553,6 +2553,28 @@
       ]
     },
     {
+      "problem_id": "mo-187429",
+      "title": "Can one classify irreducible unitary representations of the Weyl algebra?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/234879",
+      "pr_number": 234879,
+      "merged_at": "2026-12-09T12:58:09.180293+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T22:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-187429.lean",
+          "bytes": 8345,
+          "sha256": "71692fdb1eba133c4fe9f24bb281518593bfcf24be8fc9bdfafbb5dce9855aea"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-187981",
       "title": "\"Semiclassical approximation\" in random matrix theory",
       "polarity": "proof",
@@ -2885,6 +2907,28 @@
       ]
     },
     {
+      "problem_id": "mo-200149",
+      "title": "How can you see the minimal relations on a quiver from its bimodule resolution?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/236120",
+      "pr_number": 236120,
+      "merged_at": "2026-12-09T17:19:09.545566+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T22:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-200149.lean",
+          "bytes": 9381,
+          "sha256": "fcce0430c301a501ca69f99c51962149c87b984699a264eddd57fc66dd2bf546"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-20135",
       "title": "Counting graphs whose vertex induced subgraphs are members of a fixed set",
       "polarity": "proof",
@@ -2971,6 +3015,28 @@
       ]
     },
     {
+      "problem_id": "mo-206861",
+      "title": "independent symmetric 3-valued random variables in Lp",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/233853",
+      "pr_number": 233853,
+      "merged_at": "2026-12-09T09:12:08.183967+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T22:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-206861.lean",
+          "bytes": 5475,
+          "sha256": "665f7f57c7cf9d606941e01281bf0b6e7e102677ba433197960855de997b4d9f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-207423",
       "title": "What are \"minimal lines\" in complex geometry?",
       "polarity": "proof",
@@ -3027,6 +3093,28 @@
           "path": "proofs/mo-208336.lean",
           "bytes": 14566,
           "sha256": "f5489e93ba2363d87028547d5b57709af590eeec0732d81092fdb54bc5a9f472"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209065",
+      "title": "Infinitesimal variation of spectrum of Schr\u00f6dinger operator with changing domain",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/233548",
+      "pr_number": 233548,
+      "merged_at": "2026-12-09T07:43:49.531638+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T22:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-209065.lean",
+          "bytes": 11657,
+          "sha256": "7594cd0a86416e29231c0100ae6d75b03898d0bbcdc194f0a845bc9a0cebb626"
         }
       ]
     },
@@ -3111,6 +3199,28 @@
           "path": "proofs/mo-211598.lean",
           "bytes": 106053,
           "sha256": "a610e8914308c51b10a4835850987eb2cfb26d8cc7e02056849e1bc62cd53c0c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-212683",
+      "title": "Pattern Avoidance in Poset Permutations",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/235388",
+      "pr_number": 235388,
+      "merged_at": "2026-12-09T15:00:46.197693+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T22:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-212683.lean",
+          "bytes": 7578,
+          "sha256": "24ea5fa5dc3a0d82d6c179a9333e29b25d6cb663f38cea4d7622ef5ecf0ffecc"
         }
       ]
     },
