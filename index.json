@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T15:41:05Z",
+  "fetched_at": "2026-12-09T16:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 517,
+  "count": 522,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -845,6 +845,28 @@
       ]
     },
     {
+      "problem_id": "mo-105776",
+      "title": "Fullness of Internal Yoneda \"Embeddings\"",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/235389",
+      "pr_number": 235389,
+      "merged_at": "2026-12-09T15:00:44.485372+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T16:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-105776.lean",
+          "bytes": 3178,
+          "sha256": "dfe84b6a150162fd397b59d3d8afd0a09cd615a52d2dcfad6f17c473a15e6f42"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-106257",
       "title": "hitting time of a subset",
       "polarity": "proof",
@@ -1351,6 +1373,28 @@
       ]
     },
     {
+      "problem_id": "mo-135439",
+      "title": "Embedding of the product of two Grassmannians into a Grassmannian",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/226081",
+      "pr_number": 226081,
+      "merged_at": "2026-12-09T13:55:25.252955+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T16:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-135439.lean",
+          "bytes": 5073,
+          "sha256": "fd3f220a0c8d1a96cfb8c0a57c25d9744d6c7133903f3eee0423a886944b5362"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-137246",
       "title": "A surjective graph homomorphism between 4-valent graphs",
       "polarity": "disproof",
@@ -1497,6 +1541,28 @@
       ]
     },
     {
+      "problem_id": "mo-140983",
+      "title": "Bezout Theorem in $\\mathbb P^3$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/234993",
+      "pr_number": 234993,
+      "merged_at": "2026-12-09T13:15:07.128282+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T16:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-140983.lean",
+          "bytes": 1626,
+          "sha256": "39d4ab861d1124d2e9f4dfe39746033cee8b4b087b26a349325ffbddd6f3b371"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-141027",
       "title": "semicontinuity of the conductor defined by Temkin",
       "polarity": "proof",
@@ -1537,6 +1603,28 @@
       ]
     },
     {
+      "problem_id": "mo-145701",
+      "title": "Is the generation of rings by their units a question in K-theory?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/234725",
+      "pr_number": 234725,
+      "merged_at": "2026-12-09T12:50:57.689056+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T16:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-145701.lean",
+          "bytes": 7277,
+          "sha256": "0ea896a2b601526421c202ec8c3f80197fa91d9ecdaf177905838909341924c3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-147302",
       "title": "integrals in Hopf algebras",
       "polarity": "proof",
@@ -1553,6 +1641,28 @@
           "path": "proofs/mo-147302.lean",
           "bytes": 7149,
           "sha256": "cf99a4ddd267c958f4545298cc6b53259d7c16b334b62eb004f41eaa81706832"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-148562",
+      "title": "trigonometric polynomial",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/235042",
+      "pr_number": 235042,
+      "merged_at": "2026-12-09T14:39:29.795491+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-09T16:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-148562.lean",
+          "bytes": 9805,
+          "sha256": "0406828bbb5b53e000828c07a2a55da7b974c77baee91603b90f7689594bcd54"
         }
       ]
     },
