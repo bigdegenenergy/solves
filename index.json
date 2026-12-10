@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-10T17:41:06Z",
+  "fetched_at": "2026-12-10T19:41:08Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 586,
+  "count": 588,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H2.R1.H1",
@@ -403,6 +403,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1801.01942",
+      "title": "Vanishing theorems for representation homology and the derived cotangent complex",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/244996",
+      "pr_number": 244996,
+      "merged_at": "2026-12-10T19:00:12.454167+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T19:41:08Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1801.01942.lean",
+          "bytes": 3513,
+          "sha256": "69974c51524f6ba434d013d6e769c341235daf9ea2e20535d9db6e5be1604d90"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1801.08071",
       "title": "An $A_{\\infty}$-coalgebra Structure on a Closed Compact Surface",
       "polarity": "proof",
@@ -421,6 +443,28 @@
           "path": "proofs/arxiv-1801.08071.lean",
           "bytes": 3273,
           "sha256": "3975e0b659c8f452f7ec0124a19343605d3a8863416bd4b600b0e1dcc32057f8"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1802.08750",
+      "title": "Spectral stability of traveling fronts for nonlinear hyperbolic equations of bistable type",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/244973",
+      "pr_number": 244973,
+      "merged_at": "2026-12-10T19:07:37.188183+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T19:41:08Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1802.08750.lean",
+          "bytes": 995,
+          "sha256": "76cf8d0ccd2644bc2de45b517f9cf7b26cbf5b06bb4e269dca3097cade6e0b41"
         }
       ]
     },
