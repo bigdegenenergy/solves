@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-09T23:41:05Z",
+  "fetched_at": "2026-12-10T00:41:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 548,
+  "count": 553,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -2177,6 +2177,28 @@
       ]
     },
     {
+      "problem_id": "mo-165582",
+      "title": "Are dualizable modules finitely generated?",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/238019",
+      "pr_number": 238019,
+      "merged_at": "2026-12-10T00:04:07.931629+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T00:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-165582.lean",
+          "bytes": 123626,
+          "sha256": "29cf0c9ec95335046af7d992dde19bd15b2264be283822a708531cc06bb31488"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-166031",
       "title": "Bounds on functions pullbacked via exponential map",
       "polarity": "proof",
@@ -3547,6 +3569,50 @@
       ]
     },
     {
+      "problem_id": "mo-223452",
+      "title": "Proving Richardson's theorem for constants",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227414",
+      "pr_number": 227414,
+      "merged_at": "2026-12-09T13:58:29.49729+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T00:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-223452.lean",
+          "bytes": 3506,
+          "sha256": "1ff33e220b4580a9a5da2283531a89109d735c59464bc3684562ec3c143943aa"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-223769",
+      "title": "Extend a vector bundle on a flat family",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/236542",
+      "pr_number": 236542,
+      "merged_at": "2026-12-09T19:31:56.342497+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T00:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-223769.lean",
+          "bytes": 7477,
+          "sha256": "7c07a41352dd3cc8e877171ce22217aa9a290c9448ac7f5f4b3f5a43f199e86d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-224945",
       "title": "Positivity of semiclassical pseudodifferential operators",
       "polarity": "proof",
@@ -3565,6 +3631,28 @@
           "path": "proofs/mo-224945.lean",
           "bytes": 6869,
           "sha256": "8b03d336d212957322b14a20a7677196748f419c40fbeb9376af47013152287a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-226227",
+      "title": "Nonclassical polynomials, circles, and groups",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/235043",
+      "pr_number": 235043,
+      "merged_at": "2026-12-09T14:07:46.711676+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T00:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-226227.lean",
+          "bytes": 5105,
+          "sha256": "bf103e272235c472265380800bbfcba41c5ef345e2525aadcbcf4ad90bab3e0e"
         }
       ]
     },
@@ -3775,6 +3863,28 @@
           "path": "proofs/mo-233885.lean",
           "bytes": 54084,
           "sha256": "d546cc4491990c48c994e43b9af70853716eb6f85812fc99c53345a7d082f555"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-234401",
+      "title": "Gauss map of the Veronese embedding of degree 2",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/237740",
+      "pr_number": 237740,
+      "merged_at": "2026-12-09T23:34:18.654835+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T00:41:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-234401.lean",
+          "bytes": 12603,
+          "sha256": "078bbe503badf80ef8aa43b0f387a7e55b2f4c01f6060990bd3de5c997d47b58"
         }
       ]
     },
