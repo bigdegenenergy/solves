@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-10T13:41:03Z",
+  "fetched_at": "2026-12-10T14:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 577,
+  "count": 579,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H2.R1.H1",
@@ -399,6 +399,50 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H4.lean",
           "bytes": 136795,
           "sha256": "7aff73c21d62db0058aac26acdd9b66dccd3574dfc58f4bb1201846e199162a3"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1801.08071",
+      "title": "An $A_{\\infty}$-coalgebra Structure on a Closed Compact Surface",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/241822",
+      "pr_number": 241822,
+      "merged_at": "2026-12-10T11:32:19.964482+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T14:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1801.08071.lean",
+          "bytes": 3273,
+          "sha256": "3975e0b659c8f452f7ec0124a19343605d3a8863416bd4b600b0e1dcc32057f8"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1803.09804",
+      "title": "Algebraic generators of the skein algebra of a surface",
+      "polarity": "disproof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/241814",
+      "pr_number": 241814,
+      "merged_at": "2026-12-10T11:32:21.720403+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T14:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1803.09804.lean",
+          "bytes": 7210,
+          "sha256": "043d15a79970e764c19da125f637f9006148e92e5ee2c878dcf68f6f3e66b56d"
         }
       ]
     },
