@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-10T06:41:03Z",
+  "fetched_at": "2026-12-10T07:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 564,
+  "count": 569,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -529,6 +529,28 @@
           "path": "proofs/arxiv-2010.14754.lean",
           "bytes": 5817,
           "sha256": "cd0bea91a9420a951cc0400560231709097575088353ad5ce9c84febbd8f0371"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2010.14901",
+      "title": "Simulating a coin with irrational bias using rational arithmetic",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/240188",
+      "pr_number": 240188,
+      "merged_at": "2026-12-10T06:47:26.494829+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T07:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2010.14901.lean",
+          "bytes": 10651,
+          "sha256": "024c6550021ec64063c480a6fc4b095738d6791f5552bbf4477a6bd2b1e07784"
         }
       ]
     },
@@ -1255,6 +1277,28 @@
           "path": "proofs/mo-111457.lean",
           "bytes": 5296,
           "sha256": "51e57951e7fe72d69de160498a27abefa2cdb1186741dd983408e1ac5df6a6dc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-112626",
+      "title": "2-Coloring a planar hypergraph",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/240272",
+      "pr_number": 240272,
+      "merged_at": "2026-12-10T06:55:08.14584+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T07:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-112626.lean",
+          "bytes": 2923,
+          "sha256": "6944ded816d146d68b86485e0ad4260314206e971b40562fb16a4484a79c0c01"
         }
       ]
     },
@@ -2021,6 +2065,28 @@
       ]
     },
     {
+      "problem_id": "mo-146719",
+      "title": "Ext groups of affine scheme",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/239907",
+      "pr_number": 239907,
+      "merged_at": "2026-12-10T06:25:12.851723+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T07:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-146719.lean",
+          "bytes": 2799,
+          "sha256": "b1a7f9c6450083b8f27460454898a51bc367ecd8c02725c001eba41dab4e2a06"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-147302",
       "title": "integrals in Hopf algebras",
       "polarity": "proof",
@@ -2543,6 +2609,28 @@
       ]
     },
     {
+      "problem_id": "mo-176075",
+      "title": "Separation of topological group elements by invariant neighbourhooods",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/239857",
+      "pr_number": 239857,
+      "merged_at": "2026-12-10T05:50:40.326645+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T07:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-176075.lean",
+          "bytes": 6158,
+          "sha256": "4a4e562f3bfa346f0d4ba952252efbdfaa74b473f69adb849e6c26e3a53c5b30"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-176720",
       "title": "BMO spaces on the torus",
       "polarity": "proof",
@@ -2731,6 +2819,28 @@
           "path": "proofs/mo-181460.lean",
           "bytes": 55102,
           "sha256": "2ba197698a92dfa8bc11839df2f7d473bbdac570d9cf4fafcae64d151d5d55de"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-182088",
+      "title": "Cesaro summation of a particular Dirichlet series associated with $\\zeta(s)$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/239117",
+      "pr_number": 239117,
+      "merged_at": "2026-12-10T02:57:39.686848+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T07:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-182088.lean",
+          "bytes": 353334,
+          "sha256": "d41714c01a99c7c77e71899e388505493f5d16606c933906db85d99a7af89acb"
         }
       ]
     },
