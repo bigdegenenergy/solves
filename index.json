@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-10T02:41:03Z",
+  "fetched_at": "2026-12-10T03:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 554,
+  "count": 558,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -377,6 +377,28 @@
           "path": "proofs/arxiv-1809.06110.lean",
           "bytes": 932,
           "sha256": "a70a9c84d9c678cea3acaf1ef79f8d0288213b3e74722ad500aaf04820ceac5c"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1810.03358",
+      "title": "Algorithms for local optimization of OPLS energy for large protein structures",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/238290",
+      "pr_number": 238290,
+      "merged_at": "2026-12-10T01:08:40.551853+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T03:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1810.03358.lean",
+          "bytes": 9253,
+          "sha256": "6af3a9d76de45db2a9d8c31fc57c303b64a67f795b18c6030e214d7e8ddfb126"
         }
       ]
     },
@@ -1377,6 +1399,28 @@
       ]
     },
     {
+      "problem_id": "mo-133655",
+      "title": "Regularity of solution of nonlinear equation",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/239190",
+      "pr_number": 239190,
+      "merged_at": "2026-12-10T02:57:40.171972+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T03:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-133655.lean",
+          "bytes": 8930,
+          "sha256": "86f14668dd69df9b2b337c48f2c7ec6361e0f44488ab11f46f5f51da21d83a9e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-133780",
       "title": "Marginalizing multivariate normal over defined interval",
       "polarity": "proof",
@@ -1609,6 +1653,28 @@
           "path": "proofs/mo-139028.lean",
           "bytes": 2865,
           "sha256": "4ccfed66cc665e05071beba2e2ec96c01e765312d59be78d0e916bd4d9d550bc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-139274",
+      "title": "Generalized flag complex?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/238268",
+      "pr_number": 238268,
+      "merged_at": "2026-12-10T01:08:40.257859+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T03:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-139274.lean",
+          "bytes": 178863,
+          "sha256": "fb3265208f6a79c0c359d81760d6a55e9c8019c5bc5efb394f8ac5c95eb5e180"
         }
       ]
     },
@@ -2491,6 +2557,28 @@
           "path": "proofs/mo-180749.lean",
           "bytes": 90396,
           "sha256": "d587643c5d5e30a7a22bffae6eab69ebdd78ce0ef49731f31578656174e73022"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-180947",
+      "title": "Accessible subgroups of free groups",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/239102",
+      "pr_number": 239102,
+      "merged_at": "2026-12-10T02:50:41.038814+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T03:41:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-180947.lean",
+          "bytes": 10576,
+          "sha256": "fee1d52715f4b17efdb0eb77abad0ecd7367265026fcaa5d0f7288ba97a3509e"
         }
       ]
     },
