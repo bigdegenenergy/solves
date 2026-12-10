@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-10T19:41:08Z",
+  "fetched_at": "2026-12-10T20:41:07Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 588,
+  "count": 592,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H2.R1.H1",
@@ -491,6 +491,50 @@
       ]
     },
     {
+      "problem_id": "arxiv-1804.01480",
+      "title": "Affine Gaudin models and hypergeometric functions on affine opers",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/245541",
+      "pr_number": 245541,
+      "merged_at": "2026-12-10T20:04:15.13953+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T20:41:07Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1804.01480.lean",
+          "bytes": 294,
+          "sha256": "7c2fadedc2140c93664568a49ebb2044e452479d7cef26b33de2cea23fea5078"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1804.09945",
+      "title": "A note on the Hausdorff dimension of the singular set of solutions to elasticity type systems",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/244974",
+      "pr_number": 244974,
+      "merged_at": "2026-12-10T18:57:12.671477+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T20:41:07Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1804.09945.lean",
+          "bytes": 2375,
+          "sha256": "e9795cfc17dca91dd16c9ddafd3d0b1cd880c88f800ff2a764783875015fbe19"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1805.09126",
       "title": "Mimetic Properties of Difference Operators: Product and Chain Rules as for Functions of Bounded Variation and Entropy Stability of Second Derivatives",
       "polarity": "proof",
@@ -557,6 +601,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1810.01526",
+      "title": "Rank Inequalities on Knot Floer Homology of Periodic Knots",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/245519",
+      "pr_number": 245519,
+      "merged_at": "2026-12-10T20:01:46.75264+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T20:41:07Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1810.01526.lean",
+          "bytes": 4412,
+          "sha256": "17da15da1feb7a33768c2156e755c282d00f5ef306d8fe089574d88d700376df"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1810.03178",
       "title": "Maltsev conditions for general congruence meet-semidistributive algebras",
       "polarity": "proof",
@@ -619,6 +685,28 @@
           "path": "proofs/arxiv-1810.10402.lean",
           "bytes": 4170,
           "sha256": "ca9d4e2d05c190e6fe684628c30921d10b1eee3b5fff6d15d583cf5eca94604a"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1811.06102",
+      "title": "CHL Calabi-Yau threefolds: Curve counting, Mathieu moonshine and Siegel modular forms",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/244993",
+      "pr_number": 244993,
+      "merged_at": "2026-12-10T19:07:47.314949+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T20:41:07Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1811.06102.lean",
+          "bytes": 3351,
+          "sha256": "5f54af74e549d1bc8c59e12f1dd027e1795ab97f794688612b108b87cf5ec224"
         }
       ]
     },
