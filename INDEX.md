@@ -2,6 +2,7 @@
 
 | id | polarity | source | merged_at | record | file | sha256 |
 | --- | --- | --- | --- | --- | --- | --- |
+| `Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H2.R1.H1` | proof | upstream-main | 2026-12-10T08:57:50.996048+00:00 | https://github.com/lefttosolve2/open-math-agents/pull/240984 | `proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H2.R1.H1.lean` | `d54fccb0fff95ffc7f2d036ba7988bd71f6071200481c60b7d94f93fab60b844` |
 | `Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2` | proof | upstream-main | 2026-12-09T09:31:45.000Z | https://github.com/lefttosolve2/open-math-agents/pull/233896 | `proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2.lean` | `28ffd532d30dd630d72e870747b36a3beb73ad721e11b69c632d424056be6dac` |
 | `Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H3` | proof | upstream-main | 2026-12-09T09:31:44.000Z | https://github.com/lefttosolve2/open-math-agents/pull/233900 | `proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H3.lean` | `6fc6282d278978e374510081ae34beed394366d4d284c80435eef2d7ea040982` |
 | `Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H1` | proof | upstream-main | 2026-12-09T09:31:44.000Z | https://github.com/lefttosolve2/open-math-agents/pull/233902 | `proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H1.lean` | `71cd842e8d9f083c3dee14f0be7f28d82b8230f7dba70f51cf9f9e1231bd44c7` |
