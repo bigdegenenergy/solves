@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-10T07:41:04Z",
+  "fetched_at": "2026-12-10T08:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 569,
+  "count": 574,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H2",
@@ -425,6 +425,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1905.00721",
+      "title": "On some average properties of convex mosaics",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/240569",
+      "pr_number": 240569,
+      "merged_at": "2026-12-10T08:00:51.734766+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T08:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1905.00721.lean",
+          "bytes": 4509,
+          "sha256": "252c013267ea4969b53cd72362b1516870b3bf4c43e67864c501d6cf79a100fc"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1912.10365",
       "title": "Zero Distribution of $v-$adic Multiple Zeta Values over $\\mathbb{F}_q(t)$",
       "polarity": "disproof",
@@ -769,6 +791,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2401.11015",
+      "title": "Topological complexity of Milnor fibration",
+      "polarity": "disproof",
+      "points": 59,
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/240546",
+      "pr_number": 240546,
+      "merged_at": "2026-12-10T08:00:52.288151+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T08:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2401.11015.lean",
+          "bytes": 4207,
+          "sha256": "e7fe9fb8c2dff70d6abca410bc503d5d97f430f7064e574a2a40ae99b893dfd1"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2407.01341",
       "title": "The geometric size of the fundamental gap",
       "polarity": "disproof",
@@ -895,6 +939,28 @@
           "path": "proofs/arxiv-2507.08970.lean",
           "bytes": 1224,
           "sha256": "cc41c42f5916b2d1a27054d4de573b6b4d59f59230f9a56d939ecc89df2677bc"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2509.01602",
+      "title": "Joint equidistribution of newforms",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/240721",
+      "pr_number": 240721,
+      "merged_at": "2026-12-10T08:13:36.0467+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T08:41:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2509.01602.lean",
+          "bytes": 840,
+          "sha256": "5a0ef34ec470d1a9c0418064e99a0d3caa88f1356bb8eec9e385e147512d827a"
         }
       ]
     },
@@ -1041,6 +1107,28 @@
           "path": "proofs/mo-102903.lean",
           "bytes": 5698,
           "sha256": "5fc7a80fd76f0672b03a017fd3969e91b11ee3513880a1c1cd4eb66466d3eb5a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-102967",
+      "title": "Adjunction between Pro and Ind Completions",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/240664",
+      "pr_number": 240664,
+      "merged_at": "2026-12-10T08:14:08.599055+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T08:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-102967.lean",
+          "bytes": 5872,
+          "sha256": "e347adc4a5bf7fcb9e79bd43ea9781ffb334c2d9ebe80da509057f784ab1e12e"
         }
       ]
     },
@@ -1443,6 +1531,28 @@
           "path": "proofs/mo-123254.lean",
           "bytes": 47099,
           "sha256": "cd5a53012309cfdf68c3cece726a0e3393a8554a7cc5ca3915d98584fbf294e8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-124856",
+      "title": "Is \"being a full ring of quotients\" a Morita invariant property?",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/240570",
+      "pr_number": 240570,
+      "merged_at": "2026-12-10T08:00:52.0625+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-10T08:41:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-124856.lean",
+          "bytes": 21424,
+          "sha256": "2c9186683b0f796f6185a8f8183ca01fd1bda1da230f53ccc2826b032391f274"
         }
       ]
     },
