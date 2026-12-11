@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-11T01:41:04Z",
+  "fetched_at": "2026-12-11T02:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 605,
+  "count": 610,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H2",
@@ -315,6 +315,50 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H4.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/246559",
+      "pr_number": 246559,
+      "merged_at": "2026-12-10T22:00:04.318171+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H4.R1.H1.lean",
+          "bytes": 334341,
+          "sha256": "1b8bbbec8900958b986e7cc68a4a84bb1002c04ae4735c32e6b5d3fbac75dfb4"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H4.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/246561",
+      "pr_number": 246561,
+      "merged_at": "2026-12-10T22:00:03.240568+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H4.R1.H3.lean",
+          "bytes": 174961,
+          "sha256": "98a21a4c85b582ffa0f662059205241e9d3ba99edc77b1dc87c362d206ea6123"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H3",
       "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H1",
       "polarity": "proof",
@@ -575,6 +619,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H3.R1.H4.lean",
           "bytes": 136795,
           "sha256": "7aff73c21d62db0058aac26acdd9b66dccd3574dfc58f4bb1201846e199162a3"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/246514",
+      "pr_number": 246514,
+      "merged_at": "2026-12-10T21:52:50.535311+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H1.lean",
+          "bytes": 147501,
+          "sha256": "f5123ca7968abe63b1a93184427d216f12dc8ad516bac9b7742808822510490d"
         }
       ]
     },
@@ -1085,6 +1151,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1907.03194",
+      "title": "Graph decompositions in projective geometries",
+      "polarity": "disproof",
+      "points": 56,
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/246660",
+      "pr_number": 246660,
+      "merged_at": "2026-12-10T22:08:23.850794+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1907.03194.lean",
+          "bytes": 39199,
+          "sha256": "cf252e6b482e9759baf2a783907e9b3cb075509ae8f09aee9232045e514199cc"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1907.04555",
       "title": "Existence, Uniqueness and Regularity of Piezoelectric Partial Differential Equations",
       "polarity": "proof",
@@ -1125,6 +1213,28 @@
           "path": "proofs/arxiv-1908.09677.lean",
           "bytes": 298,
           "sha256": "0c131b6469b285a91b8d8e3a521c8d1fa00337d937e95eecc4cd1cbab72e300f"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1909.08360",
+      "title": "Global smooth solutions of the damped Boussinesq equations with a class of large initial data",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/244987",
+      "pr_number": 244987,
+      "merged_at": "2026-12-10T19:00:07.666186+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T02:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1909.08360.lean",
+          "bytes": 2068,
+          "sha256": "6317c9c52385cc06ba29a8ee2a80d85e85a639a38928e0f6775ad9c83dae2c78"
         }
       ]
     },
