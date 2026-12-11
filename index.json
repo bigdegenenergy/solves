@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-11T20:41:05Z",
+  "fetched_at": "2026-12-11T21:41:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 688,
+  "count": 693,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
@@ -1477,6 +1477,116 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H4.R1.H4.lean",
           "bytes": 320589,
           "sha256": "3cad6a9b11255cfeead443a641c89c52798826460b9686231b46d98c898a403e"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos604.erdos_604.variants.average.R3.H1",
+      "title": "Step H1 of Erd\u0151s Problem 604 \u2014 average",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/253332",
+      "pr_number": 253332,
+      "merged_at": "2026-12-11T13:53:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T21:41:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos604.erdos_604.variants.average.R3.H1.lean",
+          "bytes": 7399,
+          "sha256": "4964e8f140200ea82fdc94967a827e25c48e15d5b4ad30bd87195df9dc9f8b22"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos604.erdos_604.variants.sqrt_log.R3.H1",
+      "title": "Step H1 of Erd\u0151s Problem 604 \u2014 sqrt log",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/253627",
+      "pr_number": 253627,
+      "merged_at": "2026-12-11T14:56:19.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T21:41:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos604.erdos_604.variants.sqrt_log.R3.H1.lean",
+          "bytes": 9096,
+          "sha256": "f8d5f4897edbcf4c6d2bda2b1a93f649c3bdd8ba6107524a41146652537c2304"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos67.erdos_67.R3.H1",
+      "title": "Step H1 of The Erd\u0151s discrepancy problem",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/254135",
+      "pr_number": 254135,
+      "merged_at": "2026-12-11T17:10:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T21:41:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos67.erdos_67.R3.H1.lean",
+          "bytes": 20260,
+          "sha256": "62a10eea1e3eb6284f66c8b9baec046fc71b935eec07d821bbac1fb2944951cc"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos94.erdos_94.variants.regular_ngon.R3.H1",
+      "title": "Step H1 of Erd\u0151s Problem 94 \u2014 regular ngon",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/254213",
+      "pr_number": 254213,
+      "merged_at": "2026-12-11T17:04:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T21:41:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos94.erdos_94.variants.regular_ngon.R3.H1.lean",
+          "bytes": 22755,
+          "sha256": "2e5dfc94a7245b70fdd0052d9af41715387cab82f3b13e68f44cb2eb75e3502a"
+        }
+      ]
+    },
+    {
+      "problem_id": "RiemannHypothesis.robin_criterion.R2.H1",
+      "title": "Step H1 of Robin's Criterion",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/254861",
+      "pr_number": 254861,
+      "merged_at": "2026-12-11T19:11:02.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T21:41:04Z",
+      "files": [
+        {
+          "path": "proofs/RiemannHypothesis.robin_criterion.R2.H1.lean",
+          "bytes": 47407,
+          "sha256": "21c9fb464fd03055f75c92630a51147d2fd437e50d40512eb4f7f8bd920b13a0"
         }
       ]
     },
