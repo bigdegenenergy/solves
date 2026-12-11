@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-11T08:41:04Z",
+  "fetched_at": "2026-12-11T09:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 640,
+  "count": 645,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
@@ -949,6 +949,28 @@
           "path": "proofs/arxiv-1801.08071.lean",
           "bytes": 3273,
           "sha256": "3975e0b659c8f452f7ec0124a19343605d3a8863416bd4b600b0e1dcc32057f8"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1801.09117",
+      "title": "Centralizer fusion systems of central involutions in a finite group with soluble centralizer of involutions",
+      "polarity": "disproof",
+      "points": 56,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/252007",
+      "pr_number": 252007,
+      "merged_at": "2026-12-11T08:24:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T09:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1801.09117.lean",
+          "bytes": 25193,
+          "sha256": "6e60f5a1eb4228b697be1f1ee44d1019bd8639ce1f9d79b54a89978e54317f02"
         }
       ]
     },
@@ -2091,6 +2113,94 @@
           "path": "proofs/arxiv-2104.07764.lean",
           "bytes": 1800,
           "sha256": "bc2226b352c51b8cae7c19c20784c190b2114d0269f0e6b472a2e77b1a77f78d"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2107.09272",
+      "title": "Left orderability, foliations, and transverse $(\u03c0_1,\\mathbb{R})$ structures for $3$-manifolds with sphere boundary",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/241819",
+      "pr_number": 241819,
+      "merged_at": "2026-12-10T11:32:20.226137+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T09:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2107.09272.lean",
+          "bytes": 5427,
+          "sha256": "c738220778c4b12305f2d793858e31069170bf355db70b2a672c9bdfae932c65"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2108.13566",
+      "title": "A knot Floer stable homotopy type",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/245524",
+      "pr_number": 245524,
+      "merged_at": "2026-12-10T20:01:45.845101+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T09:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2108.13566.lean",
+          "bytes": 2439,
+          "sha256": "b2ba1f48534f2a8111bbaa4aaafa199598ea43131d19ed5811e0a554afa095bc"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2109.05647",
+      "title": "From fractional Lane-Emden-Serrin equation -- existence, multiplicity and local behaviors via classical ODE -- to fractional Yamabe metrics with singularity of \"maximal\" dimension",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/244298",
+      "pr_number": 244298,
+      "merged_at": "2026-12-10T17:35:28.349976+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T09:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2109.05647.lean",
+          "bytes": 3779,
+          "sha256": "af80b2ef607f13639461c7ca0a901a757db15138450b36e0f466e5fa5c4f9f70"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2110.04225",
+      "title": "The Chen-Yang volume conjecture for knots in handlebodies",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/245047",
+      "pr_number": 245047,
+      "merged_at": "2026-12-10T19:04:16.442345+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T09:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2110.04225.lean",
+          "bytes": 2248,
+          "sha256": "0c2f1e46ab63b464cb01a42aa5d87324f2884eead9ae2416a67deaf3eb1e98af"
         }
       ]
     },
