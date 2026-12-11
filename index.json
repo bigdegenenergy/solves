@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-11T05:41:04Z",
+  "fetched_at": "2026-12-11T06:41:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 625,
+  "count": 630,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H2",
@@ -641,6 +641,50 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H1.lean",
           "bytes": 147501,
           "sha256": "f5123ca7968abe63b1a93184427d216f12dc8ad516bac9b7742808822510490d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/250212",
+      "pr_number": 250212,
+      "merged_at": "2026-12-11T05:46:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T06:41:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H3.lean",
+          "bytes": 16159,
+          "sha256": "27a9158edec8f3d1c7fb9c2a1d9737dcfd1f78293d3023c58a595afc93c7aef4"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H4",
+      "title": "Step H4 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/250214",
+      "pr_number": 250214,
+      "merged_at": "2026-12-11T05:46:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T06:41:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H4.lean",
+          "bytes": 110863,
+          "sha256": "8535754c79bf9b9b5809c98bf860acc170cd0cd40e610e463fa0de53b9aa598e"
         }
       ]
     },
@@ -1743,6 +1787,50 @@
       ]
     },
     {
+      "problem_id": "arxiv-2102.11518",
+      "title": "Fourier-Jacobi cycles and arithmetic relative trace formula (with an appendix by Chao Li and Yihang Zhu)",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/245515",
+      "pr_number": 245515,
+      "merged_at": "2026-12-10T20:01:45.491745+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T06:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2102.11518.lean",
+          "bytes": 1685,
+          "sha256": "f4f3fa4700c34aa80e7f1daf0c5c1a1ced1e3e2b871d0e877543c2f13f2d0c42"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2103.10117",
+      "title": "On the noncommutative Poisson geometry of certain wild character varieties",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/245539",
+      "pr_number": 245539,
+      "merged_at": "2026-12-10T20:01:44.947203+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T06:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2103.10117.lean",
+          "bytes": 728,
+          "sha256": "da2bc526d72faadfe1154faa4c917ac94d264353bb659bea750aa6b7e2602f29"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2103.14143",
       "title": "The insulated conductivity problem, effective gradient estimates and the maximum principle",
       "polarity": "proof",
@@ -1761,6 +1849,28 @@
           "path": "proofs/arxiv-2103.14143.lean",
           "bytes": 4639,
           "sha256": "576cff521d6935877f04a382afde4de716e358e961ce1208f81ea8b54ad12860"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2104.07764",
+      "title": "Towards a dichotomy for the switch list homomorphism problem for signed graphs",
+      "polarity": "disproof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/246118",
+      "pr_number": 246118,
+      "merged_at": "2026-12-10T21:15:38.27424+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T06:41:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2104.07764.lean",
+          "bytes": 1800,
+          "sha256": "bc2226b352c51b8cae7c19c20784c190b2114d0269f0e6b472a2e77b1a77f78d"
         }
       ]
     },
