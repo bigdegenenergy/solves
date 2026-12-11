@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-11T21:41:04Z",
+  "fetched_at": "2026-12-11T23:41:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 693,
+  "count": 698,
   "problems": [
     {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
@@ -1481,6 +1481,28 @@
       ]
     },
     {
+      "problem_id": "Erdos242.erdos_242.R2.H1",
+      "title": "Step H1 of Erd\u0151s Problem 242",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/256623",
+      "pr_number": 256623,
+      "merged_at": "2026-12-11T23:25:55.782487+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T23:41:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos242.erdos_242.R2.H1.lean",
+          "bytes": 2043,
+          "sha256": "f80659fc67772d134ff4ddcd64795d08afc1f12c96c14910ba140c27ab3b469e"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos604.erdos_604.variants.average.R3.H1",
       "title": "Step H1 of Erd\u0151s Problem 604 \u2014 average",
       "polarity": "proof",
@@ -1587,6 +1609,28 @@
           "path": "proofs/RiemannHypothesis.robin_criterion.R2.H1.lean",
           "bytes": 47407,
           "sha256": "21c9fb464fd03055f75c92630a51147d2fd437e50d40512eb4f7f8bd920b13a0"
+        }
+      ]
+    },
+    {
+      "problem_id": "aist-complex-grothendieck-constant.R2.H1",
+      "title": "Step H1 of Value of the complex Grothendieck constant",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/253955",
+      "pr_number": 253955,
+      "merged_at": "2026-12-11T16:45:43.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T23:41:05Z",
+      "files": [
+        {
+          "path": "proofs/aist-complex-grothendieck-constant.R2.H1.lean",
+          "bytes": 21888,
+          "sha256": "cd5a1fd4ca37ee7cb8c7f3556d8743341fa8d6e86d07f660bacf17540e61b609"
         }
       ]
     },
@@ -2821,6 +2865,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2106.01224",
+      "title": "Decidability of the satisfiability problem for Boolean set theory with the unordered Cartesian product operator",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/256481",
+      "pr_number": 256481,
+      "merged_at": "2026-12-11T23:14:52.861418+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T23:41:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2106.01224.lean",
+          "bytes": 4339,
+          "sha256": "467d931552fdf2d4116b50009fecd77018935da263b0bff90710cba95ed2abd8"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2107.09272",
       "title": "Left orderability, foliations, and transverse $(\u03c0_1,\\mathbb{R})$ structures for $3$-manifolds with sphere boundary",
       "polarity": "proof",
@@ -3279,6 +3345,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2307.09736.R3.H1",
+      "title": "Step H1 of Multipartite Ramsey numbers of complete bipartite graphs arising from algebraic combinatorial structures",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/256751",
+      "pr_number": 256751,
+      "merged_at": "2026-12-11T23:34:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T23:41:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2307.09736.R3.H1.lean",
+          "bytes": 2490,
+          "sha256": "eed252978e98ec264ea45905aa99dd2c61cdcc567faf5783c7ddabc0d14c6b37"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2308.07668",
       "title": "On Ramsey-type properties of the distance in nonseparable spheres",
       "polarity": "proof",
@@ -3405,6 +3493,28 @@
           "path": "proofs/arxiv-2310.17837.lean",
           "bytes": 1286,
           "sha256": "656853be822de05896429190330424b3b1dedb008c5a67b7dd759d7602d11f90"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2311.00200",
+      "title": "An $(\\infty,n)$-categorical pasting theorem",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/244452",
+      "pr_number": 244452,
+      "merged_at": "2026-12-10T18:06:37.0922+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-11T23:41:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2311.00200.lean",
+          "bytes": 445,
+          "sha256": "98f48756763639b331e7e92d7a982a0dec5c9885f7707c4668955960760e2922"
         }
       ]
     },
