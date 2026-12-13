@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-13T18:00:04Z",
+  "fetched_at": "2026-12-13T18:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2436,
+  "count": 2439,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -20443,6 +20443,28 @@
       ]
     },
     {
+      "problem_id": "mo-260661",
+      "title": "Galois descent for etale motivic cohomology",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/276737",
+      "pr_number": 276737,
+      "merged_at": "2026-12-13T18:26:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-13T18:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-260661.lean",
+          "bytes": 3652,
+          "sha256": "a1a4fb80c0a1499dca105b5de009e5000dbba94508fb87274c6c2b5a195559c7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-260730",
       "title": "Generic smoothness in positive characteristic",
       "polarity": "proof",
@@ -28037,6 +28059,28 @@
           "path": "proofs/mo-330438.lean",
           "bytes": 2919,
           "sha256": "eac4e22a4c892a85e2d82307bac2f42d08afb28f22da17ea363ee0f3c636a071"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-330447",
+      "title": "Preradicals generating a radical",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/276735",
+      "pr_number": 276735,
+      "merged_at": "2026-12-13T18:26:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-13T18:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-330447.lean",
+          "bytes": 5268,
+          "sha256": "bcc7d486be5657d80fe09dfbf8af7a43453c3a96f6aae833329ecde6e9941fde"
         }
       ]
     },
@@ -49407,6 +49451,28 @@
           "path": "proofs/mo-88830.lean",
           "bytes": 12184,
           "sha256": "fc70921d420a32c088c76520058d297715d3c0722e3c822f7495aaa015f8f105"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-88900",
+      "title": "Cohomology of a projective limit",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/276736",
+      "pr_number": 276736,
+      "merged_at": "2026-12-13T18:26:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-13T18:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-88900.lean",
+          "bytes": 5113,
+          "sha256": "6a1aabf72f01087476c7ec3da8831026668ef09f2954ae8ee202918edea224ba"
         }
       ]
     },
