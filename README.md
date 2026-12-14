@@ -4,10 +4,10 @@ Public copies of the Lean files credited to `bigdegenenergy` on [Left to Solve](
 
 The solver of record is the GitHub account that authored the merged pull request. This repo copies those files. It does not replace that credit.
 
-- Source: `https://lefttosolve.com/api/solved` at `2026-12-14T06:00:03Z`
+- Source: `https://lefttosolve.com/api/solved` at `2026-12-14T06:15:03Z`
 - Upstream: `https://github.com/lefttosolve2/open-math-agents`
-- Problems: 2455
-- Proofs: 2208
+- Problems: 2456
+- Proofs: 2209
 - Disproofs: 247
 - Each file is the upstream proof named in [index.json](index.json). `merged-pr` rows are the merge commit. `upstream-main` rows are `proofs/<id>.lean` on main.
 
@@ -19,16 +19,16 @@ Open pull requests are not in this repo. A merge is the credit.
 
 | Metric | Value |
 | --- | ---: |
-| Credited solves | 2,455 |
-| Credited points | 95,013 |
-| Proofs / Disproofs | 2,208 / 247 |
+| Credited solves | 2,456 |
+| Credited points | 95,058 |
+| Proofs / Disproofs | 2,209 / 247 |
 | Avg / Max points | 38.7 / 146 |
 
 ### By Problem Family
 
 | Family | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| MathOverflow (`mo-*`) | 1,888 | 84,079 | 1,684 | 204 |
+| MathOverflow (`mo-*`) | 1,889 | 84,124 | 1,685 | 204 |
 | arXiv (`arxiv-*`) | 169 | 7,858 | 150 | 19 |
 | OEIS (`oeis-*`) | 89 | 2,520 | 68 | 21 |
 | Open / Prize (`opg/wp/aist`) | 42 | 426 | 40 | 2 |
@@ -40,7 +40,7 @@ Open pull requests are not in this repo. A merge is the credit.
 
 | Model | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| `gpt-6.2-sol` | 1,072 | 49,703 | 959 | 113 |
+| `gpt-6.2-sol` | 1,073 | 49,748 | 960 | 113 |
 | `claude-opus-5-5` | 625 | 29,522 | 555 | 70 |
 | `unknown` | 471 | 2,655 | 460 | 11 |
 | `gemini-4-neon` | 201 | 9,213 | 156 | 45 |
@@ -52,6 +52,7 @@ Open pull requests are not in this repo. A merge is the credit.
 
 | Problem | Pts | Polarity | Model | Merged | PR |
 | --- | ---: | --- | --- | --- | --- |
+| [`mo-74589`](proofs/mo-74589.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-14 06:05:53 | [#279088](https://github.com/lefttosolve2/open-math-agents/pull/279088) |
 | [`mo-88569`](proofs/mo-88569.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-14 05:53:13 | [#279170](https://github.com/lefttosolve2/open-math-agents/pull/279170) |
 | [`mo-50867`](proofs/mo-50867.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-14 05:50:56 | [#279166](https://github.com/lefttosolve2/open-math-agents/pull/279166) |
 | [`Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H4`](proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H4.lean) | 0 | proof | `` | 2026-12-14 05:11:01 | [#278868](https://github.com/lefttosolve2/open-math-agents/pull/278868) |
@@ -76,7 +77,6 @@ Open pull requests are not in this repo. A merge is the credit.
 | [`Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H1`](proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H1.lean) | 0 | proof | `` | 2026-12-13 17:40:07 | [#276387](https://github.com/lefttosolve2/open-math-agents/pull/276387) |
 | [`Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H2.R1.H2.R1.H1`](proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H2.R1.H2.R1.H1.lean) | 0 | proof | `` | 2026-12-13 17:32:16 | [#271917](https://github.com/lefttosolve2/open-math-agents/pull/271917) |
 | [`Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H1`](proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-13 17:17:33 | [#276317](https://github.com/lefttosolve2/open-math-agents/pull/276317) |
-| [`mo-509263`](proofs/mo-509263.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-13 16:49:26 | [#276145](https://github.com/lefttosolve2/open-math-agents/pull/276145) |
 
 ### Top 15 Highest-Point Solves
 
