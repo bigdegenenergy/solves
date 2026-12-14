@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-14T06:15:03Z",
+  "fetched_at": "2026-12-14T06:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2456,
+  "count": 2459,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -25001,6 +25001,28 @@
       ]
     },
     {
+      "problem_id": "mo-296891",
+      "title": "How to check whether a mixed motive is defined over $\\mathbb{Z}$",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/279373",
+      "pr_number": 279373,
+      "merged_at": "2026-12-14T06:22:44.199947+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-14T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-296891.lean",
+          "bytes": 909,
+          "sha256": "da9c4780fa7959fdaf717e7ea96a52ba49769242a37b433d9d50d4fc7136af65"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-297066",
       "title": "Kan condition for bar construction",
       "polarity": "proof",
@@ -25019,6 +25041,28 @@
           "path": "proofs/mo-297066.lean",
           "bytes": 1669,
           "sha256": "c37728f9dc9480eb43120cbf12006b3181f11d8c05a4fe5019e7f5588a31cb98"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-297253",
+      "title": "Does Lefschetz-type theorems imply ampleness?",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/279356",
+      "pr_number": 279356,
+      "merged_at": "2026-12-14T06:22:44.034652+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-14T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-297253.lean",
+          "bytes": 792,
+          "sha256": "2586de5bdd13a121919060c87866ed5ad5cdebc079f3c6b4bc0d0317684ea346"
         }
       ]
     },
@@ -30003,6 +30047,28 @@
           "path": "proofs/mo-345485.lean",
           "bytes": 11481,
           "sha256": "d7106975af1916d7d553769727d52f4e27d0b33fda14fadb62f976fd3213f826"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-345656",
+      "title": "Classical Hecke operators and Hecke algebra of type $A_1$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/279378",
+      "pr_number": 279378,
+      "merged_at": "2026-12-14T06:22:44.393484+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-14T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-345656.lean",
+          "bytes": 11089,
+          "sha256": "ed3b9b38b117442b5e1983381f99b8fb65f4330a91cd9a3c9c97f95c8f20c728"
         }
       ]
     },
