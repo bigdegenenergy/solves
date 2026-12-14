@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-14T05:15:03Z",
+  "fetched_at": "2026-12-14T06:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2453,
+  "count": 2455,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -46939,6 +46939,28 @@
       ]
     },
     {
+      "problem_id": "mo-50867",
+      "title": "Embedding Quantum SL(2) into the Quantum Matrices",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/279166",
+      "pr_number": 279166,
+      "merged_at": "2026-12-14T05:50:56.53866+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-14T06:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-50867.lean",
+          "bytes": 12384,
+          "sha256": "04a6d30bfa8b6e735220f229a123665e77ac107f674cdce050919e31d218d24a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-508770",
       "title": "Classification of symmetric bilinear forms over Laurent polynomial ring under congruence and Schur complement",
       "polarity": "proof",
@@ -49715,6 +49737,28 @@
           "path": "proofs/mo-88503.lean",
           "bytes": 6238,
           "sha256": "186a1052168eb9d4f48b5c6099c5f18cb47cb9ea10f51f78e4631a9b7c2bb323"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-88569",
+      "title": "Deformation of the product of symmetric functions",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/279170",
+      "pr_number": 279170,
+      "merged_at": "2026-12-14T05:53:13.410428+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-14T06:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-88569.lean",
+          "bytes": 11739,
+          "sha256": "381cdc2a8a41be2c6b1f402464d913144e409f1ac55f4f062a8180dc51be1a1a"
         }
       ]
     },
