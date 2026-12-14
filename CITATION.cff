@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you cite this collection, please use the metadata below and also credit the original problem source and upstream Left to Solve PR."
+type: software
+title: "Solves: Archived Lean 4 Formalizations from Left to Solve"
+authors:
+  - name: "bigdegenenergy"
+    alias: "bigdegenenergy"
+    website: "https://github.com/bigdegenenergy"
+repository-code: "https://github.com/bigdegenenergy/solves"
+url: "https://github.com/bigdegenenergy/solves"
+license: Apache-2.0
+abstract: "Public archive of AI-assisted Lean 4 mathematical proofs, disproofs, and prize-tree reductions submitted by bigdegenenergy and merged into lefttosolve2/open-math-agents, indexed with SHA-256 digests and upstream pull request provenance."
+keywords:
+  - mathematics
+  - lean4
+  - formal-verification
+  - theorem-proving
+  - left-to-solve

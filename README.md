@@ -1,8 +1,10 @@
 # Solves
 
-Public copies of the Lean files credited to `bigdegenenergy` on [Left to Solve](https://lefttosolve.com).
+Public archive of Lean 4 formal proofs, disproofs, and prize-tree reductions credited to [`bigdegenenergy`](https://github.com/bigdegenenergy) on [Left to Solve](https://lefttosolve.com).
 
-The solver of record is the GitHub account that authored the merged pull request. This repo copies those files. It does not replace that credit.
+The solver of record is the GitHub account that authored the merged pull request. This repo archives those files with checksums and metadata; it does not replace upstream credit. Proofs were drafted with AI assistance (recorded per entry in [index.json](index.json)) and checked in Lean 4 against upstream problem statements.
+
+Machine verification establishes validity against the named [`OMAStatements`](https://github.com/lefttosolve2/open-math-agents/tree/main/statements) target only — it establishes neither peer review nor historical priority, nor that every upstream formal statement captures all intended hypotheses from the informal literature (readers should inspect the corresponding upstream statement file before citing a result as resolving an open mathematical problem, especially for formal disproofs).
 
 - Source: `https://lefttosolve.com/api/solved` at `2026-12-14T19:15:03Z`
 - Upstream: `https://github.com/lefttosolve2/open-math-agents`
@@ -12,6 +14,14 @@ The solver of record is the GitHub account that authored the merged pull request
 - Each file is the upstream proof named in [index.json](index.json). `merged-pr` rows are the merge commit. `upstream-main` rows are `proofs/<id>.lean` on main.
 
 Open pull requests are not in this repo. A merge is the credit.
+
+## How to read this archive
+
+- **Standalone formal proofs / disproofs** (`arxiv-*`, `mo-*`, `oeis-*`, `mse-*`) — Self-contained Lean solutions for individual upstream problems, pointing to the corresponding paper or question.
+- **Prize-tree reductions / subgoals** (`Erdos*`, `*.R*.H*`) — Intermediate reductions or branch closures inside multi-agent decomposition trees (`0` pts individually).
+- **Clean-room standalone projects** — Independent repositories outside the upstream monorepo tree (such as Erdős 466 below).
+
+Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json](index.json); upstream build and statement correspondence belong to [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents).
 
 <!-- DASHBOARD:START -->
 
@@ -47,6 +57,26 @@ Open pull requests are not in this repo. A merge is the credit.
 | `claude-fable-5-2` | 66 | 3,019 | 60 | 6 |
 | `gemini-4-hydrogen` | 17 | 760 | 17 | 0 |
 | `gemini-4-carbon` | 3 | 141 | 1 | 2 |
+
+### Latest 15 Standalone Solves (>0 pts)
+
+| Problem | Pts | Polarity | Model | Merged | PR |
+| --- | ---: | --- | --- | --- | --- |
+| [`mo-272371`](proofs/mo-272371.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-14 16:38:34 | [#281174](https://github.com/lefttosolve2/open-math-agents/pull/281174) |
+| [`mo-275273`](proofs/mo-275273.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-14 14:17:57 | [#280855](https://github.com/lefttosolve2/open-math-agents/pull/280855) |
+| [`mo-368396`](proofs/mo-368396.lean) | 47 | disproof | `gpt-6.2-sol` | 2026-12-14 12:07:24 | [#280368](https://github.com/lefttosolve2/open-math-agents/pull/280368) |
+| [`mo-203476`](proofs/mo-203476.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-14 11:53:05 | [#280268](https://github.com/lefttosolve2/open-math-agents/pull/280268) |
+| [`mo-435770`](proofs/mo-435770.lean) | 47 | disproof | `gpt-6.2-sol` | 2026-12-14 11:28:48 | [#280199](https://github.com/lefttosolve2/open-math-agents/pull/280199) |
+| [`mo-454805`](proofs/mo-454805.lean) | 48 | proof | `gpt-6.2-sol` | 2026-12-14 10:37:01 | [#280126](https://github.com/lefttosolve2/open-math-agents/pull/280126) |
+| [`mo-487506`](proofs/mo-487506.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-14 06:56:38 | [#279612](https://github.com/lefttosolve2/open-math-agents/pull/279612) |
+| [`mo-463740`](proofs/mo-463740.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-14 06:53:01 | [#279614](https://github.com/lefttosolve2/open-math-agents/pull/279614) |
+| [`mo-441214`](proofs/mo-441214.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-14 06:41:55 | [#279518](https://github.com/lefttosolve2/open-math-agents/pull/279518) |
+| [`mo-345656`](proofs/mo-345656.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-14 06:22:44 | [#279378](https://github.com/lefttosolve2/open-math-agents/pull/279378) |
+| [`mo-296891`](proofs/mo-296891.lean) | 48 | disproof | `gpt-6.2-sol` | 2026-12-14 06:22:44 | [#279373](https://github.com/lefttosolve2/open-math-agents/pull/279373) |
+| [`mo-297253`](proofs/mo-297253.lean) | 48 | disproof | `gpt-6.2-sol` | 2026-12-14 06:22:44 | [#279356](https://github.com/lefttosolve2/open-math-agents/pull/279356) |
+| [`mo-74589`](proofs/mo-74589.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-14 06:05:53 | [#279088](https://github.com/lefttosolve2/open-math-agents/pull/279088) |
+| [`mo-88569`](proofs/mo-88569.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-14 05:53:13 | [#279170](https://github.com/lefttosolve2/open-math-agents/pull/279170) |
+| [`mo-50867`](proofs/mo-50867.lean) | 45 | proof | `gpt-6.2-sol` | 2026-12-14 05:50:56 | [#279166](https://github.com/lefttosolve2/open-math-agents/pull/279166) |
 
 ### Latest 25 Credited Solves
 
@@ -103,6 +133,33 @@ Open pull requests are not in this repo. A merge is the credit.
 ## Justin Sun Prize
 
 [JSP-000378](https://github.com/bigdegenenergy/jsp-000378-lean) (Erdős 466) is a separate clean-room Lean project. The submission is [TheJustinSunPrize/awards#5724](https://github.com/TheJustinSunPrize/awards/pull/5724). That file is not in this tree.
+
+## How to cite
+
+GitHub's **"Cite this repository"** sidebar reads [CITATION.cff](CITATION.cff). To cite the collection as a whole, use [CITATION.bib](CITATION.bib):
+
+```bibtex
+@misc{bigdegenenergy2026solves,
+  author       = {{bigdegenenergy}},
+  title        = {Solves: Archived {Lean} 4 Formalizations from {Left to Solve}},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/bigdegenenergy/solves},
+  note         = {AI-assisted {Lean} 4 proofs, disproofs, and formal reductions merged in lefttosolve2/open-math-agents; unrefereed archive}
+}
+```
+
+To cite an individual solve from this archive:
+
+1. Credit `bigdegenenergy`, note the AI model recorded in [index.json](index.json) (when present), and cite the file path, [SHA-256](SHA256SUMS), and upstream PR URL.
+2. Cite the **original mathematical problem or paper** (`arxiv-*`, `mo-*`, `oeis-*`, `Erdős`) separately as the primary mathematical source.
+3. Verify statement fidelity against the upstream [`statements/`](https://github.com/lefttosolve2/open-math-agents/tree/main/statements) file before claiming an informal conjecture is settled.
+
+You can generate a starter BibTeX entry for any archived problem ID from [index.json](index.json) with:
+
+```sh
+python3 scripts/cite.py arxiv-2607.06434
+```
 
 ## Index
 
