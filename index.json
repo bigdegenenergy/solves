@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-15T17:30:04Z",
+  "fetched_at": "2026-12-15T17:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2570,
+  "count": 2572,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -33997,6 +33997,28 @@
       ]
     },
     {
+      "problem_id": "mo-360798",
+      "title": "Nef and effective cone of minimal conic bundle",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/286928",
+      "pr_number": 286928,
+      "merged_at": "2026-12-15T17:30:47.032419+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T17:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-360798.lean",
+          "bytes": 11047,
+          "sha256": "de3cacdd7c9f7774f8b1e2e930204ce552b157a5490f53f11ca43905f1a4b2f7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-360952",
       "title": "When is the quotient of a manifold by a discrete group of diffeomorphisms a diffeological covering space?",
       "polarity": "proof",
@@ -39817,6 +39839,28 @@
           "path": "proofs/mo-415860.lean",
           "bytes": 10664,
           "sha256": "64e5998d056cad0b40f92c0873ed8189e11cd3af287e68ec60ae7974bafcb26d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-415866",
+      "title": "Direct proof that the set of badly approximable numbers have full Hausdorff dimension without using Schmidt games",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/286959",
+      "pr_number": 286959,
+      "merged_at": "2026-12-15T17:30:48.487412+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T17:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-415866.lean",
+          "bytes": 49196,
+          "sha256": "db5ddc55f15b804e86de813dca82adbebad67ed987faf7e73d88a78c69ea99c5"
         }
       ]
     },
