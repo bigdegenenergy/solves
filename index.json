@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-15T04:00:04Z",
+  "fetched_at": "2026-12-15T04:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2548,
+  "count": 2549,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -707,6 +707,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H1.lean",
           "bytes": 34839,
           "sha256": "71cd842e8d9f083c3dee14f0be7f28d82b8230f7dba70f51cf9f9e1231bd44c7"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/236177",
+      "pr_number": 236177,
+      "merged_at": "2026-12-10T08:57:50.937777+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T04:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H1.lean",
+          "bytes": 160903,
+          "sha256": "cf4db2b42b2c21ec4576e453f2a4e946463682e50d874cd5f812bbd8e168b1f8"
         }
       ]
     },
