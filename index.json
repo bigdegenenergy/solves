@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-15T18:45:05Z",
+  "fetched_at": "2026-12-15T19:00:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2586,
+  "count": 2589,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -28085,6 +28085,28 @@
       ]
     },
     {
+      "problem_id": "mo-303549",
+      "title": "Leray spectral sequence for continuous functions on pairs of topological spaces",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/287545",
+      "pr_number": 287545,
+      "merged_at": "2026-12-15T18:47:54.385389+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T19:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-303549.lean",
+          "bytes": 5226,
+          "sha256": "71d16f84e54b9fb9f47ebe618b10f0fb9f79c9cb77a8b9d51dac682666ca597f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-303603",
       "title": "Parametric distances on product spaces of measures",
       "polarity": "proof",
@@ -44411,6 +44433,28 @@
       ]
     },
     {
+      "problem_id": "mo-451883",
+      "title": "Extensions of groups with a $G$-action",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/287576",
+      "pr_number": 287576,
+      "merged_at": "2026-12-15T18:47:53.654493+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T19:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-451883.lean",
+          "bytes": 6946,
+          "sha256": "36a158c5ca3f0cee22bd61a808d482576b60d2ee92669ae32094e041013b02f2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-452134",
       "title": "Equalizer-product formula for $(\\infty, 1)$-limits",
       "polarity": "proof",
@@ -48027,6 +48071,28 @@
           "path": "proofs/mo-490052.lean",
           "bytes": 4837,
           "sha256": "fd40d9bcf70b35ee8f8c5515afe4d703b826d9c14347355b6dbe3bb6684af047"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-490262",
+      "title": "Quasi coherent sheaves on a derived scheme",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/287579",
+      "pr_number": 287579,
+      "merged_at": "2026-12-15T18:47:53.87742+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T19:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-490262.lean",
+          "bytes": 7282,
+          "sha256": "958d6acc9057993638b9f0ebf0f053f42e4b3d16e3edf5ef08669cc975c9f514"
         }
       ]
     },
