@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-15T03:00:03Z",
+  "fetched_at": "2026-12-15T03:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2543,
+  "count": 2546,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -26171,6 +26171,28 @@
       ]
     },
     {
+      "problem_id": "mo-293590",
+      "title": "Fixed-points of a topological circle action",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/283948",
+      "pr_number": 283948,
+      "merged_at": "2026-12-15T03:18:56.756894+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T03:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-293590.lean",
+          "bytes": 502,
+          "sha256": "d092025c772a1c296bea5dcef15aa6f32e06b0b9a5bd75f5489849bb5824b964"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-293899",
       "title": "Bilinear form representation",
       "polarity": "proof",
@@ -33793,6 +33815,28 @@
           "path": "proofs/mo-364432.lean",
           "bytes": 4956,
           "sha256": "89cf58c9d5cf61341064bfdbf4434a0a814d36ca53e1fe1a9706cbd9df83d16b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-364550",
+      "title": "Log Calabi-Yau variety diffeomorphic to an algebraic torus",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/283956",
+      "pr_number": 283956,
+      "merged_at": "2026-12-15T03:18:55.63049+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T03:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-364550.lean",
+          "bytes": 345,
+          "sha256": "0fa1431911b7c6280ab8f8ac4b36cef34c27fdcabf35d7cdd11c69a5fa9727e8"
         }
       ]
     },
@@ -44259,6 +44303,28 @@
           "path": "proofs/mo-46083.lean",
           "bytes": 4097,
           "sha256": "dabcf0e94861924cd0cfe280f4d9b71add57574a95840fad13c0f13aa6214d76"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-460966",
+      "title": "What exactly is a Tannakian subcategory?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/283933",
+      "pr_number": 283933,
+      "merged_at": "2026-12-15T03:14:06.906985+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T03:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-460966.lean",
+          "bytes": 517,
+          "sha256": "35c4ff376416566fa414cb0f67db7dfdd61f9385f409f565aba71b0b27557215"
         }
       ]
     },
