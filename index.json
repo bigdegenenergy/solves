@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-15T21:45:06Z",
+  "fetched_at": "2026-12-15T22:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2592,
+  "count": 2594,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -7219,6 +7219,50 @@
           "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H1.lean",
           "bytes": 231894,
           "sha256": "8073c2ff44f26c115fed850959bf47708a8de2b4912228e8dd664826646c60e6"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H2.R1.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/288099",
+      "pr_number": 288099,
+      "merged_at": "2026-12-15T22:26:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T22:30:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H2.R1.H1.lean",
+          "bytes": 361853,
+          "sha256": "cb757e82a12a2eb7306cce884468bf0ea169b627e38cf7e80df6503c9943f6d7"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H2.R1.H2",
+      "title": "Step H2 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/288100",
+      "pr_number": 288100,
+      "merged_at": "2026-12-15T22:26:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T22:30:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H2.R1.H2.lean",
+          "bytes": 496830,
+          "sha256": "fafe0b68632834f448429414d4241b5cd672de53939f2bb7a18ff0cea48018be"
         }
       ]
     },
