@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-15T18:30:05Z",
+  "fetched_at": "2026-12-15T18:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2585,
+  "count": 2586,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -53177,6 +53177,28 @@
           "path": "proofs/mo-99853.lean",
           "bytes": 13407,
           "sha256": "25f694b235def83315791d7dc8f7355cf33507cdf7611a957a9c1046b28e2f1c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-1294014",
+      "title": "Is it possible to show that a particular theorem or its negation is provable, without knowing which of the two is true?",
+      "polarity": "proof",
+      "points": 28,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/287406",
+      "pr_number": 287406,
+      "merged_at": "2026-12-15T18:29:09.188989+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-15T18:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mse-1294014.lean",
+          "bytes": 5345,
+          "sha256": "ffd2e10a3cd987eb6139690492734d88299a30b51a682485d670efdfb6d32e53"
         }
       ]
     },
