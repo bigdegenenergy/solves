@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-16T09:45:03Z",
+  "fetched_at": "2026-12-16T10:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2642,
+  "count": 2648,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -4319,6 +4319,72 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/292787",
+      "pr_number": 292787,
+      "merged_at": "2026-12-16T10:15:50.64605+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean",
+          "bytes": 306898,
+          "sha256": "4b28c0551a45dbeaec20596446b4e37465a8ed9434893be8b26f81a83df28392"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/292786",
+      "pr_number": 292786,
+      "merged_at": "2026-12-16T10:15:52.039106+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 31027,
+          "sha256": "07b3164634352ef629bd0a514173d1dd85312a7dfe9363b0c373525eceb93330"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/292794",
+      "pr_number": 292794,
+      "merged_at": "2026-12-16T10:19:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 41032,
+          "sha256": "0a05314dd66ac618f4cf20e2aa842b7350623404cb0b4c0517f7b6bf5e999f0b"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H2",
       "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1",
       "polarity": "proof",
@@ -5151,6 +5217,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H2.R1.H2.R1.H3.lean",
           "bytes": 145582,
           "sha256": "b26686b813bf8e69f984578d51da47d2a7e1dd8dbf83f279339f6d2bb898a7db"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/292772",
+      "pr_number": 292772,
+      "merged_at": "2026-12-16T10:15:52.378229+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 41032,
+          "sha256": "2403adfb3b909ade9be146ada05f90ba6a9f7be5dc592267251d39b8ef89f77d"
         }
       ]
     },
@@ -45049,6 +45137,28 @@
       ]
     },
     {
+      "problem_id": "mo-448123",
+      "title": "Dealing with noise that is white in time, colored in space numerically",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/292766",
+      "pr_number": 292766,
+      "merged_at": "2026-12-16T10:15:49.662278+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-448123.lean",
+          "bytes": 8438,
+          "sha256": "3f05ba154c848e1e2c1d85f54c54e92a5c7e7be68e63a1ff47d87d45fb355f83"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-448365",
       "title": "Non-invertible map between principal bundles only locally trivial in a supercanonical Grothendieck topology?",
       "polarity": "disproof",
@@ -52363,6 +52473,28 @@
           "path": "proofs/mo-67995.lean",
           "bytes": 237324,
           "sha256": "2a1b090999430e37b06c4cf862321e37014623a4d670d61d118478484f0087d2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-68330",
+      "title": "Is the equivariant cohomology an equivariant cohomology?",
+      "polarity": "disproof",
+      "points": 50,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/292755",
+      "pr_number": 292755,
+      "merged_at": "2026-12-16T10:19:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-68330.lean",
+          "bytes": 1635,
+          "sha256": "6eee3a5aa14da2c435d14a3b8532fe441e46f654555743a858598a98c37b690e"
         }
       ]
     },
