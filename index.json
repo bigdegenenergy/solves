@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-16T07:45:03Z",
+  "fetched_at": "2026-12-16T08:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2639,
+  "count": 2640,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -15609,6 +15609,28 @@
           "path": "proofs/mo-154874.lean",
           "bytes": 3211,
           "sha256": "3681d3579a481f9a16683376b9932463fffcf2da56a70d7201fea175b8f360a2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-155179",
+      "title": "Potentially identity elements in an Abelian group",
+      "polarity": "proof",
+      "points": 48,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/292103",
+      "pr_number": 292103,
+      "merged_at": "2026-12-16T08:17:47.159672+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T08:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-155179.lean",
+          "bytes": 1955,
+          "sha256": "651bb73354a09e4ce3b5b41cfd678d53cd6dae24479f76eac5aec3a1857982db"
         }
       ]
     },
