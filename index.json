@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-16T04:45:03Z",
+  "fetched_at": "2026-12-16T06:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2611,
+  "count": 2614,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -13125,6 +13125,28 @@
           "path": "proofs/mo-127161.lean",
           "bytes": 7588,
           "sha256": "c08f20a786b8ba5bbc53fb8461502e3b3fd5e05291edce2afa866e739a274dce"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-127218",
+      "title": "Closed subschemes and the analytification functor",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/290083",
+      "pr_number": 290083,
+      "merged_at": "2026-12-16T05:32:26.922427+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T06:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-127218.lean",
+          "bytes": 128138,
+          "sha256": "c9b507348b2653e66293b71ef88259d3175e17a5856eeb531cf6f93c9ec96f06"
         }
       ]
     },
@@ -27247,6 +27269,28 @@
       ]
     },
     {
+      "problem_id": "mo-295199",
+      "title": "Unitary dual of the complex motion group $\\mathbb C^2 \\rtimes SU(2)$?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/291155",
+      "pr_number": 291155,
+      "merged_at": "2026-12-16T05:48:01.781602+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T06:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-295199.lean",
+          "bytes": 3006,
+          "sha256": "46009443de0283534902fc5958df60584055a8f2e6a68c5974b06cff87febbda"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-295241",
       "title": "category with a designated period-2 contravariant functor",
       "polarity": "proof",
@@ -39723,6 +39767,28 @@
           "path": "proofs/mo-407326.lean",
           "bytes": 10145,
           "sha256": "7af4d829dd998785951217859a7f0976fee0a6664965a0a156d73673b999301c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-407382",
+      "title": "Principal bundles with no trivializable extensions",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/291046",
+      "pr_number": 291046,
+      "merged_at": "2026-12-16T05:32:21.521899+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T06:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-407382.lean",
+          "bytes": 1616,
+          "sha256": "25958c27894e91a50093d097a0a9b5f79be3ea3d235a0220c1fb6f775b4e730d"
         }
       ]
     },
