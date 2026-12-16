@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-16T06:00:04Z",
+  "fetched_at": "2026-12-16T06:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2614,
+  "count": 2616,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -23715,6 +23715,28 @@
           "path": "proofs/mo-265361.lean",
           "bytes": 2007,
           "sha256": "8316e2314c5c6c85640b3d709627583b8817b98e9d71da85daf031d8e752e7b7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-265408",
+      "title": "Lie Algebroid Structure on $A_M\\times I\\longrightarrow M\\times I$?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/291435",
+      "pr_number": 291435,
+      "merged_at": "2026-12-16T06:24:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T06:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-265408.lean",
+          "bytes": 1204,
+          "sha256": "be4bed68e37a662b85abb37c80462dd24927da1af6b87fa8725ea6099f15b494"
         }
       ]
     },
@@ -51331,6 +51353,28 @@
           "path": "proofs/mo-60011.R2.H1.lean",
           "bytes": 6898,
           "sha256": "dc08725c602527b893a82150979cb890cd375011f14649852fa4ed65e35a021d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-60205",
+      "title": "Reverse engineering a metric from its properties",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/291487",
+      "pr_number": 291487,
+      "merged_at": "2026-12-16T06:24:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T06:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-60205.lean",
+          "bytes": 876,
+          "sha256": "eac9f24363d21b35ed36a2868a5a43c1c9b6d7dc13a040abaeb7e8381cf9c0e1"
         }
       ]
     },
