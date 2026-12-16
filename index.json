@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-16T02:15:03Z",
+  "fetched_at": "2026-12-16T02:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2600,
+  "count": 2605,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -12387,6 +12387,28 @@
           "path": "proofs/mo-114646.R3.H1.lean",
           "bytes": 28312,
           "sha256": "ea1662a079b64e8c30b5d6f172389bcb397468216c918042511cdfff1d11e1f0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-114743",
+      "title": "Is the Poincare action on the Klein-Gordon quantum field strongly continuous?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/289285",
+      "pr_number": 289285,
+      "merged_at": "2026-12-16T02:20:40.517904+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T02:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-114743.lean",
+          "bytes": 3113,
+          "sha256": "3cb17d7aac83604dae956a0aac4b795bdb57b40191b88a4671dcdda8f47dc22a"
         }
       ]
     },
@@ -37093,6 +37115,28 @@
       ]
     },
     {
+      "problem_id": "mo-384365",
+      "title": "(1,1)-form that does not come from a divisor",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/289297",
+      "pr_number": 289297,
+      "merged_at": "2026-12-16T02:20:40.910564+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T02:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-384365.lean",
+          "bytes": 3635,
+          "sha256": "d52e06d4ded7f510c0eb964b5b26b58381146a6495ecdd254089737f733cdb7c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-384550",
       "title": "Are there any results on concentration bounds of Wasserstein distances between empirical measures?",
       "polarity": "proof",
@@ -38443,6 +38487,28 @@
           "path": "proofs/mo-396672.lean",
           "bytes": 4502,
           "sha256": "bfb0fb81917a96e4fb3597280510efb48ae59573edf72f054be5e4ed571dff63"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-396694",
+      "title": "Universally measurable but not analytically measurable set",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/289284",
+      "pr_number": 289284,
+      "merged_at": "2026-12-16T02:20:42.856783+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T02:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-396694.lean",
+          "bytes": 38799,
+          "sha256": "f4e9efef7739c0b5d52def1a92579ea1d3e892547f2cb87b76aa13a6c413501b"
         }
       ]
     },
@@ -40987,6 +41053,28 @@
           "path": "proofs/mo-420541.lean",
           "bytes": 13713,
           "sha256": "c62d347e65f6686f501b94e43862107f17bd2ac1968af5a7d87ea0613eb0c165"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-420860",
+      "title": "Fiber bundle orientability vs manifold orientability",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/289288",
+      "pr_number": 289288,
+      "merged_at": "2026-12-16T02:20:40.608598+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T02:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-420860.lean",
+          "bytes": 2766,
+          "sha256": "cab0d3a9fbe4575916e8e29e4c740fc29a3b653f181b4739ebf6ce562bcca517"
         }
       ]
     },
@@ -47665,6 +47753,28 @@
           "path": "proofs/mo-483365.lean",
           "bytes": 4308,
           "sha256": "5073c39489549075ed7cc616e9bd3217c50b63e39e08b82b8f0fbe4b5b7ba705"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-484101",
+      "title": "Martingale problem for the Wiener process",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/289291",
+      "pr_number": 289291,
+      "merged_at": "2026-12-16T02:20:39.992812+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T02:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-484101.lean",
+          "bytes": 2919,
+          "sha256": "a3adbc0e4a7b09bce27f193fa7b958a2bd69b8388bedaf88bbdf1cece2767e5c"
         }
       ]
     },
