@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-16T02:00:04Z",
+  "fetched_at": "2026-12-16T02:15:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2599,
+  "count": 2600,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -29927,6 +29927,28 @@
           "path": "proofs/mo-322012.lean",
           "bytes": 12015,
           "sha256": "aec8f82e24bf4bdd1c108df232a8876dfda0393b628277d7f1df13373af78a6e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-322225",
+      "title": "Homotopy type of hyperplane arrangements intersected with real subspaces",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/289199",
+      "pr_number": 289199,
+      "merged_at": "2026-12-16T02:05:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-16T02:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-322225.lean",
+          "bytes": 1277,
+          "sha256": "260c07353fd91ce97abb71556673e4435881fbdbe9acad5687d98a176a16e431"
         }
       ]
     },
