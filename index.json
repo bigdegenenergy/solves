@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-17T20:15:03Z",
+  "fetched_at": "2026-12-17T20:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2701,
+  "count": 2703,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -9045,6 +9045,28 @@
           "path": "proofs/RiemannHypothesis.robin_criterion.R2.H1.lean",
           "bytes": 47407,
           "sha256": "21c9fb464fd03055f75c92630a51147d2fd437e50d40512eb4f7f8bd920b13a0"
+        }
+      ]
+    },
+    {
+      "problem_id": "SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R2.H1",
+      "title": "Step H1 of The symbol length of $K^M_n(\\mathbb{C}(x_1, \\dots, x_m))/p$ \u2014 uniform",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/297046",
+      "pr_number": 297046,
+      "merged_at": "2026-12-17T19:57:17.959566+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-17T20:30:05Z",
+      "files": [
+        {
+          "path": "proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R2.H1.lean",
+          "bytes": 7716,
+          "sha256": "f8d93378bc1b520fb09d7efa3b36a24f3fd579a9520a7e46c2a08a28a6d24953"
         }
       ]
     },
@@ -21687,6 +21709,28 @@
           "path": "proofs/mo-229030.lean",
           "bytes": 2598,
           "sha256": "21a6a58a70eb17d3823827cb9dab0059971dd8fe4d61bdd1fdd1eae7f595ee06"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-229645",
+      "title": "Parallel Transport on Hypersurface Spinor Bundle",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/297168",
+      "pr_number": 297168,
+      "merged_at": "2026-12-17T20:11:31.105337+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-17T20:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-229645.lean",
+          "bytes": 902,
+          "sha256": "84b9a101ed5f5919eef0e8a13bd516f0bcc3d7a6271aa34db503327289cd3da4"
         }
       ]
     },
