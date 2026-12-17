@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-17T16:00:03Z",
+  "fetched_at": "2026-12-17T16:15:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2697,
+  "count": 2699,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -11413,6 +11413,28 @@
           "path": "proofs/arxiv-2403.10727.R1.H1.lean",
           "bytes": 7086,
           "sha256": "7bff19f8c6192c17ea45fa601c171c7073356dfabc50b09143b33f46a44b92f7"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2403.12708",
+      "title": "On the openness of the idempotent barycenter map related to a t-norm",
+      "polarity": "disproof",
+      "points": 59,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/296085",
+      "pr_number": 296085,
+      "merged_at": "2026-12-17T16:06:45.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-17T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2403.12708.lean",
+          "bytes": 7255,
+          "sha256": "c2d56c89dc80bf6e617cef7affaa9e6032eb2deb79c854b0e7eb54cb95099e25"
         }
       ]
     },
@@ -40141,6 +40163,28 @@
           "path": "proofs/mo-393592.lean",
           "bytes": 1322,
           "sha256": "9fa524c49bc15449e99db5d866236a1bf02ed39be6df4a8ce8028f684539a2aa"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-393993.R2.H1",
+      "title": "Step H1 of 0's in 815915283247897734345611269596115894272000000000",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/254220",
+      "pr_number": 254220,
+      "merged_at": "2026-12-11T17:04:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-17T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-393993.R2.H1.lean",
+          "bytes": 14947,
+          "sha256": "05daefaebab6f207d96f4e916543560dc02ffe6ce9e0637a749f06d82dd44a9e"
         }
       ]
     },
