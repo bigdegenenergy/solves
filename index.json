@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-17T23:00:03Z",
+  "fetched_at": "2026-12-17T23:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2708,
+  "count": 2709,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -49369,6 +49369,28 @@
           "path": "proofs/mo-479468.lean",
           "bytes": 3964,
           "sha256": "7c63ef0e9eb54df9a4ff66f2ac1a4e24f16b86153d4a4a3119ded6be1d213b4d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-479909",
+      "title": "Spanning curves by flat surfaces",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298103",
+      "pr_number": 298103,
+      "merged_at": "2026-12-17T23:04:50.160011+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-17T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-479909.lean",
+          "bytes": 16276,
+          "sha256": "2d37228902bb404aa0f459682abab3a0bf4432682aa9c0dfe7bd5f72946d09e5"
         }
       ]
     },
