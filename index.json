@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-17T03:00:04Z",
+  "fetched_at": "2026-12-17T03:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2683,
+  "count": 2684,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -19031,6 +19031,28 @@
           "path": "proofs/mo-196018.lean",
           "bytes": 24434,
           "sha256": "3ef6778b012f203475da037ee510b1c3775144f3b2a77c39d0a8c88c305987a3"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-196134.R1.H1",
+      "title": "Step H1 of Defining functions pointwise vs. almost everywhere (w.r.t. uncountably many mutually singular measures)",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/294038",
+      "pr_number": 294038,
+      "merged_at": "2026-12-17T03:03:03.792001+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-17T03:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-196134.R1.H1.lean",
+          "bytes": 1074,
+          "sha256": "d584d9694d5b98b32f525c311ba2255c7536d9e2f5a46a254d39a78c792835c8"
         }
       ]
     },
