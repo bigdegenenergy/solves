@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-17T16:15:06Z",
+  "fetched_at": "2026-12-17T16:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2699,
+  "count": 2700,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -35543,6 +35543,28 @@
           "path": "proofs/mo-356092.lean",
           "bytes": 2883,
           "sha256": "bab70e167daf0c4e2bc18c5c564124c365c376e219f0648659313f07e4dc8500"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-356444",
+      "title": "Conceptual definition of derived functors allowing for quick proof of comparison theorems for sheaf cohomology",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/296262",
+      "pr_number": 296262,
+      "merged_at": "2026-12-17T16:12:57.442806+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-17T16:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-356444.lean",
+          "bytes": 7755,
+          "sha256": "f26fa1438c7bfa1a359fc812727b85895a820ba7abbc95f080c713591a0b5bd6"
         }
       ]
     },
