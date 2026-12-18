@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T06:00:04Z",
+  "fetched_at": "2026-12-18T06:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2773,
+  "count": 2783,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -16761,6 +16761,28 @@
       ]
     },
     {
+      "problem_id": "mo-146752",
+      "title": "Subclasses of distributions",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300850",
+      "pr_number": 300850,
+      "merged_at": "2026-12-18T06:13:52.662707+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-146752.lean",
+          "bytes": 10011,
+          "sha256": "04b041f2569e9de00881c1974fa061c155e06a9eee8f6b6e5e816dd22ce21e39"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-146793",
       "title": "Separable extension",
       "polarity": "proof",
@@ -16929,6 +16951,28 @@
           "path": "proofs/mo-149612.lean",
           "bytes": 1822,
           "sha256": "e6b372a1bb9b18d186f84989a749be81ee997eb37ce423d983f3137bb1f10592"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-150180",
+      "title": "Gross's paper on Heegner points",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300847",
+      "pr_number": 300847,
+      "merged_at": "2026-12-18T06:13:52.354572+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-150180.lean",
+          "bytes": 5427,
+          "sha256": "454d44548ad7dd24032457d4eee072753056eb0cffa7a2f7b7b16ad19f4e6b3c"
         }
       ]
     },
@@ -19829,6 +19873,28 @@
       ]
     },
     {
+      "problem_id": "mo-195801",
+      "title": "How can every divisor be reached by a sequence of blow-ups?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300908",
+      "pr_number": 300908,
+      "merged_at": "2026-12-18T06:21:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-195801.lean",
+          "bytes": 8770,
+          "sha256": "0061f25bfd689b2ceade2d5d788c4fe7ab032d32cb6277b2cd69edbbc84e5ebe"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-195987",
       "title": "A Dold-Thom style construction of a cohomology class from a sphere bundle",
       "polarity": "proof",
@@ -22501,6 +22567,28 @@
           "path": "proofs/mo-229030.lean",
           "bytes": 2598,
           "sha256": "21a6a58a70eb17d3823827cb9dab0059971dd8fe4d61bdd1fdd1eae7f595ee06"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-229329",
+      "title": "Malliavin differentiability of solutions to SDEs",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300947",
+      "pr_number": 300947,
+      "merged_at": "2026-12-18T06:18:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-229329.lean",
+          "bytes": 1623,
+          "sha256": "31a016d2de8b47b824eb7653ac818fdd30bd317749f15a750c2748d7d7dfe073"
         }
       ]
     },
@@ -34813,6 +34901,28 @@
       ]
     },
     {
+      "problem_id": "mo-33928",
+      "title": "A question about connected inner limiting sets",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/301019",
+      "pr_number": 301019,
+      "merged_at": "2026-12-18T06:22:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-33928.lean",
+          "bytes": 129829,
+          "sha256": "3affcb648a93e52fe049d9945bb731230d0800c81b718dacd9561c6d1e6f4d3c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-339345",
       "title": "What are the normal subgroups of the finite Coxeter Groups of type Bn?",
       "polarity": "proof",
@@ -42675,6 +42785,28 @@
       ]
     },
     {
+      "problem_id": "mo-406114",
+      "title": "$\\mathbb{Z}$-points in a given $\\widehat{\\mathbb{Z}}$-isomorphism class",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300881",
+      "pr_number": 300881,
+      "merged_at": "2026-12-18T06:13:54.841457+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-406114.lean",
+          "bytes": 21789,
+          "sha256": "1b47bcedd94c168d71439a78ff49dc4414895be28f13c19145b6c1094e4e4d0f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-406613",
       "title": "Bounds on the entropy of the 2D Ising model",
       "polarity": "proof",
@@ -44723,6 +44855,28 @@
       ]
     },
     {
+      "problem_id": "mo-425228",
+      "title": "Schauder basis of the Hardy space of semi-martingales",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300800",
+      "pr_number": 300800,
+      "merged_at": "2026-12-18T06:13:56.370548+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-425228.lean",
+          "bytes": 9899,
+          "sha256": "ad1cca1cf53cfb2594884ff411a66cb623b4663dfba282fa597dd9a1111cf761"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-425311.R2.H1",
       "title": "Step H1 of Does any set of dominoes tile some common figure?",
       "polarity": "proof",
@@ -45341,6 +45495,28 @@
           "path": "proofs/mo-429060.lean",
           "bytes": 3768,
           "sha256": "645004dd023ef1e744d0ebb85f80784f1d7cec7dad6f1b20a1e18f3ed75c20e3"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-429235",
+      "title": "Proof that elements of Beppo-Levi-like spaces are functions (and not just distributions)?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300900",
+      "pr_number": 300900,
+      "merged_at": "2026-12-18T06:18:45.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-429235.lean",
+          "bytes": 34801,
+          "sha256": "3762bd4275de69fcb4e28c4bbf1a7a18ba4590c2540ff9926c0750f11c2caff5"
         }
       ]
     },
@@ -51229,6 +51405,28 @@
       ]
     },
     {
+      "problem_id": "mo-48572",
+      "title": "Weakly solid factors?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/301018",
+      "pr_number": 301018,
+      "merged_at": "2026-12-18T06:22:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-48572.lean",
+          "bytes": 616,
+          "sha256": "5a2a4c3b89f9c1798d4c5ec07e7322fed12f5bb9851780241f92d1bc11cb6c32"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-485951",
       "title": "Does this notion of \"differential\" entropy exist?",
       "polarity": "proof",
@@ -56493,6 +56691,28 @@
           "path": "proofs/mo-87050.lean",
           "bytes": 8264,
           "sha256": "2030c533d7d95c698c30d380a26c36326ffa207532a1e11717b4e0fb4db166f8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-87082",
+      "title": "The version of Montel's theorem used in the proof of Jenkins-Strebel differential",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/301070",
+      "pr_number": 301070,
+      "merged_at": "2026-12-18T06:22:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-87082.lean",
+          "bytes": 1157,
+          "sha256": "7224644c7865b4653e635c17e231c9a994d2c87515779c9f1205b051c25e8c15"
         }
       ]
     },
