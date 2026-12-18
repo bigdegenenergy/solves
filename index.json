@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T18:45:04Z",
+  "fetched_at": "2026-12-18T19:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2852,
+  "count": 2858,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -1983,6 +1983,50 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.lean",
           "bytes": 391392,
           "sha256": "1a3b222ae5f571d0ea7df52b7f2ecb0bded1942f30de6348d711831fefbd4cf6"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H4.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303483",
+      "pr_number": 303483,
+      "merged_at": "2026-12-18T18:55:43.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H4.R1.H2.lean",
+          "bytes": 424826,
+          "sha256": "47b457de6c1d27f91da78cd05a21fc0bbe02b65d529c93e909b1e619a2214ed2"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H4.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303482",
+      "pr_number": 303482,
+      "merged_at": "2026-12-18T18:55:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H4.R1.H3.lean",
+          "bytes": 408274,
+          "sha256": "cbe0c842d7452cf3cb7bb288456a3995943ada4e1ab6687295381f9fe698d9ea"
         }
       ]
     },
@@ -5551,6 +5595,50 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H3.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303550",
+      "pr_number": 303550,
+      "merged_at": "2026-12-18T19:01:56.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H3.R1.H3.lean",
+          "bytes": 212082,
+          "sha256": "235a99c2ac9d5ef0896d6f26f1704b14f7fd2abbd5065f084213e3d06374d36e"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H3.R1.H4",
+      "title": "Step H4 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303549",
+      "pr_number": 303549,
+      "merged_at": "2026-12-18T19:01:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H3.R1.H4.lean",
+          "bytes": 211797,
+          "sha256": "149838f3c8c61e2ebe85e5ad3393af8108a1a706935a6056f1e770d08c07cc12"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H2",
       "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1",
       "polarity": "proof",
@@ -6625,6 +6713,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean",
           "bytes": 31027,
           "sha256": "4ac24bdaa126d82030c5377d90eda5d438dbe53f559919c53d7d114627699a07"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303474",
+      "pr_number": 303474,
+      "merged_at": "2026-12-18T18:55:43.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 132499,
+          "sha256": "d804c53404edeab424ce104215f8c8399fd6cc73255271e2c9a4c29baaa36366"
         }
       ]
     },
@@ -32393,6 +32503,28 @@
           "path": "proofs/mo-303432.lean",
           "bytes": 80455,
           "sha256": "66a8b958879d4ee2265737bbbcae742dcb0a15b6cac0d7438f05833f7eae0d43"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-303540",
+      "title": "Branching from $E(6)$ to $SO(10) \\times U(1)$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303470",
+      "pr_number": 303470,
+      "merged_at": "2026-12-18T18:52:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-303540.lean",
+          "bytes": 8591,
+          "sha256": "72a4690e5831350800b1a9e8e1e9b0bd6fb109d50ea6dbb8cbaa56c01432ef60"
         }
       ]
     },
