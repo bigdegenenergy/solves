@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T03:45:05Z",
+  "fetched_at": "2026-12-18T04:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2759,
+  "count": 2762,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -37317,6 +37317,28 @@
       ]
     },
     {
+      "problem_id": "mo-361245",
+      "title": "Finite CDGA model for a compact manifold",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300288",
+      "pr_number": 300288,
+      "merged_at": "2026-12-18T03:43:05.623593+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T04:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-361245.lean",
+          "bytes": 8881,
+          "sha256": "7a58430babb97359dc14a323e299ea60d5a303a5d050e29552c1e7e1e9ab3e59"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-361727",
       "title": "Conjugacy classes in reductive group under adjoint action of parabolic subgroup",
       "polarity": "proof",
@@ -42669,6 +42691,28 @@
       ]
     },
     {
+      "problem_id": "mo-408356",
+      "title": "Liouville property in the Bost theorem on foliations",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300314",
+      "pr_number": 300314,
+      "merged_at": "2026-12-18T03:43:04.742957+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T04:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-408356.lean",
+          "bytes": 22720,
+          "sha256": "3a11f5697737120e4ab2ecb453abbf4aa219e1083f2f596392529e1883e45ebf"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-408552",
       "title": "Let $\\gamma(s)$ be a unit speed planar curve with $\\kappa(s)$ as its curvature. Now what is $\\int \\frac{1}{\\kappa}ds$?",
       "polarity": "proof",
@@ -45313,6 +45357,28 @@
           "path": "proofs/mo-431806.lean",
           "bytes": 377,
           "sha256": "67a7f310fe03c37a89911945cb92e918b553527b96b4d0a955da49113254b3f7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-431902",
+      "title": "Explicit description of the Leray spectral sequence with compact supports for a fibration",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300282",
+      "pr_number": 300282,
+      "merged_at": "2026-12-18T03:43:07.723544+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T04:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-431902.lean",
+          "bytes": 3032,
+          "sha256": "f67dae6bd0a4b46656fc61ff5628d9eb029a33a5a2a749ad0c212b2470a428df"
         }
       ]
     },
