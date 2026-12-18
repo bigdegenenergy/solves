@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T17:30:04Z",
+  "fetched_at": "2026-12-18T17:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2846,
+  "count": 2849,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -54629,6 +54629,28 @@
       ]
     },
     {
+      "problem_id": "mo-504184.R2.H1",
+      "title": "Step H1 of Congruence restrictions on prime divisors of polynomial values",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302170",
+      "pr_number": 302170,
+      "merged_at": "2026-12-18T17:06:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T17:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-504184.R2.H1.lean",
+          "bytes": 935,
+          "sha256": "5dd6f19d21836ccebb46d337f57c85416cf5e51360aa85bcfb8f3c8399f22dd6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-504227",
       "title": "Any direct and concise way to prove that $ \\Delta u+(\\theta, d u)_g=f $ is the E\u2013L equation of some functional if and only if $\\theta$ is exact",
       "polarity": "disproof",
@@ -55467,6 +55489,28 @@
       ]
     },
     {
+      "problem_id": "mo-510865.R1.H1",
+      "title": "Step H1 of For compact manifolds, is the space of homeomorphisms homotopy equivalent to a CW complex?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302002",
+      "pr_number": 302002,
+      "merged_at": "2026-12-18T17:01:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T17:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-510865.R1.H1.lean",
+          "bytes": 9217,
+          "sha256": "d70a43bacc8691e386446959989218873ae92fdd5867e227239d69a5c7c27198"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-511202",
       "title": "Integrability condition on a simple quadratic planar system",
       "polarity": "disproof",
@@ -55483,6 +55527,28 @@
           "path": "proofs/mo-511202.lean",
           "bytes": 6314,
           "sha256": "4da87afbb0e3081d4449fc80f69d9a0a10c9b8735dddd35b680d25ef283a9e38"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-511219.R2.H1",
+      "title": "Step H1 of Is the distance sequence of an associahedron log-concave?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302176",
+      "pr_number": 302176,
+      "merged_at": "2026-12-18T17:09:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T17:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-511219.R2.H1.lean",
+          "bytes": 11245,
+          "sha256": "87c9eeb70bfdefe4f7ff68024f01ca27e662b15a2d0d4f16c3e45e4cc3fc7d1a"
         }
       ]
     },
