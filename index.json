@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T03:30:04Z",
+  "fetched_at": "2026-12-18T03:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2756,
+  "count": 2759,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -18159,6 +18159,28 @@
           "path": "proofs/mo-173389.lean",
           "bytes": 1359,
           "sha256": "e53d05a655c2e8a928ab0e0b4c57ff5a71d12ec12957a2aa43ca96f78977e0df"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-176033",
+      "title": "space of reduced positive definite quadratic forms",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299992",
+      "pr_number": 299992,
+      "merged_at": "2026-12-18T03:33:44.371998+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T03:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-176033.lean",
+          "bytes": 16844,
+          "sha256": "6cc44ccbb9e9565e754b5726615344eadbae66b009158b4469cf907f7301e050"
         }
       ]
     },
@@ -43145,6 +43167,28 @@
       ]
     },
     {
+      "problem_id": "mo-414562",
+      "title": "Functional equation with Fourier transform and $\\frac{1}{x} f(\\frac{1}{x}) $",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299902",
+      "pr_number": 299902,
+      "merged_at": "2026-12-18T03:28:31.518404+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T03:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-414562.lean",
+          "bytes": 37509,
+          "sha256": "5b7433e9dd6a3a1999cc658f21746d2b8d8a2de86d2326882ea66c24ec18b341"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-414787",
       "title": "Sentences preserved under inverse limits",
       "polarity": "proof",
@@ -54021,6 +54065,28 @@
           "path": "proofs/mo-54637.lean",
           "bytes": 1714,
           "sha256": "1f5776b725d1fc2b662231c6890fad45ef03f6dfa74b80d179c2e2b66514886f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-56242",
+      "title": "Question on a result stated in Iwaniec's \"Topics in Classical Automorphic Forms\" Ch. 12",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/300211",
+      "pr_number": 300211,
+      "merged_at": "2026-12-18T03:33:47.840687+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T03:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-56242.lean",
+          "bytes": 24137,
+          "sha256": "cdf9f8864fe23b2ca1a91db116bf8e9cf7cc43aaef1ad31377efce5f472ad7a8"
         }
       ]
     },
