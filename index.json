@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T11:15:04Z",
+  "fetched_at": "2026-12-18T12:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2822,
+  "count": 2823,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -31523,6 +31523,28 @@
           "path": "proofs/mo-300592.lean",
           "bytes": 3804,
           "sha256": "3c4c67104e15603fbdf9cdd8f19bc6451209006bff4cac236a0bf73dbfc5bb01"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-300663",
+      "title": "Construction for algebras over little cubes operad",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302516",
+      "pr_number": 302516,
+      "merged_at": "2026-12-18T12:17:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T12:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-300663.lean",
+          "bytes": 6395,
+          "sha256": "b7cb312320a4ab2d43d1b4aa75cb6d058b69f40ec9ca7f570a2927e78d159e5e"
         }
       ]
     },
