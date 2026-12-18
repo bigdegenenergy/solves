@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T22:30:04Z",
+  "fetched_at": "2026-12-18T23:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2919,
+  "count": 2921,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -57283,6 +57283,28 @@
       ]
     },
     {
+      "problem_id": "mo-515444.R2.H1",
+      "title": "Step H1 of Does shifting Pascal\u2019s triangle give irreducible characteristic polynomials?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302260",
+      "pr_number": 302260,
+      "merged_at": "2026-12-18T22:38:55.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T23:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-515444.R2.H1.lean",
+          "bytes": 5082,
+          "sha256": "07f743e99714f6c634da5aafc7a2d93633eb6ecb4f818b530a92876b8c468f23"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-515472.R2.H1",
       "title": "Step H1 of Can two Pascal triangles generate $\\operatorname{SL}_n(\\mathbb F_p)$?",
       "polarity": "proof",
@@ -58777,6 +58799,28 @@
           "path": "proofs/mo-76075.lean",
           "bytes": 65638,
           "sha256": "24e2ff62327a36eb2d9da9c6929328f2758a44e1d8408aefa1baae8d65c1a445"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-76372.R1.H1",
+      "title": "Step H1 of Are these terms consisting of logarithms of primes rationally independent?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302269",
+      "pr_number": 302269,
+      "merged_at": "2026-12-18T22:38:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T23:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-76372.R1.H1.lean",
+          "bytes": 1405,
+          "sha256": "22a79a080dec78f70f5459c6fd01e25e14d2dbaf9010e66c20a581f073e918c8"
         }
       ]
     },
