@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T00:45:03Z",
+  "fetched_at": "2026-12-18T01:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2719,
+  "count": 2732,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -6871,6 +6871,50 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298994",
+      "pr_number": 298994,
+      "merged_at": "2026-12-18T01:07:29.490761+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 4558,
+          "sha256": "a5d8578b4ffe5ecba8ac01af9523a163d815250e77306e186060d4b64f7cda0e"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H3.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299014",
+      "pr_number": 299014,
+      "merged_at": "2026-12-18T01:07:26.516817+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H3.R1.H2.lean",
+          "bytes": 21630,
+          "sha256": "585f245a1d8f7367738562ce3f9dd3f60e81debe25c2b5afeb520d7b7cfaaf0c"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2",
       "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H2",
       "polarity": "proof",
@@ -7549,6 +7593,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H2.R1.H3.R1.H1.lean",
           "bytes": 270834,
           "sha256": "217fd85e1358b9463c400fa1d86400a865b96bebf04a6caf77d49215f5a5f232"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H2.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298728",
+      "pr_number": 298728,
+      "merged_at": "2026-12-18T00:44:59.216262+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+          "bytes": 325798,
+          "sha256": "7878b655ff4fd6cc1fecb6255c379e3441df2b11625e3ffc7be99042d7b2afe7"
         }
       ]
     },
@@ -9111,6 +9177,28 @@
           "path": "proofs/Green43.green_43.variants.general_exponent.R2.H1.lean",
           "bytes": 21535,
           "sha256": "4ccc3a55db5c256f8affd6bbda4823a423b7667f55ac60c7557486a8db0eca37"
+        }
+      ]
+    },
+    {
+      "problem_id": "Mersenne.new_mersenne_conjecture.variants.prime.R2.H1",
+      "title": "Step H1 of Conjectures about Mersenne primes",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299155",
+      "pr_number": 299155,
+      "merged_at": "2026-12-18T01:21:28.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/Mersenne.new_mersenne_conjecture.variants.prime.R2.H1.lean",
+          "bytes": 1301,
+          "sha256": "d490ebe069d5c2b41ff747352fd02433ccc945ec09281eaaa2eceaa7c9ff1dbf"
         }
       ]
     },
@@ -17067,6 +17155,28 @@
           "path": "proofs/mo-162633.lean",
           "bytes": 2257,
           "sha256": "e98e3e7ad07d884c51d22371a9441562e52727abe02c3f31badfeeb1b6af697f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-163210.R1.H1",
+      "title": "Step H1 of Products of spaces containing no copies of $\\ell_2(\\Gamma)$",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298562",
+      "pr_number": 298562,
+      "merged_at": "2026-12-18T00:27:14.111936+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-163210.R1.H1.lean",
+          "bytes": 1284,
+          "sha256": "7e8d94ee5b7b129ad5f44a2d3670268623ca409aec9d6086d43a28a5b24b47ef"
         }
       ]
     },
@@ -27363,6 +27473,28 @@
       ]
     },
     {
+      "problem_id": "mo-282255",
+      "title": "A slick proof (?) of Zariski-Nagata purity in characteristic $p$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298748",
+      "pr_number": 298748,
+      "merged_at": "2026-12-18T00:44:55.368787+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-282255.lean",
+          "bytes": 12649,
+          "sha256": "d59163cd1c2689a90546ec032704c4ac46f5bbf21ffbc05ecf23a6e0ce87f22f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-282264",
       "title": "What does $L(A,\\mathbb{R})$ mean?",
       "polarity": "proof",
@@ -33503,6 +33635,28 @@
       ]
     },
     {
+      "problem_id": "mo-336155",
+      "title": "The Ax-Kochen isomorphism theorem and the continuum hypothesis",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298916",
+      "pr_number": 298916,
+      "merged_at": "2026-12-18T01:02:48.065327+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-336155.lean",
+          "bytes": 4229,
+          "sha256": "bd7b4b2659cb3d59993379b8c812f18bf7a7cf308a7b742d5fbdd8ae8975f0e5"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-336311",
       "title": "Specialization of an irreducible polynomial and monogeneous ring of integers",
       "polarity": "proof",
@@ -37263,6 +37417,28 @@
           "path": "proofs/mo-368555.lean",
           "bytes": 28956,
           "sha256": "c8c8ac8e9142efcc4f7b6fe8d7dac57269a5238b80934f01ebe572cdf5ce38c7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-368579",
+      "title": "Consistency of an intersection property",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298826",
+      "pr_number": 298826,
+      "merged_at": "2026-12-18T00:48:37.609178+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-368579.lean",
+          "bytes": 1937,
+          "sha256": "1dcd8251fd11ae8c1a340f1dc1a424ed2ff497586fc3a7de730c4169e852131e"
         }
       ]
     },
@@ -42267,6 +42443,28 @@
           "path": "proofs/mo-410792.lean",
           "bytes": 8527,
           "sha256": "36fab6bb90a543b84780d1a817173baaee65fd803e72a9888d668eab29f31168"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-41084",
+      "title": "Predicting the behavior of the normalization without normalizing",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298983",
+      "pr_number": 298983,
+      "merged_at": "2026-12-18T01:07:26.431742+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-41084.lean",
+          "bytes": 3368,
+          "sha256": "ae85c81a41cebf91da1fe9d30cf133c6789ee3a03c661e8aeddc7b8afebdd24b"
         }
       ]
     },
@@ -50175,6 +50373,28 @@
       ]
     },
     {
+      "problem_id": "mo-485585.R1.H1",
+      "title": "Step H1 of Dissipation of the heat kernel on a Riemannian manifolds",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299136",
+      "pr_number": 299136,
+      "merged_at": "2026-12-18T01:24:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-485585.R1.H1.lean",
+          "bytes": 2096,
+          "sha256": "5344a2f8cd5f24f9842da4078686688ba2854d0564c2b4002f1b305a8a80a79c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-485676",
       "title": "\u00c9tale-multiplicative motivic measures",
       "polarity": "proof",
@@ -51319,6 +51539,28 @@
       ]
     },
     {
+      "problem_id": "mo-497924",
+      "title": "Grassmannians of finite presentation",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298747",
+      "pr_number": 298747,
+      "merged_at": "2026-12-18T00:45:02.064828+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-497924.lean",
+          "bytes": 2548,
+          "sha256": "fbbfce4730095975a8f24df740069f68274bb8038d11a01949dfdb0ae4dcc1dd"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-498046",
       "title": "Family of simplest cyclic septics",
       "polarity": "proof",
@@ -51725,6 +51967,28 @@
           "path": "proofs/mo-500118.lean",
           "bytes": 14524,
           "sha256": "d9b544bbfe0bdb6a18c45db8bd7755d14de5d9d9cff56fa611d68d71c4033511"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-500215",
+      "title": "Transitive actions of the homeomorphism group of the 2-sphere",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298984",
+      "pr_number": 298984,
+      "merged_at": "2026-12-18T01:07:26.2682+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-500215.lean",
+          "bytes": 7117,
+          "sha256": "c8a786b7cc2ebdde81317d7fd1ea5a81954c445341c23f88adc7574bfb2915d8"
         }
       ]
     },
@@ -54035,6 +54299,28 @@
           "path": "proofs/mo-69164.lean",
           "bytes": 6664,
           "sha256": "1fd7f1adc58eb91ae75181c101677173b8267c2805c18210f991f424ab793002"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-69591",
+      "title": "Branch cuts of $GL_n^+(\\mathbb{R})$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/298939",
+      "pr_number": 298939,
+      "merged_at": "2026-12-18T01:02:48.878422+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-69591.lean",
+          "bytes": 7977,
+          "sha256": "9ed590f2107f9b6ccd87ffd4ec6dcfa79626db0a20978e959daf0856db384643"
         }
       ]
     },
