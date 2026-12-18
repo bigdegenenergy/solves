@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T01:45:04Z",
+  "fetched_at": "2026-12-18T02:00:10Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2746,
+  "count": 2751,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -8851,6 +8851,28 @@
       ]
     },
     {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3",
+      "title": "Step H3 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299288",
+      "pr_number": 299288,
+      "merged_at": "2026-12-18T01:40:30.47995+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T02:00:10Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3.lean",
+          "bytes": 63332,
+          "sha256": "acba57aff734f38b48aa38a70411cb3086279a7809336d10af7d9038ca9c3c7d"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H3.R1.H2",
       "title": "Step H2 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H3",
       "polarity": "proof",
@@ -9155,6 +9177,28 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.lean",
           "bytes": 62921,
           "sha256": "83e1731e05369ac79329b944260911917e34f6512a206b88e3f5d40cd9f4e65a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299272",
+      "pr_number": 299272,
+      "merged_at": "2026-12-18T01:53:45.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T02:00:10Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 66925,
+          "sha256": "eec204cc5d83e375992495bfd9ae9eb164cb9183f03c81206b9edaf14fd0b770"
         }
       ]
     },
@@ -16301,6 +16345,28 @@
       ]
     },
     {
+      "problem_id": "mo-143455",
+      "title": "n odd: $\\bf\\Delta^1_n$ wadge degrees are $< \\bf\\delta^1_{n+1}$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299449",
+      "pr_number": 299449,
+      "merged_at": "2026-12-18T01:53:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T02:00:10Z",
+      "files": [
+        {
+          "path": "proofs/mo-143455.lean",
+          "bytes": 21193,
+          "sha256": "51a21ca72c74a8163c09099703f0c899862cc7eb5f027f4f74a08e39628f89d2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-143909",
       "title": "Finitely generated subgroups are cyclic, and a generalization",
       "polarity": "proof",
@@ -18267,6 +18333,28 @@
           "path": "proofs/mo-177671.lean",
           "bytes": 1692,
           "sha256": "d6593ab15dd30c47858f9b0be27d4116119f135b2fa912c126b73c1793ea7603"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-17846",
+      "title": "Existence of maximal totally ramified extensions of an arbitrary CDVF",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299427",
+      "pr_number": 299427,
+      "merged_at": "2026-12-18T01:53:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T02:00:10Z",
+      "files": [
+        {
+          "path": "proofs/mo-17846.lean",
+          "bytes": 10850,
+          "sha256": "0ff900f4d9e277c26fdaccccca1227a6ffbcd08b6c6652fad9d59d45843eaee5"
         }
       ]
     },
@@ -24707,6 +24795,28 @@
           "path": "proofs/mo-255435.lean",
           "bytes": 9331,
           "sha256": "4eeb67f250d97ad726e5d93ddba506f5ccbcdbcd04671b2af2b0b8ef139f7b1b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-255793",
+      "title": "Noncompactness of the Sobolev embedding in the critical exponent case",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299448",
+      "pr_number": 299448,
+      "merged_at": "2026-12-18T01:57:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T02:00:10Z",
+      "files": [
+        {
+          "path": "proofs/mo-255793.lean",
+          "bytes": 15204,
+          "sha256": "7df760c55eaedfa583df2fdb26a7771e5f61239c319219f25d2f2a5b7ab133ba"
         }
       ]
     },
