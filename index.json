@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T06:30:03Z",
+  "fetched_at": "2026-12-18T06:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2783,
+  "count": 2784,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -14341,6 +14341,28 @@
           "path": "proofs/mo-11662.lean",
           "bytes": 14906,
           "sha256": "1107c21bcac117b3c8b0b3763758e9d25ffdac92b3f7d92d082c321a5c1458ca"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-117391",
+      "title": "How to understand the diffeomorphism in the Cheeger-Gromov compactness",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/301094",
+      "pr_number": 301094,
+      "merged_at": "2026-12-18T06:28:19.908378+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-117391.lean",
+          "bytes": 7446,
+          "sha256": "be45ee2bf5398d5a2e2937d72e3783b441fbdf52b13064b77f91a98035b72bbc"
         }
       ]
     },
