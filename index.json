@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-18T17:00:04Z",
+  "fetched_at": "2026-12-18T17:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2843,
+  "count": 2846,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -15469,6 +15469,28 @@
       ]
     },
     {
+      "problem_id": "mo-115689",
+      "title": "Different complexifications of a real analytic Riemannian manifold",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302239",
+      "pr_number": 302239,
+      "merged_at": "2026-12-18T17:09:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T17:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-115689.lean",
+          "bytes": 5257,
+          "sha256": "426fe4c56f60a817bb740dea08a2a8e8949885b1bfe0090b53dadd4ec97aa513"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-115928",
       "title": "Modified radical group of a Kummer extension",
       "polarity": "proof",
@@ -19003,6 +19025,28 @@
           "path": "proofs/mo-165582.lean",
           "bytes": 123626,
           "sha256": "29cf0c9ec95335046af7d992dde19bd15b2264be283822a708531cc06bb31488"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-165736",
+      "title": "How can one show that orbit closures in representations of a linear quiver don't have small resolutions?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302492",
+      "pr_number": 302492,
+      "merged_at": "2026-12-18T17:22:53.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T17:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-165736.lean",
+          "bytes": 6328,
+          "sha256": "cb4661d0a6b7cada00d2ef4c0f8b476eaf511fc987ab92b8b70973c3aabe5581"
         }
       ]
     },
@@ -28797,6 +28841,28 @@
           "path": "proofs/mo-275318.lean",
           "bytes": 9366,
           "sha256": "66a8b25856bad0f351850e690dba1c15373f37a0010470c0dd35e388334eaec0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-275576",
+      "title": "What Turing degree would allow you to \"compute\" the axioms of ZFC in some countable model of ZFC?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/302501",
+      "pr_number": 302501,
+      "merged_at": "2026-12-18T17:22:53.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-18T17:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-275576.lean",
+          "bytes": 10891,
+          "sha256": "1f339aeb6bccf893d4cc66c758b0ef83a3840bd5989e918b8bffd5351834ebdb"
         }
       ]
     },
