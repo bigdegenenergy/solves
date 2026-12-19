@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-19T10:45:04Z",
+  "fetched_at": "2026-12-19T11:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3013,
+  "count": 3015,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -35957,6 +35957,28 @@
       ]
     },
     {
+      "problem_id": "mo-307301.R1.H1",
+      "title": "Step H1 of Does a map which preserve harmonic forms preserve co-closed forms (locally)?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/307404",
+      "pr_number": 307404,
+      "merged_at": "2026-12-19T10:40:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-307301.R1.H1.lean",
+          "bytes": 2662,
+          "sha256": "4ada9ac2ab0feecabb49b6dd6cf0662d36a90a466e70edab698682c37e4248a0"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-307338",
       "title": "Higher dimensional scutoids?",
       "polarity": "proof",
@@ -36735,6 +36757,28 @@
           "path": "proofs/mo-313105.lean",
           "bytes": 122999,
           "sha256": "b215d9a3c275e08a09593eeff11b8af913c907ec7f6d98fd6c56f5722627e7e1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-313507.R2.H1",
+      "title": "Step H1 of Completely I-non-measurable unions in Polish spaces",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/307405",
+      "pr_number": 307405,
+      "merged_at": "2026-12-19T10:40:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-313507.R2.H1.lean",
+          "bytes": 4201,
+          "sha256": "d0f97ff4e96e84a8b720eea3bcd4a999a522e182b8744cc443985501a6f9b4c6"
         }
       ]
     },
