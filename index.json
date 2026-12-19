@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-19T10:00:03Z",
+  "fetched_at": "2026-12-19T10:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3011,
+  "count": 3013,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -35695,6 +35695,28 @@
       ]
     },
     {
+      "problem_id": "mo-304310.R1.H1",
+      "title": "Step H1 of Transmission of finite projections",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/307403",
+      "pr_number": 307403,
+      "merged_at": "2026-12-19T10:29:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-304310.R1.H1.lean",
+          "bytes": 2622,
+          "sha256": "1ea4d7b646db677abc865e39d19b95a243789669a7b246dc92abcf7235bbab95"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-304453",
       "title": "When is Radon-Nikodym derivative induced by a proper map of manifolds bounded?",
       "polarity": "proof",
@@ -54453,6 +54475,28 @@
           "path": "proofs/mo-467537.lean",
           "bytes": 2606,
           "sha256": "0340be3060f6d0735eb5f0797d4b87b7136cb1b011e4e157633944f76e75be32"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-467751",
+      "title": "Do all nonnegative integers appear in A051521?",
+      "polarity": "proof",
+      "points": 4,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/257321",
+      "pr_number": 257321,
+      "merged_at": "2026-12-18T18:25:25.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-467751.lean",
+          "bytes": 508496,
+          "sha256": "168e88b90cbfa38fa06580f1693e59382b3cd7b53a4048fc542b6374193a342c"
         }
       ]
     },
