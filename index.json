@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-19T15:00:03Z",
+  "fetched_at": "2026-12-19T15:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3020,
+  "count": 3021,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -28291,6 +28291,28 @@
           "path": "proofs/mo-243065.lean",
           "bytes": 3716,
           "sha256": "c4df92ccb66a3848f0767631f18190157e0724e1b0c2e11407dbfbc7982d92bc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-243113.R1.H1",
+      "title": "Step H1 of Inverse limit of Noetherian rings",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/306953",
+      "pr_number": 306953,
+      "merged_at": "2026-12-19T15:05:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T15:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-243113.R1.H1.lean",
+          "bytes": 4391,
+          "sha256": "f5b3fc1c1054be25299439d8beeda304dadbc3cef14e2ea6b283e72f29419c7c"
         }
       ]
     },
