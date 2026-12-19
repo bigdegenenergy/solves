@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-19T04:00:04Z",
+  "fetched_at": "2026-12-19T04:15:02Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2965,
+  "count": 2970,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -2137,6 +2137,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H4.R1.H3.lean",
           "bytes": 408274,
           "sha256": "cbe0c842d7452cf3cb7bb288456a3995943ada4e1ab6687295381f9fe698d9ea"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/304199",
+      "pr_number": 304199,
+      "merged_at": "2026-12-19T03:56:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T04:15:02Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.lean",
+          "bytes": 416218,
+          "sha256": "d3c0a9c77867ed626a9b3d89ea423f4651c81651f03d0876240eb840b9d6aa18"
         }
       ]
     },
@@ -7003,6 +7025,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/304196",
+      "pr_number": 304196,
+      "merged_at": "2026-12-19T03:58:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T04:15:02Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 210826,
+          "sha256": "82070e95dace1722587205109d8fe9fad587a8dcbea5564d08137ab08ac8a035"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H2",
       "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1",
       "polarity": "proof",
@@ -7945,6 +7989,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H3.R1.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1.lean",
           "bytes": 311698,
           "sha256": "f73a09adc9d925d3c216c1c52fad8df3f6417f63de6a6b66efdeb02a1dc8e047"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H3.R1.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H3.R1.H4.R1.H1.R1.H2.R1.H3.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/304248",
+      "pr_number": 304248,
+      "merged_at": "2026-12-19T03:58:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T04:15:02Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H3.R1.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H2.lean",
+          "bytes": 272774,
+          "sha256": "6c5618a4c9abb51ba583e3af437fd6716b4bb647d9934c3d43d7e419d8168b73"
         }
       ]
     },
@@ -10387,6 +10453,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H1.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.lean",
           "bytes": 139206,
           "sha256": "6d2df75d77ab3a54cee0d94b4477861be1eb6e085cf78e2d6fb5eb688d442fba"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H1.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H1.R1.H2.R1.H3.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/304258",
+      "pr_number": 304258,
+      "merged_at": "2026-12-19T03:58:56.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T04:15:02Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H1.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.lean",
+          "bytes": 155064,
+          "sha256": "b91a9de9033cd6017ee61772408f56d8bd397f14e8892ce705fb39879977e06a"
         }
       ]
     },
@@ -26021,6 +26109,28 @@
           "path": "proofs/mo-229030.lean",
           "bytes": 2598,
           "sha256": "21a6a58a70eb17d3823827cb9dab0059971dd8fe4d61bdd1fdd1eae7f595ee06"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-229283",
+      "title": "Analogue of Bass's Lemma 2.4 on when inverse images of free modules are free",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/304133",
+      "pr_number": 304133,
+      "merged_at": "2026-12-19T03:58:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T04:15:02Z",
+      "files": [
+        {
+          "path": "proofs/mo-229283.lean",
+          "bytes": 2597,
+          "sha256": "ebd110512226294b3892acb87d8fdd0ebee7b5da5b0a74616b5db0ec248a19e8"
         }
       ]
     },
