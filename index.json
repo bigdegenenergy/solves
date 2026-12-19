@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-19T19:30:04Z",
+  "fetched_at": "2026-12-19T19:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3030,
+  "count": 3032,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -311,6 +311,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.lean",
           "bytes": 116356,
           "sha256": "30a674916995d977560ded4f7e564fc784a70eae801aaea3f6f72e5d01ef2018"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/262689",
+      "pr_number": 262689,
+      "merged_at": "2026-12-13T12:52:35.703015+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T19:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 487590,
+          "sha256": "e1b7c1ba390570c5ba7a9a6d826705fd639052925791f1fcde76977019bc9c5d"
         }
       ]
     },
@@ -29899,6 +29921,28 @@
           "path": "proofs/mo-258033.lean",
           "bytes": 2549,
           "sha256": "ac1551939feeda2e1a2526ae9554fdab965e927b237b6d2815bfc4e9484b84fa"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-258197.R2.H1",
+      "title": "Step H1 of Claim in OEIS will give some results about Legendre's and Brocard's conjectures",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/307210",
+      "pr_number": 307210,
+      "merged_at": "2026-12-19T19:11:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T19:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-258197.R2.H1.lean",
+          "bytes": 2754,
+          "sha256": "c8d8324c9b12c8a01d79583d60e22ead8eec2daec082470a55675ab14e50e27b"
         }
       ]
     },
