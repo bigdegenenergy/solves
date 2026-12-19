@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-19T19:00:02Z",
+  "fetched_at": "2026-12-19T19:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3027,
+  "count": 3030,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -47413,6 +47413,28 @@
       ]
     },
     {
+      "problem_id": "mo-403999",
+      "title": "From semi-categories to categories via pro-categories",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/307183",
+      "pr_number": 307183,
+      "merged_at": "2026-12-19T19:11:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T19:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-403999.lean",
+          "bytes": 3416,
+          "sha256": "3ca98c68feeedba846a43d2027063d8c02b341b791336dbf3652d1262a06ae01"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-404081",
       "title": "A question about cofiber diagrams in stable $\\infty$-categories",
       "polarity": "proof",
@@ -48555,6 +48577,28 @@
           "path": "proofs/mo-412908.lean",
           "bytes": 7863,
           "sha256": "b58d6bfd6ab2708ac9a69e0676c90399ba7a5f8cb39b7a2b9196b36ac09dfdae"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-413074",
+      "title": "Non-commutative harmonic analysis on the discrete Heisenberg group",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/307212",
+      "pr_number": 307212,
+      "merged_at": "2026-12-19T19:11:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T19:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-413074.lean",
+          "bytes": 8903,
+          "sha256": "3c4ea9ce8d549ecca91ac3de1839ba144ed0bbcf3107bb9cff014b7cc3905962"
         }
       ]
     },
@@ -50171,6 +50215,28 @@
           "path": "proofs/mo-426398.lean",
           "bytes": 70843,
           "sha256": "2cded5edb1575202cc6245dd67b483a95f50bad25fa4ca50d23dcc9ba27a5a9b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-426476",
+      "title": "Does Tarski's squaring theorem imply Axiom of Choice in NFU?",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/307292",
+      "pr_number": 307292,
+      "merged_at": "2026-12-19T19:11:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T19:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-426476.lean",
+          "bytes": 58683,
+          "sha256": "31e7516386bca16d315dcf009f7437f783871ab09becef114cdc79af6777c8ae"
         }
       ]
     },
