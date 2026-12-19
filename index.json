@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-19T01:00:04Z",
+  "fetched_at": "2026-12-19T01:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 2943,
+  "count": 2944,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -25323,6 +25323,28 @@
           "path": "proofs/mo-224658.lean",
           "bytes": 952,
           "sha256": "a26c4edb6befc523f785ea1e8a230577993120befa192c63c7c1d6c3073822a6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-224771",
+      "title": "The SGA1 version of Riemann's Existence Theorem is about analytic spaces. How does one relate it to topological covering spaces?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/305299",
+      "pr_number": 305299,
+      "merged_at": "2026-12-19T01:15:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-19T01:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-224771.lean",
+          "bytes": 13348,
+          "sha256": "3b449689fa722f74b421cb756e4bd4eeec27ec69b81d086e77a066a89ecfd189"
         }
       ]
     },
