@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T13:15:04Z",
+  "fetched_at": "2026-12-20T13:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3318,
+  "count": 3323,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -16177,6 +16177,28 @@
       ]
     },
     {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299294",
+      "pr_number": 299294,
+      "merged_at": "2026-12-20T13:09:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H2.lean",
+          "bytes": 244794,
+          "sha256": "0d2ee9e42f1799c7ea9b2aef6faa91b76a19f175f83b6bd9d61dbfda072f5921"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H4.R1.H1",
       "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H4",
       "polarity": "proof",
@@ -16371,6 +16393,50 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R1.H3.lean",
           "bytes": 88950,
           "sha256": "ceb583fc771b89ae2032e8a05e6dfb2cbaca2a63fa45ef04dd9df30fec55102a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R1.H4",
+      "title": "Step H4 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299274",
+      "pr_number": 299274,
+      "merged_at": "2026-12-20T13:09:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R1.H4.lean",
+          "bytes": 125993,
+          "sha256": "76c86a76b83f427756a3fdc965f4c5fde3bf149c9d146de839e17ea643d99e8d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/287245",
+      "pr_number": 287245,
+      "merged_at": "2026-12-20T13:18:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1.H1.lean",
+          "bytes": 50886,
+          "sha256": "68f53d513f0edb24168e35271518b9704194950c60446a19c2921acaae7725ec"
         }
       ]
     },
@@ -43551,6 +43617,28 @@
       ]
     },
     {
+      "problem_id": "mo-331481.R1.H1",
+      "title": "Step H1 of Brauer groups over local fields",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311913",
+      "pr_number": 311913,
+      "merged_at": "2026-12-20T13:09:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-331481.R1.H1.lean",
+          "bytes": 9750,
+          "sha256": "b1b8d2258d8b0e0a0755d31701a729c4bce21189f166bdc4820047969aee9ea7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-331890",
       "title": "Inferring properties of toric manifolds through Delzant's description",
       "polarity": "proof",
@@ -44125,6 +44213,28 @@
           "path": "proofs/mo-335730.lean",
           "bytes": 12658,
           "sha256": "9057fc501ee4246276bb99816410987bc676cc147575aa14c6c76f5331524cb0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-335904",
+      "title": "Second order non-instantaneous impulsive evolution equations",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311921",
+      "pr_number": 311921,
+      "merged_at": "2026-12-20T13:09:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-335904.lean",
+          "bytes": 2927,
+          "sha256": "8f0118d371b5a2828420afeb75c01fcccea6276ae4f4e29745afe890ced0dac3"
         }
       ]
     },
