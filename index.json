@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T15:00:03Z",
+  "fetched_at": "2026-12-20T15:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3343,
+  "count": 3345,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -55485,6 +55485,28 @@
       ]
     },
     {
+      "problem_id": "mo-421973",
+      "title": "Differential equation of Van Gorder type for zeta of global fields, or: Does the zeta function of a global field satisfy a differential equation?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-fable-5-2",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/312596",
+      "pr_number": 312596,
+      "merged_at": "2026-12-20T15:06:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T15:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-421973.lean",
+          "bytes": 19694,
+          "sha256": "4046beef4e7961faa1a123e2bfb051ce9a8b052c6b7ec2a08a4ac3e0dcba3faa"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-422022",
       "title": "Is there a cohomological interpretation of the bilinear form arising from Clifford theory?",
       "polarity": "proof",
@@ -56319,6 +56341,28 @@
           "path": "proofs/mo-428329.lean",
           "bytes": 5359,
           "sha256": "1d8da7a94f1d2f1702a2c532392b1d3a400a0a866319678bb58e41939d9f6826"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-428361",
+      "title": "Gelfand's transform for noncommutative $C^*$-algebras",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/312547",
+      "pr_number": 312547,
+      "merged_at": "2026-12-20T14:59:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T15:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-428361.lean",
+          "bytes": 13376,
+          "sha256": "b9a17dd16dadad21aad4c7ef48fe689e497093bda97a18846318cd007723cfdf"
         }
       ]
     },
