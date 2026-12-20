@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T08:15:04Z",
+  "fetched_at": "2026-12-20T08:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3192,
+  "count": 3200,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -14325,6 +14325,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H4.R1.H4.lean",
           "bytes": 320589,
           "sha256": "3cad6a9b11255cfeead443a641c89c52798826460b9686231b46d98c898a403e"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310080",
+      "pr_number": 310080,
+      "merged_at": "2026-12-20T08:38:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 401763,
+          "sha256": "c3b815bbe46c7fd3269f157451449a7fba5470cb797a56c3d294af5488440617"
         }
       ]
     },
@@ -34961,6 +34983,28 @@
       ]
     },
     {
+      "problem_id": "mo-275514",
+      "title": "Obstruction to the existence of lifting of the classifying map",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310018",
+      "pr_number": 310018,
+      "merged_at": "2026-12-20T08:29:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-275514.lean",
+          "bytes": 18192,
+          "sha256": "44765483f52fc19df70ef903605f6dac4f1a9dd405d144f62e5634f8f2f85dbf"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-275576",
       "title": "What Turing degree would allow you to \"compute\" the axioms of ZFC in some countable model of ZFC?",
       "polarity": "proof",
@@ -42365,6 +42409,28 @@
           "path": "proofs/mo-336311.lean",
           "bytes": 3893,
           "sha256": "1e6fe516bc8bfbc85046f1d973848db9f0f33551e6f4e2a18895e6809faa348d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-336352.R3.H1",
+      "title": "Step H1 of Diophantine equation: $n^2=c(4ab-a-b)-b$?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309968",
+      "pr_number": 309968,
+      "merged_at": "2026-12-20T08:17:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-336352.R3.H1.lean",
+          "bytes": 7201,
+          "sha256": "8c6bd72a552ee8909b070103c289f7b141a4e146bd4737618190188283276358"
         }
       ]
     },
@@ -66949,6 +67015,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a162417.R1.H1",
+      "title": "Step H1 of A162417: Find max {primes such that p < n^2, n = 2,3,...}, then the gap g(n) between that prime and its successor. This sequence is the seq",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309967",
+      "pr_number": 309967,
+      "merged_at": "2026-12-20T08:16:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a162417.R1.H1.lean",
+          "bytes": 5683,
+          "sha256": "bbf1d56a9baf63994ac1000cbe89e2832c3618d167b3df570b2c301c212427be"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a166597",
       "title": "A166597: Let p = largest prime <= n, with p(0)=p(1)=0, and let q = smallest prime > n; then a(n) = q-p.",
       "polarity": "disproof",
@@ -68249,6 +68337,50 @@
       ]
     },
     {
+      "problem_id": "oeis-a356851.R1.H1",
+      "title": "Step H1 of A356851: a(1) = 1, a(2) = 2, a(3) = 4; for n > 3, a(n) is the smallest positive number not occurring earlier such that a(n) shares a factor",
+      "polarity": "proof",
+      "points": 14,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309966",
+      "pr_number": 309966,
+      "merged_at": "2026-12-20T08:16:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a356851.R1.H1.lean",
+          "bytes": 10860,
+          "sha256": "99eeb1a4a7e2202f5c818150fccb3db308c41a6ebb439cce540afe1ac4efb424"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a357449.R1.H1",
+      "title": "Step H1 of A357449: a(0) = 0; for n > 0, a(n) is the smallest positive number not occurring earlier such that the binary string of a(n) plus the large",
+      "polarity": "proof",
+      "points": 14,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309954",
+      "pr_number": 309954,
+      "merged_at": "2026-12-20T08:16:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a357449.R1.H1.lean",
+          "bytes": 5221,
+          "sha256": "46f94a9b53b3821176ac598a3e3419399e4d877496bc902dad0b77f2f3278166"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a362451",
       "title": "A362451: Gilbreath transform of {sigma(i), i >= 1} (cf. A000203).",
       "polarity": "proof",
@@ -68311,6 +68443,28 @@
           "path": "proofs/oeis-a365440.lean",
           "bytes": 444,
           "sha256": "2a03613079bf6869b94ab23c06c4806e968e27f558bcc33c4e5072789fb693a4"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a370047.R1.H1",
+      "title": "Step H1 of A370047: a(1) = 1; a(2) = 2; for n > 2, a(n) is smallest unused number such that a(n) shares a factor with a(n-1) and sopfr(a(n)) shares a ",
+      "polarity": "proof",
+      "points": 14,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309963",
+      "pr_number": 309963,
+      "merged_at": "2026-12-20T08:16:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a370047.R1.H1.lean",
+          "bytes": 16709,
+          "sha256": "ebf3d70c4be9dfe68ce7aadafa4009557aab21934ed4cc40eb32fdff525adf99"
         }
       ]
     },
@@ -68397,6 +68551,28 @@
           "path": "proofs/oeis-a397258.lean",
           "bytes": 2670,
           "sha256": "e297061c17bb345cd3bceb07ff8206c3a315975861ab5e8faabbe43cf92354e3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a397456.R1.H1",
+      "title": "Step H1 of A397456: Number of consecutive n-digit prime pairs with gap 6.",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309969",
+      "pr_number": 309969,
+      "merged_at": "2026-12-20T08:16:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a397456.R1.H1.lean",
+          "bytes": 6509,
+          "sha256": "71300a3c3e15efcd14a839f96eff03191f70c222dfd3cf81f6c06c15ba2a5628"
         }
       ]
     },
