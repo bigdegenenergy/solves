@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T09:30:04Z",
+  "fetched_at": "2026-12-20T09:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3212,
+  "count": 3220,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -29917,6 +29917,28 @@
       ]
     },
     {
+      "problem_id": "mo-232169",
+      "title": "Extension of ample vector bundles is ample",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310402",
+      "pr_number": 310402,
+      "merged_at": "2026-12-20T09:25:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-232169.lean",
+          "bytes": 7914,
+          "sha256": "16a6b58977c92e907d4bde3dd76e6892d23ba2006ab80c55d103a13f4f85623e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-232186",
       "title": "Contour integral $\\int_{\\gamma}e^{-t\\mu}(-\\mu)^{-m}\\log\\sqrt{-\\mu}d\\mu$",
       "polarity": "proof",
@@ -30847,6 +30869,28 @@
           "path": "proofs/mo-241744.lean",
           "bytes": 9889,
           "sha256": "cef17d2a6ff094659e99662656ffbaacec7b57b8ec86944ad878f6df70a1299f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-241868",
+      "title": "Generalized singular numbers and the Haagerup $L^p$ spaces",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310362",
+      "pr_number": 310362,
+      "merged_at": "2026-12-20T09:25:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-241868.lean",
+          "bytes": 5292,
+          "sha256": "d751e4ed3e909ec513d4e4be4838a22d94472b700acd86c2666473036d7c3c3e"
         }
       ]
     },
@@ -40019,6 +40063,28 @@
       ]
     },
     {
+      "problem_id": "mo-311789",
+      "title": "sub relative cell complex",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310396",
+      "pr_number": 310396,
+      "merged_at": "2026-12-20T09:25:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-311789.lean",
+          "bytes": 16581,
+          "sha256": "e66d92eae94c8c66b71b9c79628e13572676dce7264e1f1fc1fb632f1dbcc1ed"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-311818",
       "title": "Projecting GxG onto subspace with tied irreducible representations",
       "polarity": "proof",
@@ -40621,6 +40687,28 @@
           "path": "proofs/mo-316102.lean",
           "bytes": 7497,
           "sha256": "fc3fee07820cede6728baaedecc65f6497417c20e5d4627eac9a5132c9908308"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-316208.R2.H1",
+      "title": "Step H1 of Is there a permutation $\\pi\\in S_n$ with $\\sum\\limits_{0<k<n}\\frac1{\\pi(k)^2-\\pi(k+1)^2}=0$ for each $n>7$?",
+      "polarity": "proof",
+      "points": 23,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310412",
+      "pr_number": 310412,
+      "merged_at": "2026-12-20T09:33:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-316208.R2.H1.lean",
+          "bytes": 100799,
+          "sha256": "ce7a7979c4471add9ba361f7011b668b0e0bf36fc6034e520b194181351851b3"
         }
       ]
     },
@@ -46025,6 +46113,28 @@
           "path": "proofs/mo-361964.lean",
           "bytes": 10305,
           "sha256": "6f15ada6d872b1a1c0331abb6bf899689f0a4717f3085af82cac823e531acb09"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-362458.R1.H1",
+      "title": "Step H1 of Random walk with cyclic randomness",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310378",
+      "pr_number": 310378,
+      "merged_at": "2026-12-20T09:29:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-362458.R1.H1.lean",
+          "bytes": 10549,
+          "sha256": "2c4d3c02385dc965479a62a45f0c969309ba2f3077c39974ee0d0c1d14d7ff65"
         }
       ]
     },
@@ -62415,6 +62525,28 @@
       ]
     },
     {
+      "problem_id": "mo-506044.R3.H2",
+      "title": "Step H2 of Inequality involving powers of sums over 2-subsets",
+      "polarity": "proof",
+      "points": 22,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310389",
+      "pr_number": 310389,
+      "merged_at": "2026-12-20T09:25:19.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-506044.R3.H2.lean",
+          "bytes": 26350,
+          "sha256": "cef10ef04d3830ee8985f48d28a9ff9d40680021c61dee5f68a6d98496ef9fdf"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-506320",
       "title": "How does the Galois groups of Taylor polynomials of entire functions relate to the Weierstrass factorization?",
       "polarity": "disproof",
@@ -69035,6 +69167,50 @@
           "path": "proofs/opg-goldbergs-conjecture.R3.H1.lean",
           "bytes": 15694,
           "sha256": "35f4054bcf958e4e43e9afa86467092186dc5ed014e9582408a6d3d07b0005a5"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-high-connectivity-no-k-n.R1.H2.R1.H2",
+      "title": "Step H2 of opg-high-connectivity-no-k-n.R1.H2",
+      "polarity": "proof",
+      "points": 16,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310381",
+      "pr_number": 310381,
+      "merged_at": "2026-12-20T09:38:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-high-connectivity-no-k-n.R1.H2.R1.H2.lean",
+          "bytes": 517993,
+          "sha256": "f2b25f02066000a52ebf4341eac8238e1fad14aeb532512e095798604f8b31e9"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-high-connectivity-no-k-n.R1.H3.R1.H2",
+      "title": "Step H2 of opg-high-connectivity-no-k-n.R1.H3",
+      "polarity": "proof",
+      "points": 16,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310384",
+      "pr_number": 310384,
+      "merged_at": "2026-12-20T09:25:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-high-connectivity-no-k-n.R1.H3.R1.H2.lean",
+          "bytes": 517993,
+          "sha256": "682149b13429fe981313cdac49b7129f40c28fedcb0f25b6d9d36bad984adcee"
         }
       ]
     },
