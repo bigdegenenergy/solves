@@ -1,11 +1,33 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T08:45:04Z",
+  "fetched_at": "2026-12-20T09:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3200,
+  "count": 3204,
   "problems": [
+    {
+      "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
+      "title": "Step H1 of ABC.abc.R1.H2.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310266",
+      "pr_number": 310266,
+      "merged_at": "2026-12-20T08:52:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:00:04Z",
+      "files": [
+        {
+          "path": "proofs/ABC.abc.R1.H2.R2.H3.R1.H1.lean",
+          "bytes": 1729,
+          "sha256": "646fe0032abff0a9a9c283d2350f57e2fb02d3aae214640d3b7e179be2c9a13e"
+        }
+      ]
+    },
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
       "title": "Step H1 of The Oberwolfach problem (Ringel 1967).",
@@ -14439,6 +14461,28 @@
       ]
     },
     {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R3.H1.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R3.H1.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310077",
+      "pr_number": 310077,
+      "merged_at": "2026-12-20T08:43:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R3.H1.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 231862,
+          "sha256": "886f17899ab6c189eb52cc5cbfe33d0f74bba25e5aaa23c960d38a05804b8781"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos128.erdos_128.R1.H2.R3.H1.R1.H2.R1.H2.R1.H1",
       "title": "Step H1 of Erdos128.erdos_128.R1.H2.R3.H1.R1.H2.R1.H2",
       "polarity": "proof",
@@ -14501,6 +14545,28 @@
           "path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H2.R3.H1.lean",
           "bytes": 2316,
           "sha256": "a5e67d8f30e9007ad57e24df2d3d638d378d71b2b90f78e213db031f0153c12d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos142.erdos_142.variants.lower.R2.H1.R3.H2.R3.H2.R2.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos142.erdos_142.variants.lower.R2.H1.R3.H2.R3.H2.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310261",
+      "pr_number": 310261,
+      "merged_at": "2026-12-20T08:52:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos142.erdos_142.variants.lower.R2.H1.R3.H2.R3.H2.R2.H2.R1.H2.R1.H1.lean",
+          "bytes": 4117,
+          "sha256": "76adb075db9fa614cf61d1177e44d367bfc116de76a194ca2060a20fcd340f4d"
         }
       ]
     },
@@ -59251,6 +59317,28 @@
           "path": "proofs/mo-475599.lean",
           "bytes": 9192,
           "sha256": "45f995b568ebabb78e6fa87f9659802d766d90d82bd889cded03f5e3d54f734e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-476742",
+      "title": "Computing the truncations (\u201cancestors\u201d) of a surreal number from its Hahn series representation (\u201cnormal form\u201d)",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310155",
+      "pr_number": 310155,
+      "merged_at": "2026-12-20T08:43:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T09:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-476742.lean",
+          "bytes": 18585,
+          "sha256": "323cb5eddcd562bd56bab21d192f72148869a3bf5676dcb9cb5ff70ea20d9475"
         }
       ]
     },
