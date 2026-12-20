@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T13:00:04Z",
+  "fetched_at": "2026-12-20T13:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3312,
+  "count": 3318,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -15583,6 +15583,28 @@
       ]
     },
     {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/287138",
+      "pr_number": 287138,
+      "merged_at": "2026-12-20T13:02:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 33852,
+          "sha256": "9e9bf4499eb5be3859d8b04ba11bbe620115dd98d1d5ed0ce301a5874d31f3a3"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H2.R1.H2",
       "title": "Step H2 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H2",
       "polarity": "proof",
@@ -16129,6 +16151,28 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.lean",
           "bytes": 222026,
           "sha256": "6d9396532c571de7b00e66f061e3032f82d972037b05598651ea94487ace5f1a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/299291",
+      "pr_number": 299291,
+      "merged_at": "2026-12-20T13:02:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H1.lean",
+          "bytes": 69892,
+          "sha256": "8f2b00a905fcac7552683f8fa66830e052fd7dfb0a695004572be00fa9c08483"
         }
       ]
     },
@@ -52563,6 +52607,28 @@
       ]
     },
     {
+      "problem_id": "mo-403581.R1.H2",
+      "title": "Step H2 of non-smooth manifold with circle action (with fixed points)",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311860",
+      "pr_number": 311860,
+      "merged_at": "2026-12-20T13:02:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-403581.R1.H2.lean",
+          "bytes": 4831,
+          "sha256": "10de0a6aef17c53bb11ad12ade75b2043609d94b8e5aea974e14a904d5115d22"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-403700",
       "title": "Within pointless topology inside of choiceless constructivism, prove that division is possible",
       "polarity": "proof",
@@ -66205,6 +66271,28 @@
       ]
     },
     {
+      "problem_id": "mo-65405",
+      "title": "Induced pretopologies on sSet",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311888",
+      "pr_number": 311888,
+      "merged_at": "2026-12-20T13:02:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-65405.lean",
+          "bytes": 28109,
+          "sha256": "bf5b32e5e7f5cecb1690b3e1e2f3a5ffbca28d645d010a8f87e51225dd82c42c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-65899",
       "title": "Can we get fixed points sets of principal isotropy groups of orthogonal representations via iteration of involutions?",
       "polarity": "proof",
@@ -69691,6 +69779,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a246133.R1.H1.R2.H2.R1.H2",
+      "title": "Step H2 of oeis-a246133.R1.H1.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311759",
+      "pr_number": 311759,
+      "merged_at": "2026-12-20T12:30:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a246133.R1.H1.R2.H2.R1.H2.lean",
+          "bytes": 239298,
+          "sha256": "51bda20d31ef189cc17fc826a39538e00cc7c8521176dab2dd23515f3918520d"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a248370",
       "title": "A248370: a(n+1) is the smallest prime beyond a(n) such that a(n+1) modulo a(n) is (congruent to) a prime; start with a(0)=1.",
       "polarity": "proof",
@@ -70949,6 +71059,28 @@
           "path": "proofs/oeis-a397456.R1.H1.lean",
           "bytes": 6509,
           "sha256": "71300a3c3e15efcd14a839f96eff03191f70c222dfd3cf81f6c06c15ba2a5628"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a398745.R1.H1.R2.H2",
+      "title": "Step H2 of oeis-a398745.R1.H1",
+      "polarity": "proof",
+      "points": 4,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311858",
+      "pr_number": 311858,
+      "merged_at": "2026-12-20T13:00:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a398745.R1.H1.R2.H2.lean",
+          "bytes": 133229,
+          "sha256": "1f991cad4aa236002c5ede35fdb8063c6f3fc0d16d13412ba8ac252d17450cdf"
         }
       ]
     },
