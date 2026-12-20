@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T10:30:04Z",
+  "fetched_at": "2026-12-20T10:45:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3237,
+  "count": 3241,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -8957,6 +8957,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.lean",
           "bytes": 41032,
           "sha256": "0490deef945547820973e76f199368a6c5b433c1a3532f83dcc1b51caa1baf92"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310784",
+      "pr_number": 310784,
+      "merged_at": "2026-12-20T10:31:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:45:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 132406,
+          "sha256": "5962232baa1d29e8aec2d9a56596a1e8c63cf12ea28f88511ef9e9d9b3880db8"
         }
       ]
     },
@@ -68301,6 +68323,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a279144.R1.H2.R2.H2.R1.H2.R1.H1",
+      "title": "Step H1 of oeis-a279144.R1.H2.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310775",
+      "pr_number": 310775,
+      "merged_at": "2026-12-20T10:21:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:45:03Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a279144.R1.H2.R2.H2.R1.H2.R1.H1.lean",
+          "bytes": 4577,
+          "sha256": "53037e4f5e972ea7006424f495edcf732b88743110400f50986ef2a337bb98e4"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a279144.R1.H2.R3.H1.R1.H1",
       "title": "Step H1 of oeis-a279144.R1.H2.R3.H1",
       "polarity": "proof",
@@ -68319,6 +68363,50 @@
           "path": "proofs/oeis-a279144.R1.H2.R3.H1.R1.H1.lean",
           "bytes": 4502,
           "sha256": "26c9f284e7a2528ae66d1c2bf6aa7fe412cfa2d47d628cf1fed3753de7ace526"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a279144.R1.H2.R3.H3.R1.H1.R1.H1",
+      "title": "Step H1 of oeis-a279144.R1.H2.R3.H3.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310789",
+      "pr_number": 310789,
+      "merged_at": "2026-12-20T10:31:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:45:03Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a279144.R1.H2.R3.H3.R1.H1.R1.H1.lean",
+          "bytes": 4341,
+          "sha256": "74bd4bcdcaa7726d1a22ab610366b263b9af3530a5bc5b522007f06e9e89c6b3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a280074.R2.H1",
+      "title": "Step H1 of A280074: Numbers k such that Sum{d|k} tau(d) = Sum{d|k+1} tau(d).",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310716",
+      "pr_number": 310716,
+      "merged_at": "2026-12-20T10:14:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:45:03Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a280074.R2.H1.lean",
+          "bytes": 15810,
+          "sha256": "b49a69a40a887a5aa0bedb76c451db004736b34a0b4594a670e92526a7126d6f"
         }
       ]
     },
