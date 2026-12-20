@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T21:15:07Z",
+  "fetched_at": "2026-12-20T21:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3378,
+  "count": 3380,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -43259,6 +43259,50 @@
           "path": "proofs/mo-320243.lean",
           "bytes": 26543,
           "sha256": "a789eab4aabca57bf0009b9ca287511aef35ce2743fd03aed4073cbf7ca89bf1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-320529",
+      "title": "Homotopy colimit description of stacks",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/313991",
+      "pr_number": 313991,
+      "merged_at": "2026-12-20T21:20:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T21:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-320529.lean",
+          "bytes": 7321,
+          "sha256": "8afe0f2358317a5583f44e12f5282c77f5ef71f4a98d050a27be29d26afca515"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-320766",
+      "title": "Is this Related to Tannakian Formalism?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-fable-5-2",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/313998",
+      "pr_number": 313998,
+      "merged_at": "2026-12-20T21:20:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T21:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-320766.lean",
+          "bytes": 52676,
+          "sha256": "9758b7be73aba1ef4b81e0456e2fffbac4c52fe221357cd5bbbcc160264de6b5"
         }
       ]
     },
