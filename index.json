@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T22:00:04Z",
+  "fetched_at": "2026-12-20T23:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3387,
+  "count": 3389,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -37295,6 +37295,28 @@
       ]
     },
     {
+      "problem_id": "mo-273203",
+      "title": "Dolbeault cohomology of $\\text{sl}(2,\\mathbb{C})$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314526",
+      "pr_number": 314526,
+      "merged_at": "2026-12-20T22:47:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T23:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-273203.lean",
+          "bytes": 10237,
+          "sha256": "60d70eee73f1979ae022907f977a76294b3880b275c433fb22df442faaa988b4"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-273697",
       "title": "Fractional iteration of a variant of the $\\sin()$ function - how to fractionally iterate $ f(x)=\\sum_{k=1}^\\infty (-1)^k a_{2k}x^{2k}$?",
       "polarity": "disproof",
@@ -43951,6 +43973,28 @@
           "path": "proofs/mo-324975.lean",
           "bytes": 13991,
           "sha256": "749637ec5d3487238937ec5003589c642f5aea1e354fc1020de7e6fdd0f0a2ec"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-325090",
+      "title": "Deforming Modular Symbols",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314527",
+      "pr_number": 314527,
+      "merged_at": "2026-12-20T22:45:53.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T23:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-325090.lean",
+          "bytes": 9546,
+          "sha256": "616101511025948b219f909ce221755b231860410a7a906019113898543f9358"
         }
       ]
     },
