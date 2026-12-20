@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T21:45:03Z",
+  "fetched_at": "2026-12-20T22:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3383,
+  "count": 3387,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -22535,6 +22535,28 @@
       ]
     },
     {
+      "problem_id": "mo-109309",
+      "title": "Finiteness  properties of general topological spaces",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity3",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314186",
+      "pr_number": 314186,
+      "merged_at": "2026-12-20T21:42:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-109309.lean",
+          "bytes": 62199,
+          "sha256": "7bc326c7a26190167ab8b78e505b49516028324cdfd58db780a7c7af05f1561b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-109569",
       "title": "Constructing equivalent algebraic expressions for matrix equations",
       "polarity": "proof",
@@ -26723,6 +26745,28 @@
           "path": "proofs/mo-166031.lean",
           "bytes": 49146,
           "sha256": "f268c7f829333eab65eda9573d5459eaac5f8c409147e1921486ea410697d9cd"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-166295",
+      "title": "Action of the mapping class group on separating spheres in a connected sum of aspherical 3-manifolds",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314196",
+      "pr_number": 314196,
+      "merged_at": "2026-12-20T21:42:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-166295.lean",
+          "bytes": 13572,
+          "sha256": "29708364fcb625ef065011e8656594a693d2345d74a7acbf5889674a4fdcb5d9"
         }
       ]
     },
@@ -35653,6 +35697,28 @@
           "path": "proofs/mo-263236.R2.H1.lean",
           "bytes": 9975,
           "sha256": "2e9403412a2be9d4121d022741a2ced8c141ec1ed81527380a743a2f7fa7354e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-263304",
+      "title": "$K$-theory spectrum of the category of finite groups",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314200",
+      "pr_number": 314200,
+      "merged_at": "2026-12-20T21:46:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-263304.lean",
+          "bytes": 36778,
+          "sha256": "aa8d75d6bf4151bdc4dda154281237b7fbb9c48fd20edf117c35bf137e3b43e2"
         }
       ]
     },
@@ -56919,6 +56985,28 @@
           "path": "proofs/mo-426953.lean",
           "bytes": 11957,
           "sha256": "a4b713ff4bebd69083df8c70e82b833075208c2dd45beb16deb970d961c5ddd7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-427064",
+      "title": "Naturality of geodesic flow",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314179",
+      "pr_number": 314179,
+      "merged_at": "2026-12-20T21:42:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-427064.lean",
+          "bytes": 4656,
+          "sha256": "7bed39afa1a35b5c0b22c9bf034f3395a73ac4ef5cc535fae567e81ddc1a1b1b"
         }
       ]
     },
