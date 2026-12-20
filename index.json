@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T02:00:03Z",
+  "fetched_at": "2026-12-20T02:15:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3092,
+  "count": 3096,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -14369,6 +14369,28 @@
           "path": "proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R2.H1.lean",
           "bytes": 7716,
           "sha256": "f8d93378bc1b520fb09d7efa3b36a24f3fd579a9520a7e46c2a08a28a6d24953"
+        }
+      ]
+    },
+    {
+      "problem_id": "TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture.R2.H4.R1.H2",
+      "title": "Step H2 of TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture.R2.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/308213",
+      "pr_number": 308213,
+      "merged_at": "2026-12-20T02:08:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T02:15:03Z",
+      "files": [
+        {
+          "path": "proofs/TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture.R2.H4.R1.H2.lean",
+          "bytes": 15750,
+          "sha256": "09d4d4721d1fdca2e03dd69ff51bf05d69b1bba42d631e4451d1c187ed2f40c6"
         }
       ]
     },
@@ -30045,6 +30067,28 @@
       ]
     },
     {
+      "problem_id": "mo-251890",
+      "title": "Topologies on compactly supported functions",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/308152",
+      "pr_number": 308152,
+      "merged_at": "2026-12-20T02:01:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T02:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-251890.lean",
+          "bytes": 4206,
+          "sha256": "cd79c850bd867b74c19421ac15a9c67166c3ead44dce7a06ce24f1f95cbec817"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-251944",
       "title": "BV on cyclic cohomology",
       "polarity": "proof",
@@ -45011,6 +45055,28 @@
       ]
     },
     {
+      "problem_id": "mo-372841",
+      "title": "Pushout of $C^*$-algebras using generalised morphisms",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/308115",
+      "pr_number": 308115,
+      "merged_at": "2026-12-20T01:57:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T02:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-372841.lean",
+          "bytes": 11182,
+          "sha256": "76ded142b2fe2d0da69047d3cb79e865feb9d24b4dfe047c9124811ca65b59ff"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-372870",
       "title": "Does the minimal surface system in the plane have the weak unique continuation property?",
       "polarity": "proof",
@@ -58413,6 +58479,28 @@
           "path": "proofs/mo-488958.lean",
           "bytes": 4741,
           "sha256": "8844d1765804b5d31539f4df544e6d1ab955948d80eedf07a5ecc987281b62ef"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-489123",
+      "title": "Is the set of compactly-supported orientation preserving diffeomorphisms given by flows meager?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/308122",
+      "pr_number": 308122,
+      "merged_at": "2026-12-20T01:57:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T02:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-489123.lean",
+          "bytes": 9355,
+          "sha256": "f48e3c25aebb48f08d116c721ccbb2e52af06fc120d4f3acf4b32745c25e43e8"
         }
       ]
     },
