@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T21:30:05Z",
+  "fetched_at": "2026-12-20T21:45:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3380,
+  "count": 3383,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -22225,6 +22225,28 @@
           "path": "proofs/mo-106257.lean",
           "bytes": 3061,
           "sha256": "dc356f452611bfa678bd91a63cd743675470778ff9289b03cc6586bff0195746"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-106299",
+      "title": "Question regarding a statement in `A proof of Jantzen conjectures'",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314178",
+      "pr_number": 314178,
+      "merged_at": "2026-12-20T21:38:53.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T21:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-106299.lean",
+          "bytes": 12639,
+          "sha256": "e5a5895ad04cae7ec03c6c3cdf79173c6f4edcefa5fb6b5c53df4776b221070a"
         }
       ]
     },
@@ -44493,6 +44515,28 @@
       ]
     },
     {
+      "problem_id": "mo-332060",
+      "title": "Dual Abelian scheme (relative Picard functor) vs Ext sheaf",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314033",
+      "pr_number": 314033,
+      "merged_at": "2026-12-20T21:26:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T21:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-332060.lean",
+          "bytes": 28431,
+          "sha256": "ff9690f166bd9512abcbf15aba10ca20842e2c3b28a40f893417e83194f9d6f7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-332079",
       "title": "Number of degree d curves passing through d points in the projective plane over a finite field",
       "polarity": "proof",
@@ -59349,6 +59393,28 @@
           "path": "proofs/mo-446869.lean",
           "bytes": 8065,
           "sha256": "4216147e3355849155d88a06cbb145cd0f83f154c0ac66afc593a9b4c63fc080"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-446886",
+      "title": "Ramanujan's pi formulas with a twist (nine years later)",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/314004",
+      "pr_number": 314004,
+      "merged_at": "2026-12-20T21:26:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T21:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-446886.lean",
+          "bytes": 19260,
+          "sha256": "cf4e2bf3f0565271c48cebec4f1680a0617fc4b7fdffd9a39e71d74478562177"
         }
       ]
     },
