@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T06:30:04Z",
+  "fetched_at": "2026-12-20T07:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3170,
+  "count": 3180,
   "problems": [
     {
       "problem_id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1",
@@ -2075,6 +2075,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303948",
+      "pr_number": 303948,
+      "merged_at": "2026-12-20T07:09:45.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 398643,
+          "sha256": "8d5292b18d970f2366c82eceefd80ef7b62372842bc3790dfc55292ffeecf132"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H1.R1.H3",
       "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H1",
       "polarity": "proof",
@@ -2691,6 +2713,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303962",
+      "pr_number": 303962,
+      "merged_at": "2026-12-20T07:06:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H2.R1.H1.lean",
+          "bytes": 422205,
+          "sha256": "df09957cd18506c040a5be38a0b66d366ca1921a9cebe8dbc911711bcacc9222"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H2.R1.H2",
       "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H2",
       "polarity": "proof",
@@ -2731,6 +2775,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H2.R1.H3.lean",
           "bytes": 425256,
           "sha256": "6bbfc640914f394b08258f48b5e0a4a0b9a6ffae39064d24cce2b4a8cc10ca67"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H3.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/303961",
+      "pr_number": 303961,
+      "merged_at": "2026-12-20T07:09:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H3.R1.H2.lean",
+          "bytes": 426603,
+          "sha256": "ee70f4aa05454f448ea6baf0af875698d5cc657ba9b80ef50b09f1941a54f893"
         }
       ]
     },
@@ -2973,6 +3039,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H2.lean",
           "bytes": 433132,
           "sha256": "fe040ebdcd171f9541f02f90d6f580cccdc0da46612203cfe9e2fa72cf5c9340"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/304247",
+      "pr_number": 304247,
+      "merged_at": "2026-12-20T07:09:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3.R1.H3.lean",
+          "bytes": 431989,
+          "sha256": "c698b31aaa1d8567bf6561078999fb9b4ee3bea313c1c93ca36a5568cd4b2d8d"
         }
       ]
     },
@@ -14281,6 +14369,28 @@
           "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H2.R1.H2.lean",
           "bytes": 496830,
           "sha256": "fafe0b68632834f448429414d4241b5cd672de53939f2bb7a18ff0cea48018be"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R1.H1.R2.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R1.H1.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309498",
+      "pr_number": 309498,
+      "merged_at": "2026-12-20T07:06:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R1.H1.R2.H2.R1.H2.R1.H2.lean",
+          "bytes": 3847,
+          "sha256": "1b10cdce4fa39b90e27272f9ea6d14ec2e106c786b663a783c12a00dbd5fb072"
         }
       ]
     },
@@ -28365,6 +28475,28 @@
       ]
     },
     {
+      "problem_id": "mo-219659",
+      "title": "Homogeneity of a variant of Prikry forcing",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309509",
+      "pr_number": 309509,
+      "merged_at": "2026-12-20T07:09:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-219659.lean",
+          "bytes": 12777,
+          "sha256": "68afdbcce9f6ec7d35978d784e5d72e76debb479c664ae3d8316310c5dda4559"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-219705",
       "title": "Any ways to Simplify Daboussi's Argument for Prime Number Theorem?",
       "polarity": "proof",
@@ -34871,6 +35003,28 @@
       ]
     },
     {
+      "problem_id": "mo-277317",
+      "title": "Splitting principle for real vector bundles with $w_i=0$, $0<i<2^r$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309412",
+      "pr_number": 309412,
+      "merged_at": "2026-12-20T06:57:38.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-277317.lean",
+          "bytes": 6171,
+          "sha256": "07e941f717463c38d3432cd03ebdd5e35188f68905fbaa089cc4bf790c47f4ea"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-277488",
       "title": "Asymptotic hyperbolicity constant of symmetric group",
       "polarity": "proof",
@@ -35499,6 +35653,28 @@
           "path": "proofs/mo-28277.lean",
           "bytes": 35152,
           "sha256": "d9e095bc8144e0dac44dc70cf65db12d6583ae7cf9f79e77dd1ae8dd73b2b164"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-282926",
+      "title": "Conditions of a quasiconvex codimension 1 subgroup of a hyperbolic group that determine it to be a surface subgroup",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309502",
+      "pr_number": 309502,
+      "merged_at": "2026-12-20T07:06:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-282926.lean",
+          "bytes": 37200,
+          "sha256": "c04a37a5e9e4ff1b8b251fa3685a304a67a8a098e1bdf935eed1c51268ba9706"
         }
       ]
     },
@@ -36373,6 +36549,28 @@
       ]
     },
     {
+      "problem_id": "mo-288559",
+      "title": "Is the Hodge class defined on stack or coarse moduli?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309404",
+      "pr_number": 309404,
+      "merged_at": "2026-12-20T07:01:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-288559.lean",
+          "bytes": 3500,
+          "sha256": "caad11c631fea97798da715ff73e30f3249833a2ec5057549a3aca5188516cc4"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-288833",
       "title": "Closed points and the absolute Galois group",
       "polarity": "proof",
@@ -36631,6 +36829,28 @@
           "path": "proofs/mo-290554.lean",
           "bytes": 7251,
           "sha256": "bbe1e93e42a686a02590645649d448ca288c4f1ad0dd9d703007186d4d78693f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-291175",
+      "title": "What happens to Neron-Ogg-Shfarevich when characteristic of the residue field equals the prime at which Tate module is considered?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309504",
+      "pr_number": 309504,
+      "merged_at": "2026-12-20T07:06:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-291175.lean",
+          "bytes": 8840,
+          "sha256": "28100406ad066a1cce2eee7e356039cb4d4c1760360d31bb5e935ed83eed8da4"
         }
       ]
     },
