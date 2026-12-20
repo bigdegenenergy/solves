@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T17:45:04Z",
+  "fetched_at": "2026-12-20T18:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3361,
+  "count": 3362,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -15513,6 +15513,28 @@
           "path": "proofs/Erdos128.erdos_128.R1.H2.R3.H1.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 231862,
           "sha256": "ad46bd6926ee2e4e96a413104c38bda1b44ca9bf81a9e7900ac2df101086453b"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+      "title": "Step H1 of Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H2.R3.H2.R3.H2",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310222",
+      "pr_number": 310222,
+      "merged_at": "2026-12-20T18:27:53.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T18:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1.lean",
+          "bytes": 11898,
+          "sha256": "1be366ee74a8e94b761754700e33337f88ad3143fe2564cbee1f7dc028cf3d64"
         }
       ]
     },
