@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T10:15:03Z",
+  "fetched_at": "2026-12-20T10:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3232,
+  "count": 3237,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -69,6 +69,50 @@
           "path": "proofs/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 2242,
           "sha256": "22c6bad66a8d69d671957fdde82380b3dc10b963711dcfa158b498f00d4002b0"
+        }
+      ]
+    },
+    {
+      "problem_id": "ERH.extended_riemann_hypothesis.R1.H2.R3.H2.R2.H1",
+      "title": "Step H1 of ERH.extended_riemann_hypothesis.R1.H2.R3.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310738",
+      "pr_number": 310738,
+      "merged_at": "2026-12-20T10:14:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/ERH.extended_riemann_hypothesis.R1.H2.R3.H2.R2.H1.lean",
+          "bytes": 9918,
+          "sha256": "256e814fe213fab4c6e332baea669e2ab0acb34a4ff98810c761360fe02893ef"
+        }
+      ]
+    },
+    {
+      "problem_id": "ERH.extended_riemann_hypothesis.R3.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of ERH.extended_riemann_hypothesis.R3.H2.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310741",
+      "pr_number": 310741,
+      "merged_at": "2026-12-20T10:14:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/ERH.extended_riemann_hypothesis.R3.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 9942,
+          "sha256": "9e1d170ed9ef757b04c91a148fba3b9098204aaad94f0471dd44a31d52a332f5"
         }
       ]
     },
@@ -14567,6 +14611,28 @@
           "path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H2.R3.H1.lean",
           "bytes": 2316,
           "sha256": "a5e67d8f30e9007ad57e24df2d3d638d378d71b2b90f78e213db031f0153c12d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H1.R2.H2.R2.H1",
+      "title": "Step H1 of Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H1.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310748",
+      "pr_number": 310748,
+      "merged_at": "2026-12-20T10:17:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H1.R2.H2.R2.H1.lean",
+          "bytes": 407,
+          "sha256": "dcdf4b9ec247d2c6a4ed74331fc84aa5ed891e88113b113b91d58a20b917baa8"
         }
       ]
     },
@@ -67973,6 +68039,50 @@
           "path": "proofs/oeis-a233332.lean",
           "bytes": 30213,
           "sha256": "ba2d9634163ed9d3429464cdf358ba21c78f66de9674edb445ec02b58b9eb297"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a235917.R1.H1",
+      "title": "Step H1 of A235917: a(n) = |{0 < k < n - 2: p = prime(k) + phi(n-k)/2, p^2 - 1 - prime(p) and (p^2 - 1)/2 - prime(p) are all prime}|, where phi(.) is ",
+      "polarity": "proof",
+      "points": 14,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310763",
+      "pr_number": 310763,
+      "merged_at": "2026-12-20T10:21:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a235917.R1.H1.lean",
+          "bytes": 13337,
+          "sha256": "07047d1d51842f329ed2cdfa1f9df57d20a0815200ca864f06fdfd017ead1c26"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a235919.R1.H1",
+      "title": "Step H1 of A235919: a(n) = |{0 < k < n - 2: p = prime(k) + phi(n-k)/2, prime(p) - p + 1 and (p^2 - 1)/4 - prime(p) are all prime}|, where phi(.) is Eu",
+      "polarity": "proof",
+      "points": 14,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310770",
+      "pr_number": 310770,
+      "merged_at": "2026-12-20T10:21:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a235919.R1.H1.lean",
+          "bytes": 13248,
+          "sha256": "cb55ea7540c348f72ea9c469703a124141ee066ef8f1b9630970622036ed2ec8"
         }
       ]
     },
