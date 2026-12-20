@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T12:45:05Z",
+  "fetched_at": "2026-12-20T13:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3308,
+  "count": 3312,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -16419,6 +16419,28 @@
       ]
     },
     {
+      "problem_id": "Erdos242.erdos_242.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos242.erdos_242.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311824",
+      "pr_number": 311824,
+      "merged_at": "2026-12-20T12:43:43.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos242.erdos_242.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 195726,
+          "sha256": "08ac36203265f3b68e8fc4550b23738d353eec7609816e9761643b4ca904b430"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos242.erdos_242.R2.H1",
       "title": "Step H1 of Erd\u0151s Problem 242",
       "polarity": "proof",
@@ -16855,6 +16877,28 @@
           "path": "proofs/NLSCritical.NLS_apriori.R1.H2.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 209430,
           "sha256": "10ee65ee1ff79f502ca966c7800a1c3288678118ca67251723f411ba7f63fbdd"
+        }
+      ]
+    },
+    {
+      "problem_id": "OeisA108129.conjecture.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of OeisA108129.conjecture.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311795",
+      "pr_number": 311795,
+      "merged_at": "2026-12-20T12:33:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/OeisA108129.conjecture.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 238581,
+          "sha256": "d2491203527705443b5d89decd7521329838193fe8d78c59ab50078cde1b21a0"
         }
       ]
     },
@@ -68755,6 +68799,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a077766.R1.H2.R1.H2",
+      "title": "Step H2 of oeis-a077766.R1.H2",
+      "polarity": "proof",
+      "points": 8,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311848",
+      "pr_number": 311848,
+      "merged_at": "2026-12-20T12:47:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a077766.R1.H2.R1.H2.lean",
+          "bytes": 10002,
+          "sha256": "79e45a7f6252041290d41caa05ff714833e28c635ccc76a1527683ca35ffc7a3"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a087481",
       "title": "A087481: Number of polynomials of the form x^n +- x^(n-1) +- x^(n-2) +- ... +- 1 irreducible over the integers.",
       "polarity": "proof",
@@ -69599,6 +69665,28 @@
           "path": "proofs/oeis-a245713.lean",
           "bytes": 3467,
           "sha256": "668baa8318ba2a430bb6dc0f4dfa52d660620b1543d82ce22ea9e06ed070dd5c"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a246133.R1.H1.R2.H1.R1.H2",
+      "title": "Step H2 of oeis-a246133.R1.H1.R2.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311754",
+      "pr_number": 311754,
+      "merged_at": "2026-12-20T12:30:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a246133.R1.H1.R2.H1.R1.H2.lean",
+          "bytes": 239298,
+          "sha256": "a81e1dc1eb0d3368637693ce086589c2d7b301b4cb8bcbedfdd5011cfcdbde19"
         }
       ]
     },
