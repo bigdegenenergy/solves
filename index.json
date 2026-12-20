@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-20T09:45:04Z",
+  "fetched_at": "2026-12-20T10:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3220,
+  "count": 3230,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -47,6 +47,28 @@
           "path": "proofs/AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1.lean",
           "bytes": 6646,
           "sha256": "fd2c2590c1da4de0c59d4d7b073914986fd51427a8041bc205360547291f225b"
+        }
+      ]
+    },
+    {
+      "problem_id": "CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310553",
+      "pr_number": 310553,
+      "merged_at": "2026-12-20T09:50:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/CollatzConjecture.collatz_conjecture.R3.H1.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 2242,
+          "sha256": "22c6bad66a8d69d671957fdde82380b3dc10b963711dcfa158b498f00d4002b0"
         }
       ]
     },
@@ -15627,6 +15649,28 @@
       ]
     },
     {
+      "problem_id": "OeisA238902.conjecture_1.R1.H1.R2.H2",
+      "title": "Step H2 of OeisA238902.conjecture_1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310484",
+      "pr_number": 310484,
+      "merged_at": "2026-12-20T09:45:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/OeisA238902.conjecture_1.R1.H1.R2.H2.lean",
+          "bytes": 393281,
+          "sha256": "1a35bea350b86302ce5e46beb40f39d2c0fcd3282df49fe1d26f693617377b54"
+        }
+      ]
+    },
+    {
       "problem_id": "OeisA78680.conjecture.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3",
       "title": "Step H3 of OeisA78680.conjecture.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1",
       "polarity": "proof",
@@ -15737,6 +15781,28 @@
       ]
     },
     {
+      "problem_id": "OeisA92243.conjecture5.R1.H1",
+      "title": "Step H1 of Tug of war score between prime gap increases and decreases \u2014 conjecture5",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310496",
+      "pr_number": 310496,
+      "merged_at": "2026-12-20T09:45:22.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/OeisA92243.conjecture5.R1.H1.lean",
+          "bytes": 65296,
+          "sha256": "8caccd65d50d63a8cd4ef2807159674501b65b552c15d6f0cf2314ee60d3daa9"
+        }
+      ]
+    },
+    {
       "problem_id": "PartitionParity.ono_swaminathan.quadratic.R1.H1.R1.H1",
       "title": "Step H1 of PartitionParity.ono_swaminathan.quadratic.R1.H1",
       "polarity": "proof",
@@ -15777,6 +15843,28 @@
           "path": "proofs/RiemannHypothesis.robin_criterion.R2.H1.lean",
           "bytes": 47407,
           "sha256": "21c9fb464fd03055f75c92630a51147d2fd437e50d40512eb4f7f8bd920b13a0"
+        }
+      ]
+    },
+    {
+      "problem_id": "SierpinskiNumber.extended_sierpinski_problem.R2.H3.R1.H1",
+      "title": "Step H1 of SierpinskiNumber.extended_sierpinski_problem.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310555",
+      "pr_number": 310555,
+      "merged_at": "2026-12-20T09:50:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/SierpinskiNumber.extended_sierpinski_problem.R2.H3.R1.H1.lean",
+          "bytes": 325799,
+          "sha256": "528e391a17cdd3d6b47ebefdba621d22a934febd6b17a22be5aae1efc492e1fa"
         }
       ]
     },
@@ -48037,6 +48125,28 @@
       ]
     },
     {
+      "problem_id": "mo-377373",
+      "title": "Sufficient conditions for a map $\\phi: M(A) \\to M(B)$ to have strictly closed image",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310523",
+      "pr_number": 310523,
+      "merged_at": "2026-12-20T09:45:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-377373.lean",
+          "bytes": 10191,
+          "sha256": "b5979d96540b0b45039c1e6f11cf1b7ef292dfa79d573c68aaa2cced57fb97ab"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-377498",
       "title": "Malliavin derivative of stopped Brownian motion",
       "polarity": "disproof",
@@ -61137,6 +61247,28 @@
       ]
     },
     {
+      "problem_id": "mo-491762.R2.H3.R1.H1",
+      "title": "Step H1 of mo-491762.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310559",
+      "pr_number": 310559,
+      "merged_at": "2026-12-20T09:50:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-491762.R2.H3.R1.H1.lean",
+          "bytes": 71301,
+          "sha256": "743c5c360795208c6203f52d9a1378bd01fa94147b261c901d5d137e1f9cdea7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-491776",
       "title": "How to apply Kolmogorov's continuity criterion to a Karhunen\u2013Lo\u00e8ve expansion",
       "polarity": "proof",
@@ -67017,6 +67149,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a062964.R3.H1",
+      "title": "Step H1 of A062964: Pi in hexadecimal.",
+      "polarity": "proof",
+      "points": 10,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310595",
+      "pr_number": 310595,
+      "merged_at": "2026-12-20T09:54:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a062964.R3.H1.lean",
+          "bytes": 13201,
+          "sha256": "15a027b2896469880f804bda519f7b698c1386d08c4cb8e1a6c4b0cd5f9d5044"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a065129",
       "title": "A065129: a(n) is the least m such that m/A003285(m) = n, or 0 if no such m exists.",
       "polarity": "proof",
@@ -68929,6 +69083,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a394090.R1.H1",
+      "title": "Step H1 of A394090: Decimal expansion of the parameter c that minimizes the integral of squared distance between sin((Pi/2)x)^(1/c) and the quarter-ci",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310472",
+      "pr_number": 310472,
+      "merged_at": "2026-12-20T09:45:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a394090.R1.H1.lean",
+          "bytes": 67063,
+          "sha256": "0c7e9f1af553ffce55ee9af304f61088c338418b613f50aee91f558fdab9c282"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a397258",
       "title": "A397258: Indices of late birds in Buss's sequence B = A067836: numbers m such that all smaller primes have occurred before B(m).",
       "polarity": "proof",
@@ -69277,6 +69453,28 @@
           "path": "proofs/opg-seymours-r-graph-conjecture.R3.H1.lean",
           "bytes": 10196,
           "sha256": "70481aef266914830a0e3441a7498c450fe42740c5538bc66722f66b64c4e592"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-splitting-a-digraph-with-minimum-outdegree-constraints.R3.H1",
+      "title": "Step H1 of Splitting a digraph with minimum outdegree constraints",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310379",
+      "pr_number": 310379,
+      "merged_at": "2026-12-20T09:30:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-splitting-a-digraph-with-minimum-outdegree-constraints.R3.H1.lean",
+          "bytes": 19988,
+          "sha256": "07a5f85b5360a98af039de390ac41c5350ef8e3f47d3bea6151b9d74cc36dcba"
         }
       ]
     },
@@ -69695,6 +69893,28 @@
           "path": "proofs/wp-solving-the-happy-ending-problem-for-arbitrary-n.R2.H1.lean",
           "bytes": 19187,
           "sha256": "45aa5dd9be2daf474c51e5b2b8e4df1896ee836328961513d2fabd96aa270406"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-sphere-packing.R1.H4.R1.H2",
+      "title": "Step H2 of wp-sphere-packing.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310599",
+      "pr_number": 310599,
+      "merged_at": "2026-12-20T09:54:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-20T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-sphere-packing.R1.H4.R1.H2.lean",
+          "bytes": 11041,
+          "sha256": "e7126844bbaffc98700a470e4f406a78ef8205187b4ee00a846ce55f7ab4de11"
         }
       ]
     },
