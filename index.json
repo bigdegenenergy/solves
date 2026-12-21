@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T07:15:04Z",
+  "fetched_at": "2026-12-21T07:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3513,
+  "count": 3515,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -18109,6 +18109,28 @@
           "path": "proofs/Erdos686.erdos_686.variants.square.R3.H1.lean",
           "bytes": 281,
           "sha256": "a615379c4d692b29e0cb7d7d9716614e56e45e36c327043ddd71c82ee2489bc7"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos687.erdos_687.variants.fgkmt.R2.H1",
+      "title": "Step H1 of Erd\u0151s Problem 687 \u2014 fgkmt",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/318555",
+      "pr_number": 318555,
+      "merged_at": "2026-12-21T07:24:25.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos687.erdos_687.variants.fgkmt.R2.H1.lean",
+          "bytes": 200905,
+          "sha256": "f8e8237a5d33a1a8fb0796db7a794a4567a522402952e24cca3e4132d9607952"
         }
       ]
     },
@@ -55119,6 +55141,28 @@
           "path": "proofs/mo-396199.lean",
           "bytes": 20925,
           "sha256": "ba4938fe1f79ca6db8acda18718e379db30464df79cc36ab1130ee74add773e5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-396440",
+      "title": "de Rham Bloch-Ogus theory in positive characteristic",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/318471",
+      "pr_number": 318471,
+      "merged_at": "2026-12-21T07:16:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-396440.lean",
+          "bytes": 7529,
+          "sha256": "4a681a569dd15f0caa6e6bb4c7246a302a6cafd8e597e6764a1e9cb1e4e862aa"
         }
       ]
     },
