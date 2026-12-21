@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T14:00:04Z",
+  "fetched_at": "2026-12-21T14:15:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3556,
+  "count": 3558,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -25335,6 +25335,28 @@
       ]
     },
     {
+      "problem_id": "mo-130575",
+      "title": "Degree of finite morphisms of curves, and of their reduction \"modulo p\"",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/321139",
+      "pr_number": 321139,
+      "merged_at": "2026-12-21T14:05:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T14:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-130575.lean",
+          "bytes": 22350,
+          "sha256": "0554e6a7961ac95b739e8b5c4990d26ba512d3f511cf0e95b31891fd4e393b2a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-130670",
       "title": "Error bound on matrix vector multiplication",
       "polarity": "proof",
@@ -29615,6 +29637,28 @@
           "path": "proofs/mo-182953.lean",
           "bytes": 1320,
           "sha256": "7e498986056b569997e0f5aaf912bfdf2caa065caf9a7438d763280af009e977"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-183064",
+      "title": "Can Bruhat cells in semi simple groups be induced from matrices?",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/321293",
+      "pr_number": 321293,
+      "merged_at": "2026-12-21T14:05:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T14:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-183064.lean",
+          "bytes": 16944,
+          "sha256": "a334c5bc8219730a2171d52e47bef0e090d41349be54bb40f00017578bb9e15d"
         }
       ]
     },
