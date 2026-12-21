@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T04:45:04Z",
+  "fetched_at": "2026-12-21T05:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3476,
+  "count": 3479,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -9683,6 +9683,50 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean",
           "bytes": 41032,
           "sha256": "0a05314dd66ac618f4cf20e2aa842b7350623404cb0b4c0517f7b6bf5e999f0b"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317606",
+      "pr_number": 317606,
+      "merged_at": "2026-12-21T04:52:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 290174,
+          "sha256": "dec96225ac1d0bb64452254a4dd5dc24d7454bc665cdd932e919b2b0e8a6f39e"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317599",
+      "pr_number": 317599,
+      "merged_at": "2026-12-21T04:52:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 28546,
+          "sha256": "6cd9efdd12817f6953561de7ec314f8c691d36f3d540567edf917900bbe1bc37"
         }
       ]
     },
@@ -67189,6 +67233,28 @@
           "path": "proofs/mo-501634.lean",
           "bytes": 27277,
           "sha256": "5d9c35498a4c158dc6dcda614fd0edc506e4871fb28d2921dcdfe505d66e8597"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-50236",
+      "title": "For which dg-algebras is a dg-module with bounded cohomology quasi-isomorphic to a bounded dg-module?",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317592",
+      "pr_number": 317592,
+      "merged_at": "2026-12-21T04:48:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-50236.lean",
+          "bytes": 38401,
+          "sha256": "5f8baeba68fb15b7ad708aff05d5b133aae58447a26424d7e354b6ae0a79de2f"
         }
       ]
     },
