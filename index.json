@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T20:00:05Z",
+  "fetched_at": "2026-12-21T22:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3588,
+  "count": 3590,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -11711,6 +11711,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/323061",
+      "pr_number": 323061,
+      "merged_at": "2026-12-21T22:18:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 28546,
+          "sha256": "164a208dc965d612c0fa723a8af4e536fbefb66ab6d8c7d910f198f1f2415736"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2",
       "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2",
       "polarity": "proof",
@@ -18241,6 +18263,28 @@
           "path": "proofs/Erdos19.erdos_19.R3.H1.lean",
           "bytes": 232874,
           "sha256": "0d623a8f712069acac1f1a7c9da0f25a1a948502ecf20f88e878b17d7a19762a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.variants.large_n.R2.H2",
+      "title": "Step H2 of Erd\u0151s Problem 19 \u2014 large n",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/323126",
+      "pr_number": 323126,
+      "merged_at": "2026-12-21T22:17:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.variants.large_n.R2.H2.lean",
+          "bytes": 521503,
+          "sha256": "9e975ac1e335cd52047483ea975818d36bc3465ad4d78d5f0639dee9514b411e"
         }
       ]
     },
