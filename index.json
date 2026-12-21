@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T01:45:05Z",
+  "fetched_at": "2026-12-21T02:00:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3412,
+  "count": 3419,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -60229,6 +60229,28 @@
       ]
     },
     {
+      "problem_id": "mo-449594",
+      "title": "A class of Kripke frames which preserves validity",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/315758",
+      "pr_number": 315758,
+      "merged_at": "2026-12-21T01:44:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T02:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-449594.lean",
+          "bytes": 17249,
+          "sha256": "1f77c0dff59a0c6ece6e6b32c6009566fca478c40dd85916210a14abd1af0f01"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-449759",
       "title": "What is the tiling semigroup for an einstein \"hat\" tiling?",
       "polarity": "proof",
@@ -60635,6 +60657,28 @@
           "path": "proofs/mo-452784.lean",
           "bytes": 5764,
           "sha256": "3be32c65352564181be90121113eadda7cbac0952ec8c6e746d3ff120939d7ba"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-452799",
+      "title": "Minimal set of geometric moves in various equivalence classes of triangulated geometries",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/315747",
+      "pr_number": 315747,
+      "merged_at": "2026-12-21T01:44:38.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T02:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-452799.lean",
+          "bytes": 2801,
+          "sha256": "d62d45f31b10e4716e36038c5097b6c8f30044e6e90272a0fd46da1e7d74310f"
         }
       ]
     },
@@ -61807,6 +61851,28 @@
           "path": "proofs/mo-464402.lean",
           "bytes": 51841,
           "sha256": "ccecd2019eef895939e80bb1f6e7c15bfaf975dd9a5b2b31883e67a07b32dce7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-464660",
+      "title": "Are the higher direct images of pluricanonical bundles torsion-free?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/315802",
+      "pr_number": 315802,
+      "merged_at": "2026-12-21T01:53:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T02:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-464660.lean",
+          "bytes": 5962,
+          "sha256": "5ac35192d620ac5f859871b67c58f7291d45f2cae61c41112dc1dde05877ad06"
         }
       ]
     },
@@ -63451,6 +63517,28 @@
       ]
     },
     {
+      "problem_id": "mo-481190",
+      "title": "Model structure in diagram categories",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/315761",
+      "pr_number": 315761,
+      "merged_at": "2026-12-21T01:44:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T02:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-481190.lean",
+          "bytes": 51724,
+          "sha256": "d5d6f891329475843d12775f1a21bb711fe34f13f255ff418ab50c836a21dd5e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-481509",
       "title": "Under what circumstances Is a symmetric matrix representable as a Coulomb matrix?",
       "polarity": "proof",
@@ -64593,6 +64681,28 @@
       ]
     },
     {
+      "problem_id": "mo-490916",
+      "title": "What is the cohomology of the space of matrices avoiding specific eigenvalues?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/315807",
+      "pr_number": 315807,
+      "merged_at": "2026-12-21T01:53:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T02:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-490916.lean",
+          "bytes": 34544,
+          "sha256": "434dcf918b053b6c691716536f48e27ffbc481bfb1dac0a09eccf20466a061d2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-491169",
       "title": "Finiteness for global functions on blowup",
       "polarity": "disproof",
@@ -65633,6 +65743,28 @@
       ]
     },
     {
+      "problem_id": "mo-500242",
+      "title": "Counterexample of cohomological descent for unbounded complexes",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity3",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/315765",
+      "pr_number": 315765,
+      "merged_at": "2026-12-21T01:44:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T02:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-500242.lean",
+          "bytes": 45953,
+          "sha256": "cc42589de6b2e6bb05b07d5e91b737a5a2330c65f557c53c9c1886ee20b8e4da"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-500410",
       "title": "Theory of ends clarification",
       "polarity": "proof",
@@ -65693,6 +65825,28 @@
           "path": "proofs/mo-500549.lean",
           "bytes": 15190,
           "sha256": "2d4ef6781e8a922e739ffef28e4ff035027b738da9c1ea12e0ea749e21f6a58b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-500775",
+      "title": "The precise structure of the centralizer subgroup of an $\\mathfrak{sl}_2$ in a complex simple Lie algebra",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/315753",
+      "pr_number": 315753,
+      "merged_at": "2026-12-21T01:43:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T02:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-500775.lean",
+          "bytes": 34784,
+          "sha256": "1e40609742f075471e86b6821c72aa40a94844ffc07f40f2aec938e5c9189a77"
         }
       ]
     },
