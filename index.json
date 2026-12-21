@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T05:00:05Z",
+  "fetched_at": "2026-12-21T05:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3479,
+  "count": 3487,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -13405,6 +13405,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317761",
+      "pr_number": 317761,
+      "merged_at": "2026-12-21T05:04:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3.lean",
+          "bytes": 21618,
+          "sha256": "389a1b6baea0ff04322e6c3d7188f674b9f01b9a804d67c5a9ec68da73a344f0"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2",
       "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2",
       "polarity": "proof",
@@ -15029,6 +15051,50 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.lean",
           "bytes": 206412,
           "sha256": "b7d31e6847b79ccaa3271a5f8b3e24c413ced535ca476eb29c531e085128e431"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317729",
+      "pr_number": 317729,
+      "merged_at": "2026-12-21T05:01:08.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 106474,
+          "sha256": "3b847fb77e0370dfe8920f2fd1ad182b29add63aa2a31d4cef367522dd37e804"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317727",
+      "pr_number": 317727,
+      "merged_at": "2026-12-21T05:01:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.lean",
+          "bytes": 314657,
+          "sha256": "b78e135145a7eecb82eae7f200f6dc83a40f2d49ae3e6cfc9d69d7f354286d2c"
         }
       ]
     },
@@ -18263,6 +18329,28 @@
           "path": "proofs/NavierStokes.navier_stokes_existence_and_smoothness_periodic.R1.H2.R1.H1.R1.H3.lean",
           "bytes": 33835,
           "sha256": "6199db9828d509cb6189343aec3165130fc1de14f7a5f6bf336688e93be90205"
+        }
+      ]
+    },
+    {
+      "problem_id": "OeisA103662.conjecture.variants.a_40.R2.H1",
+      "title": "Step H1 of Smallest power with base>1 and exponent $n$ without digit 0 \u2014 a 40",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317651",
+      "pr_number": 317651,
+      "merged_at": "2026-12-21T04:57:19.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/OeisA103662.conjecture.variants.a_40.R2.H1.lean",
+          "bytes": 3046,
+          "sha256": "a343032147215fcb305c2192515935094a264a7461c544c92ca25872e403fcd7"
         }
       ]
     },
@@ -25417,6 +25505,28 @@
       ]
     },
     {
+      "problem_id": "mo-139101",
+      "title": "when do norm-continuous unitary representations separate points of a group?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317707",
+      "pr_number": 317707,
+      "merged_at": "2026-12-21T05:01:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-139101.lean",
+          "bytes": 15001,
+          "sha256": "429e995552289bfd968433d30f819fd93c51ea8eadd9399102e4839cdb02fd3f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-139274",
       "title": "Generalized flag complex?",
       "polarity": "proof",
@@ -29813,6 +29923,28 @@
           "path": "proofs/mo-195664.lean",
           "bytes": 880,
           "sha256": "16f7e8b858694cef0b47e52596a6983efea83e28e51848617fd0da9029cc7ee8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-195711",
+      "title": "A model category for E-infty algebras in a non-monoidal model category?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317705",
+      "pr_number": 317705,
+      "merged_at": "2026-12-21T05:01:08.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-195711.lean",
+          "bytes": 4591,
+          "sha256": "d0fdf943b9dad12e627b9b80770aa7d2d6bb66989ac5446863963c9661863aaf"
         }
       ]
     },
@@ -38613,6 +38745,28 @@
       ]
     },
     {
+      "problem_id": "mo-275979",
+      "title": "Sections of \"forgetful\" projections between flag manifolds",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317708",
+      "pr_number": 317708,
+      "merged_at": "2026-12-21T05:01:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-275979.lean",
+          "bytes": 13824,
+          "sha256": "94a5b697c4612378b7f81465f25010a93aa86888808310fd288ee28c7e84f9ff"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-277047",
       "title": "Generating function of prime power partitions",
       "polarity": "proof",
@@ -41171,6 +41325,28 @@
           "path": "proofs/mo-294644.lean",
           "bytes": 664,
           "sha256": "cc7ece24af6f36d554dba54b302d39855f28cac57b3c0b0716bc6a626f67e2ad"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-294676",
+      "title": "Direct limits of $\\sigma$-centered forcing notions",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317716",
+      "pr_number": 317716,
+      "merged_at": "2026-12-21T05:01:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-294676.lean",
+          "bytes": 41688,
+          "sha256": "ab523c2835d6b21b7191a4a47164fa4d13300438e89d7e66cfeb48c785aed67f"
         }
       ]
     },
