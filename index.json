@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T09:00:03Z",
+  "fetched_at": "2026-12-21T09:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3524,
+  "count": 3525,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -64353,6 +64353,28 @@
           "path": "proofs/mo-468395.lean",
           "bytes": 10184,
           "sha256": "f9b3cbcac9a37a363349542ed4e62f40af3666619ebe65c8a73747511049cfac"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-468408",
+      "title": "Is the derived category of sheaves localised at pointwise homotopy equivalences locally small?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/319314",
+      "pr_number": 319314,
+      "merged_at": "2026-12-21T09:26:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T09:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-468408.lean",
+          "bytes": 33618,
+          "sha256": "1a16a128fa81798a3f229fb14db3052e797eedf60bd18db9f73ac7d58ac2f113"
         }
       ]
     },
