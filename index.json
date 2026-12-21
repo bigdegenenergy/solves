@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T13:15:04Z",
+  "fetched_at": "2026-12-21T13:30:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3551,
+  "count": 3552,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -70021,6 +70021,28 @@
           "path": "proofs/mo-512481.lean",
           "bytes": 925,
           "sha256": "00b2c14e237ec8562b5ad116692d3734185129e85416946191d91d5638c5ecf4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-512589",
+      "title": "$E_\\infty$-algebras as associative algebras with coherent braiding",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/320948",
+      "pr_number": 320948,
+      "merged_at": "2026-12-21T13:13:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T13:30:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-512589.lean",
+          "bytes": 9967,
+          "sha256": "2030acb15edc565c9b09fe23c80c076a48dd87caaaa9d205d8038b189054db53"
         }
       ]
     },
