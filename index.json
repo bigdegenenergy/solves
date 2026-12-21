@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T08:45:04Z",
+  "fetched_at": "2026-12-21T09:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3523,
+  "count": 3524,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -43109,6 +43109,28 @@
           "path": "proofs/mo-302356.lean",
           "bytes": 3183,
           "sha256": "2745e61ea2f2ad79adf5d5c65338498c77b52516b79fc4e77a576e494c947399"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-302384",
+      "title": "Exceptional divisor of the Hilbert-Chow morphism of the punctual Hilbert scheme",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/319171",
+      "pr_number": 319171,
+      "merged_at": "2026-12-21T08:50:38.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T09:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-302384.lean",
+          "bytes": 24327,
+          "sha256": "3242fd2b3e0de03720348dbea8124254e4b34cc43c755448576fb81177e06581"
         }
       ]
     },
