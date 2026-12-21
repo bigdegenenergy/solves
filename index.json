@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T03:15:03Z",
+  "fetched_at": "2026-12-21T03:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3429,
+  "count": 3434,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -32425,6 +32425,28 @@
       ]
     },
     {
+      "problem_id": "mo-232025",
+      "title": "Varieties with only top $\\ell$-adic cohomology not vanish?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/316459",
+      "pr_number": 316459,
+      "merged_at": "2026-12-21T03:13:22.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T03:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-232025.lean",
+          "bytes": 9563,
+          "sha256": "ac203dd3f354e87b6bee17b5c9d4fb890d125751d9c4569cd2bdee5d11940f00"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-232169",
       "title": "Extension of ample vector bundles is ample",
       "polarity": "proof",
@@ -36151,6 +36173,28 @@
           "path": "proofs/mo-264186.lean",
           "bytes": 7593,
           "sha256": "79b5655845dfa67f79d3b2d426ec5ae61e591b49d9391a652cee95a0156cdf2f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-264208",
+      "title": "Foliations by circles on the 3-torus",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/316465",
+      "pr_number": 316465,
+      "merged_at": "2026-12-21T03:13:22.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T03:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-264208.lean",
+          "bytes": 1347,
+          "sha256": "19a81e9c2af195e9789247fcd8767f0bf2104db6cea94d54a9e4d734e3bc3156"
         }
       ]
     },
@@ -46965,6 +47009,28 @@
       ]
     },
     {
+      "problem_id": "mo-347828",
+      "title": "What's wrong with higher dimensional nearby cycles?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/316474",
+      "pr_number": 316474,
+      "merged_at": "2026-12-21T03:12:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T03:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-347828.lean",
+          "bytes": 9964,
+          "sha256": "667ba9b3899f3512666148ea9ae52fc79c14c72bf9d20b83f3045092cf335085"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-347914.R2.H1",
       "title": "Step H1 of prime dividing no term in a sequence",
       "polarity": "proof",
@@ -48845,6 +48911,28 @@
           "path": "proofs/mo-360089.lean",
           "bytes": 7191,
           "sha256": "2e9f80821594d05ec6331caea691a11a32fb9c24c7ae044bb0a1208109e237ef"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-360295",
+      "title": "Can chain homotopy induce space homotopy at $E_\\infty$ level?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/316505",
+      "pr_number": 316505,
+      "merged_at": "2026-12-21T03:24:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T03:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-360295.lean",
+          "bytes": 1313,
+          "sha256": "e57b201bfe3e925d13b2b932e9f45c0427d57ad6aa8e09bddab9a60e593c53fb"
         }
       ]
     },
@@ -53449,6 +53537,28 @@
           "path": "proofs/mo-395011.lean",
           "bytes": 38190,
           "sha256": "d770512803919ded6df5de8d0447e0a63c969ea52ba3f5d37d74aa77afec857f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-395976",
+      "title": "How the Galois group acts on a N\u00e9ron\u2013Severi group of a variety?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/316506",
+      "pr_number": 316506,
+      "merged_at": "2026-12-21T03:24:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T03:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-395976.lean",
+          "bytes": 6865,
+          "sha256": "dea8e587f5baaa7dd19876b21ab851db6f7487a4de8e570085b00d8d8c60f11b"
         }
       ]
     },
