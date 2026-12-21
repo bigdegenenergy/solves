@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T18:00:06Z",
+  "fetched_at": "2026-12-21T18:15:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3581,
+  "count": 3582,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -51965,6 +51965,28 @@
           "path": "proofs/mo-363566.lean",
           "bytes": 1731,
           "sha256": "a870b91f7f35e4858039980aa2bd414a337873d5a151fde8a58be5ade03aa195"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-364162",
+      "title": "The least distance of $f\\in\\ell_\\infty(K,X)$ to $C_b(K,X)$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/322553",
+      "pr_number": 322553,
+      "merged_at": "2026-12-21T17:56:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T18:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-364162.lean",
+          "bytes": 196,
+          "sha256": "383f0708c704842df7de5ad988fcc28d1c9b927bf36a2b1884d6f77f1b6878c2"
         }
       ]
     },
