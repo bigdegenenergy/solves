@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-21T17:00:04Z",
+  "fetched_at": "2026-12-21T17:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3577,
+  "count": 3580,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -10101,6 +10101,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.lean",
           "bytes": 41032,
           "sha256": "9dcaf6aef3a3a0e104aed3a504ea6768c73e9138ba9a2208dfa6e8f5d9cb434d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/304890",
+      "pr_number": 304890,
+      "merged_at": "2026-12-21T04:24:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T17:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 311441,
+          "sha256": "f7341a3a1e3b04b82ed9aa3ff9eddd4613ba5abf68d279e1c590170a3e1691e3"
         }
       ]
     },
@@ -30459,6 +30481,28 @@
       ]
     },
     {
+      "problem_id": "mo-194610",
+      "title": "Sobolev Bundle on Wiener Space",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/322275",
+      "pr_number": 322275,
+      "merged_at": "2026-12-21T17:11:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T17:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-194610.lean",
+          "bytes": 7234,
+          "sha256": "1800d6502f4771c6ccd916ec2fb2028aca0516dc0523827322e27f26721cab3f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-194664",
       "title": "Question on the local existence theory for the classical solution for the incompressible fluid dynamics equation",
       "polarity": "proof",
@@ -30539,6 +30583,28 @@
           "path": "proofs/mo-195056.lean",
           "bytes": 278,
           "sha256": "ef7fee261bff4d213292b60bf725be6997ba8871b6cf8b5713a4ed864aa2cd68"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-195079",
+      "title": "Geometric automorphism of free group respect to nonorientable suface",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/322273",
+      "pr_number": 322273,
+      "merged_at": "2026-12-21T17:11:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-21T17:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-195079.lean",
+          "bytes": 20022,
+          "sha256": "998d41f50dedabcf47ecbff4d39a4f18fe2c565238c235bb4015f7908a893e13"
         }
       ]
     },
