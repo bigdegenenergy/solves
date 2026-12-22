@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T09:15:04Z",
+  "fetched_at": "2026-12-22T09:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3691,
+  "count": 3697,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -6431,6 +6431,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326053",
+      "pr_number": 326053,
+      "merged_at": "2026-12-22T09:20:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3.lean",
+          "bytes": 431989,
+          "sha256": "8488ea779d74c7a98872901516ab3ecd3b38914982e429c084c781622d7a8824"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4.R1.H1",
       "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4",
       "polarity": "proof",
@@ -6471,6 +6493,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4.R1.H2.lean",
           "bytes": 429890,
           "sha256": "0b4a83455c43d96395b56c597f328201441c2e057690b1ceb6c0f11570ebd80b"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326051",
+      "pr_number": 326051,
+      "merged_at": "2026-12-22T09:25:27.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4.R1.H3.lean",
+          "bytes": 431032,
+          "sha256": "783813dc2c481482311601abe3f044c0b260ed218e72bb659b01ad577b0a7452"
         }
       ]
     },
@@ -6563,6 +6607,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326055",
+      "pr_number": 326055,
+      "merged_at": "2026-12-22T09:25:27.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H2.R1.H2.lean",
+          "bytes": 426835,
+          "sha256": "718741ab633c2c4f595bbc8c8a4f8b3b5fd26c035ba96f551bf642b671ad4d59"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H3.R1.H1.R1.H1",
       "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H3.R1.H1",
       "polarity": "proof",
@@ -6581,6 +6647,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H3.R1.H1.R1.H1.lean",
           "bytes": 408988,
           "sha256": "2b2782b66d57e50c43ec68fe02b6f716d488b2d023d9baeb3fec1869931f1e55"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H3.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326058",
+      "pr_number": 326058,
+      "merged_at": "2026-12-22T09:25:27.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H1.R1.H3.R1.H2.lean",
+          "bytes": 411765,
+          "sha256": "db3a9e8799171f6f5c4a6ce6d8c09e75e48e7ed8acb11e6461d89a420d8d6c4e"
         }
       ]
     },
@@ -30065,6 +30153,28 @@
       ]
     },
     {
+      "problem_id": "mo-176907",
+      "title": "Interpretation of Hochschild Homology groups",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326029",
+      "pr_number": 326029,
+      "merged_at": "2026-12-22T09:25:27.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-176907.lean",
+          "bytes": 5721,
+          "sha256": "6b0d3ecbb9be8afd4adb4a8f1f10f3dd725192471ef217c74ff49a8ccb8def46"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-177018",
       "title": "The lonely molecule",
       "polarity": "proof",
@@ -42841,6 +42951,28 @@
           "path": "proofs/mo-286680.lean",
           "bytes": 7032,
           "sha256": "34b7bef04490f68599445b268d7f96de291ce1319f09a5e82dea1a8841097cb0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-286737",
+      "title": "Universal covariant derivative decomposition in a Cartan geometry",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326006",
+      "pr_number": 326006,
+      "merged_at": "2026-12-22T09:20:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-286737.lean",
+          "bytes": 6672,
+          "sha256": "52b847ef08ccd62624d1decea3030c92961ec810b6ec3cb41d65b5174e4aff7d"
         }
       ]
     },
