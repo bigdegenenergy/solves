@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T18:45:13Z",
+  "fetched_at": "2026-12-22T19:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3818,
+  "count": 3822,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -1169,6 +1169,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H3.R1.H1.lean",
           "bytes": 221903,
           "sha256": "950a9caebdd5b74e7798c11d6961493e4874972e57533baec438e358ccff7bac"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/254082",
+      "pr_number": 254082,
+      "merged_at": "2026-12-12T02:16:05.982307+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T19:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 355000,
+          "sha256": "9cffc13960ada3c5c39c408829e91496034bd062240674f352bfc5cb32c38f3d"
         }
       ]
     },
@@ -20573,6 +20595,28 @@
           "path": "proofs/Green74.green_74.variants.large.R2.H1.lean",
           "bytes": 220,
           "sha256": "c1de0a0300e0e036b962b8e1cd3624b5c82c0ff8792856107faa74aaa8ebf6f5"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green76.green_76.variants.exists_constant",
+      "title": "Ben Green's Open Problem 76 \u2014 exists constant",
+      "polarity": "proof",
+      "points": 3,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/286054",
+      "pr_number": 286054,
+      "merged_at": "2026-12-18T18:44:38.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T19:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Green76.green_76.variants.exists_constant.lean",
+          "bytes": 203773,
+          "sha256": "1237063a7880f3f592fc5cd07f854513d157c62a93cba2f56c49a8ba4fd370e6"
         }
       ]
     },
@@ -66991,6 +67035,28 @@
       ]
     },
     {
+      "problem_id": "mo-445269",
+      "title": "Slick proofs using the Henstock\u2013Kurzweil integral?",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/329807",
+      "pr_number": 329807,
+      "merged_at": "2026-12-22T18:51:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T19:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-445269.lean",
+          "bytes": 3536,
+          "sha256": "de31e9b4daa11c277e356c5ca462691429a6fdecfafd67f1e89296beffe0b9b9"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-445289",
       "title": "Asymptotics for $\\sum_{n \\leq x} \\frac{(-1)^{n-1} \\overline{\\chi}(n)M(n, \\chi)}{n}$",
       "polarity": "disproof",
@@ -69443,6 +69509,28 @@
           "path": "proofs/mo-463740.lean",
           "bytes": 12652,
           "sha256": "ee6fa87c8b068e2b776228455baa2a96d1ff4b5c1b362e4d9578638f65ead0a3"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-464220",
+      "title": "Splitting of normal bundle exact sequence and Holomorphic neighbourhood retract",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/329638",
+      "pr_number": 329638,
+      "merged_at": "2026-12-22T18:51:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T19:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-464220.lean",
+          "bytes": 105933,
+          "sha256": "154cbc938e7cde7a0f8a57a280f9f71a48f9fbfc9126b55efb7d621fb77189e7"
         }
       ]
     },
