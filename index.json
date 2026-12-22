@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T17:00:04Z",
+  "fetched_at": "2026-12-22T17:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3809,
+  "count": 3810,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -37253,6 +37253,28 @@
           "path": "proofs/mo-236244.lean",
           "bytes": 924,
           "sha256": "be25c8d4479eef3cbc8f13684c4daeed73b2375d0ac7772e183580cbd7f3e871"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-236276",
+      "title": "Equivalent definitions of the Hasse invariant",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity4",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/328885",
+      "pr_number": 328885,
+      "merged_at": "2026-12-22T17:06:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T17:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-236276.lean",
+          "bytes": 186310,
+          "sha256": "02a9a993b8d6cfe2dc47ca02a599319d75d01c947bb16cfb919ac9c80bac8680"
         }
       ]
     },
