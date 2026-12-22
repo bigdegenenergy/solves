@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T08:00:03Z",
+  "fetched_at": "2026-12-22T08:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3674,
+  "count": 3679,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -30891,6 +30891,28 @@
       ]
     },
     {
+      "problem_id": "mo-184826",
+      "title": "quotient a scheme by a stratified vector bundle",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325740",
+      "pr_number": 325740,
+      "merged_at": "2026-12-22T08:22:55.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-184826.lean",
+          "bytes": 1310,
+          "sha256": "3dd01d8722ad891559194b5da6391bdf187efb1db5bdbdfd988c0e5352533807"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-185399",
       "title": "Generators of the algebra of invariant polynomials on a Lie algebra and the root-space decomposition",
       "polarity": "proof",
@@ -36041,6 +36063,28 @@
           "path": "proofs/mo-237879.lean",
           "bytes": 585,
           "sha256": "344ca2ad7ef58057348621854938681902cf5dd6cac547ec27bfbb0e1109b754"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-238147",
+      "title": "Effective divisor in $\\overline{\\cal{M}}_{g,n}$ with negative $\\psi$-classes",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325737",
+      "pr_number": 325737,
+      "merged_at": "2026-12-22T08:19:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-238147.lean",
+          "bytes": 2151,
+          "sha256": "df2fae897c0c094b469ee329f1fb5f7e13eda1a76fc273757c3055cc220dc793"
         }
       ]
     },
@@ -54199,6 +54243,28 @@
       ]
     },
     {
+      "problem_id": "mo-369153",
+      "title": "Perfect complexes on stacks are strict?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325741",
+      "pr_number": 325741,
+      "merged_at": "2026-12-22T08:19:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-369153.lean",
+          "bytes": 1787,
+          "sha256": "3a1ad9c9b323a6e25b9bcc5049a6f8307b4ae116650684c51e861fd9b863834f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-369233",
       "title": "Analysis of solutions to a system of nonlinear ODEs arising from differential geometry",
       "polarity": "proof",
@@ -71023,6 +71089,28 @@
       ]
     },
     {
+      "problem_id": "mo-500209",
+      "title": "Product of curves without negative correspondences",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325743",
+      "pr_number": 325743,
+      "merged_at": "2026-12-22T08:22:55.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-500209.lean",
+          "bytes": 2118,
+          "sha256": "b50d939fe2c34caf479cddeec20c3d1a0b22fa3ae6c640e82a9f3fb2e73be71a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-500215",
       "title": "Transitive actions of the homeomorphism group of the 2-sphere",
       "polarity": "proof",
@@ -72683,6 +72771,28 @@
           "path": "proofs/mo-512630.R2.H1.lean",
           "bytes": 920,
           "sha256": "a1a30746c8f4e38fdc202b046f66df32757bd3f8a9d6796e675f43f138d5e89e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-513186",
+      "title": "\"Where-schemes\" for properties of morphisms",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325736",
+      "pr_number": 325736,
+      "merged_at": "2026-12-22T08:19:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-513186.lean",
+          "bytes": 783,
+          "sha256": "81f5f55b1d42fee3f2b63b7cf9ee42cc1ea32da83f7791d41bf0f5899c92229d"
         }
       ]
     },
