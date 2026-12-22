@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T07:30:04Z",
+  "fetched_at": "2026-12-22T07:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3656,
+  "count": 3670,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -5723,6 +5723,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H2.R1.H3.lean",
           "bytes": 406136,
           "sha256": "07c56a7171dca5d08c3ac6fae40ae4c72a3dc2d149a27b1614e028dd96e88dcd"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H3.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325489",
+      "pr_number": 325489,
+      "merged_at": "2026-12-22T07:38:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H3.R1.H1.lean",
+          "bytes": 408449,
+          "sha256": "f43025e365c0bdcd817d354b6c0fca8806cbc03002051ddb6b29db6ce9561fbe"
         }
       ]
     },
@@ -17695,6 +17717,28 @@
       ]
     },
     {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325387",
+      "pr_number": 325387,
+      "merged_at": "2026-12-22T07:27:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 158183,
+          "sha256": "040f6c786c1dd2be417109fddc47df2ed9cf52611c303694f1c5e83abda28e13"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H4.R1.H2",
       "title": "Step H2 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H4",
       "polarity": "proof",
@@ -23881,6 +23925,28 @@
       ]
     },
     {
+      "problem_id": "mo-102658",
+      "title": "Dimension of the Hilbert scheme of curves",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325444",
+      "pr_number": 325444,
+      "merged_at": "2026-12-22T07:27:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-102658.lean",
+          "bytes": 1341,
+          "sha256": "50921f3d9fb5de9fc45c00ab2642a056801c00ddaba722a19d29e0c6125d73b6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-102903",
       "title": "GNS construction",
       "polarity": "proof",
@@ -24537,6 +24603,28 @@
       ]
     },
     {
+      "problem_id": "mo-109636",
+      "title": "Internal large cardinal embeddings.  How deep can we go?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325437",
+      "pr_number": 325437,
+      "merged_at": "2026-12-22T07:27:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-109636.lean",
+          "bytes": 151,
+          "sha256": "9e94b184ee3beb1ddc68e08df32de26caa88b362435f37cc4caa93513c7ef1d6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-109799",
       "title": "Measuring almost-critical values of smooth functions.",
       "polarity": "proof",
@@ -24795,6 +24883,28 @@
           "path": "proofs/mo-114743.lean",
           "bytes": 3113,
           "sha256": "3cb17d7aac83604dae956a0aac4b795bdb57b40191b88a4671dcdda8f47dc22a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-115003",
+      "title": "Practical way to check for geometric convergence",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325442",
+      "pr_number": 325442,
+      "merged_at": "2026-12-22T07:27:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-115003.lean",
+          "bytes": 672,
+          "sha256": "c1aa3c5d7424bd67eea6a2ec6677147e8972f1e06df56c08b8c509e194672fd3"
         }
       ]
     },
@@ -26083,6 +26193,28 @@
       ]
     },
     {
+      "problem_id": "mo-130696",
+      "title": "A modification of Maurer-Cartan equation",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325435",
+      "pr_number": 325435,
+      "merged_at": "2026-12-22T07:27:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-130696.lean",
+          "bytes": 949,
+          "sha256": "ab7050d54baedffe17cdfd2b590a0a5dce095687e1d231e51b707e95d2b71e25"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-130745",
       "title": "Grothendieck fibrations and classifying spaces",
       "polarity": "proof",
@@ -26233,6 +26365,28 @@
           "path": "proofs/mo-132419.lean",
           "bytes": 19447,
           "sha256": "264f33b5047ed12d8a0c6b6ce623917e069e2380f4c407214d2653dd41f5bde0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-132441",
+      "title": "Is the dual of $A^1(\\Omega)$ known for arbitrary domains ?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325443",
+      "pr_number": 325443,
+      "merged_at": "2026-12-22T07:31:43.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-132441.lean",
+          "bytes": 197,
+          "sha256": "599325d73311cced941d69f6399512ca89ec9de655c56a4cb3cadbccbb694dad"
         }
       ]
     },
@@ -27035,6 +27189,28 @@
           "path": "proofs/mo-140407.lean",
           "bytes": 4006,
           "sha256": "5f728bafb9f332c14a3a99ab32dd2147bb611fe17ca64f300a00af30fcdbd1b1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-140760",
+      "title": "Prokhorov's theorem for finite signed measures?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325436",
+      "pr_number": 325436,
+      "merged_at": "2026-12-22T07:27:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-140760.lean",
+          "bytes": 227,
+          "sha256": "51b407e05744fc4ab6ee636b632d7ef580e019f133d07c68a8a7162801bb00f1"
         }
       ]
     },
@@ -33865,6 +34041,28 @@
       ]
     },
     {
+      "problem_id": "mo-221026",
+      "title": "Asymptotically, how many deformation classes of Fano varieties are there?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325519",
+      "pr_number": 325519,
+      "merged_at": "2026-12-22T07:39:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-221026.lean",
+          "bytes": 4388,
+          "sha256": "b7a003ac77a2f3e3f4bb571d132485d595aa088b14ea23deeb4f93392ada711e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-221238",
       "title": "A (non-convex) minimization quadratic programming problem with d constraints",
       "polarity": "proof",
@@ -39273,6 +39471,28 @@
       ]
     },
     {
+      "problem_id": "mo-265852",
+      "title": "What is known about this type of generalisation of de Rham cohomology?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325518",
+      "pr_number": 325518,
+      "merged_at": "2026-12-22T07:39:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-265852.lean",
+          "bytes": 17840,
+          "sha256": "a7525ce89c1d5765ea42ca6fb78a37d3e1b50d7ba5895d1531563a3c2694aa67"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-265902",
       "title": "Estimate the composition of a bounded multiplier with a trace class operator",
       "polarity": "proof",
@@ -40003,6 +40223,28 @@
           "path": "proofs/mo-270221.lean",
           "bytes": 6010,
           "sha256": "154626e7c9fd44128407d9e6b7b262489e0886a76f268f44a1659424b7effaf0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-270403",
+      "title": "Calibrated submanifolds in Spin(7) and Calabi-Yau threefold",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325517",
+      "pr_number": 325517,
+      "merged_at": "2026-12-22T07:39:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-270403.lean",
+          "bytes": 3871,
+          "sha256": "44d22a11595aa5e2d7f78067197c479acbdf7c1d1b67ea8fe40aab46467a5bb4"
         }
       ]
     },
@@ -46675,6 +46917,28 @@
           "path": "proofs/mo-314544.lean",
           "bytes": 6272,
           "sha256": "2ad4c25105b6488edfa92476760ec98463d3b557af52c21dea6914c7d5bcbb7c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-314730",
+      "title": "Syzygies in Steinberg module of genus 2 mapping class group $\\mathrm{MCG}(\\Sigma_2)$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325439",
+      "pr_number": 325439,
+      "merged_at": "2026-12-22T07:27:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-314730.lean",
+          "bytes": 2039,
+          "sha256": "690365472ff28cf55e13d68377d0873b0b2734d998200d88bd4befdfa6a178b6"
         }
       ]
     },
@@ -70063,6 +70327,28 @@
       ]
     },
     {
+      "problem_id": "mo-496324",
+      "title": "$G$-equivariant Kuranishi map",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325438",
+      "pr_number": 325438,
+      "merged_at": "2026-12-22T07:27:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-496324.lean",
+          "bytes": 1211,
+          "sha256": "129e2d77b5abd463a8f833b57b7d7f02d59d7170de2d399a3d1a4d473520f9f6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-496608.R1.H1",
       "title": "Step H1 of Sets of vectors with pairwise differences having product of coordinates 1",
       "polarity": "proof",
@@ -72115,6 +72401,28 @@
           "path": "proofs/mo-511219.R2.H1.lean",
           "bytes": 11245,
           "sha256": "87c9eeb70bfdefe4f7ff68024f01ca27e662b15a2d0d4f16c3e45e4cc3fc7d1a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-51123",
+      "title": "Analytic continuation of $_4F_3(1)$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "antigravity3",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325399",
+      "pr_number": 325399,
+      "merged_at": "2026-12-22T07:27:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-51123.lean",
+          "bytes": 42484,
+          "sha256": "5e92efd4f16d3d8df44a5d7426fc24b3fc1116a76526829302e9c231138ebc8c"
         }
       ]
     },
