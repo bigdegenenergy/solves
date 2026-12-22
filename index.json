@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T06:30:04Z",
+  "fetched_at": "2026-12-22T06:45:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3637,
+  "count": 3643,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -26605,6 +26605,28 @@
       ]
     },
     {
+      "problem_id": "mo-137834",
+      "title": "Obtaining a pointwise bound on the convolution of two singular measures",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325004",
+      "pr_number": 325004,
+      "merged_at": "2026-12-22T06:28:08.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T06:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-137834.lean",
+          "bytes": 18444,
+          "sha256": "cbf2a613a31a785dab123cf7a7eed6dc98cf90fb3034963032c0b2e0092ee3af"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-138111",
       "title": "Fundamental groups of reduced subgroup lattices",
       "polarity": "proof",
@@ -28885,6 +28907,28 @@
       ]
     },
     {
+      "problem_id": "mo-165722",
+      "title": "Flat and injective quasi-coherent sheaves",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325148",
+      "pr_number": 325148,
+      "merged_at": "2026-12-22T06:31:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T06:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-165722.lean",
+          "bytes": 23159,
+          "sha256": "a45fb8dfbf8b32a1e4c5885769268ec53e87bbad19f282e9342ef6bd79436899"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-165736",
       "title": "How can one show that orbit closures in representations of a linear quiver don't have small resolutions?",
       "polarity": "proof",
@@ -31155,6 +31199,28 @@
           "path": "proofs/mo-195079.lean",
           "bytes": 20022,
           "sha256": "998d41f50dedabcf47ecbff4d39a4f18fe2c565238c235bb4015f7908a893e13"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-195088",
+      "title": "Density of restrictions of $p$-harmonic functions on a hypersurface",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325144",
+      "pr_number": 325144,
+      "merged_at": "2026-12-22T06:31:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T06:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-195088.lean",
+          "bytes": 25074,
+          "sha256": "b9023b80779b68cc4b20d8ee91fd3f49808c8b82b7405579e3ec1df6b0fab78a"
         }
       ]
     },
@@ -68739,6 +68805,28 @@
       ]
     },
     {
+      "problem_id": "mo-487505",
+      "title": "Geometric versus categorical quotients in associated bundles to algebraic principal bundle",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325076",
+      "pr_number": 325076,
+      "merged_at": "2026-12-22T06:31:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T06:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-487505.lean",
+          "bytes": 12410,
+          "sha256": "cc7fc758a9c6ee987512f4beccdaf335f8e43692871d34765dd7673fa72e0fe2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-487506",
       "title": "Morphism of classifying stacks",
       "polarity": "proof",
@@ -68799,6 +68887,28 @@
           "path": "proofs/mo-488481.lean",
           "bytes": 32091,
           "sha256": "9e1400e159c1806324fa87a2d24a477dd632216501971e959bfe6a8d74e1a994"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-488598",
+      "title": "Pseudo-holomorphic branching lemma for points in the boundary",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324865",
+      "pr_number": 324865,
+      "merged_at": "2026-12-22T06:27:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T06:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-488598.lean",
+          "bytes": 14058,
+          "sha256": "444baad66f13036b0094a9e8848a1a8a8f99c7c13fbc6573d4edccd678acdadc"
         }
       ]
     },
@@ -73589,6 +73699,28 @@
           "path": "proofs/mo-72130.lean",
           "bytes": 9506,
           "sha256": "857048a479740b8c62ec3c5b7054fdcf9d6f20f5551755fabfedab7210de88fd"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-72764",
+      "title": "Euler Characteristic in a neighborhood of a Singularity of Complex Curve, and Deformations",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325083",
+      "pr_number": 325083,
+      "merged_at": "2026-12-22T06:31:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T06:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-72764.lean",
+          "bytes": 6015,
+          "sha256": "df3f0e32b52ebffb829537ccd1d5841da7cf7cf938119a252896f8a17ba4c724"
         }
       ]
     },
