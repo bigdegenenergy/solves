@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T13:45:04Z",
+  "fetched_at": "2026-12-22T14:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3783,
+  "count": 3787,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -28445,6 +28445,28 @@
       ]
     },
     {
+      "problem_id": "mo-142069",
+      "title": "P-stabilization of Siegel modular forms",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/327663",
+      "pr_number": 327663,
+      "merged_at": "2026-12-22T13:44:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T14:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-142069.lean",
+          "bytes": 817,
+          "sha256": "5222a17775520a4a1278322e64d2c28796a0aaa69d0cb12e46b6f722b9060829"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-142166",
       "title": "determine if a toric variety is Gorenstein",
       "polarity": "proof",
@@ -50261,6 +50283,28 @@
       ]
     },
     {
+      "problem_id": "mo-331481.R1.H2.R1.H2",
+      "title": "Step H2 of mo-331481.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/327672",
+      "pr_number": 327672,
+      "merged_at": "2026-12-22T13:48:56.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T14:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-331481.R1.H2.R1.H2.lean",
+          "bytes": 1994,
+          "sha256": "67eebd7b6160d6377e192ddf9a7cbcc6efa803eb55e4aba0a889ee053b3f3bb3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-331890",
       "title": "Inferring properties of toric manifolds through Delzant's description",
       "polarity": "proof",
@@ -60545,6 +60589,28 @@
           "path": "proofs/mo-403513.lean",
           "bytes": 1655,
           "sha256": "e213e27a3f0c87e8eb898dbf31c7a4c738e607849d792b02cc33227b42662dd8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-403581.R1.H1.R1.H2",
+      "title": "Step H2 of mo-403581.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/327674",
+      "pr_number": 327674,
+      "merged_at": "2026-12-22T13:48:56.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T14:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-403581.R1.H1.R1.H2.lean",
+          "bytes": 19905,
+          "sha256": "539f7295cc0e45492237a615f53386fbb7f46033b6472d333cdb20e1e64608cf"
         }
       ]
     },
@@ -81883,6 +81949,28 @@
           "path": "proofs/wp-margulis.R2.H1.lean",
           "bytes": 23156,
           "sha256": "2c43fecd7c96c554fafbbc4e2304f7573ab7404aacee361d90092588c9768901"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-maulik-nekrasov-okounkov-pandharipande-conjecture",
+      "title": "Maulik\u2013Nekrasov\u2013Okounkov\u2013Pandharipande conjecture",
+      "polarity": "proof",
+      "points": 96,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/270112",
+      "pr_number": 270112,
+      "merged_at": "2026-12-22T13:56:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T14:00:05Z",
+      "files": [
+        {
+          "path": "proofs/wp-maulik-nekrasov-okounkov-pandharipande-conjecture.lean",
+          "bytes": 1924,
+          "sha256": "40c67279022594e6c527b0f32f46f585f65302e00884f4eaca1666aa1a2a8273"
         }
       ]
     },
