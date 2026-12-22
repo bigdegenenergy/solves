@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T09:45:04Z",
+  "fetched_at": "2026-12-22T10:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3706,
+  "count": 3715,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -18483,6 +18483,72 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H2.lean",
           "bytes": 244794,
           "sha256": "0d2ee9e42f1799c7ea9b2aef6faa91b76a19f175f83b6bd9d61dbfda072f5921"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326114",
+      "pr_number": 326114,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H1.lean",
+          "bytes": 55046,
+          "sha256": "ea2c5a59bc397c1369bc868d24925689989c7eea10a166fb64f66f67af1e68bd"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H3",
+      "title": "Step H3 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326116",
+      "pr_number": 326116,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H3.lean",
+          "bytes": 63587,
+          "sha256": "6d16a44fefc3ad8996b40c7e541d7c6f9d13c651ba99aa81fdabc8eba2e208eb"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H4",
+      "title": "Step H4 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326115",
+      "pr_number": 326115,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H4.lean",
+          "bytes": 48527,
+          "sha256": "ee5cd98fe2deae958402f4486c449be910fd92373f641ed3e2cdbd7b5dbb0471"
         }
       ]
     },
@@ -44671,6 +44737,28 @@
       ]
     },
     {
+      "problem_id": "mo-296183",
+      "title": "Singularities of reflexive sheaves",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326169",
+      "pr_number": 326169,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-296183.lean",
+          "bytes": 2871,
+          "sha256": "04141201405ef004f8a5551e2aa598c7d3bf0958056f13d218ccab7f51ffd5a7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-296253",
       "title": "Jones-Wenzl-type projectors for Brauer algebras",
       "polarity": "proof",
@@ -48321,6 +48409,28 @@
       ]
     },
     {
+      "problem_id": "mo-323003",
+      "title": "Linear projection from a point preserves flatness",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326167",
+      "pr_number": 326167,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-323003.lean",
+          "bytes": 17187,
+          "sha256": "041a86a71b269eda8cb88df770e49eb343db3131d9085ab90cc0ca5db8851029"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-323087",
       "title": "Regular functions vs holomorphic functions",
       "polarity": "proof",
@@ -48769,6 +48879,28 @@
           "path": "proofs/mo-325302.lean",
           "bytes": 3634,
           "sha256": "22ef1547ff8b88638ded1c2a4afa3dfb51f95cc928cc3d19302c65474377fd63"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-325314",
+      "title": "Universal Property of the Zariski-Riemann Space",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326168",
+      "pr_number": 326168,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-325314.lean",
+          "bytes": 6451,
+          "sha256": "7f66c29d6279ae241467f10ec92170d4e9f4b2fb6f79225415fe104ba17e159d"
         }
       ]
     },
@@ -49289,6 +49421,28 @@
           "path": "proofs/mo-330704.lean",
           "bytes": 3377,
           "sha256": "7d248e56afb8c395c8762787a661eee2ab34ca23e926faf87edd45c408d498f4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-330880",
+      "title": "Holomorphic Foliations of 3-manifolds with boundary",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326188",
+      "pr_number": 326188,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-330880.lean",
+          "bytes": 98529,
+          "sha256": "d33814b8189cdcbcbb980ddbb83c5657c95aa318432af1bd82eb96a179123720"
         }
       ]
     },
@@ -50245,6 +50399,28 @@
       ]
     },
     {
+      "problem_id": "mo-337274",
+      "title": "Vanishing of a global sections space",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326187",
+      "pr_number": 326187,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-337274.lean",
+          "bytes": 11614,
+          "sha256": "5e0ae31626d9b3501ea0a2f351b9967b5e5df09cc3a9583c049a34e8bb47f617"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-33741",
       "title": "How to enumerate curves with a singularity once you know the corresponding Thom Polynomial?",
       "polarity": "proof",
@@ -50437,6 +50613,28 @@
           "path": "proofs/mo-337798.lean",
           "bytes": 216073,
           "sha256": "a7e0cea1c87ce4c4b1ad2704640ac7e915fbc59586cd16e9854a3e9739e268d7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-338041",
+      "title": "Marginal surfaces in spacetimes",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326186",
+      "pr_number": 326186,
+      "merged_at": "2026-12-22T09:47:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-338041.lean",
+          "bytes": 5597,
+          "sha256": "d75912dfca104b8d3a25295210ed77e2d7c047ecc5dd9e594f21b896ab736930"
         }
       ]
     },
