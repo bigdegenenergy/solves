@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T10:15:03Z",
+  "fetched_at": "2026-12-22T10:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3724,
+  "count": 3739,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -17915,6 +17915,72 @@
       ]
     },
     {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326311",
+      "pr_number": 326311,
+      "merged_at": "2026-12-22T10:18:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 50121,
+          "sha256": "d3d0e540a4c0ea0ccd6ba695f454304985fa11d0579437b37bf06a098818322f"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326315",
+      "pr_number": 326315,
+      "merged_at": "2026-12-22T10:22:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 172052,
+          "sha256": "adff55210b80bb062922c67eeeda9dfa1016814d60ec60169d72dcbf0d0aa9c6"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1.R1.H3",
+      "title": "Step H3 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326312",
+      "pr_number": 326312,
+      "merged_at": "2026-12-22T10:21:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1.R1.H3.lean",
+          "bytes": 70437,
+          "sha256": "a67eb43aa5ab3775f5745f563897ea761a2399e31d788fdbf1ae6b3cdc8dede1"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1",
       "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H2",
       "polarity": "proof",
@@ -19143,6 +19209,28 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 143807,
           "sha256": "7c1b6459e837d6ede079bdd7c4ee2ca6b2120506c61026231bedf652acee006a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326307",
+      "pr_number": 326307,
+      "merged_at": "2026-12-22T10:18:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 161363,
+          "sha256": "91935e073801bab897feb3842640f88bc68fd115bcf2d36115a6238bebcbcebc"
         }
       ]
     },
@@ -47103,6 +47191,28 @@
       ]
     },
     {
+      "problem_id": "mo-311391",
+      "title": "Generalizing of normal sheaf via short exact sequence",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326272",
+      "pr_number": 326272,
+      "merged_at": "2026-12-22T10:14:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-311391.lean",
+          "bytes": 1661,
+          "sha256": "14b596c417983e4ce4d0c484c7d466f554f5f802137caa634f5ed1c108de7d40"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-311640",
       "title": "Extension of elliptic complex to an exact sequence",
       "polarity": "proof",
@@ -50575,6 +50685,28 @@
       ]
     },
     {
+      "problem_id": "mo-337435",
+      "title": "Look for a suitable cut-function: from Pierre Grisvard \"Elliptic Problems in Nonsmooth Domains\": (Theorem 1.4.2.4)",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326259",
+      "pr_number": 326259,
+      "merged_at": "2026-12-22T10:14:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-337435.lean",
+          "bytes": 78172,
+          "sha256": "da3fbbde76ce6044ff451d9e360b2e8b0c6dff38bf022caae73d8e9c381e6fda"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-337443",
       "title": "Surjective maps between power series rings",
       "polarity": "disproof",
@@ -52993,6 +53125,28 @@
       ]
     },
     {
+      "problem_id": "mo-355261",
+      "title": "Stability of weak solutions to quasilinear parabolic equations",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326298",
+      "pr_number": 326298,
+      "merged_at": "2026-12-22T10:18:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-355261.lean",
+          "bytes": 5967,
+          "sha256": "44d8859f7c4badc5008bb1ad7a9fe6f6bbd76f61d3efa92885ed2eff26732386"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-355607",
       "title": "When does $\\min_x \\max_yf(x,y) = \\min_y \\max_x f(x,y)$ hold for a real function $f(x,y)$?",
       "polarity": "proof",
@@ -54231,6 +54385,28 @@
           "path": "proofs/mo-361964.lean",
           "bytes": 10305,
           "sha256": "6f15ada6d872b1a1c0331abb6bf899689f0a4717f3085af82cac823e531acb09"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-362232",
+      "title": "Small sheaves on big sites",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326299",
+      "pr_number": 326299,
+      "merged_at": "2026-12-22T10:18:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-362232.lean",
+          "bytes": 17305,
+          "sha256": "484b859cee961db3d2b9f2ff3db0f5c258d820b24ada61a5fe43d5617821d308"
         }
       ]
     },
@@ -56029,6 +56205,28 @@
       ]
     },
     {
+      "problem_id": "mo-375124",
+      "title": "$CD(K,N)$ condition for non complete metric measure spaces",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326296",
+      "pr_number": 326296,
+      "merged_at": "2026-12-22T10:18:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-375124.lean",
+          "bytes": 9497,
+          "sha256": "01d4c6c3c8ac1a5e89c18166838d73439d9151cdfe1a8ca52cf1400aa188d35d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-37521",
       "title": "A versal deformation of a simple node",
       "polarity": "proof",
@@ -56067,6 +56265,28 @@
           "path": "proofs/mo-375223.lean",
           "bytes": 2493,
           "sha256": "6a3de958b05fc8279e7b89337fd8e1e50f213457eaaa1ad311aef28125b5e778"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-375313",
+      "title": "Iwasawa's results about relation between Galois cohomology and principal factorization",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326332",
+      "pr_number": 326332,
+      "merged_at": "2026-12-22T10:22:14.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-375313.lean",
+          "bytes": 2513,
+          "sha256": "a6ff4f0a38d65d99c72d65ac65c7fdfbb80d908c95742ebe48ddbf2e4edfe147"
         }
       ]
     },
@@ -56677,6 +56897,28 @@
       ]
     },
     {
+      "problem_id": "mo-379836",
+      "title": "About adding strict unity to bicategories and the strictification functor",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326297",
+      "pr_number": 326297,
+      "merged_at": "2026-12-22T10:18:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-379836.lean",
+          "bytes": 1881,
+          "sha256": "10532227641ef2a8a62b5c4192e368db285307cd243a1a1fc111f353cab1f9a8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-379974",
       "title": "Prime objects in a tensor category",
       "polarity": "proof",
@@ -57021,6 +57263,28 @@
           "path": "proofs/mo-381950.lean",
           "bytes": 6274,
           "sha256": "1889abe0750a7eec3f5e91937de7548f76f27055a9cb9a22ac3e1cfa11c55512"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-382443",
+      "title": "Thurston measure of Dehn-Thurston ball center at a multi curve",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326295",
+      "pr_number": 326295,
+      "merged_at": "2026-12-22T10:18:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-382443.lean",
+          "bytes": 4164,
+          "sha256": "d25ae2625cbdfe964514e316b15b1f9125718924fbadd032b68e63dbc1420e29"
         }
       ]
     },
@@ -57697,6 +57961,28 @@
       ]
     },
     {
+      "problem_id": "mo-38741",
+      "title": "Transformation rule for motivic integration: divisors or divisors classes?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326327",
+      "pr_number": 326327,
+      "merged_at": "2026-12-22T10:25:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-38741.lean",
+          "bytes": 2438,
+          "sha256": "491b8ec0f8bd61dd4fe000f935a17d47f372f387594cad34ec723af917fe839d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-387430",
       "title": "Random walks on the Poincar\u00e9 disk",
       "polarity": "proof",
@@ -57977,6 +58263,28 @@
           "path": "proofs/mo-389711.lean",
           "bytes": 934,
           "sha256": "b36fc617cb4db17c148b2c7f0a277cc0d1abb9a0a3081060186c50da070e1ba2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-389789",
+      "title": "Missing Detail in Construction of \u00c9tale Fundamental Group",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326328",
+      "pr_number": 326328,
+      "merged_at": "2026-12-22T10:22:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-389789.lean",
+          "bytes": 794,
+          "sha256": "596cc849b7c6756ef0615cb19952adc44042c9f7f4ea78c323c1903936af9150"
         }
       ]
     },
@@ -58729,6 +59037,28 @@
           "path": "proofs/mo-394485.lean",
           "bytes": 7557,
           "sha256": "a8ecbe6033849f34d881772a10b5f135f69286ec61a8a4ff5abd0d020b413813"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-394719",
+      "title": "When is replacing the prefix of an angled internal address a valid operation?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326326",
+      "pr_number": 326326,
+      "merged_at": "2026-12-22T10:22:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T10:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-394719.lean",
+          "bytes": 45958,
+          "sha256": "235380f5687e86850a11d01a99628b0dc9f114a5353fa013f7988802b6fa9d07"
         }
       ]
     },
