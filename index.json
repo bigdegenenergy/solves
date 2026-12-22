@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T06:45:03Z",
+  "fetched_at": "2026-12-22T07:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3643,
+  "count": 3647,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -32859,6 +32859,28 @@
       ]
     },
     {
+      "problem_id": "mo-211416",
+      "title": "Combining microlocal Helgason's support and Holmgren's theorem to prove injectivity of limited-angle Radon transform",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325212",
+      "pr_number": 325212,
+      "merged_at": "2026-12-22T06:41:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-211416.lean",
+          "bytes": 12128,
+          "sha256": "a70475b22a3bd03c671d9ff4c78622e76451fed171530966325e62b4d7bfca30"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-211495",
       "title": "What is the importance of convergence of variation of Fourier reconstruction to that of variation of the function?",
       "polarity": "proof",
@@ -33907,6 +33929,28 @@
       ]
     },
     {
+      "problem_id": "mo-223404",
+      "title": "order of elements in a mapping space",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325210",
+      "pr_number": 325210,
+      "merged_at": "2026-12-22T06:48:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-223404.lean",
+          "bytes": 15568,
+          "sha256": "e64cfd0efa283a9e78f46d73457a23b282fb3abea0343f829a499dcf77080a67"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-223452",
       "title": "Proving Richardson's theorem for constants",
       "polarity": "proof",
@@ -34079,6 +34123,28 @@
           "path": "proofs/mo-224658.lean",
           "bytes": 952,
           "sha256": "a26c4edb6befc523f785ea1e8a230577993120befa192c63c7c1d6c3073822a6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-224756",
+      "title": "Infinitesimally small elements in extensions of models of model-complete theories",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325186",
+      "pr_number": 325186,
+      "merged_at": "2026-12-22T06:41:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-224756.lean",
+          "bytes": 2635,
+          "sha256": "c4777e289d37f999bbf21e3d3ef149f5887babd6f9d6156fd907462062783385"
         }
       ]
     },
@@ -34929,6 +34995,28 @@
           "path": "proofs/mo-233369.R2.H1.lean",
           "bytes": 2808,
           "sha256": "cbfd5daefa6bef5459c64901906bf41a6ab3a8bea3c74ce4e835a7f52f10d5c5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-23341",
+      "title": "An inequality for certain characters",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325209",
+      "pr_number": 325209,
+      "merged_at": "2026-12-22T06:48:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-23341.lean",
+          "bytes": 1956,
+          "sha256": "ca487ff911f43f036f7b11bf0a0f427247481f6ef8acc7f2ba688f66e71502f2"
         }
       ]
     },
