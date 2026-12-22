@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T02:15:04Z",
+  "fetched_at": "2026-12-22T02:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3601,
+  "count": 3604,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -4139,6 +4139,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4.R1.H2.R1.H4.R1.H4.lean",
           "bytes": 422321,
           "sha256": "943e549795db24b4e5e11190af4772b3a363a577502c61365d60d67f51ce3149"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4.R1.H3.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4.R1.H3.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/304898",
+      "pr_number": 304898,
+      "merged_at": "2026-12-21T04:20:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T02:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4.R1.H3.R1.H1.R1.H1.lean",
+          "bytes": 448143,
+          "sha256": "71719371a90339d16e1dc64f500719d80258ea04ab3df1ce515c56d89a03157e"
         }
       ]
     },
@@ -40761,6 +40783,28 @@
       ]
     },
     {
+      "problem_id": "mo-282393",
+      "title": "QF-3 monoid algebras",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity4",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324447",
+      "pr_number": 324447,
+      "merged_at": "2026-12-22T02:23:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T02:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-282393.lean",
+          "bytes": 99136,
+          "sha256": "588164d461a4b44c87213a6886c78f40fb158572674e1949aaefa32443e644e6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-28277",
       "title": "Differential operators preserving the space of harmonic functions (aka higher symmetries of the Laplacian)",
       "polarity": "proof",
@@ -56987,6 +57031,28 @@
           "path": "proofs/mo-401067.lean",
           "bytes": 11221,
           "sha256": "c1632ab77fb4f21ef0bacef889441bb68e7c0434054ac1a6830b1849f33507b2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-401099",
+      "title": "Do rationally contractible presheaves have rationally contractible injective resolution",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324193",
+      "pr_number": 324193,
+      "merged_at": "2026-12-22T02:19:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T02:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-401099.lean",
+          "bytes": 12951,
+          "sha256": "b0588897beee4cae68baa88d7a0d9f0e078aac8642b7f6d2432330851ecd946f"
         }
       ]
     },
