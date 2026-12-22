@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T16:30:04Z",
+  "fetched_at": "2026-12-22T16:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3802,
+  "count": 3807,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -66533,6 +66533,28 @@
       ]
     },
     {
+      "problem_id": "mo-444125",
+      "title": "Detail in Perelman's proof of the soul conjecture",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/328612",
+      "pr_number": 328612,
+      "merged_at": "2026-12-22T16:42:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-444125.lean",
+          "bytes": 2572,
+          "sha256": "1788e397c71977b9894a539f52b002084462805f105ad516e932755e102f7bbb"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-444152",
       "title": "Initial cones, terminal cocones",
       "polarity": "proof",
@@ -72299,6 +72321,28 @@
       ]
     },
     {
+      "problem_id": "mo-489655",
+      "title": "Intrinsic way of deriving vertical and horizontal lifts on $TM$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/328610",
+      "pr_number": 328610,
+      "merged_at": "2026-12-22T16:42:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-489655.lean",
+          "bytes": 6886,
+          "sha256": "36cb7f0f8839ad1a98757e68ddccd73a3e2fdb5e412d448b55cd6c64efa02970"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-489762",
       "title": "Non-topological obstructions to extending the gauge transformation",
       "polarity": "proof",
@@ -75393,6 +75437,28 @@
       ]
     },
     {
+      "problem_id": "mo-512906",
+      "title": "Explicit constructions of intersection cohomology classes",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/328555",
+      "pr_number": 328555,
+      "merged_at": "2026-12-22T16:38:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-512906.lean",
+          "bytes": 7471,
+          "sha256": "e710282dff63b9f937eccbf3e2faf09143940070057e8278eca82771b05fb6e8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-513186",
       "title": "\"Where-schemes\" for properties of morphisms",
       "polarity": "proof",
@@ -78147,6 +78213,28 @@
       ]
     },
     {
+      "problem_id": "mo-85984",
+      "title": "Density of strictly ergodic measures in the d-bar topology",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "antigravity4",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/328359",
+      "pr_number": 328359,
+      "merged_at": "2026-12-22T16:38:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-85984.lean",
+          "bytes": 125612,
+          "sha256": "87fb6b317bdb6237739a0a9bfa09d4dfa7b00f22f17372e0a2ab548daaf35f72"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-86316",
       "title": "How to argue about state transitions?",
       "polarity": "proof",
@@ -78469,6 +78557,28 @@
           "path": "proofs/mo-88569.lean",
           "bytes": 11739,
           "sha256": "381cdc2a8a41be2c6b1f402464d913144e409f1ac55f4f062a8180dc51be1a1a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-88611",
+      "title": "Decomposition of an integral operator into a composition",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "antigravity",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/328240",
+      "pr_number": 328240,
+      "merged_at": "2026-12-22T16:28:25.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-88611.lean",
+          "bytes": 7930,
+          "sha256": "74ad224e1a3fbc3f694f44f4a41bde4afe334b2994675746cfd6c6a270aab968"
         }
       ]
     },
