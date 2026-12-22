@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T04:45:03Z",
+  "fetched_at": "2026-12-22T05:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3609,
+  "count": 3615,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -13207,6 +13207,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324690",
+      "pr_number": 324690,
+      "merged_at": "2026-12-22T04:41:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T05:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 139078,
+          "sha256": "c1049fc407ef99ec7245d8b5b6da5e2919719191d99988c525abcf4219d481f8"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1",
       "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2",
       "polarity": "proof",
@@ -13449,6 +13471,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324783",
+      "pr_number": 324783,
+      "merged_at": "2026-12-22T04:54:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T05:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 25211,
+          "sha256": "76c2d35cadc6074344e2308ae75eb34ab18b20568e95a5d77d250d1d79ebfc1a"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1",
       "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H3",
       "polarity": "proof",
@@ -13467,6 +13511,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1.lean",
           "bytes": 110881,
           "sha256": "d2d61afe92cc5e3e02443d7a1c41b4cd58f7bb271a6561be95dbb3e51312fe30"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324784",
+      "pr_number": 324784,
+      "merged_at": "2026-12-22T04:54:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T05:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+          "bytes": 109681,
+          "sha256": "f00976411949a37dc08708ef38748987da7763399e72ece47eb293bd464ece60"
         }
       ]
     },
@@ -61813,6 +61879,28 @@
       ]
     },
     {
+      "problem_id": "mo-433666",
+      "title": "Decidability of theory of modules over a ring of finite representation type",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324684",
+      "pr_number": 324684,
+      "merged_at": "2026-12-22T04:40:22.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T05:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-433666.lean",
+          "bytes": 1013,
+          "sha256": "aad8afff7a22ee9a70ec9a3634cc7f46dacab729af8b378b5b4bf6560f559917"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-434115",
       "title": "The initial sigma-algebra on the dual of a Banach lattice",
       "polarity": "proof",
@@ -63399,6 +63487,28 @@
           "path": "proofs/mo-446095.lean",
           "bytes": 9033,
           "sha256": "91a552c3b692aaeda81d16ba1feda2c89712de11e59b832bacfaa575a552851c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-446272",
+      "title": "Crepant resolution of quotient singularities",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324770",
+      "pr_number": 324770,
+      "merged_at": "2026-12-22T04:49:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T05:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-446272.lean",
+          "bytes": 5288,
+          "sha256": "7847852da4dd1a2b77d45f22db373d3be93667ba599b899114f1d8667e6f1cb8"
         }
       ]
     },
@@ -66155,6 +66265,28 @@
           "path": "proofs/mo-469330.R1.H1.lean",
           "bytes": 2822,
           "sha256": "41aeabb230482893c8b5a8f86e6f2db4c06be7b8879caab7c8cee61cc6bef2c6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-469530",
+      "title": "How to multiply dots with Young idempotents in the degenerate affine Hecke algebra (type A)",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/324778",
+      "pr_number": 324778,
+      "merged_at": "2026-12-22T04:49:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T05:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-469530.lean",
+          "bytes": 6809,
+          "sha256": "e0d7c475d3a52658e210405409ffdec9305aea960e8bd2cc14ccf2eb265829f6"
         }
       ]
     },
