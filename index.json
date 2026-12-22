@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T07:45:04Z",
+  "fetched_at": "2026-12-22T08:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3670,
+  "count": 3674,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -5771,6 +5771,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H3.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325504",
+      "pr_number": 325504,
+      "merged_at": "2026-12-22T07:46:25.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:00:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H3.R1.H3.lean",
+          "bytes": 414358,
+          "sha256": "da291689225ad84c2669bbf8660a6b53ac299bea4fa5ea73ac86fc42f42b235c"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H4.R1.H1",
       "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.R1.H4",
       "polarity": "proof",
@@ -6075,6 +6097,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H2.R1.H4.R1.H2.lean",
           "bytes": 419989,
           "sha256": "f450eb935be97a51c60d6d150000036ddc78befd0af3c439b4772118b35c9425"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H3.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325508",
+      "pr_number": 325508,
+      "merged_at": "2026-12-22T07:47:22.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:00:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.lean",
+          "bytes": 420188,
+          "sha256": "801bf1657b56ea8f63c15788fb0bcfc428cfd70434598e4224d34381b27097bc"
         }
       ]
     },
@@ -26457,6 +26501,28 @@
       ]
     },
     {
+      "problem_id": "mo-133135",
+      "title": "3 manifolds with diffeomorphic unit tangent bundles",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325581",
+      "pr_number": 325581,
+      "merged_at": "2026-12-22T07:51:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-133135.lean",
+          "bytes": 1406,
+          "sha256": "d70bed9607cffa612d04a8ae2a80eb52c0e647d60fefcc7f4560378fb6cb05ad"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-133154",
       "title": "Embedding tower in low codimension",
       "polarity": "proof",
@@ -26713,6 +26779,28 @@
           "path": "proofs/mo-135115.lean",
           "bytes": 4434,
           "sha256": "791f524019012589902f3ba052672258c6b0905a5bc1abc3103a867096dfa7d4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-135173",
+      "title": "Can we prove that there are countably many isomorphism classes of compact Lie groups without the classification of simple Lie algebras?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/325579",
+      "pr_number": 325579,
+      "merged_at": "2026-12-22T07:51:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T08:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-135173.lean",
+          "bytes": 170,
+          "sha256": "f9af2485d34fead0d67d5e01a85c6e4712abd81de1e5e3dca71e236a97e67cfd"
         }
       ]
     },
