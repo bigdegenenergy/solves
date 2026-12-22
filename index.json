@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T22:45:04Z",
+  "fetched_at": "2026-12-22T23:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4153,
+  "count": 4164,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -31797,6 +31797,28 @@
       ]
     },
     {
+      "problem_id": "mo-108451",
+      "title": "How do you get algebraic models for modular/shimura curves?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332920",
+      "pr_number": 332920,
+      "merged_at": "2026-12-22T22:50:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-108451.lean",
+          "bytes": 8081,
+          "sha256": "87f8f7861cfdcfbb4a5041d87d01305685598e1cb8f3783e261ab95e1931051f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-108670",
       "title": "Additive functors preserving quasi-isomorphism",
       "polarity": "proof",
@@ -39087,6 +39109,28 @@
       ]
     },
     {
+      "problem_id": "mo-191073",
+      "title": "Pathological behavior of Lie algebra under a map of abelian schemes",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332851",
+      "pr_number": 332851,
+      "merged_at": "2026-12-22T22:42:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-191073.lean",
+          "bytes": 2650,
+          "sha256": "a33b5ad239f5caae3d3e486b9cc8b1d86cba5eeee4f7128238bb8cf8e7a4baaa"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-191668",
       "title": "Isometries of Compact Semisimple Lie Groups",
       "polarity": "proof",
@@ -43665,6 +43709,28 @@
       ]
     },
     {
+      "problem_id": "mo-23448",
+      "title": "Gauss manin connection under base change?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332846",
+      "pr_number": 332846,
+      "merged_at": "2026-12-22T22:42:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-23448.lean",
+          "bytes": 1005,
+          "sha256": "30dc57b9d7c6e4e30f0214953d7f3361b9138ea733a51d101afbedb717f33fcb"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-234567",
       "title": "Sheaf on a filtered topological space?",
       "polarity": "proof",
@@ -44747,6 +44813,28 @@
           "path": "proofs/mo-243973.lean",
           "bytes": 37805,
           "sha256": "7fa298f2a7af76ede6e3a635e4b07991b678e6907b74f097a61e8c2d2229d97f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-244041",
+      "title": "Tropical self intersection number of boundary divisor on toroidal embedding",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332852",
+      "pr_number": 332852,
+      "merged_at": "2026-12-22T22:46:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-244041.lean",
+          "bytes": 2752,
+          "sha256": "423351fb2690a9f20ea233a154ec47585620302fc94a311f73c8f39512c456cd"
         }
       ]
     },
@@ -46711,6 +46799,28 @@
       ]
     },
     {
+      "problem_id": "mo-260814",
+      "title": "Torsionfree crystalline cohomology implies torsionfree etale cohomology?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332898",
+      "pr_number": 332898,
+      "merged_at": "2026-12-22T22:42:08.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-260814.lean",
+          "bytes": 3132,
+          "sha256": "e1f2e2057e09bb5ad847e773ea1a96e67c081011b1d444588227f9227fa31ded"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-26108",
       "title": "Ring objects in the category of cocommutative coalgebras (aka Hopf rings).",
       "polarity": "proof",
@@ -47009,6 +47119,28 @@
           "path": "proofs/mo-262805.lean",
           "bytes": 4904,
           "sha256": "4d68ba141b71112157ff03508479a72fba8bb887ccef96b51986197fd673de90"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-262815",
+      "title": "Isomorphism classes of gerbes over picard stacks",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332923",
+      "pr_number": 332923,
+      "merged_at": "2026-12-22T22:49:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-262815.lean",
+          "bytes": 4297,
+          "sha256": "d0b8f5b1ece647d120d6fa0ee1df99fd11d9a5f7a8d7c8afbac3d702f6244a0a"
         }
       ]
     },
@@ -54979,6 +55111,28 @@
       ]
     },
     {
+      "problem_id": "mo-312514",
+      "title": "Explicit algebraic constructions of Parshin covers",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332847",
+      "pr_number": 332847,
+      "merged_at": "2026-12-22T22:42:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-312514.lean",
+          "bytes": 14981,
+          "sha256": "86e8c7ebaa8c5dd6771970247e4772c18296012d9939256b1735a2cbd8baa320"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-312542",
       "title": "von Neumann regular ring homomorphisms",
       "polarity": "proof",
@@ -60739,6 +60893,28 @@
       ]
     },
     {
+      "problem_id": "mo-353925",
+      "title": "When is the symplectic reduction of an action reduced?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332919",
+      "pr_number": 332919,
+      "merged_at": "2026-12-22T22:46:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-353925.lean",
+          "bytes": 4818,
+          "sha256": "d506a09a3bf8bf78efa0c031e67091a2ed36e1550e072f801c3dc1f59ed17d8e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-354183",
       "title": "Cohomology with group ring coefficients and compact support",
       "polarity": "proof",
@@ -63555,6 +63731,28 @@
           "path": "proofs/mo-371297.R2.H1.lean",
           "bytes": 965,
           "sha256": "3a77cae47fc0ea7f5e6571df6273e9582fdc3eade602e0b4e487affe28eaaee7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-371697",
+      "title": "Obstruction theory for hypersurfaces using T1 Lifting?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332918",
+      "pr_number": 332918,
+      "merged_at": "2026-12-22T22:46:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-371697.lean",
+          "bytes": 1508,
+          "sha256": "7b6ed86a2c883e2752f01db22ae064cbc824b171716a7e4f4c5f35eb259dd070"
         }
       ]
     },
@@ -76531,6 +76729,28 @@
       ]
     },
     {
+      "problem_id": "mo-46415",
+      "title": "A Hodge substructure with ''nice' weight factors that does not correspond to a mixed submotif?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332848",
+      "pr_number": 332848,
+      "merged_at": "2026-12-22T22:42:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-46415.lean",
+          "bytes": 1947,
+          "sha256": "f60ca5964a74f7ee92d0421699015b90f57ae2a57041a123ec99be454984c774"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-464220",
       "title": "Splitting of normal bundle exact sequence and Holomorphic neighbourhood retract",
       "polarity": "proof",
@@ -76787,6 +77007,28 @@
           "path": "proofs/mo-466405.lean",
           "bytes": 789,
           "sha256": "d623396651f14007e6267a4b6aa79fbae2b073afefe31cdde82748592b41d6ad"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-466874",
+      "title": "Higher-order equivalence of ordinals",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332827",
+      "pr_number": 332827,
+      "merged_at": "2026-12-22T22:42:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-466874.lean",
+          "bytes": 95670,
+          "sha256": "276e89ea78f2825bd7ecd1ee6c0aca4b280ad313f0437864b48e8fec8c5ba020"
         }
       ]
     },
