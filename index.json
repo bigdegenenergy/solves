@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T11:30:04Z",
+  "fetched_at": "2026-12-22T11:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 3754,
+  "count": 3758,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -56877,6 +56877,28 @@
       ]
     },
     {
+      "problem_id": "mo-379277",
+      "title": "Classifying space induces a equivalence of categories between $\\operatorname{PBun}_G(M)$ and $\\Pi(M,BG)$ for finite groups $G$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326799",
+      "pr_number": 326799,
+      "merged_at": "2026-12-22T11:39:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T11:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-379277.lean",
+          "bytes": 9673,
+          "sha256": "2af979e6831b9eac98dd2cba29be6c729e327f4c9f0c24cbb1892815c90a753a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-379524",
       "title": "What is the combinatorial rule from the array of integers to the semistandard Young tableau?",
       "polarity": "proof",
@@ -66763,6 +66785,28 @@
       ]
     },
     {
+      "problem_id": "mo-450746",
+      "title": "How closely do ordinal collapsing functions relate to Skolem hulls?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326772",
+      "pr_number": 326772,
+      "merged_at": "2026-12-22T11:26:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T11:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-450746.lean",
+          "bytes": 2096,
+          "sha256": "f1a8d21d948f7dcf296c1a3370b10970730a04f1893bfcfa41f61574b0620ee3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-450790",
       "title": "Lifting a semicommutative von Neumann algebra into an algebra of operator-valued functions",
       "polarity": "proof",
@@ -69313,6 +69357,28 @@
           "path": "proofs/mo-472522.lean",
           "bytes": 2681,
           "sha256": "35cb791c0565af9aee2411f31f485d545d3ab840a8eb96c24791c11a6786ba8c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-472595",
+      "title": "Stability of H\u00f6lder constants of frozen It\u00f4 stochastic integrals",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326771",
+      "pr_number": 326771,
+      "merged_at": "2026-12-22T11:33:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T11:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-472595.lean",
+          "bytes": 31194,
+          "sha256": "e62309f87c644e43f93a9a3d6b722ef1c66cfef2236b4ae5d4c1ad12399244c0"
         }
       ]
     },
@@ -75397,6 +75463,28 @@
           "path": "proofs/mo-61072.lean",
           "bytes": 6923,
           "sha256": "29824b98c4a44b696d771550bbfaa78111bfe625b9a43e0bb6a3c5d701eae6fe"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-61136",
+      "title": "Can the solution manifold for an exterior differential system be represented using alternating multivectors?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/326770",
+      "pr_number": 326770,
+      "merged_at": "2026-12-22T11:25:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T11:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-61136.lean",
+          "bytes": 6671,
+          "sha256": "a500ceda0715c732a5fac3a8c36260637e48d9c8fb8c2838c5989975b09ae8a1"
         }
       ]
     },
