@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-22T23:00:03Z",
+  "fetched_at": "2026-12-22T23:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4164,
+  "count": 4170,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -26099,6 +26099,28 @@
       ]
     },
     {
+      "problem_id": "Erdos19.erdos_19.variants.large_n.R2.H1.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.variants.large_n.R2.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333117",
+      "pr_number": 333117,
+      "merged_at": "2026-12-22T23:03:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:15:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.variants.large_n.R2.H1.R1.H1.lean",
+          "bytes": 430364,
+          "sha256": "1e5da999c85e77ad73c48f5dae6a6d9800b7cc9d62638e6bacb29e7e188a9855"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos19.erdos_19.variants.large_n.R2.H2",
       "title": "Step H2 of Erd\u0151s Problem 19 \u2014 large n",
       "polarity": "proof",
@@ -31969,6 +31991,28 @@
           "path": "proofs/mo-109309.lean",
           "bytes": 62199,
           "sha256": "7bc326c7a26190167ab8b78e505b49516028324cdfd58db780a7c7af05f1561b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-109443",
+      "title": "Fourier transform of $e^{it|\\xi|^{\\alpha}}$",
+      "polarity": "proof",
+      "points": 4,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/296625",
+      "pr_number": 296625,
+      "merged_at": "2026-12-20T21:49:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-109443.lean",
+          "bytes": 148840,
+          "sha256": "13e0d03761000326a474b3361d79122034572e5ec6ec2e04811b91122147fc0e"
         }
       ]
     },
@@ -55959,6 +56003,28 @@
       ]
     },
     {
+      "problem_id": "mo-316715",
+      "title": "Deformation invariance of homotopy type",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332991",
+      "pr_number": 332991,
+      "merged_at": "2026-12-22T22:59:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-316715.lean",
+          "bytes": 4796,
+          "sha256": "cdabb070701a2badd6bf972f1791d996db463fa0783bbc68b99dc00474b2746d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-316740",
       "title": "Is it true that all smooth group schemes can be deformed?",
       "polarity": "disproof",
@@ -60959,6 +61025,28 @@
       ]
     },
     {
+      "problem_id": "mo-354488",
+      "title": "Weight 3 modular form associated to singular abelian surfaces?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "antigravity",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332990",
+      "pr_number": 332990,
+      "merged_at": "2026-12-22T22:58:53.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-354488.lean",
+          "bytes": 2915,
+          "sha256": "163d85f0791f93e644811fca9fda26109a97ee713455c743a4611c6f602566d8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-354567",
       "title": "Influence of cardinal characteristics on nonstandard analysis?",
       "polarity": "proof",
@@ -62895,6 +62983,28 @@
           "path": "proofs/mo-366503.lean",
           "bytes": 4427,
           "sha256": "32efec3b9d277bb99a486f9290d7ffb4a1570cd178e8bb07de3f02bdfb5bcf61"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-366636",
+      "title": "Completion/Compactification of a K\u00e4hler metric on $\\mathbb C^2$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-4-carbon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333058",
+      "pr_number": 333058,
+      "merged_at": "2026-12-22T22:59:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-366636.lean",
+          "bytes": 177264,
+          "sha256": "ffe6bbf50bceba24d09cdacfffe50e0590f04c06a3f70d97fa26645f0ab3b2ff"
         }
       ]
     },
@@ -67331,6 +67441,28 @@
           "path": "proofs/mo-395011.lean",
           "bytes": 38190,
           "sha256": "d770512803919ded6df5de8d0447e0a63c969ea52ba3f5d37d74aa77afec857f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-395553",
+      "title": "Class of a linear series in the Chow ring of $\\operatorname{Sym}^d(C)$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/333039",
+      "pr_number": 333039,
+      "merged_at": "2026-12-22T22:59:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-22T23:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-395553.lean",
+          "bytes": 2443,
+          "sha256": "60982172e646eb2177f98b5ca2b1c95a9439b4aebd22253ef649be83b1627378"
         }
       ]
     },
