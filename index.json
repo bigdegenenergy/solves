@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T06:45:03Z",
+  "fetched_at": "2026-12-23T07:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4483,
+  "count": 4506,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -10233,6 +10233,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean",
           "bytes": 293047,
           "sha256": "b37083c46a2e9d2a5d2e13933e281032f2c938106ab3d595f36ed7c63be036dd"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/319261",
+      "pr_number": 319261,
+      "merged_at": "2026-12-22T20:51:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 81076,
+          "sha256": "4f6d339fa8a89e7f8b5723dc46765e94ae795727643c51868dcf7831e11d24d8"
         }
       ]
     },
@@ -31819,6 +31841,28 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_16.R2.H3.R3.H2.R1.H1",
+      "title": "Step H1 of Green14.W_3_16.R2.H3.R3.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338936",
+      "pr_number": 338936,
+      "merged_at": "2026-12-23T06:47:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_16.R2.H3.R3.H2.R1.H1.lean",
+          "bytes": 23790,
+          "sha256": "f04d9362a4669963cca115d95f7ffd62bd95054112f6a07b6ef076756bab463b"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R1.H2.R2.H1",
       "title": "Step H1 of Green14.W_3_17.R1.H2",
       "polarity": "proof",
@@ -31859,6 +31903,28 @@
           "path": "proofs/Green14.W_3_17.R1.H2.R2.H2.lean",
           "bytes": 498421,
           "sha256": "ab8f4e9ab562aa7f97997c74dfd786ab5ce0a6702bbc6d65684cbb8dae19c6ab"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R1.H2.R2.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338953",
+      "pr_number": 338953,
+      "merged_at": "2026-12-23T06:47:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H2.lean",
+          "bytes": 134829,
+          "sha256": "a324eb3d5cd3d7b7af92b1fca7980892472e6d2bacc822779aaf8dfc684b9feb"
         }
       ]
     },
@@ -44891,6 +44957,28 @@
       ]
     },
     {
+      "problem_id": "mo-19408",
+      "title": "Singularities of Hilbert scheme of points on a surface",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338947",
+      "pr_number": 338947,
+      "merged_at": "2026-12-23T06:47:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-19408.lean",
+          "bytes": 1706,
+          "sha256": "2d357ae41193a7720cf98bf71d5cb1ef0d402487d471029494a1ccfa56a11eb8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-194247",
       "title": "Equalizer in Free groups",
       "polarity": "proof",
@@ -49211,6 +49299,28 @@
       ]
     },
     {
+      "problem_id": "mo-233677",
+      "title": "Motivic cohomology of a point",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338944",
+      "pr_number": 338944,
+      "merged_at": "2026-12-23T06:47:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-233677.lean",
+          "bytes": 1500,
+          "sha256": "5705b6f077bd292459bfeba97bd054570921c386170e08dca185a5b389956e58"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-233773",
       "title": "Is there an easy way to convert a non-deterministic optimal policy to a deterministic optimal policy for a given MDP?",
       "polarity": "proof",
@@ -49573,6 +49683,28 @@
           "path": "proofs/mo-236100.lean",
           "bytes": 489,
           "sha256": "6e8911fa5cad70254beefa55190ba0bf44ceec6a68928b8c17d99cb84c197f9b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-236125",
+      "title": "Topological localization of (infinite) inverse limits",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338946",
+      "pr_number": 338946,
+      "merged_at": "2026-12-23T06:47:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-236125.lean",
+          "bytes": 1598,
+          "sha256": "6f257f922b90c6cf2536ee132f044ad717ac1963c7bd01c38b936426239fbc41"
         }
       ]
     },
@@ -50925,6 +51057,28 @@
           "path": "proofs/mo-247897.lean",
           "bytes": 3038,
           "sha256": "a18badb6d559a74636943ba410ab55a99c77b7dd055714f313f47e6e5830f32c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-247913",
+      "title": "Smooth submersions - smallest universal subclass of regular epimorphisms?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339050",
+      "pr_number": 339050,
+      "merged_at": "2026-12-23T06:54:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-247913.lean",
+          "bytes": 66321,
+          "sha256": "8bb93d64c540d16049e7d2ca2bdcd381be5eeecaf1266ddea698eed38f8f5cba"
         }
       ]
     },
@@ -53525,6 +53679,28 @@
           "path": "proofs/mo-265408.lean",
           "bytes": 1204,
           "sha256": "be4bed68e37a662b85abb37c80462dd24927da1af6b87fa8725ea6099f15b494"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-265462",
+      "title": "What are regular epimorphisms of coalgebras?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity4",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338972",
+      "pr_number": 338972,
+      "merged_at": "2026-12-23T06:50:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-265462.lean",
+          "bytes": 116247,
+          "sha256": "8f07ddc6d589f9cc8c5da5b6850c8b2adee3cccd407850fda2208bb00120da0f"
         }
       ]
     },
@@ -59569,6 +59745,28 @@
       ]
     },
     {
+      "problem_id": "mo-302702",
+      "title": "Local coefficients system",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339012",
+      "pr_number": 339012,
+      "merged_at": "2026-12-23T06:54:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-302702.lean",
+          "bytes": 7448,
+          "sha256": "6c15c9f934dcc8029df5e7fc60dddd872a6ae3daf89be3b7a918a1a8b0c338db"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-302981",
       "title": "Categorical features of Hilbert spaces",
       "polarity": "proof",
@@ -64803,6 +65001,28 @@
       ]
     },
     {
+      "problem_id": "mo-338588",
+      "title": "Which endomorphisms of the Tate module of an abelian variety are \"algebraic\"?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338976",
+      "pr_number": 338976,
+      "merged_at": "2026-12-23T06:50:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-338588.lean",
+          "bytes": 1912,
+          "sha256": "ff39d123b735152dda8ccd31a5065354625a86cb0ef30aeed1df05561de0627a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-338595",
       "title": "Holonomy map on a connected manifold determines the connection and the bundle",
       "polarity": "proof",
@@ -67227,6 +67447,28 @@
       ]
     },
     {
+      "problem_id": "mo-356181",
+      "title": "Weakly symmetric rings and derived equivalences",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339011",
+      "pr_number": 339011,
+      "merged_at": "2026-12-23T06:54:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-356181.lean",
+          "bytes": 4804,
+          "sha256": "41eb41d65d33d9086986234fbcf4c27eb62c06c56a6aefc686140b57f8517a53"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-356444",
       "title": "Conceptual definition of derived functors allowing for quick proof of comparison theorems for sheaf cohomology",
       "polarity": "proof",
@@ -69163,6 +69405,28 @@
           "path": "proofs/mo-368414.lean",
           "bytes": 229430,
           "sha256": "f13ea6e5d94b7d4cb488c82a58ba6281909215ac0c2b98203d9ef07bf5a7d4b7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-368426",
+      "title": "Distribution of rational points in the real locus of a planar algebraic curve",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338971",
+      "pr_number": 338971,
+      "merged_at": "2026-12-23T06:50:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-368426.lean",
+          "bytes": 8427,
+          "sha256": "d0843264a092336789637653d0fa96b0401056fa1f88e58be120638f4e8d841d"
         }
       ]
     },
@@ -76635,6 +76899,28 @@
       ]
     },
     {
+      "problem_id": "mo-419193",
+      "title": "Do we really need degeneracies for spectral sequence of homotopy simplicial chain complex?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity4",
+      "model": "gemini-4-neon",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338977",
+      "pr_number": 338977,
+      "merged_at": "2026-12-23T06:50:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-419193.lean",
+          "bytes": 185075,
+          "sha256": "49dbde0a8a108135af238caee0ae4e271508e04d06c69136e82cf348bc8eefe8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-419631",
       "title": "Permuting subgroups with the same finite index",
       "polarity": "proof",
@@ -76761,6 +77047,28 @@
           "path": "proofs/mo-420394.lean",
           "bytes": 2949,
           "sha256": "8022a5c3a27819f791a1a173811fb1e39f23b3d7a5be6619ca1e1aca75dd6de7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-420403",
+      "title": "Question about spin map",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339009",
+      "pr_number": 339009,
+      "merged_at": "2026-12-23T06:54:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-420403.lean",
+          "bytes": 4936,
+          "sha256": "8837222438908817c0cbbc8f620b0d277a31311efe6670c5000fc8e9324df796"
         }
       ]
     },
@@ -77149,6 +77457,28 @@
           "path": "proofs/mo-423223.R1.H1.lean",
           "bytes": 9786,
           "sha256": "8cf1284833bb71b373a7b505370204c704931749b6a9ae6f97c3a4d8912007ac"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-423530",
+      "title": "The index of an order defined by a binary form",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339049",
+      "pr_number": 339049,
+      "merged_at": "2026-12-23T06:54:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-423530.lean",
+          "bytes": 69917,
+          "sha256": "e1d0f9f082eec30cc5ac0f772a88a6b49d571b97fad2c2b831d1b734cdf97511"
         }
       ]
     },
@@ -77563,6 +77893,28 @@
           "path": "proofs/mo-425515.lean",
           "bytes": 6394,
           "sha256": "188c8ff4161d378b7b2dae14d9ab70c243ef954c74bed78d09eab97056f1826f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-425757",
+      "title": "p-adic Hecke operators in the Iwahori-Hecke algebra $C_c(J\\backslash G(F)/J)$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339010",
+      "pr_number": 339010,
+      "merged_at": "2026-12-23T06:54:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-425757.lean",
+          "bytes": 96081,
+          "sha256": "43b95a860451baefda2c8c1e72550654d8b2698deccba2d68279f254448e4e77"
         }
       ]
     },
@@ -80935,6 +81287,28 @@
       ]
     },
     {
+      "problem_id": "mo-44707",
+      "title": "Connections in double categories",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "antigravity2",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338974",
+      "pr_number": 338974,
+      "merged_at": "2026-12-23T06:50:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-44707.lean",
+          "bytes": 44422,
+          "sha256": "afd82db7e82d30e82f68948030f730a52f99e57c2d177fb87fa275e9767f3440"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-447306",
       "title": "Does this code have a name?",
       "polarity": "disproof",
@@ -82999,6 +83373,28 @@
       ]
     },
     {
+      "problem_id": "mo-463542",
+      "title": "Hodge coniveaux of Calabi-Yau manifolds",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339008",
+      "pr_number": 339008,
+      "merged_at": "2026-12-23T06:54:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-463542.lean",
+          "bytes": 6657,
+          "sha256": "dd6408dee9b92aeae080aa1aec9b2b2ff2aa46190f3a86fe31e0c0ad340b1970"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-463705",
       "title": "Finitely presentable objects in the categories of algebras of $\\infty$-algebraic theories",
       "polarity": "proof",
@@ -84381,6 +84777,28 @@
           "path": "proofs/mo-473163.lean",
           "bytes": 47757,
           "sha256": "f98b09467b2a0e5dead5a9f6e35d297d7327e342eb34fa9312da06bd96d71fce"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-473188",
+      "title": "Trace map on Ext group",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338975",
+      "pr_number": 338975,
+      "merged_at": "2026-12-23T06:50:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-473188.lean",
+          "bytes": 7474,
+          "sha256": "c46fe68762fc291e67f9c5d0da97f22d9398daad79d0367f85b3ee6aec497b18"
         }
       ]
     },
@@ -87245,6 +87663,28 @@
       ]
     },
     {
+      "problem_id": "mo-497035",
+      "title": "Two questions about the Goeritz group",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338945",
+      "pr_number": 338945,
+      "merged_at": "2026-12-23T06:47:02.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-497035.lean",
+          "bytes": 945,
+          "sha256": "7a6665f17d62648b1f675bb4b80e3ca21ca4ba455d246082d6c40e7867393ad7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-497559",
       "title": "Convergence question on quadratic variation",
       "polarity": "proof",
@@ -88833,6 +89273,28 @@
           "path": "proofs/mo-506883.lean",
           "bytes": 58883,
           "sha256": "5a55467f36dc9c322a073b698c843c500510e8869d69e1b1866cfcda4013a64d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-507048",
+      "title": "Extending group structure",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338973",
+      "pr_number": 338973,
+      "merged_at": "2026-12-23T06:50:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-507048.lean",
+          "bytes": 1696,
+          "sha256": "671fd1c7fe79ed3b586658b628220f8eaa15d2fa7acffff7e8b21958c5a9ae44"
         }
       ]
     },
@@ -91087,6 +91549,28 @@
       ]
     },
     {
+      "problem_id": "mo-67051",
+      "title": "$Ext$ functor, filtered complexes and spectral sequences",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339016",
+      "pr_number": 339016,
+      "merged_at": "2026-12-23T06:54:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-67051.lean",
+          "bytes": 13291,
+          "sha256": "21849364bd647e009939f1c9b1a49b3ff410b4eb614a46831e7b05e0f0b1af8c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-67112",
       "title": "On homeomorphic compact connected topological groups",
       "polarity": "disproof",
@@ -93121,6 +93605,28 @@
           "path": "proofs/mo-92855.lean",
           "bytes": 8331,
           "sha256": "1679a4bf6647e9a06aa89315ee641e617902b1eb3d3529fcd2283c5b534a9062"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-93177",
+      "title": "Dual Honda systems",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339015",
+      "pr_number": 339015,
+      "merged_at": "2026-12-23T06:54:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-93177.lean",
+          "bytes": 6085,
+          "sha256": "1b3e694d64f8d77a7d67a2a677ecc5d75a68dc0c23cd616f252f2a14fd3a1e45"
         }
       ]
     },
