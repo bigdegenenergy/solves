@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T08:15:04Z",
+  "fetched_at": "2026-12-23T13:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4554,
+  "count": 4582,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -14681,6 +14681,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332052",
+      "pr_number": 332052,
+      "merged_at": "2026-12-23T09:12:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3.R1.H1.lean",
+          "bytes": 382826,
+          "sha256": "e1877b7c5029c45c89851f5bab61e22a55bba431f58ea3be641ab98e5baf0bcf"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3.R1.H2",
       "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3",
       "polarity": "proof",
@@ -14699,6 +14721,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3.R1.H2.lean",
           "bytes": 298095,
           "sha256": "559465157679ad53b75032d32884ab7b82629ed37874cec1a56c1bc48edb3fc7"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/332051",
+      "pr_number": 332051,
+      "merged_at": "2026-12-23T09:20:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3.R1.H3.lean",
+          "bytes": 213427,
+          "sha256": "304f422a0ebafda54f8752466f2bef52e63ae6e74bf6c53347e05eee2720392b"
         }
       ]
     },
@@ -29993,6 +30037,28 @@
       ]
     },
     {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/337311",
+      "pr_number": 337311,
+      "merged_at": "2026-12-23T09:12:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 106494,
+          "sha256": "4749a8114f0beb0985eabc0016853db227f461737852aab92d664b2efc4dbd5a"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1.R1.H3.R1.H1",
       "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H1.R1.H3",
       "polarity": "proof",
@@ -30913,6 +30979,50 @@
           "path": "proofs/Erdos67.erdos_67.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.lean",
           "bytes": 61921,
           "sha256": "705616447c724cdc349607d66b741b5857ec99e4000352b3113ed0447bb335b6"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos67.erdos_67.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos67.erdos_67.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338534",
+      "pr_number": 338534,
+      "merged_at": "2026-12-23T09:16:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos67.erdos_67.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean",
+          "bytes": 277310,
+          "sha256": "cb969aa270c30550b80c365dce8a1f507bf00fe32cabdc4b0e029c7cc65e66f4"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos67.erdos_67.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos67.erdos_67.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338531",
+      "pr_number": 338531,
+      "merged_at": "2026-12-23T09:37:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos67.erdos_67.R2.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 56966,
+          "sha256": "0b5e745fbd889cb9e10cc90f4c4e0f0da038fa1b0cd31eedae21e73e9e87675c"
         }
       ]
     },
@@ -38351,6 +38461,28 @@
       ]
     },
     {
+      "problem_id": "mo-115013",
+      "title": "tangent bundle of the toric variety of the wonderful compactification.",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340535",
+      "pr_number": 340535,
+      "merged_at": "2026-12-23T09:42:14.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-115013.lean",
+          "bytes": 17978,
+          "sha256": "4bc5f1d89e40e28a0b6632e1935207881c200ee555b8da8d32f37a3601451cbd"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-115508",
       "title": "$A_\\infty$-categories and their equivalent dg-categories: the case of $\\mathcal{RH}om(\\mathcal A,\\mathcal B)$",
       "polarity": "proof",
@@ -41969,6 +42101,28 @@
       ]
     },
     {
+      "problem_id": "mo-152569",
+      "title": "What is the role of the (formalized) omega rule in Ramified Analysis?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339534",
+      "pr_number": 339534,
+      "merged_at": "2026-12-23T09:16:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-152569.lean",
+          "bytes": 48169,
+          "sha256": "c01bf2a3aff60b03cd6d815e028489b84588f0f8ffbd60f9b496f730cdb01d12"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-152585",
       "title": "cyclotomic polynomials of given degree",
       "polarity": "proof",
@@ -43919,6 +44073,28 @@
           "path": "proofs/mo-177767.R1.H1.lean",
           "bytes": 1566,
           "sha256": "090a99e11a21a6fef1ab519bb8bab6c57b3caf90e79df3fa26515e748e961e32"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-177921",
+      "title": "Does GKZ's reflexivity theorem imply the Plucker formula?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340680",
+      "pr_number": 340680,
+      "merged_at": "2026-12-23T09:45:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-177921.lean",
+          "bytes": 12889,
+          "sha256": "e45e93527e6acf298a4e607338fb224c62d43a5bebabb2c23db53c8eef379bcc"
         }
       ]
     },
@@ -46051,6 +46227,28 @@
       ]
     },
     {
+      "problem_id": "mo-196720",
+      "title": "Geometric vs combinatorial motives over Spec Z",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340537",
+      "pr_number": 340537,
+      "merged_at": "2026-12-23T09:42:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-196720.lean",
+          "bytes": 16690,
+          "sha256": "3ebc21fb0c2b6fb1924a62181e20668b0df3a97aef7902c8188cbf891474c5cf"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-19678",
       "title": "Regular functions on affine schemes",
       "polarity": "proof",
@@ -46835,6 +47033,28 @@
           "path": "proofs/mo-206792.lean",
           "bytes": 1564,
           "sha256": "8e2b8fce927ba1fdc7335f278c865e8d74d776bc0a233767c59241af07b10935"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-206807",
+      "title": "Is there a program for theory of incompleteness in NP?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340536",
+      "pr_number": 340536,
+      "merged_at": "2026-12-23T09:42:14.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-206807.lean",
+          "bytes": 4758,
+          "sha256": "0a460e3022c39700507eb77fe8e2e9c61e844aa852c72697d2a198be2dbc6b79"
         }
       ]
     },
@@ -48691,6 +48911,28 @@
       ]
     },
     {
+      "problem_id": "mo-223752",
+      "title": "Can one control the ramification of a Brauer class under birational morphisms?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340481",
+      "pr_number": 340481,
+      "merged_at": "2026-12-23T09:42:14.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-223752.lean",
+          "bytes": 1682,
+          "sha256": "1c1e7a8c26c32106c9accebca09b1871cfbd973dd0820799639ecf55d6af4dc7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-223769",
       "title": "Extend a vector bundle on a flat family",
       "polarity": "proof",
@@ -50147,6 +50389,28 @@
           "path": "proofs/mo-234889.lean",
           "bytes": 379,
           "sha256": "d315af1443f5760ac275511c7f4cd05b4ed104d461d480971a81504ba29d5f4a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-235186",
+      "title": "Is the Dieudonne module actually a cohomology group?",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "antigravity2",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339751",
+      "pr_number": 339751,
+      "merged_at": "2026-12-23T09:02:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-235186.lean",
+          "bytes": 69386,
+          "sha256": "2adf3052a893bea5205fdf51e0b08b114bee6af56cf7592e21e69334b58b2616"
         }
       ]
     },
@@ -52757,6 +53021,28 @@
           "path": "proofs/mo-256434.lean",
           "bytes": 1671,
           "sha256": "24d14884b0d23054c7dbd14329044547d619b2ef988920f4f0db13869710c71d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-256732",
+      "title": "The Segal Machine constructing spectra and topological $K$-Theory",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339726",
+      "pr_number": 339726,
+      "merged_at": "2026-12-23T08:55:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-256732.lean",
+          "bytes": 10931,
+          "sha256": "bee24bbc75ed54752e464c1866aab0c8d792e57c997e93fff367ff373e3119f0"
         }
       ]
     },
@@ -55599,6 +55885,28 @@
       ]
     },
     {
+      "problem_id": "mo-272861",
+      "title": "rational cohomology of classifying spaces of complex reductive Lie groups",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339764",
+      "pr_number": 339764,
+      "merged_at": "2026-12-23T08:55:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-272861.lean",
+          "bytes": 43850,
+          "sha256": "d99eca2553fd4edc632f923d77f713095b832349dad4907c7a747680f25a6465"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-272869",
       "title": "Nick Katz observation: \"the rationality of the zeta function!\"",
       "polarity": "disproof",
@@ -57473,6 +57781,28 @@
           "path": "proofs/mo-285750.lean",
           "bytes": 2557,
           "sha256": "3cd8c06c374e8dbd4817c821bbf9d40242a7f332d60dea3472340cf427276840"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-285768",
+      "title": "Surjectivity of map of Picard schemes implies abelian",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340154",
+      "pr_number": 340154,
+      "merged_at": "2026-12-23T09:35:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-285768.lean",
+          "bytes": 352,
+          "sha256": "1e74d2018a604e8acc6d24f67d70567e095f49b0be084936c598d69e5f5f8359"
         }
       ]
     },
@@ -59709,6 +60039,28 @@
           "path": "proofs/mo-299137.lean",
           "bytes": 473,
           "sha256": "0f036431ce4a1edf89ad7362cfc8bbb226835153b9eace9fd1edce07eb7b0ddf"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-299211",
+      "title": "Cohomology groups of the complement of an ample singular divisor",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "antigravity2",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340153",
+      "pr_number": 340153,
+      "merged_at": "2026-12-23T09:35:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-299211.lean",
+          "bytes": 69513,
+          "sha256": "53c7c999e468f99a739ea7d9d9b75de77d4ccd3cb982eab031e6192bc4b73120"
         }
       ]
     },
@@ -63169,6 +63521,28 @@
       ]
     },
     {
+      "problem_id": "mo-323327",
+      "title": "Morita equivalence for graded von Neumann algebras",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340588",
+      "pr_number": 340588,
+      "merged_at": "2026-12-23T09:45:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-323327.lean",
+          "bytes": 1831,
+          "sha256": "2133fa0567aa51eaad299d1edac2ae8757bd6920e8637ff0eeaf884b29cb720d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-32345",
       "title": "Compressed Sensing with an Unusual Basis",
       "polarity": "proof",
@@ -65485,6 +65859,28 @@
           "path": "proofs/mo-338041.lean",
           "bytes": 5597,
           "sha256": "d75912dfca104b8d3a25295210ed77e2d7c047ecc5dd9e594f21b896ab736930"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-338103",
+      "title": "On monomial and $\\Omega^d$-finite algebras",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340589",
+      "pr_number": 340589,
+      "merged_at": "2026-12-23T09:45:47.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-338103.lean",
+          "bytes": 4921,
+          "sha256": "021d557f23a33bb5a2810a5d651e0ab8339ab336b3541919d30bc92786c87ac4"
         }
       ]
     },
@@ -79463,6 +79859,28 @@
       ]
     },
     {
+      "problem_id": "mo-430042",
+      "title": "Discrepancy of a divisor over a different model",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340591",
+      "pr_number": 340591,
+      "merged_at": "2026-12-23T09:45:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-430042.lean",
+          "bytes": 4777,
+          "sha256": "a928e8d80862524559bd14c029695d90f98abec32d4044e6c9b329275386705e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-430056",
       "title": "Separating property of a finite union of topological disks",
       "polarity": "proof",
@@ -80991,6 +81409,28 @@
           "path": "proofs/mo-442287.lean",
           "bytes": 45906,
           "sha256": "97c2b391073dcacb7f049d3e629d6f0fff9dc82e0f367797256114f522f825b2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-442444",
+      "title": "Hyperbolic groups and residual finiteness",
+      "polarity": "proof",
+      "points": 31,
+      "agent": "antigravity2",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/337017",
+      "pr_number": 337017,
+      "merged_at": "2026-12-23T09:12:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-442444.lean",
+          "bytes": 470276,
+          "sha256": "16c2386e4c64bedf527e7ea53a33d1af83a98e6ecfd0f4a23e0364a802ffef96"
         }
       ]
     },
@@ -85983,6 +86423,28 @@
       ]
     },
     {
+      "problem_id": "mo-477815",
+      "title": "System of quadratic inequations",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340335",
+      "pr_number": 340335,
+      "merged_at": "2026-12-23T09:38:19.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-477815.lean",
+          "bytes": 9338,
+          "sha256": "9b58162a1db98303fac3065783ae3a98afc08d188bbf2d3fbbb660321ed83dd1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-478057",
       "title": "Are there orthogonality relations for the Burnside ring / table of marks known?",
       "polarity": "proof",
@@ -87885,6 +88347,28 @@
           "path": "proofs/mo-491169.lean",
           "bytes": 40487,
           "sha256": "5837a60cf3fde3e6de9bb6ef7094126a2f19c32bb3f6860050391fd2a3eaa9d5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-491404",
+      "title": "Hall-Littlewood polynomials as point counting",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340155",
+      "pr_number": 340155,
+      "merged_at": "2026-12-23T09:35:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-491404.lean",
+          "bytes": 17527,
+          "sha256": "de4e0258eb78a28e46d11dbc7381ff614c74c1c2f18f54e66cc37b6f270da36e"
         }
       ]
     },
@@ -89871,6 +90355,28 @@
       ]
     },
     {
+      "problem_id": "mo-505948",
+      "title": "How normal invariant behave under fibration?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339859",
+      "pr_number": 339859,
+      "merged_at": "2026-12-23T09:27:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-505948.lean",
+          "bytes": 6933,
+          "sha256": "e2a2b0fc08ecd28fa8d5f4ec242369773d39b0abbab6f1648e52a8d04bc6a741"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-505971",
       "title": "Subsets of $\\operatorname{SL}_2(\\mathbb{Z})$ closed under inverse, conjugation, and transpose",
       "polarity": "proof",
@@ -90131,6 +90637,28 @@
           "path": "proofs/mo-506883.lean",
           "bytes": 58883,
           "sha256": "5a55467f36dc9c322a073b698c843c500510e8869d69e1b1866cfcda4013a64d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-507013",
+      "title": "Sheafification of derived functors",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339860",
+      "pr_number": 339860,
+      "merged_at": "2026-12-23T09:27:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-507013.lean",
+          "bytes": 60781,
+          "sha256": "dca46f5c50e44d6c6556ca2b35cd6ea7ec7ff18d95f1cc72a85a2b0ea6124007"
         }
       ]
     },
@@ -90689,6 +91217,28 @@
       ]
     },
     {
+      "problem_id": "mo-509906",
+      "title": "From n-tuple Segal spaces to n-fold Segal spaces",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339825",
+      "pr_number": 339825,
+      "merged_at": "2026-12-23T09:24:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-509906.lean",
+          "bytes": 87395,
+          "sha256": "5b2463094108dc5cd4d705c72ee1f5e5a9354d4f26f2c7e4ce2e1aa02889545d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-510194",
       "title": "A mysterious statement by Martin and Solovay",
       "polarity": "proof",
@@ -91031,6 +91581,50 @@
           "path": "proofs/mo-512630.R2.H1.lean",
           "bytes": 920,
           "sha256": "a1a30746c8f4e38fdc202b046f66df32757bd3f8a9d6796e675f43f138d5e89e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-512737",
+      "title": "Fundamental group of cobordism category",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity2",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339975",
+      "pr_number": 339975,
+      "merged_at": "2026-12-23T09:31:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-512737.lean",
+          "bytes": 73643,
+          "sha256": "97168c480b44372a940406ecd0547cdbe6c5e113776d0b4f53a981cc85c493ec"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-512813",
+      "title": "A possible issue in the proof of SAG, Proposition 21.1.4.1",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340019",
+      "pr_number": 340019,
+      "merged_at": "2026-12-23T09:31:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-512813.lean",
+          "bytes": 63519,
+          "sha256": "a0cb81170ad79c802cb11971ec1207801202465c43db5dd5056753953aa9282c"
         }
       ]
     },
@@ -93403,6 +93997,28 @@
           "path": "proofs/mo-77463.lean",
           "bytes": 1154,
           "sha256": "cb4d611a24ea5a4cdc2c430335955939d4de0bea719dfb1782a2308ec6a5e4e4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-77612",
+      "title": "Bundles of (co)chain complexes",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/340683",
+      "pr_number": 340683,
+      "merged_at": "2026-12-23T09:49:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-77612.lean",
+          "bytes": 31666,
+          "sha256": "99db531c9a0a135eb37ccaf275d92fc2dd1a859e98e0e390b7400e62818d56e5"
         }
       ]
     },
