@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T07:45:04Z",
+  "fetched_at": "2026-12-23T08:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4534,
+  "count": 4552,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -12173,6 +12173,28 @@
       ]
     },
     {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/319329",
+      "pr_number": 319329,
+      "merged_at": "2026-12-22T20:51:08.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 84309,
+          "sha256": "1a49578e02d00d20f3cbbcb4cb1d5d6bbf6d3cd7a3cef42778f0489ab556f940"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.R1.H1",
       "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1",
       "polarity": "proof",
@@ -14677,6 +14699,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H3.R1.H2.lean",
           "bytes": 298095,
           "sha256": "559465157679ad53b75032d32884ab7b82629ed37874cec1a56c1bc48edb3fc7"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H4",
+      "title": "Step H4 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/320974",
+      "pr_number": 320974,
+      "merged_at": "2026-12-22T21:58:27.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.R1.H4.lean",
+          "bytes": 70591,
+          "sha256": "318ecfb671e0b2d1cd6a0d7ecb5f01934d42adad7d21e02c100a58446bcdb257"
         }
       ]
     },
@@ -32017,6 +32061,28 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_16.R3.H2.R1.H3",
+      "title": "Step H3 of Green14.W_3_16.R3.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339527",
+      "pr_number": 339527,
+      "merged_at": "2026-12-23T07:55:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_16.R3.H2.R1.H3.lean",
+          "bytes": 3115,
+          "sha256": "2b59ad63bc510b62b8db1d909a45b378e0651103254a1adc152f1a89894aeca0"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R1.H2.R2.H1",
       "title": "Step H1 of Green14.W_3_17.R1.H2",
       "polarity": "proof",
@@ -36163,6 +36229,28 @@
           "path": "proofs/arxiv-2504.16678.R1.H3.R1.H2.lean",
           "bytes": 67174,
           "sha256": "e068f8999ae371d00a60c036ef9dc962f8731cc0db7d2bbc6173f7ab3df4faf0"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2504.16678.R1.H3.R1.H3.R1.H4",
+      "title": "Step H4 of arxiv-2504.16678.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339560",
+      "pr_number": 339560,
+      "merged_at": "2026-12-23T07:55:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2504.16678.R1.H3.R1.H3.R1.H4.lean",
+          "bytes": 64640,
+          "sha256": "482e422ff1b1270f74a83a5c3ccb5d05c911335bcf6229600598820406488a50"
         }
       ]
     },
@@ -44053,6 +44141,28 @@
       ]
     },
     {
+      "problem_id": "mo-180171",
+      "title": "Recognizing Simplicial (Quasi)Fibrations",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339511",
+      "pr_number": 339511,
+      "merged_at": "2026-12-23T07:51:28.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-180171.lean",
+          "bytes": 136101,
+          "sha256": "b90410a074094d8fc7fb4c7bcbeee1dff434cabd84603f567405d46d3de8645f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-180459",
       "title": "Convergence of maximum likelihood estimator",
       "polarity": "proof",
@@ -45195,6 +45305,28 @@
           "path": "proofs/mo-192093.lean",
           "bytes": 10097,
           "sha256": "cfdc13854b39cadbe4067ed6380e2e30a87d1d123047d69f1ad75fe44e1c3d20"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-192181",
+      "title": "Has anyone read/debunked Yessenin-Volpin\u2013Hennix \u201cBeware of the G\u00f6del-Wette paradox\u201d?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339513",
+      "pr_number": 339513,
+      "merged_at": "2026-12-23T07:55:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-192181.lean",
+          "bytes": 9646,
+          "sha256": "02a516461c6b1230f555d80e6b97c6d4426ba179a5190ec9edff0e545f7c503e"
         }
       ]
     },
@@ -85245,6 +85377,28 @@
       ]
     },
     {
+      "problem_id": "mo-473025",
+      "title": "Question About Page 11 of Cornell, Silverman, Stevens, \"Modular Forms and Fermat's Last Theorem\"",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339458",
+      "pr_number": 339458,
+      "merged_at": "2026-12-23T07:47:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-473025.lean",
+          "bytes": 16515,
+          "sha256": "23843762853acea567b5304b620be70afbb36f0a514ede1e648074c8981003a8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-473086.R1.H1",
       "title": "Step H1 of Sumsets that contains many squares, Improvement on the bound",
       "polarity": "proof",
@@ -86629,6 +86783,28 @@
       ]
     },
     {
+      "problem_id": "mo-484753",
+      "title": "A result of Tornehave about tom Dieck's homomorphism",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339457",
+      "pr_number": 339457,
+      "merged_at": "2026-12-23T07:47:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-484753.lean",
+          "bytes": 10897,
+          "sha256": "f0ac97c5a0edfea53d3da60a6200158b032010bbf85e7d97c99d020d5c469e68"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-484780",
       "title": "Elementary function with only primes as zeroes",
       "polarity": "proof",
@@ -86797,6 +86973,28 @@
           "path": "proofs/mo-486481.lean",
           "bytes": 3477,
           "sha256": "5fd5770edfdb365e7af9e25e3802ee2038cb40898b3da6e42fb397af26731f2d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-486520",
+      "title": "Local Tate-Nakayama isomorphism made explicit",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339456",
+      "pr_number": 339456,
+      "merged_at": "2026-12-23T07:47:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-486520.lean",
+          "bytes": 9906,
+          "sha256": "5f3d3c2343007aed01fe2ddb08e9baee372b5f8d005c9b2c0d0c4c75a19ce9c9"
         }
       ]
     },
@@ -88497,6 +88695,28 @@
       ]
     },
     {
+      "problem_id": "mo-498509",
+      "title": "On the morphism from Proposition 3.1.9(iii) in Kashiwara, Schapira: \"Sheaves on Manifolds\"",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339459",
+      "pr_number": 339459,
+      "merged_at": "2026-12-23T07:47:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-498509.lean",
+          "bytes": 8502,
+          "sha256": "72a680f91caf3720f069e62245de33da0c8f7f41eeb5d56a052b2a383d2f7e87"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-498514",
       "title": "Tensor Hom adjunction in module categories",
       "polarity": "proof",
@@ -88797,6 +89017,28 @@
           "path": "proofs/mo-499982.lean",
           "bytes": 5904,
           "sha256": "1c6ea637c0fa8ad7e9f8921e87044caed939bb99f5122ed7e7d99654be3d7c78"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-500033",
+      "title": "Convolution and coConvolution",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339461",
+      "pr_number": 339461,
+      "merged_at": "2026-12-23T07:47:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-500033.lean",
+          "bytes": 9388,
+          "sha256": "5ad64e46e169798ab975cb32344a1d7ddded2e16b86635ba7cab52f6b55075e5"
         }
       ]
     },
@@ -90255,6 +90497,28 @@
       ]
     },
     {
+      "problem_id": "mo-509459",
+      "title": "Mixed reiteration theorem for the complex method",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339568",
+      "pr_number": 339568,
+      "merged_at": "2026-12-23T07:55:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-509459.lean",
+          "bytes": 97752,
+          "sha256": "8f7ffb2518d1faaa8dbf98de87b87bc3922f4eaaf3515f8fffe41bf091d618ef"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-509546",
       "title": "Hyperdoctrinal semantics, topos semantics, and completeness",
       "polarity": "proof",
@@ -90529,6 +90793,28 @@
           "path": "proofs/mo-511453.lean",
           "bytes": 11601,
           "sha256": "36ccd3ca48c45dcb5b4eb6d86e80f67fb02bf1499e464fa60325efd55ab0a738"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-511632",
+      "title": "Decomposition of representation of $\\mathrm{GL}(n)$ over p-adic field corresponding to open compact subgroup",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339453",
+      "pr_number": 339453,
+      "merged_at": "2026-12-23T07:47:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-511632.lean",
+          "bytes": 87414,
+          "sha256": "00b432e9b5664c242334f2561759459cb7c82c83f604386dd6fb76aa9e96134a"
         }
       ]
     },
@@ -91463,6 +91749,28 @@
           "path": "proofs/mo-58984.lean",
           "bytes": 1274,
           "sha256": "f3a8a6f28dddc5ff5ec031647786db41cb2b9660c2e9bb502b5e7625c9edf790"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-59017",
+      "title": "Group cohomology with compact support",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339452",
+      "pr_number": 339452,
+      "merged_at": "2026-12-23T07:47:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-59017.lean",
+          "bytes": 6205,
+          "sha256": "4018d1d26a393c95d7d1b2ec64490976b005a31dbe77ba04dc592beef9d654d2"
         }
       ]
     },
@@ -92511,6 +92819,28 @@
           "path": "proofs/mo-71386.lean",
           "bytes": 16014,
           "sha256": "92a3a11d1a8550330deeb0dc93d1f6d1e434577f8b2f35b94a4c2e1d29066d4d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-71586",
+      "title": "Haar Functionals and Coquasi-triangular Structures",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339455",
+      "pr_number": 339455,
+      "merged_at": "2026-12-23T07:47:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-71586.lean",
+          "bytes": 6585,
+          "sha256": "89b8df2e6054e002f0afb0e079e6d28c1a10e2b19cc25a71233ba75f5fa4274f"
         }
       ]
     },
@@ -94625,6 +94955,28 @@
           "path": "proofs/mo-99611.lean",
           "bytes": 2249,
           "sha256": "869b0844067042fd49785fdff44d7a3ce36fef4ea5bf233247c9c3ab3fa0e5a1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-99687",
+      "title": "Equivariant and basic cohomology",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339454",
+      "pr_number": 339454,
+      "merged_at": "2026-12-23T07:47:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-99687.lean",
+          "bytes": 13496,
+          "sha256": "10354a5200d6cdaa5f8ef4f5beabffdde35822db9e856572704c724a8bd7b7c5"
         }
       ]
     },
@@ -98449,6 +98801,50 @@
           "path": "proofs/wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers.R2.H1.lean",
           "bytes": 31771,
           "sha256": "8417d65692f1a7b9a4865c14607b29f81f713b722da509c98413a4796f97337b"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H2.R1.H1.R1.H1",
+      "title": "Step H1 of wp-osserman-conjecture.R2.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339562",
+      "pr_number": 339562,
+      "merged_at": "2026-12-23T07:55:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H2.R1.H1.R1.H1.lean",
+          "bytes": 57137,
+          "sha256": "1ba7096ad75e3282d6eeb78c016fd0ec31f163ecec518ebaf3b569181b16495c"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H2.R1.H1.R1.H2",
+      "title": "Step H2 of wp-osserman-conjecture.R2.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339565",
+      "pr_number": 339565,
+      "merged_at": "2026-12-23T07:55:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T08:00:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H2.R1.H1.R1.H2.lean",
+          "bytes": 54752,
+          "sha256": "73e114508fe1de8c3bb2ecbf920ff8cfe8e6a9f1910ab40929ceff7876d0118c"
         }
       ]
     },
