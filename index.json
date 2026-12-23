@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T14:30:04Z",
+  "fetched_at": "2026-12-23T14:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4691,
+  "count": 4698,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -179,6 +179,50 @@
           "path": "proofs/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H2.R1.H1.lean",
           "bytes": 1785,
           "sha256": "fc35b577fe614902b4a51640200d6b3d4252d3b30c5ed1a1060b1b9125acc048"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos100.erdos_100.variants.strong.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/343068",
+      "pr_number": 343068,
+      "merged_at": "2026-12-23T14:34:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T14:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 7139,
+          "sha256": "1587fe8303fa0f6a94f484818a527009cb10eb2b5a5f860f9dbf79d7b0e7ee89"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos100.erdos_100.variants.strong.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/343072",
+      "pr_number": 343072,
+      "merged_at": "2026-12-23T14:31:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T14:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 10901,
+          "sha256": "78605e6e85d9cd04afbedcd86cd920fa27ad597180be2cf98d27a238f2ceeab4"
         }
       ]
     },
@@ -33997,6 +34041,50 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_17.R3.H2.R1.H1.R1.H2.R2.H3.R1.H1",
+      "title": "Step H1 of Green14.W_3_17.R3.H2.R1.H1.R1.H2.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/342925",
+      "pr_number": 342925,
+      "merged_at": "2026-12-23T14:31:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T14:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R3.H2.R1.H1.R1.H2.R2.H3.R1.H1.lean",
+          "bytes": 369266,
+          "sha256": "80b741e0856ea7e70da27812667f1c67ac29ffee8684e8fe8e63bbc4eb3608e5"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R3.H2.R1.H1.R1.H2.R2.H3.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R3.H2.R1.H1.R1.H2.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/342931",
+      "pr_number": 342931,
+      "merged_at": "2026-12-23T14:31:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T14:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R3.H2.R1.H1.R1.H2.R2.H3.R1.H2.lean",
+          "bytes": 409125,
+          "sha256": "0d994c0529450c088f713aebe2cae32525272e4353d3a44b808a44a566af86a2"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R3.H2.R1.H1.R1.H3.R1.H1",
       "title": "Step H1 of Green14.W_3_17.R3.H2.R1.H1.R1.H3",
       "polarity": "proof",
@@ -38297,6 +38385,28 @@
           "path": "proofs/arxiv-2504.16678.R1.H3.R1.H4.R1.H4.R1.H1.lean",
           "bytes": 43615,
           "sha256": "ce0af04cad618c3c909bfbe63e36ac621fe8701f10319f74c8ba971d2831d9c0"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2504.16678.R1.H3.R1.H4.R1.H4.R1.H2",
+      "title": "Step H2 of arxiv-2504.16678.R1.H3.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/343079",
+      "pr_number": 343079,
+      "merged_at": "2026-12-23T14:34:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T14:45:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2504.16678.R1.H3.R1.H4.R1.H4.R1.H2.lean",
+          "bytes": 48393,
+          "sha256": "6471334b8ac6a33b3c288b1a304680f84e228dfbbb01a9bca5f054b629a8d6cc"
         }
       ]
     },
@@ -89447,6 +89557,28 @@
       ]
     },
     {
+      "problem_id": "mo-484138",
+      "title": "Is a triangulated category admitting a tilting object algebraic or even equivalent to the derived category of some ring?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/342550",
+      "pr_number": 342550,
+      "merged_at": "2026-12-23T14:28:47.415109+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T14:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-484138.lean",
+          "bytes": 6666,
+          "sha256": "bf05547b78f246aadf4cdf462e48430fa56076b9da2d2c072de471e602c081bf"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-484179",
       "title": "Is there a natural topology for subsets of a fixed topological space?",
       "polarity": "proof",
@@ -94217,6 +94349,28 @@
           "path": "proofs/mo-51819.lean",
           "bytes": 609,
           "sha256": "f442cee1f1023cfcfd28338fa8f45718857ffbbac9609aee515abe294a4b8715"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-51906",
+      "title": "Algebraic description of double vector bundles.",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/342544",
+      "pr_number": 342544,
+      "merged_at": "2026-12-23T14:28:47.415109+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T14:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-51906.lean",
+          "bytes": 10213,
+          "sha256": "aeb8366ca636f93b9ba6f2644b111823143b07d33f21672dfb31032f513a53a2"
         }
       ]
     },
