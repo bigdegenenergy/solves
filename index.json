@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T07:15:04Z",
+  "fetched_at": "2026-12-23T07:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4518,
+  "count": 4532,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -15029,6 +15029,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H1.R1.H1.R1.H4.R1.H2.lean",
           "bytes": 331278,
           "sha256": "fed4b902b87960414453fd75d409d6594daac2e0a7c3935385be84e9ce34ca43"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/317947",
+      "pr_number": 317947,
+      "merged_at": "2026-12-22T20:11:45.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 93153,
+          "sha256": "ab0c6be2da57bb42dee7d0d821025c972cd585e2c6573b80732c00798724db4d"
         }
       ]
     },
@@ -32017,6 +32039,50 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H1.R1.H1",
+      "title": "Step H1 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339181",
+      "pr_number": 339181,
+      "merged_at": "2026-12-23T07:17:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H1.R1.H1.lean",
+          "bytes": 136509,
+          "sha256": "b0811ca4ac6ba8a479c7a41aa9740b20f8d2547a8b004ba792bd8d040a3b871d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H1.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339183",
+      "pr_number": 339183,
+      "merged_at": "2026-12-23T07:17:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H1.R1.H2.lean",
+          "bytes": 203135,
+          "sha256": "1b6590109d04141a1010de74279de8d172e29e7fa90de2b0ea9c0692af8981fb"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H2",
       "title": "Step H2 of Green14.W_3_17.R1.H2.R2.H4.R1.H4",
       "polarity": "proof",
@@ -41029,6 +41095,28 @@
       ]
     },
     {
+      "problem_id": "mo-144020",
+      "title": "Pull back of D-modules and Koszul resolution",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339295",
+      "pr_number": 339295,
+      "merged_at": "2026-12-23T07:26:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-144020.lean",
+          "bytes": 49611,
+          "sha256": "f11ad781139733cb184cc9e7b6313bfc1e42bbb38b198769097f0f70ea9c7c82"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-144081.R2.H1",
       "title": "Step H1 of Is the Steiner ratio Gilbert\u2013Pollak conjecture still open?",
       "polarity": "proof",
@@ -45371,6 +45459,28 @@
       ]
     },
     {
+      "problem_id": "mo-195245",
+      "title": "Connected sum of chiral manifolds",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339294",
+      "pr_number": 339294,
+      "merged_at": "2026-12-23T07:21:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-195245.lean",
+          "bytes": 2483,
+          "sha256": "3f162cc5cebaa385232d902742a49233f2744d2a41fd78248e60ce2331ff1ee2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-195276",
       "title": "Under which conditions the inclusion of a sub-simplicial set of the nerve of a category is a Joyal equivalence?",
       "polarity": "proof",
@@ -46461,6 +46571,28 @@
           "path": "proofs/mo-20626.lean",
           "bytes": 1165,
           "sha256": "e0852e9a43c2e991b956a866741043d10f1c05b3934ded7a8a64724c2e13b7e0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-206438",
+      "title": "Ext and representations with fixed central characters",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339268",
+      "pr_number": 339268,
+      "merged_at": "2026-12-23T07:17:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-206438.lean",
+          "bytes": 8610,
+          "sha256": "f5c6e0f3628c3bd9c400ce309905e695b37d6722b781da92041ab5fe2f41f101"
         }
       ]
     },
@@ -48817,6 +48949,28 @@
           "path": "proofs/mo-227229.lean",
           "bytes": 11302,
           "sha256": "e332addaa5e92269f79d9b4e4925798253dd26a5ee755bfd1da80165e4c960a3"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-227339",
+      "title": "Quadratic twists of 1-motives",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339292",
+      "pr_number": 339292,
+      "merged_at": "2026-12-23T07:21:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-227339.lean",
+          "bytes": 2852,
+          "sha256": "5e3d9726a1e439318ee5bd3445bd495ebdf747f15dfdd0166115434f7934030a"
         }
       ]
     },
@@ -62249,6 +62403,28 @@
       ]
     },
     {
+      "problem_id": "mo-317060",
+      "title": "Minimal index of number fields of small degree",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339297",
+      "pr_number": 339297,
+      "merged_at": "2026-12-23T07:26:02.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-317060.lean",
+          "bytes": 5200,
+          "sha256": "e659468ec8e70b4272c66358002cb2ead9c1868ecb790ae9681abcdeded9f370"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-317248",
       "title": "Is there a Seifert\u2013van Kampen theorem for etale fondemental group?",
       "polarity": "proof",
@@ -67469,6 +67645,28 @@
       ]
     },
     {
+      "problem_id": "mo-355091",
+      "title": "Counting prime ideals and an explicit Landau prime ideal theorem",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339301",
+      "pr_number": 339301,
+      "merged_at": "2026-12-23T07:26:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-355091.lean",
+          "bytes": 7607,
+          "sha256": "cd7ab230393fbe50eddc19762485405a01c8518c3b0271a0185d181e711bd927"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-355261",
       "title": "Stability of weak solutions to quasilinear parabolic equations",
       "polarity": "disproof",
@@ -72029,6 +72227,28 @@
       ]
     },
     {
+      "problem_id": "mo-381883",
+      "title": "Can we bound $2^{\\aleph_\\omega}$ without pcf theory?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339300",
+      "pr_number": 339300,
+      "merged_at": "2026-12-23T07:26:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-381883.lean",
+          "bytes": 8024,
+          "sha256": "bb0c6393f65a9a9b07b877bca85b907b8f9233d004edd188dcbd6e63f7028d58"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-381910",
       "title": "Regularity of the dependence of the flow on the vector field definining it",
       "polarity": "proof",
@@ -75173,6 +75393,28 @@
       ]
     },
     {
+      "problem_id": "mo-404857",
+      "title": "Complexity: Groebner bases method vs homotopy continuation method",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339298",
+      "pr_number": 339298,
+      "merged_at": "2026-12-23T07:26:02.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-404857.lean",
+          "bytes": 4763,
+          "sha256": "b06442adfd15d1464ac0345ffdd7fb6c11ae2fe1a3f8aacc2aea5d14b54f8db5"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-404902",
       "title": "Derived category supported in a Serre subcategory of a locally noetherian category",
       "polarity": "proof",
@@ -77655,6 +77897,28 @@
           "path": "proofs/mo-423223.R1.H1.lean",
           "bytes": 9786,
           "sha256": "8cf1284833bb71b373a7b505370204c704931749b6a9ae6f97c3a4d8912007ac"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-423477",
+      "title": "Chekanov-Eliashberg Legendrian DGA with positive grading?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339244",
+      "pr_number": 339244,
+      "merged_at": "2026-12-23T07:17:55.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-423477.lean",
+          "bytes": 3702,
+          "sha256": "04565db472744a42c786bdfb5f7d5eb33cfc44bb4eba1415b11883fefcec019a"
         }
       ]
     },
@@ -83045,6 +83309,28 @@
           "path": "proofs/mo-460146.lean",
           "bytes": 12209,
           "sha256": "2021628e8098ff419993fd799d9d2071fb125fbfa60c2fa2db4068c2277c8b3c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-460169",
+      "title": "On the character of a representation of $\\mathrm{GL}(n,\\mathbb{R})$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339293",
+      "pr_number": 339293,
+      "merged_at": "2026-12-23T07:21:47.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-460169.lean",
+          "bytes": 9721,
+          "sha256": "9ff543ba55bad7e6d22d642a27c7fde6dd93af2c9d7e23c6f69978bc360ba2f5"
         }
       ]
     },
@@ -93781,6 +94067,28 @@
           "path": "proofs/mo-90860.lean",
           "bytes": 4830,
           "sha256": "c7556adc6a8e8673612e06e8611c7adfcdba4ad8482b82c22a0357ca7ff5c046"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-91414",
+      "title": "When are parabolic Kazhdan-Lusztig polynomials nonzero?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339296",
+      "pr_number": 339296,
+      "merged_at": "2026-12-23T07:21:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-91414.lean",
+          "bytes": 68113,
+          "sha256": "3d6c3e9731c62c24a1639cb1dd2c6bfbb71aeaea5365086bac669d82a34c1e0e"
         }
       ]
     },
