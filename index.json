@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T00:00:04Z",
+  "fetched_at": "2026-12-23T00:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4223,
+  "count": 4224,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -82247,6 +82247,28 @@
           "path": "proofs/mo-497924.lean",
           "bytes": 2548,
           "sha256": "fbbfce4730095975a8f24df740069f68274bb8038d11a01949dfdb0ae4dcc1dd"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-497927",
+      "title": "Brute-force bounds on $\\psi(x) = \\sum_{n\\leq x} \\Lambda(n)$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/336074",
+      "pr_number": 336074,
+      "merged_at": "2026-12-23T00:08:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T00:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-497927.lean",
+          "bytes": 2116,
+          "sha256": "305540a1c4a03c0a518f86f5a469aa6f0b17574deeec9c834b7c99736389f131"
         }
       ]
     },
