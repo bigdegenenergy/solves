@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T22:15:04Z",
+  "fetched_at": "2026-12-23T22:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4956,
+  "count": 4973,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -69,6 +69,50 @@
           "path": "proofs/Bugeaud32.adamczewski_faverjon.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean",
           "bytes": 11138,
           "sha256": "d6f088dab0ff7d7a70ac077eedbbe342ec4d5a4b577f0bc3b2c0ec0dfce4a3ea"
+        }
+      ]
+    },
+    {
+      "problem_id": "Bugeaud32.adamczewski_faverjon.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Bugeaud32.adamczewski_faverjon.R1.H2.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345673",
+      "pr_number": 345673,
+      "merged_at": "2026-12-23T22:14:24.272709+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Bugeaud32.adamczewski_faverjon.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 7666,
+          "sha256": "523d24c70e1d4190e0abc3f96516913a351daa90126d966bbadac7a5f57487fb"
+        }
+      ]
+    },
+    {
+      "problem_id": "Bugeaud32.adamczewski_faverjon.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2",
+      "title": "Step H2 of Bugeaud32.adamczewski_faverjon.R1.H2.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345683",
+      "pr_number": 345683,
+      "merged_at": "2026-12-23T22:22:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Bugeaud32.adamczewski_faverjon.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.lean",
+          "bytes": 12421,
+          "sha256": "0b1905588948097dac8732d7cc28d4e900ac0cbd8c0e4c50a5f7611920744fae"
         }
       ]
     },
@@ -87093,6 +87137,28 @@
       ]
     },
     {
+      "problem_id": "mo-439892.R1.H1.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of mo-439892.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345606",
+      "pr_number": 345606,
+      "merged_at": "2026-12-23T22:10:39.910623+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-439892.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 21281,
+          "sha256": "775faae449ac027e4b0550f938f50c44f81212db5dd81889da63dea0a7700329"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-439908",
       "title": "Getting an equivariant morphism",
       "polarity": "proof",
@@ -97465,6 +97531,28 @@
       ]
     },
     {
+      "problem_id": "mo-509986.R1.H2.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of mo-509986.R1.H2.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345615",
+      "pr_number": 345615,
+      "merged_at": "2026-12-23T22:10:38.990153+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-509986.R1.H2.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 11852,
+          "sha256": "8ee2e2ef7a3bbc9c76c541bd7e0502338f144de2c82309b3a3185644803ca0ce"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-509986.R1.H2.R1.H2",
       "title": "Step H2 of mo-509986.R1.H2",
       "polarity": "proof",
@@ -98641,6 +98729,28 @@
           "path": "proofs/mo-514705.R1.H2.R2.H1.R1.H2.R1.H4.R1.H3.lean",
           "bytes": 17544,
           "sha256": "bb06ac528a2d74f7c8421c97f56f5754aa967fdf03298809e3aa0a8da83a183a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-514705.R1.H2.R2.H1.R1.H2.R1.H4.R1.H4.R1.H2",
+      "title": "Step H2 of mo-514705.R1.H2.R2.H1.R1.H2.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345718",
+      "pr_number": 345718,
+      "merged_at": "2026-12-23T22:22:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-514705.R1.H2.R2.H1.R1.H2.R1.H4.R1.H4.R1.H2.lean",
+          "bytes": 20281,
+          "sha256": "3d39d15525f8e39a7fd00a9fcd263659a64bb8941a6cc1e57238fe808fe5f3db"
         }
       ]
     },
@@ -102901,6 +103011,28 @@
       ]
     },
     {
+      "problem_id": "mse-1595838.R1.H2.R1.H2.R2.H1.R1.H1",
+      "title": "Step H1 of mse-1595838.R1.H2.R1.H2.R2.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345624",
+      "pr_number": 345624,
+      "merged_at": "2026-12-23T22:14:20.966341+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-1595838.R1.H2.R1.H2.R2.H1.R1.H1.lean",
+          "bytes": 88586,
+          "sha256": "f024d78e3cfdaf0d8ae2b04df492f1bc2c49886751a7988c9df696ec6a073364"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-1688329.R1.H2.R1.H2.R1.H1",
       "title": "Step H1 of mse-1688329.R1.H2.R1.H2",
       "polarity": "proof",
@@ -107051,6 +107183,248 @@
           "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H1.R1.H2.lean",
           "bytes": 86228,
           "sha256": "11b0c390a7e0303f6773036cfcd53860778b4882b03d4002e0356e5b6ea31525"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H1.R1.H3",
+      "title": "Step H3 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H1",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345593",
+      "pr_number": 345593,
+      "merged_at": "2026-12-23T22:10:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H1.R1.H3.lean",
+          "bytes": 28520,
+          "sha256": "4f20f5a17995e5079e4a5f32c2db43314fa6397865833ac9a95e2c844c7fb719"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H1.R1.H4",
+      "title": "Step H4 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H1",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345602",
+      "pr_number": 345602,
+      "merged_at": "2026-12-23T22:10:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H1.R1.H4.lean",
+          "bytes": 12614,
+          "sha256": "b18e01b5e6ef47d4073371fbf5dd7762286be047dd147a0ce8e1fd2456be4da1"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2.R1.H1",
+      "title": "Step H1 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345612",
+      "pr_number": 345612,
+      "merged_at": "2026-12-23T22:10:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2.R1.H1.lean",
+          "bytes": 36378,
+          "sha256": "7260f27c8683a8a03367ebfdf0aa283a66e2151990bd1de0a85470a658e11b6c"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2.R1.H2",
+      "title": "Step H2 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345619",
+      "pr_number": 345619,
+      "merged_at": "2026-12-23T22:10:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2.R1.H2.lean",
+          "bytes": 17816,
+          "sha256": "475bb4cefc09346da2a29ca5ec137706deab203061a5bb7e1d5aa84bfeb5526b"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2.R1.H3",
+      "title": "Step H3 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345629",
+      "pr_number": 345629,
+      "merged_at": "2026-12-23T22:10:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2.R1.H3.lean",
+          "bytes": 52503,
+          "sha256": "3c8f1d46d87d1396618497fdaf92f330fde5293da12d400c81309fc255b9fc43"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2.R1.H4",
+      "title": "Step H4 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345639",
+      "pr_number": 345639,
+      "merged_at": "2026-12-23T22:10:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H2.R1.H4.lean",
+          "bytes": 38881,
+          "sha256": "93d82dd17b1244e423aa9d26bce5c19a2e5fcbdb273df34799090e3787ed8702"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H3.R1.H1",
+      "title": "Step H1 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H3",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345649",
+      "pr_number": 345649,
+      "merged_at": "2026-12-23T22:14:22.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H3.R1.H1.lean",
+          "bytes": 6076,
+          "sha256": "2520cf9150386dc58b2a1f5762f24e25865300d296fd07d72a98d9a3eb64d120"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H3.R1.H2",
+      "title": "Step H2 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H3",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345660",
+      "pr_number": 345660,
+      "merged_at": "2026-12-23T22:23:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H3.R1.H2.lean",
+          "bytes": 102687,
+          "sha256": "55dea483da78e8ab2d0f09dfb0837587533f0af2e6f326175a43baaa50752363"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4.R1.H1",
+      "title": "Step H1 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345682",
+      "pr_number": 345682,
+      "merged_at": "2026-12-23T22:14:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4.R1.H1.lean",
+          "bytes": 18838,
+          "sha256": "229de596acbcd7d354f9c782c477e5c2522259084982eb77d08884dc02d1f288"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4.R1.H2",
+      "title": "Step H2 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345691",
+      "pr_number": 345691,
+      "merged_at": "2026-12-23T22:23:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4.R1.H2.lean",
+          "bytes": 33148,
+          "sha256": "3c90d7e0258805a8fe14e1a393758fa7e11b9c3e1cf9443cd6b7684a6d1b2a83"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4.R1.H3",
+      "title": "Step H3 of opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/345700",
+      "pr_number": 345700,
+      "merged_at": "2026-12-23T22:22:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T22:30:04Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H4.R1.H3.lean",
+          "bytes": 41358,
+          "sha256": "0606786a46c576d98d06ba0ab555668692e270e800e04dd5fcc9f1e4f5847ac1"
         }
       ]
     },
