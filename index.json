@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T04:30:05Z",
+  "fetched_at": "2026-12-23T04:45:09Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4436,
+  "count": 4439,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -31287,6 +31287,28 @@
           "path": "proofs/Erdos94.erdos_94.variants.regular_ngon.R3.H1.lean",
           "bytes": 22755,
           "sha256": "2e5dfc94a7245b70fdd0052d9af41715387cab82f3b13e68f44cb2eb75e3502a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_16.R2.H3.R2.H1",
+      "title": "Step H1 of Green14.W_3_16.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338326",
+      "pr_number": 338326,
+      "merged_at": "2026-12-23T04:34:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T04:45:09Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_16.R2.H3.R2.H1.lean",
+          "bytes": 6655,
+          "sha256": "8ede9b9082c3289c1b5ecb8c19b4d6ad074606e9663f04525d3501e96674b5b4"
         }
       ]
     },
@@ -95483,6 +95505,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a399743.R1.H1.R2.H1",
+      "title": "Step H1 of oeis-a399743.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338331",
+      "pr_number": 338331,
+      "merged_at": "2026-12-23T04:34:08.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T04:45:09Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a399743.R1.H1.R2.H1.lean",
+          "bytes": 4497,
+          "sha256": "72fdc37407c4451fc61cbfe287585f769f76440f90992568bc08b4d26dc327aa"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a401355",
       "title": "A401355: Denominators of convergents to log_2(9).",
       "polarity": "proof",
@@ -96007,6 +96051,28 @@
           "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 641,
           "sha256": "89c453c66848443a565efeb898e552b42fc7bf0503f6ffd4f781d4ac2b1240b7"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-the-borodin-kostochka-conjecture.R3.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of opg-the-borodin-kostochka-conjecture.R3.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338325",
+      "pr_number": 338325,
+      "merged_at": "2026-12-23T04:34:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T04:45:09Z",
+      "files": [
+        {
+          "path": "proofs/opg-the-borodin-kostochka-conjecture.R3.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 2101,
+          "sha256": "c822e66cac5754548dd78cb7da87d9f8946b15bc198701c00d5e9e471feffb4f"
         }
       ]
     },
