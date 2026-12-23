@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T07:30:04Z",
+  "fetched_at": "2026-12-23T07:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4532,
+  "count": 4534,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -10629,6 +10629,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H2.lean",
           "bytes": 272292,
           "sha256": "8388339e5152a9459ba5e025e4aa0763bf9a747be66ee5d8890d25a0e8fe4f27"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4.R1.H2",
+      "title": "Step H2 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/318934",
+      "pr_number": 318934,
+      "merged_at": "2026-12-22T20:47:38.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4.R1.H2.lean",
+          "bytes": 81354,
+          "sha256": "c9552b58379cd12e76bc1d6e93fc32ecb8188e304d3290c573af7a6539db68db"
         }
       ]
     },
@@ -42205,6 +42227,28 @@
           "path": "proofs/mo-158130.lean",
           "bytes": 207,
           "sha256": "4c9f8355b7287759e69012cdfd556e751456d7eeabedc693679d82d09b9ed0bb"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-158286",
+      "title": "Littlewood-Richardson rule for Schubert polynomials",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity2",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339328",
+      "pr_number": 339328,
+      "merged_at": "2026-12-23T07:29:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-158286.lean",
+          "bytes": 32912,
+          "sha256": "1c6a11f8fff14054ac42843d876e5e67d3e675177740143423f83ad963d75440"
         }
       ]
     },
