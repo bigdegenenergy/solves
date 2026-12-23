@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T23:00:04Z",
+  "fetched_at": "2026-12-23T23:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4993,
+  "count": 5009,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -56785,6 +56785,28 @@
       ]
     },
     {
+      "problem_id": "mo-244490.R1.H3.R1.H1",
+      "title": "Step H1 of mo-244490.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/343691",
+      "pr_number": 343691,
+      "merged_at": "2026-12-23T23:04:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-244490.R1.H3.R1.H1.lean",
+          "bytes": 440149,
+          "sha256": "54fcc54e92a3a87cb915f5a95ba37d8790c70a198c73e6057eac55efbca72215"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-244490.R1.H3.R1.H2.R1.H1.R1.H1.R1.H1",
       "title": "Step H1 of mo-244490.R1.H3.R1.H2.R1.H1.R1.H1",
       "polarity": "proof",
@@ -56913,6 +56935,72 @@
           "path": "proofs/mo-244490.R1.H3.R1.H2.R1.H1.R1.H3.lean",
           "bytes": 63591,
           "sha256": "d3bacc0e5698b7081726a9018a11dd024f534bf015f93066ef7e4364022c8f11"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-244490.R1.H3.R1.H2.R1.H1.R1.H4",
+      "title": "Step H4 of mo-244490.R1.H3.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338860",
+      "pr_number": 338860,
+      "merged_at": "2026-12-23T23:04:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-244490.R1.H3.R1.H2.R1.H1.R1.H4.lean",
+          "bytes": 504427,
+          "sha256": "d8f8307aa484ec818ea466367e7b731e903dc02a4c0ea5ccd2548b2c277e7ac3"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-244490.R1.H3.R1.H2.R1.H2",
+      "title": "Step H2 of mo-244490.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/338939",
+      "pr_number": 338939,
+      "merged_at": "2026-12-23T23:08:56.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-244490.R1.H3.R1.H2.R1.H2.lean",
+          "bytes": 401166,
+          "sha256": "8a1e3f43b3dc376e1f8a65b395bdcd16b808d3fca07196abddd5fd8ae648fd89"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-244490.R1.H3.R1.H2.R1.H3",
+      "title": "Step H3 of mo-244490.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339147",
+      "pr_number": 339147,
+      "merged_at": "2026-12-23T23:01:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-244490.R1.H3.R1.H2.R1.H3.lean",
+          "bytes": 450194,
+          "sha256": "90bfecd80ac8a27d2aba29e3d6aa2112fa55ee5640554cfe1d6dad68dd7603e2"
         }
       ]
     },
@@ -80199,6 +80287,28 @@
       ]
     },
     {
+      "problem_id": "mo-390539.R2.H1",
+      "title": "Step H1 of Coloring finite subsets of a fixed size with a single modular function",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346119",
+      "pr_number": 346119,
+      "merged_at": "2026-12-23T23:01:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-390539.R2.H1.lean",
+          "bytes": 2325,
+          "sha256": "cbe2e9648639399863849118fd8402559d2f9f48446f2655346cbd9500c70ba1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-390798",
       "title": "Left anodyne is covariant equivalence",
       "polarity": "proof",
@@ -85999,6 +86109,28 @@
       ]
     },
     {
+      "problem_id": "mo-429783.R2.H1",
+      "title": "Step H1 of Some pending questions about $\\sum_{p\\leq\\sqrt{n}}p=\\pi(n)$",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346159",
+      "pr_number": 346159,
+      "merged_at": "2026-12-23T23:04:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-429783.R2.H1.lean",
+          "bytes": 6354,
+          "sha256": "18fb06251cdaa4778bbbb1983fd5cf09b0810359f8612a3ccb30f50d3708967a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-429876",
       "title": "Johnson-Lindenstrauss over torus?",
       "polarity": "disproof",
@@ -88481,6 +88613,28 @@
       ]
     },
     {
+      "problem_id": "mo-446469.R2.H1",
+      "title": "Step H1 of Are all odd integers greater than $599$ of the form $x^2+y^2+z^4+t^4$?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346183",
+      "pr_number": 346183,
+      "merged_at": "2026-12-23T23:04:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-446469.R2.H1.lean",
+          "bytes": 561,
+          "sha256": "0860d568726298aa56a6441b52f833ced09ff9ca51b85bf512e70d5bbaca7fd1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-446683",
       "title": "What is the geometric interpretation of the first Hochschild homology group of path algebra constructed from a directed graph?",
       "polarity": "proof",
@@ -89287,6 +89441,28 @@
           "path": "proofs/mo-451068.lean",
           "bytes": 2664,
           "sha256": "d9856571ae4028e72fd85978bb1396e8386d06879a132ef022da4b01a9b98ba1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-451240.R1.H1",
+      "title": "Step H1 of Von Neumann algebras as complemented subspaces",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346199",
+      "pr_number": 346199,
+      "merged_at": "2026-12-23T23:04:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-451240.R1.H1.lean",
+          "bytes": 1947,
+          "sha256": "c3d619efda4e08402549d66365794a983ccab9a17c1fc990bbaf2ba1a212c5d4"
         }
       ]
     },
@@ -90475,6 +90651,28 @@
           "path": "proofs/mo-461473.R1.H1.lean",
           "bytes": 6114,
           "sha256": "f22bb124630881b85d007c8f5217fbfd65bfafab7ceaa8b34bdcd754466dac18"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-461569.R3.H1",
+      "title": "Step H1 of Question on digital sum of the square of $n$",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346214",
+      "pr_number": 346214,
+      "merged_at": "2026-12-23T23:04:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-461569.R3.H1.lean",
+          "bytes": 2141,
+          "sha256": "cf8472886be0cee05a68254ed8045ae68026082e8379edc7685f385986fc74ba"
         }
       ]
     },
@@ -93995,6 +94193,28 @@
       ]
     },
     {
+      "problem_id": "mo-487119.R2.H1",
+      "title": "Step H1 of Primality test for A174734",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346224",
+      "pr_number": 346224,
+      "merged_at": "2026-12-23T23:04:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-487119.R2.H1.lean",
+          "bytes": 3244,
+          "sha256": "f6e2ef80bba14130f76c54f70b0bac125a110760c7ad958345b6f83c732fe3a5"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-487134",
       "title": "Is there a \"Weyl Character Formula\" for Jacobi Polynomials",
       "polarity": "proof",
@@ -96277,6 +96497,28 @@
       ]
     },
     {
+      "problem_id": "mo-501356.R1.H2.R1.H1",
+      "title": "Step H1 of mo-501356.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346306",
+      "pr_number": 346306,
+      "merged_at": "2026-12-23T23:08:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-501356.R1.H2.R1.H1.lean",
+          "bytes": 63034,
+          "sha256": "c5426a771d1e2e1ee9d171d9708f610e5ee7ef032e0637a367ae05fd852a92f3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-50137.R1.H1",
       "title": "Step H1 of Random walks on graphs: Cover time and blanket time",
       "polarity": "proof",
@@ -96579,6 +96821,28 @@
           "path": "proofs/mo-503717.lean",
           "bytes": 8781,
           "sha256": "bb1fde5d0557081fa73944830d0c004fdf9574e25c8fcd0ea8cf318574dc4a71"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-503833.R2.H1",
+      "title": "Step H1 of Are all the $p$-periodic points of the quadratic $f(x)=x-1/x$ algebraic of degree $2^p-2$?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346234",
+      "pr_number": 346234,
+      "merged_at": "2026-12-23T23:04:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-503833.R2.H1.lean",
+          "bytes": 6867,
+          "sha256": "f56ace2adde90c3266ded14a535e75a2ba20f5b89ae4dd9456470e044c506c4a"
         }
       ]
     },
@@ -97251,6 +97515,28 @@
           "path": "proofs/mo-508342.lean",
           "bytes": 10102,
           "sha256": "9ae71afc28e54ba203adb8a8997582f9cb9be023cddddb5e7db9d621a2cf0c5d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-508456.R1.H2.R1.H2",
+      "title": "Step H2 of mo-508456.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346314",
+      "pr_number": 346314,
+      "merged_at": "2026-12-23T23:08:53.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-508456.R1.H2.R1.H2.lean",
+          "bytes": 7473,
+          "sha256": "349cf2fd5fb3712b1bb637fce9e2c59acb8334e89cc258a2df82407dd00d5780"
         }
       ]
     },
@@ -103605,6 +103891,28 @@
       ]
     },
     {
+      "problem_id": "mse-3198101.R2.H1",
+      "title": "Step H1 of Pairs of palindromic primes without $1$ and have a palindromic product",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346251",
+      "pr_number": 346251,
+      "merged_at": "2026-12-23T23:04:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-3198101.R2.H1.lean",
+          "bytes": 1339,
+          "sha256": "8560ad9cb0f55fa7c8a6739d0cdd0bf17a760106df4a53d54ba80e13ed55328a"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-3206134.R1.H2.R1.H1",
       "title": "Step H1 of mse-3206134.R1.H2",
       "polarity": "proof",
@@ -103623,6 +103931,28 @@
           "path": "proofs/mse-3206134.R1.H2.R1.H1.lean",
           "bytes": 5346,
           "sha256": "2ad9dcfd57da7f0328cb0c5218887bf3ce82ca09a46697fc5b12529ac367df3b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-3257373.R2.H1",
+      "title": "Step H1 of Is $\\lfloor \\zeta(-n) \\rfloor$ only prime for $n=23$?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346258",
+      "pr_number": 346258,
+      "merged_at": "2026-12-23T23:04:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-3257373.R2.H1.lean",
+          "bytes": 2218,
+          "sha256": "659716b1f7d73bcdf48bdbd52ab5e3fb6a8f45427f461e29e0216d4fd5a2249a"
         }
       ]
     },
@@ -103819,6 +104149,28 @@
           "path": "proofs/mse-4756846.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1.lean",
           "bytes": 505583,
           "sha256": "f99e93046f3649e05eb1dc382ed4d5d36168d98c8e7847b116a81134a2fd4590"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-4815847.R3.H1",
+      "title": "Step H1 of Can this be done? Split Pascal's triangle (without the $1$s) with a straight line into two regions of equal sums.",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/346269",
+      "pr_number": 346269,
+      "merged_at": "2026-12-23T23:04:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T23:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-4815847.R3.H1.lean",
+          "bytes": 3985,
+          "sha256": "2d70303d83a521e57e85a5d1f7339a38a7795771fd0962966c6916f5e5a191bb"
         }
       ]
     },
