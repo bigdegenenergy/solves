@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T19:45:04Z",
+  "fetched_at": "2026-12-23T20:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4837,
+  "count": 4844,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -69,6 +69,28 @@
           "path": "proofs/Bugeaud32.adamczewski_faverjon.R1.H2.R2.H1.lean",
           "bytes": 25824,
           "sha256": "da902047f1ea3022e60a1b61283dff8c797ceb34c344ff7f8965b4b71eebaec1"
+        }
+      ]
+    },
+    {
+      "problem_id": "Bugeaud32.adamczewski_faverjon.R1.H2.R2.H2",
+      "title": "Step H2 of Bugeaud32.adamczewski_faverjon.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/344561",
+      "pr_number": 344561,
+      "merged_at": "2026-12-23T19:44:19.976262+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T20:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Bugeaud32.adamczewski_faverjon.R1.H2.R2.H2.lean",
+          "bytes": 5608,
+          "sha256": "37d9d483b17f2b4e4dcbcbbbaeb3a128ccff303f68e51dadbf71b1b173fbcad3"
         }
       ]
     },
@@ -35995,6 +36017,28 @@
           "path": "proofs/Green91.green_91.variants.all_friendly.R1.H1.R1.H1.R1.H1.lean",
           "bytes": 15083,
           "sha256": "f814387d9d1b51052e681766d5b048505082e48bc37a86c4fc6aaa625bad719e"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green91.green_91.variants.all_friendly.R1.H1.R2.H1.R2.H3",
+      "title": "Step H3 of Green91.green_91.variants.all_friendly.R1.H1.R2.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/344572",
+      "pr_number": 344572,
+      "merged_at": "2026-12-23T19:44:21.004776+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T20:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green91.green_91.variants.all_friendly.R1.H1.R2.H1.R2.H3.lean",
+          "bytes": 290101,
+          "sha256": "2090a71e1b5c035fd1e7536d70bde6ccee593c5f5d0ba0538fb053ee1401d30a"
         }
       ]
     },
@@ -96973,6 +97017,72 @@
       ]
     },
     {
+      "problem_id": "mo-514705.R1.H2.R2.H1.R1.H2.R1.H1",
+      "title": "Step H1 of mo-514705.R1.H2.R2.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/344578",
+      "pr_number": 344578,
+      "merged_at": "2026-12-23T19:44:21.686685+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T20:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-514705.R1.H2.R2.H1.R1.H2.R1.H1.lean",
+          "bytes": 42456,
+          "sha256": "a8ace9417d512ea1818f193d2a316e202b54982db7840f1263d7d1d1bfec53c1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-514705.R1.H2.R2.H1.R1.H2.R1.H2",
+      "title": "Step H2 of mo-514705.R1.H2.R2.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/344580",
+      "pr_number": 344580,
+      "merged_at": "2026-12-23T19:47:33.814626+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T20:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-514705.R1.H2.R2.H1.R1.H2.R1.H2.lean",
+          "bytes": 42479,
+          "sha256": "14889ab97367aada812089b2440416c7c06ee960f87e43d654ceb7ed18397ebc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-514705.R1.H2.R2.H1.R1.H2.R1.H3",
+      "title": "Step H3 of mo-514705.R1.H2.R2.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/344581",
+      "pr_number": 344581,
+      "merged_at": "2026-12-23T19:47:38.955757+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T20:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-514705.R1.H2.R2.H1.R1.H2.R1.H3.lean",
+          "bytes": 178313,
+          "sha256": "bed2e3bd0f845f5330c7691e189d9aebcbb808d8ee40d33db22f75b32b8e1fa6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-514883",
       "title": "Qualitative data about restrictions of automorphisms to characteristic subgroups of free groups",
       "polarity": "disproof",
@@ -100961,6 +101071,28 @@
           "path": "proofs/mse-1464339.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.lean",
           "bytes": 314098,
           "sha256": "64e1935945e9ddee2b108fcfd2df23380eb8a3ceb11aa1e09cb5bc82a7f30945"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-1464339.R1.H2.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of mse-1464339.R1.H2.R1.H2.R2.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/344592",
+      "pr_number": 344592,
+      "merged_at": "2026-12-23T19:51:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T20:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-1464339.R1.H2.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 273857,
+          "sha256": "06494bcaef71df02b3f59e58e8291963b465cce04856a5ca68fe07d2386583ce"
         }
       ]
     },
@@ -105049,6 +105181,28 @@
           "path": "proofs/wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers.R2.H1.lean",
           "bytes": 31771,
           "sha256": "8417d65692f1a7b9a4865c14607b29f81f713b722da509c98413a4796f97337b"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H2.R1.H1",
+      "title": "Step H1 of wp-osserman-conjecture.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/339142",
+      "pr_number": 339142,
+      "merged_at": "2026-12-23T07:55:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T20:00:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H2.R1.H1.lean",
+          "bytes": 130170,
+          "sha256": "9037e098a54ce4c849a4733730342f650e132d9ad732e419b018a466f8b388f9"
         }
       ]
     },
