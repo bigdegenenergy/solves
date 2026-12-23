@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-23T20:00:04Z",
+  "fetched_at": "2026-12-23T20:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 4844,
+  "count": 4845,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -31683,6 +31683,28 @@
           "path": "proofs/Erdos402.erdos_402.R1.H1.R1.H1.lean",
           "bytes": 9112,
           "sha256": "936f6fe377b51bbb2ad1066e71a714f05893bf34ca89cdff822a91796ba31dc6"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/344601",
+      "pr_number": 344601,
+      "merged_at": "2026-12-23T19:54:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-23T20:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H2.lean",
+          "bytes": 7575,
+          "sha256": "cf5226e396703cae06d7c7e0dac605b334e1c4da2f814d2ff34cb148661f4e8b"
         }
       ]
     },

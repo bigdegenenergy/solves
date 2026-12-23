@@ -3864,6 +3864,7 @@ cf4230f487f929bfe515e777cfeb0709c4f84760acfabd307fbdbcc5456d55ed  proofs/Erdos11
 cf4db2b42b2c21ec4576e453f2a4e946463682e50d874cd5f812bbd8e168b1f8  proofs/Erdos114.erdos_114.R1.H2.R1.H1.R2.H2.R1.H2.R1.H1.lean
 cf4e2bf3f0565271c48cebec4f1680a0617fc4b7fdffd9a39e71d74478562177  proofs/mo-446886.lean
 cf4f7c6192fc3fc667a264cf7cca1cc7861bd6a5069e4dd5d11c07c88bacba03  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.lean
+cf5226e396703cae06d7c7e0dac605b334e1c4da2f814d2ff34cb148661f4e8b  proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H2.lean
 cf568791126c65b0f0787cb64b9ba73b9c6ff23cac3c5f77c239964194bc2459  proofs/mo-417198.lean
 cf6f65ea6716a4f678aa0b0f4ef513519dd4137c329126ab62580ad8304082f1  proofs/mo-356899.lean
 cf764187288601fb41ac4fcc670b9e152dbc702f5c8fb80e06b07b0401d9bfff  proofs/mo-270431.lean
