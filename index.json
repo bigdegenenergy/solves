@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-24T06:00:10Z",
+  "fetched_at": "2026-12-24T06:15:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 5517,
+  "count": 5522,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -1389,6 +1389,28 @@
           "path": "proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H3.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 37313,
           "sha256": "2f71272473bebf6ffd334e6afdd534fcc8e6f4439763369ab96c389c790395e5"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos100.erdos_100.variants.strong.R1.H2.R1.H3.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos100.erdos_100.variants.strong.R1.H2.R1.H3.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/349575",
+      "pr_number": 349575,
+      "merged_at": "2026-12-24T06:02:28.392829+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T06:15:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H3.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 30240,
+          "sha256": "6dd038eb4a0b51555738445a078f5cf5509192243a6bcfb2a4a9090e330730f9"
         }
       ]
     },
@@ -34257,6 +34279,28 @@
           "path": "proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 5424,
           "sha256": "bb818104b33da5ac394292893834622c35648f537c71628357d046003469909d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/349577",
+      "pr_number": 349577,
+      "merged_at": "2026-12-24T06:02:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T06:15:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 7738,
+          "sha256": "bf1d3d59257a0cc16874e3f11227332a7956036e2b6d08753bbce7831f0fd812"
         }
       ]
     },
@@ -79047,6 +79091,28 @@
       ]
     },
     {
+      "problem_id": "mo-342609.R1.H1.R2.H1.R1.H1.R1.H1",
+      "title": "Step H1 of mo-342609.R1.H1.R2.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/349615",
+      "pr_number": 349615,
+      "merged_at": "2026-12-24T06:06:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T06:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-342609.R1.H1.R2.H1.R1.H1.R1.H1.lean",
+          "bytes": 32509,
+          "sha256": "dc54b071929479979e41b61c8e9b0c15f484aa2d948fc96a30ef38f86dc50509"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-342609.R1.H1.R2.H3",
       "title": "Step H3 of mo-342609.R1.H1",
       "polarity": "proof",
@@ -110291,6 +110357,28 @@
       ]
     },
     {
+      "problem_id": "mo-84004",
+      "title": "White noise in Lie group",
+      "polarity": "proof",
+      "points": 48,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/349598",
+      "pr_number": 349598,
+      "merged_at": "2026-12-24T06:06:10.134561+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T06:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-84004.lean",
+          "bytes": 1708,
+          "sha256": "f3bc8548f6295538d7c06111bde53465b0b6166fba697d5ebf0e468457545352"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-84224",
       "title": "Multiple Transversal Pullback",
       "polarity": "proof",
@@ -120053,6 +120141,28 @@
           "path": "proofs/wp-osserman-conjecture.R2.H2.R1.H2.R1.H3.R1.H1.lean",
           "bytes": 6347,
           "sha256": "92b0a4753507d98a5d3041510dc103bf8dabc2316841812fa3ed06bbfc65f7bc"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H2.R1.H2.R1.H3.R1.H2",
+      "title": "Step H2 of wp-osserman-conjecture.R2.H2.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/349618",
+      "pr_number": 349618,
+      "merged_at": "2026-12-24T06:10:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T06:15:03Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H2.R1.H2.R1.H3.R1.H2.lean",
+          "bytes": 69367,
+          "sha256": "3e8da22b8912078ed2dc6eca78349392d3880ee0b813ac1ef5f08d12a7bc89da"
         }
       ]
     },
