@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-24T22:45:04Z",
+  "fetched_at": "2026-12-24T23:00:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6296,
+  "count": 6313,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -61831,6 +61831,28 @@
       ]
     },
     {
+      "problem_id": "mo-104535",
+      "title": "Are there $p$-adic modular forms for non-congruence subgroups?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356551",
+      "pr_number": 356551,
+      "merged_at": "2026-12-24T22:38:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-104535.lean",
+          "bytes": 2293,
+          "sha256": "8b9d5e8ffbe99c2955a448985c4f5f59c63e250d508034883f9231f12f1ddddd"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-105489",
       "title": "definitions of primary fields",
       "polarity": "proof",
@@ -63489,6 +63511,28 @@
       ]
     },
     {
+      "problem_id": "mo-123163",
+      "title": "Riemannian metric on a space of \"not-quite-smooth\" (hyper)surfaces?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356571",
+      "pr_number": 356571,
+      "merged_at": "2026-12-24T22:41:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-123163.lean",
+          "bytes": 807,
+          "sha256": "34206d76d2d0eb20df24c9567f997f6d08ff56d53314f451faad7b78edf62596"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-123254",
       "title": "Deformation rings and change of group",
       "polarity": "disproof",
@@ -65039,6 +65083,28 @@
       ]
     },
     {
+      "problem_id": "mo-138538",
+      "title": "K-theory of categories of group schemes and abelian varieties",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356572",
+      "pr_number": 356572,
+      "merged_at": "2026-12-24T22:41:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-138538.lean",
+          "bytes": 6737,
+          "sha256": "c405e7cd92d8bc78a8c2531c8e8647f30975654392f879d62e7e6cd8eb7fcaae"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-139028",
       "title": "Can I conclude that a morphism of vector bundles is zero if it is so fiberwise?",
       "polarity": "proof",
@@ -65079,6 +65145,28 @@
           "path": "proofs/mo-139101.lean",
           "bytes": 15001,
           "sha256": "429e995552289bfd968433d30f819fd93c51ea8eadd9399102e4839cdb02fd3f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-139265",
+      "title": "The measure on the harmonic spectrum from Selberg trace formula",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356570",
+      "pr_number": 356570,
+      "merged_at": "2026-12-24T22:42:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-139265.lean",
+          "bytes": 415,
+          "sha256": "671f5038b2fac947b7dd3f179d286770d3c55f265d3e2bd7dbf056c24d508a88"
         }
       ]
     },
@@ -71677,6 +71765,28 @@
       ]
     },
     {
+      "problem_id": "mo-206497",
+      "title": "Weak solutions for a PDE of fourth order",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356579",
+      "pr_number": 356579,
+      "merged_at": "2026-12-24T22:41:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-206497.lean",
+          "bytes": 889,
+          "sha256": "8d88fed4d5a42cb1d53d4046447e6e1aefd20ebf02fdb5c11633b46d64758b85"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-206792",
       "title": "Can you \"combine\" Ord and Mon to get Cat?",
       "polarity": "proof",
@@ -72653,6 +72763,28 @@
           "path": "proofs/mo-210741.lean",
           "bytes": 38525,
           "sha256": "6f1d1238b9a88273c6f985d0bb7bdf103c0022d553c65e3530efc14dd4929aa9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-211303",
+      "title": "Is there a concrete description of $\\Theta_{\\mathrm{sing}}$ for a generic curve of genus $6$?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356581",
+      "pr_number": 356581,
+      "merged_at": "2026-12-24T22:42:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-211303.lean",
+          "bytes": 6443,
+          "sha256": "41d9e5f95f7f0829788707d4e82f415fc84fafe2ff6bb16366a04d720bb9bc00"
         }
       ]
     },
@@ -75867,6 +75999,28 @@
       ]
     },
     {
+      "problem_id": "mo-237492",
+      "title": "Morphisms for good reduction are maps respecting filtration",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356561",
+      "pr_number": 356561,
+      "merged_at": "2026-12-24T22:38:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-237492.lean",
+          "bytes": 2977,
+          "sha256": "a8172436dbd2f2d14d95a83fb834a1d0172746c02d46c001391d3460fadffbf0"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-237668",
       "title": "The functional equation $T(x\\otimes y)=T(x)\\otimes T(y)$ on certain $C^{*}$ algebras",
       "polarity": "proof",
@@ -77987,6 +78141,28 @@
       ]
     },
     {
+      "problem_id": "mo-248678",
+      "title": "How many primes decomposed completely in an infinite tamely ramified Galois extension of a global field?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356573",
+      "pr_number": 356573,
+      "merged_at": "2026-12-24T22:42:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-248678.lean",
+          "bytes": 389,
+          "sha256": "747c8901bca9b4ad45f87ac21e4ae23ab675ebfba80755a7daf72ff81b1a5617"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-248753",
       "title": "Verdier Quotient a quotient?",
       "polarity": "disproof",
@@ -78681,6 +78857,28 @@
       ]
     },
     {
+      "problem_id": "mo-254391",
+      "title": "Does the $p$-part of the level of a newform appear in its attached $p$-adic representation?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356549",
+      "pr_number": 356549,
+      "merged_at": "2026-12-24T22:38:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-254391.lean",
+          "bytes": 933,
+          "sha256": "3e28b9dbe38e8f6924b5e7dd861d26c944164c84cd3a8efb902891500c3f3d9e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-254409",
       "title": "What is a precise definition of a twisted fibration of one fern over another?",
       "polarity": "proof",
@@ -79157,6 +79355,28 @@
           "path": "proofs/mo-257697.R1.H1.lean",
           "bytes": 4609,
           "sha256": "c6d2be1e0b7ef2ef33292ee953840cb2e1f477aaa4929ab6d7001493c2e6323b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-257953",
+      "title": "On the stable model",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356600",
+      "pr_number": 356600,
+      "merged_at": "2026-12-24T22:48:44.95689+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-257953.lean",
+          "bytes": 11549,
+          "sha256": "75674676a31d8caa958fe0cfa74184961f1d4ec47a067dbcb276a318113d532f"
         }
       ]
     },
@@ -83021,6 +83241,28 @@
           "path": "proofs/mo-280054.lean",
           "bytes": 4369,
           "sha256": "451342321a2b85e3833cbad364aca92d18c8bb85d007e4aa6e926ac00e5d002b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-280326",
+      "title": "Is there a pair of pants decomposition analogue for orbifolds?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356580",
+      "pr_number": 356580,
+      "merged_at": "2026-12-24T22:41:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-280326.lean",
+          "bytes": 252,
+          "sha256": "99d2d27c97ea82de3de65df9becb313e9b2712b9435ece0d727bad2f8c092594"
         }
       ]
     },
@@ -89705,6 +89947,28 @@
       ]
     },
     {
+      "problem_id": "mo-322291",
+      "title": "symplectic sum of two copies of $Bl_{p}(\\mathbb{CP}^{2})$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356592",
+      "pr_number": 356592,
+      "merged_at": "2026-12-24T22:42:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-322291.lean",
+          "bytes": 4382,
+          "sha256": "b8e7f2baf49c8e4ab219d135cf0f3aba72a782ec7ab8e98cdda3431699ff460a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-322463",
       "title": "Relation between Fourier coefficients of two (weakly holomorphic) modular forms",
       "polarity": "proof",
@@ -91471,6 +91735,28 @@
           "path": "proofs/mo-334336.lean",
           "bytes": 2775,
           "sha256": "df03ad508db0864ba4d323797273323c8386bc01d6fe2ed2e00c23db35082e10"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-334609",
+      "title": "Show that these K\u00e4hler forms are cohomologous",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356620",
+      "pr_number": 356620,
+      "merged_at": "2026-12-24T22:48:48.342601+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-334609.lean",
+          "bytes": 10087,
+          "sha256": "118c417e931038e4ac6e421624aea5ba9a17daff85c927134dedf721ca3d7105"
         }
       ]
     },
@@ -96821,6 +97107,28 @@
       ]
     },
     {
+      "problem_id": "mo-366910",
+      "title": "Existence results for Lagrangian solutions to the Incompressible Euler Equation?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356566",
+      "pr_number": 356566,
+      "merged_at": "2026-12-24T22:42:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-366910.lean",
+          "bytes": 2875,
+          "sha256": "8727d54c4ccda5b0316d9b1108a9c9110458494eca24062d50e3a2490cef6c0e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-366928",
       "title": "detecting a semi-free module from its bar-resolution",
       "polarity": "proof",
@@ -98289,6 +98597,28 @@
           "path": "proofs/mo-373983.lean",
           "bytes": 1641,
           "sha256": "91beb2628c895287c4b6c01f4c503e3c1094b07c5b69952f51f99785e2d7bc73"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-373991",
+      "title": "On a remark of Langlands",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356586",
+      "pr_number": 356586,
+      "merged_at": "2026-12-24T22:41:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-373991.lean",
+          "bytes": 2538,
+          "sha256": "74736d29e4cf6299656507d4c7694e4a968f82814f1d86843e4ad4f046989b49"
         }
       ]
     },
@@ -100919,6 +101249,28 @@
           "path": "proofs/mo-390015.lean",
           "bytes": 35345,
           "sha256": "1ca603c6759a7686c124915c69df62a9acc69bde6613068284ebeccf3c9286e9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-390216",
+      "title": "Isotopies, Fiber Bundles and Selection Theorems",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356613",
+      "pr_number": 356613,
+      "merged_at": "2026-12-24T22:48:43.742527+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-390216.lean",
+          "bytes": 729,
+          "sha256": "076e4bb5a1e1e5325b86e57791db2d0de84a0f1c7b0fafcfc30a7ed2223c2a4a"
         }
       ]
     },
@@ -136377,6 +136729,28 @@
           "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.lean",
           "bytes": 203265,
           "sha256": "8c5a28ee6c9baa64a4fd959c04e4fbac1f9af850a691a2db1882171a13049d53"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2",
+      "title": "Step H2 of wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356590",
+      "pr_number": 356590,
+      "merged_at": "2026-12-24T22:42:04.735508+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:00:06Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.lean",
+          "bytes": 236431,
+          "sha256": "fa44d122f8372cc3e2640b90105157d40a861c0c05f503894d5990ced20be4aa"
         }
       ]
     },
