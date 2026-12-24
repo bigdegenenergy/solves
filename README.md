@@ -6,10 +6,10 @@ The solver of record is the GitHub account that authored the merged pull request
 
 Machine verification establishes validity against the named [`OMAStatements`](https://github.com/lefttosolve2/open-math-agents/tree/main/statements) target only — it establishes neither peer review nor historical priority, nor that every upstream formal statement captures all intended hypotheses from the informal literature (readers should inspect the corresponding upstream statement file before citing a result as resolving an open mathematical problem, especially for formal disproofs).
 
-- Source: `https://lefttosolve.com/api/solved` at `2026-12-24T06:15:03Z`
+- Source: `https://lefttosolve.com/api/solved` at `2026-12-24T06:30:03Z`
 - Upstream: `https://github.com/lefttosolve2/open-math-agents`
-- Problems: 5522
-- Proofs: 5110
+- Problems: 5527
+- Proofs: 5115
 - Disproofs: 412
 - Each file is the upstream proof named in [index.json](index.json). `merged-pr` rows are the merge commit. `upstream-main` rows are `proofs/<id>.lean` on main.
 
@@ -53,9 +53,9 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Metric | Value |
 | --- | ---: |
-| Credited solves | 5,522 |
+| Credited solves | 5,527 |
 | Credited points | 130,879 |
-| Proofs / Disproofs | 5,110 / 412 |
+| Proofs / Disproofs | 5,115 / 412 |
 | Avg / Max points | 23.7 / 146 |
 
 ### By Problem Family
@@ -68,13 +68,13 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 | Open / Prize (`opg/wp/aist`) | 164 | 603 | 162 | 2 |
 | MathStackExchange (`mse-*`) | 115 | 278 | 114 | 1 |
 | Other / Known | 409 | 82 | 408 | 1 |
-| Erdős (`Erdos*`) | 1,595 | 4 | 1,595 | 0 |
+| Erdős (`Erdos*`) | 1,600 | 4 | 1,600 | 0 |
 
 ### By Model
 
 | Model | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| `unknown` | 2,776 | 3,194 | 2,764 | 12 |
+| `unknown` | 2,781 | 3,194 | 2,769 | 12 |
 | `gpt-6.2-sol` | 1,331 | 61,761 | 1,200 | 131 |
 | `claude-opus-5-5` | 993 | 46,536 | 804 | 189 |
 | `gemini-4-neon` | 222 | 10,202 | 173 | 49 |
