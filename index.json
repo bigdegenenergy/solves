@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-24T23:00:06Z",
+  "fetched_at": "2026-12-24T23:15:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6313,
+  "count": 6317,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -39893,6 +39893,50 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356511",
+      "pr_number": 356511,
+      "merged_at": "2026-12-24T22:58:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:15:03Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 479872,
+          "sha256": "00c86842cef864806246f6f5e968cb7422bd19ee181ee1d179667dbfa7cad3c5"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2.R1.H3",
+      "title": "Step H3 of Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356576",
+      "pr_number": 356576,
+      "merged_at": "2026-12-24T22:59:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:15:03Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2.R1.H3.lean",
+          "bytes": 483237,
+          "sha256": "71a711d573fe0b7876f6362c08690156e531949202c0feafe2f6c9b3eab0a134"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H4.R1.H1.R1.H1.R1.H1",
       "title": "Step H1 of Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H4.R1.H1.R1.H1",
       "polarity": "proof",
@@ -44597,6 +44641,28 @@
           "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H1.R1.H2.lean",
           "bytes": 449875,
           "sha256": "e78c70b278cc08b9d576ae20224a5d01f3d924420761d34ff69a7ada02932ca3"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H1.R1.H3",
+      "title": "Step H3 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/350508",
+      "pr_number": 350508,
+      "merged_at": "2026-12-24T23:03:43.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:15:03Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H1.R1.H3.lean",
+          "bytes": 480024,
+          "sha256": "a74abc7e674f96cc0fe9a418f6523c2320247200a1406761810d107c552bba9f"
         }
       ]
     },
@@ -68429,6 +68495,28 @@
           "path": "proofs/mo-176075.lean",
           "bytes": 6158,
           "sha256": "4a4e562f3bfa346f0d4ba952252efbdfaa74b473f69adb849e6c26e3a53c5b30"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-176506",
+      "title": "Do quotients of amenable groups C*-algebras satisfy the UCT?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356660",
+      "pr_number": 356660,
+      "merged_at": "2026-12-24T23:03:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T23:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-176506.lean",
+          "bytes": 727,
+          "sha256": "3435bf69aeab73cb6fcef63986d31032eef32d4c9cbaf2258bf1812efcb4386a"
         }
       ]
     },
