@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-24T19:00:04Z",
+  "fetched_at": "2026-12-24T19:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6185,
+  "count": 6189,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -46823,6 +46823,28 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354544",
+      "pr_number": 354544,
+      "merged_at": "2026-12-24T18:54:10.134375+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 502839,
+          "sha256": "8949a4dc1609ad9c3a2d824056b8495e6630f63e1fef175f69d3eeef8b4c922d"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3",
       "title": "Step H3 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2",
       "polarity": "proof",
@@ -55925,6 +55947,72 @@
           "path": "proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.lean",
           "bytes": 9598,
           "sha256": "a89ea45c6410679d85e043decadfbf3f1d1744c89e3701a604b6a3c37e076345"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354610",
+      "pr_number": 354610,
+      "merged_at": "2026-12-24T18:54:15.947437+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 3240,
+          "sha256": "6b0954e90eb8b07bebb651efdb2155ad60caf8c8ce354e6fa9274cb7fd76cef6"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3",
+      "title": "Step H3 of arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354614",
+      "pr_number": 354614,
+      "merged_at": "2026-12-24T18:57:26.885618+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3.lean",
+          "bytes": 6153,
+          "sha256": "be606a8ac63af53edd2a1b6c7ce54eda6bb353c8bb16d62f2b1a2a59a4a3278c"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H4",
+      "title": "Step H4 of arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354615",
+      "pr_number": 354615,
+      "merged_at": "2026-12-24T18:57:25.831418+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T19:15:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H4.lean",
+          "bytes": 1040,
+          "sha256": "c44eaacd6cfce7133fbabda93091a7e7f79144fb8424474ae279090aaeb67e76"
         }
       ]
     },
