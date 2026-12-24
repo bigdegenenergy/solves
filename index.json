@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-24T21:45:04Z",
+  "fetched_at": "2026-12-24T22:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6254,
+  "count": 6281,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -39805,6 +39805,28 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356095",
+      "pr_number": 356095,
+      "merged_at": "2026-12-24T21:49:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 171886,
+          "sha256": "845a1e925012014fbf8d88797aff2ab4d681d05c83882cd8a30cb21c3add8c3a"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H4.R1.H1.R1.H1.R1.H1",
       "title": "Step H1 of Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H4.R1.H1.R1.H1",
       "polarity": "proof",
@@ -47923,6 +47945,94 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3.R1.H1",
+      "title": "Step H1 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356052",
+      "pr_number": 356052,
+      "merged_at": "2026-12-24T21:49:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3.R1.H1.lean",
+          "bytes": 511133,
+          "sha256": "1ceefeae18d581db1c83bd68a0711b83d00a82e903addf7d1f28ec7274dce568"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356054",
+      "pr_number": 356054,
+      "merged_at": "2026-12-24T21:45:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3.R1.H2.lean",
+          "bytes": 472543,
+          "sha256": "da0d874eff941e87d339967136dabb9fe174ca579deb9b3bc512a7aadb56cb89"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3.R1.H3",
+      "title": "Step H3 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356056",
+      "pr_number": 356056,
+      "merged_at": "2026-12-24T21:45:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3.R1.H3.lean",
+          "bytes": 400155,
+          "sha256": "727decaa31b4320c8aa9fa3a52f1543858a280039a0fe66a9b1e445e75bc457f"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3.R1.H4",
+      "title": "Step H4 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356057",
+      "pr_number": 356057,
+      "merged_at": "2026-12-24T21:45:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H3.R1.H4.lean",
+          "bytes": 456042,
+          "sha256": "bc4a6b51a5210487c5d7f4a7a8d20ade1a9710076affcd4ecc78e80451f1c009"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H4.R1.H1",
       "title": "Step H1 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H4.R1.H4",
       "polarity": "proof",
@@ -55997,6 +56107,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1805.08745",
+      "title": "Categorified algebra and equivariant homotopy theory",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355969",
+      "pr_number": 355969,
+      "merged_at": "2026-12-24T21:31:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1805.08745.lean",
+          "bytes": 870,
+          "sha256": "acbc336261010aff3c29d0ebc923cca9f5a2542dadf0abf513a0f3602057d611"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1805.09126",
       "title": "Mimetic Properties of Difference Operators: Product and Chain Rules as for Functions of Bounded Variation and Entropy Stability of Second Derivatives",
       "polarity": "proof",
@@ -56019,6 +56151,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1806.00267",
+      "title": "Moduli spaces of abstract and embedded Kummer varieties",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355962",
+      "pr_number": 355962,
+      "merged_at": "2026-12-24T21:31:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1806.00267.lean",
+          "bytes": 245,
+          "sha256": "1a04094cf3bef1bf60993853a41e6b87edaa77cd6bb6f947d7e859d9cac3c255"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1806.05168",
       "title": "Torsion in Khovanov homology of homologically thin knots",
       "polarity": "proof",
@@ -56037,6 +56191,28 @@
           "path": "proofs/arxiv-1806.05168.lean",
           "bytes": 2210,
           "sha256": "7cf1e892a4d242ba57b3cf816e86e1ed381ce416fe5c004a4a0e61dfd91c38e1"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1806.08731",
+      "title": "The maximum genus problem for locally Cohen-Macaulay space curves",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355965",
+      "pr_number": 355965,
+      "merged_at": "2026-12-24T21:31:15.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1806.08731.lean",
+          "bytes": 1240,
+          "sha256": "4787b705bf5d27ad8ddd75444553ec1d876572233799344eec873cbce375b62a"
         }
       ]
     },
@@ -56327,6 +56503,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1903.04594",
+      "title": "Complete open Kahler manifolds with nonnegative bisectional curvature and non-maximal volume growth",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355970",
+      "pr_number": 355970,
+      "merged_at": "2026-12-24T21:36:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1903.04594.lean",
+          "bytes": 1298,
+          "sha256": "e711b5212c470c79f792e4d311cc38435318699e93ec1db8aa0ef1e7fd8d899e"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1903.10072.R1.H1.R1.H1",
       "title": "Step H1 of arxiv-1903.10072.R1.H1",
       "polarity": "proof",
@@ -56455,6 +56653,50 @@
           "path": "proofs/arxiv-1904.10315.lean",
           "bytes": 2493,
           "sha256": "ce040c83addbc53fe0290e89fd7c1d4793a3631364a12de4b880d2a997e15c3f"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1904.12523",
+      "title": "Geodesic completeness of the $H^{3/2}$ metric on $\\mathrm{Diff}(S^{1})$",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355964",
+      "pr_number": 355964,
+      "merged_at": "2026-12-24T21:31:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1904.12523.lean",
+          "bytes": 1447,
+          "sha256": "371ae5ecd68638efbe467e03f99ad51a0a47b5c3ba704ad0b6aebb4932a2a4fa"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1905.00085",
+      "title": "Regularity of elliptic and parabolic systems",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355966",
+      "pr_number": 355966,
+      "merged_at": "2026-12-24T21:31:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1905.00085.lean",
+          "bytes": 176,
+          "sha256": "88e0690c73d5bd094f5ca86e80ed28912aff38b0ac9613c2731728724a2cd403"
         }
       ]
     },
@@ -57003,6 +57245,28 @@
           "path": "proofs/arxiv-2009.03553.lean",
           "bytes": 2665,
           "sha256": "fb1e873848d883f84248c2b961be591d4ff98f2dbf7abf754b3eca15efe8cfe0"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2009.07381",
+      "title": "Torus actions, Morse homology, and the Hilbert scheme of points on affine space",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355984",
+      "pr_number": 355984,
+      "merged_at": "2026-12-24T21:36:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2009.07381.lean",
+          "bytes": 647,
+          "sha256": "3820c71a4e3720de9b5ecf6cb1d5361239b7f958df99a973a7d265c5e544a954"
         }
       ]
     },
@@ -57993,6 +58257,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2202.03361",
+      "title": "Holomorphic anomaly equations for the Hilbert scheme of points of a K3 surface",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355981",
+      "pr_number": 355981,
+      "merged_at": "2026-12-24T21:36:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2202.03361.lean",
+          "bytes": 456,
+          "sha256": "1168f128039069b7948036f752adac1475e4acf02e885bb1214a5b3a22aacd6d"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2202.10388.R2.H1",
       "title": "Step H1 of On Ramsey size-linear graphs and related questions",
       "polarity": "proof",
@@ -58761,6 +59047,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2311.01234",
+      "title": "Velocity averaging under minimal conditions for deterministic and stochastic kinetic equations with irregular drift",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356009",
+      "pr_number": 356009,
+      "merged_at": "2026-12-24T21:40:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2311.01234.lean",
+          "bytes": 4322,
+          "sha256": "113c7b015eec02f83d625283e3b6f53d54234bdd4388c279167f5b642d4202af"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2311.04110",
       "title": "Elliptic units for complex cubic fields",
       "polarity": "proof",
@@ -58981,6 +59289,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2404.05727",
+      "title": "Hodge-Chern classes and strata-effectivity in tautological rings",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355983",
+      "pr_number": 355983,
+      "merged_at": "2026-12-24T21:36:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2404.05727.lean",
+          "bytes": 3763,
+          "sha256": "46e2276c953d60273a1b425756ffe7bb2a5962a63d6a7754a853b9fe9f17b155"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2404.12179",
       "title": "Local factors and Cuntz-Pimsner algebras",
       "polarity": "proof",
@@ -58999,6 +59329,28 @@
           "path": "proofs/arxiv-2404.12179.lean",
           "bytes": 2188,
           "sha256": "c5f96cb3d3089a9347f7a33811115b743c3d7f2abba49b872a7dc269b1dbc1dc"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2405.09349",
+      "title": "Optimal constants of smoothing estimates for the 3D Dirac equation",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355982",
+      "pr_number": 355982,
+      "merged_at": "2026-12-24T21:36:08.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2405.09349.lean",
+          "bytes": 1116,
+          "sha256": "134e6052fe6a703f71861430b7815421f3982560d4cb547d4bc3313ce2cad376"
         }
       ]
     },
@@ -59109,6 +59461,28 @@
           "path": "proofs/arxiv-2410.22259.lean",
           "bytes": 551,
           "sha256": "62a53db7d01edd14670e708842eb2db190d9177c1c284cbcf45e9667cc4ef5d4"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2411.17909",
+      "title": "Stable Reduction via the Log Canonical Model",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355977",
+      "pr_number": 355977,
+      "merged_at": "2026-12-24T21:36:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2411.17909.lean",
+          "bytes": 1621,
+          "sha256": "18e549b6f4cd8c47e2772a4eb03b105bee4fcf9b84966d24b28dcb2266033e03"
         }
       ]
     },
@@ -59571,6 +59945,28 @@
           "path": "proofs/arxiv-2504.05930.R2.H1.lean",
           "bytes": 44454,
           "sha256": "e1d837bb240032f4c796b9be934eb4f44a8236c9a9f7260f8940fb79fc2fbd45"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2504.06297",
+      "title": "Comment on \"Hilbert's Sixth Problem: Derivation of Fluid Equations via Boltzmann's Kinetic Theory\" by Deng, Hani, and Ma",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356006",
+      "pr_number": 356006,
+      "merged_at": "2026-12-24T21:40:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2504.06297.lean",
+          "bytes": 2571,
+          "sha256": "5704a440e781d4ebeba1134a7608e3047138083744e93c0bcf2f8f849c8ceba9"
         }
       ]
     },
@@ -60757,6 +61153,50 @@
           "path": "proofs/arxiv-2610.37520.lean",
           "bytes": 2635,
           "sha256": "59ec7ad6939f3827ac082781c11e22cc703ed2ed5b8b1b725c0de13b15e826e0"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2611.01260",
+      "title": "Gromov-Witten theory of the local model of the standard flop",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355975",
+      "pr_number": 355975,
+      "merged_at": "2026-12-24T21:36:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2611.01260.lean",
+          "bytes": 820,
+          "sha256": "6a73bb878cd6a94b03d86c0e7f74ded12e9d105914f51012c3d0a281be5537c5"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2611.12751",
+      "title": "Functorial Homological Mirror Symmetry for Acyclic Cluster Varieties",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355979",
+      "pr_number": 355979,
+      "merged_at": "2026-12-24T21:36:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2611.12751.lean",
+          "bytes": 3582,
+          "sha256": "a1ebc2e976b7be2ed68d84db89a33ebd8370ad3c9cb81d4462bd77557bbf8ac2"
         }
       ]
     },
@@ -62739,6 +63179,28 @@
           "path": "proofs/mo-121719.R1.H1.lean",
           "bytes": 3042,
           "sha256": "6a36824642aa586bd07c2bd5e79a6bd03cc674f478f91fef9cd7effc4a703a3f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-121796",
+      "title": "Reconstructing a Lie group Banach representation from the Lie algebra rep. on analytic vectors",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356004",
+      "pr_number": 356004,
+      "merged_at": "2026-12-24T21:40:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-121796.lean",
+          "bytes": 2439,
+          "sha256": "e87452808b8cdb15a59f987ad285b98f2a504163a8735d39953b767a4223e049"
         }
       ]
     },
@@ -77259,6 +77721,28 @@
       ]
     },
     {
+      "problem_id": "mo-249126",
+      "title": "Strong solution for geometric brownian motion with varying drift and volatility",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356005",
+      "pr_number": 356005,
+      "merged_at": "2026-12-24T21:40:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-249126.lean",
+          "bytes": 2279,
+          "sha256": "12b97544d50a6ff102dabc04a7c6097553688f6318401f4baf69361e6c44e903"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-249231",
       "title": "Volume growth and visibility in hyperbolic spaces",
       "polarity": "proof",
@@ -85929,6 +86413,28 @@
       ]
     },
     {
+      "problem_id": "mo-301750",
+      "title": "On the connections between Ruijsenaars-Schneider systems and other areas",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356015",
+      "pr_number": 356015,
+      "merged_at": "2026-12-24T21:40:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-301750.lean",
+          "bytes": 1552,
+          "sha256": "a59bf5e31556796a192d53a9818c7b3384a38fc4eca1c8c03b3aee320e13b0a1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-301839",
       "title": "Extension of a rational section of a projective bundle",
       "polarity": "proof",
@@ -89793,6 +90299,28 @@
           "path": "proofs/mo-327931.lean",
           "bytes": 268,
           "sha256": "de4fd90fb3dda038cdad5373050463f70a548eda2fedff9836249e2a1e6173f9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-328282",
+      "title": "What are the subelliptic estimates for the Rockland operator?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355997",
+      "pr_number": 355997,
+      "merged_at": "2026-12-24T21:36:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-328282.lean",
+          "bytes": 535,
+          "sha256": "7fff935fd215da6874a14701a9c878ce134232d60a86f91a56ad4a2147e6a5df"
         }
       ]
     },
@@ -99761,6 +100289,28 @@
       ]
     },
     {
+      "problem_id": "mo-388588",
+      "title": "Hemispherical space filling hilbert curve",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356021",
+      "pr_number": 356021,
+      "merged_at": "2026-12-24T21:40:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-388588.lean",
+          "bytes": 3299,
+          "sha256": "004482ca19cf435500c1d6ee64504a8672ba9ce61c1c748d7ebcd1adc0929065"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-388694",
       "title": "Inequalities between $M_k=\\sup \\limits_{\\mathbb{R}}|f^{(k)}(x)|$",
       "polarity": "proof",
@@ -106319,6 +106869,28 @@
           "path": "proofs/mo-431140.lean",
           "bytes": 6222,
           "sha256": "89ffad0678ba033647b1cac091fd9548721f0065aff17d80fb215810f69d34bf"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-431279",
+      "title": "Square-root lattices: where do they appear?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/355967",
+      "pr_number": 355967,
+      "merged_at": "2026-12-24T21:31:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-431279.lean",
+          "bytes": 4461,
+          "sha256": "e33ad16aea5bf0c073ce6a0408ed75cd69b83ae3bbf6962cbaefe224e0239e68"
         }
       ]
     },
@@ -135453,6 +136025,28 @@
           "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.lean",
           "bytes": 166860,
           "sha256": "33e19c76b8b9f0df5b850ea8eea236717ab6505dc5174ffeb6c5438d8ecad97c"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/356043",
+      "pr_number": 356043,
+      "merged_at": "2026-12-24T21:45:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 138755,
+          "sha256": "956ca3c6c33dc366cdeaf521159413073d76e6149238100b34813933c2cf8a9f"
         }
       ]
     },
