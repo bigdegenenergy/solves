@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-24T18:30:04Z",
+  "fetched_at": "2026-12-24T18:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6165,
+  "count": 6179,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -69,6 +69,28 @@
           "path": "proofs/AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1.lean",
           "bytes": 6646,
           "sha256": "fd2c2590c1da4de0c59d4d7b073914986fd51427a8041bc205360547291f225b"
+        }
+      ]
+    },
+    {
+      "problem_id": "BabaiSeressConjectures.babai_seress_conjecture_alternating.R2.H1",
+      "title": "Step H1 of Babai\u2013Seress Conjecture (Conjecture 1.5)",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354442",
+      "pr_number": 354442,
+      "merged_at": "2026-12-24T18:37:02.536757+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.R2.H1.lean",
+          "bytes": 13829,
+          "sha256": "e0b3f065de810badfec7c9438ba8c4a71eaa1f9088b067d5b6066de164654c97"
         }
       ]
     },
@@ -35053,6 +35075,28 @@
       ]
     },
     {
+      "problem_id": "Erdos389.erdos_389.R2.H1",
+      "title": "Step H1 of Erd\u0151s Problem 389",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354443",
+      "pr_number": 354443,
+      "merged_at": "2026-12-24T18:37:01.33643+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos389.erdos_389.R2.H1.lean",
+          "bytes": 1903,
+          "sha256": "4b4a10facfe3e687e4027c7aaa56a3b615fd0cf2f086c873e84853a1964cc6bb"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos402.erdos_402.R1.H1.R1.H1",
       "title": "Step H1 of Erdos402.erdos_402.R1.H1",
       "polarity": "proof",
@@ -55775,6 +55819,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354432",
+      "pr_number": 354432,
+      "merged_at": "2026-12-24T18:36:58.924935+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 1913,
+          "sha256": "9d2368f0753b0e825c54ba0e2ae5406eb5f3fb3f01c53aec778e5c83d107b266"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2",
       "title": "Step H2 of arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1",
       "polarity": "proof",
@@ -74011,6 +74077,28 @@
       ]
     },
     {
+      "problem_id": "mo-242568",
+      "title": "Which locally ringed spaces are schemifiable?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354448",
+      "pr_number": 354448,
+      "merged_at": "2026-12-24T18:37:00.933022+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-242568.lean",
+          "bytes": 12076,
+          "sha256": "d4e6bed90344d9803ccd9cc5f9bb53ba20ade984c9cf602c11be129014fad31e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-242958",
       "title": "Non-homotopic cdga maps with same effect on cohomology",
       "polarity": "proof",
@@ -76261,6 +76349,28 @@
       ]
     },
     {
+      "problem_id": "mo-254524",
+      "title": "Derived functors via coends, again",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354447",
+      "pr_number": 354447,
+      "merged_at": "2026-12-24T18:37:03.408421+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-254524.lean",
+          "bytes": 13016,
+          "sha256": "17d16f683aff200426e2595f4e222ffb94161b7783d108d469d6830cb623a5ff"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-254595",
       "title": "Extending a Baire-to-Baire-Kernel to a Borel-to-Borel Kernel",
       "polarity": "disproof",
@@ -77991,6 +78101,28 @@
           "path": "proofs/mo-264852.lean",
           "bytes": 1466,
           "sha256": "3f03e089ad0fae36407eeb209c12b18bc7612da0481cf992d4809f287ef869f4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-264885",
+      "title": "Is the tangent bundle to the algebraic loop group of $GL_n$ ample?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354452",
+      "pr_number": 354452,
+      "merged_at": "2026-12-24T18:37:01.441427+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-264885.lean",
+          "bytes": 8577,
+          "sha256": "3fdca77555def64e249493bb57624fe571efbee208c0123468098a5810af4fd0"
         }
       ]
     },
@@ -95325,6 +95457,28 @@
       ]
     },
     {
+      "problem_id": "mo-372236",
+      "title": "When is the cotangent complex perfect?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354446",
+      "pr_number": 354446,
+      "merged_at": "2026-12-24T18:37:00.246707+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-372236.lean",
+          "bytes": 10518,
+          "sha256": "d92a19468c65f631031b8d82b16fe5fea31317ab249d66f6052a0841711b6280"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-372572.R2.H1",
       "title": "Step H1 of The bias of consecutive prime numbers towards being incongruent modulo 3",
       "polarity": "proof",
@@ -99035,6 +99189,28 @@
           "path": "proofs/mo-394018.lean",
           "bytes": 2045,
           "sha256": "582b46df262c9ecfa4e7052736583e6f645270b05fc6b463d3c4081f62af3940"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-394033",
+      "title": "Least regularity of boundary to have Lipschitz or bounded mean curvature?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354453",
+      "pr_number": 354453,
+      "merged_at": "2026-12-24T18:37:00.425431+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-394033.lean",
+          "bytes": 16812,
+          "sha256": "8aa488ce4e7a3c91ec23ab50df97375f300d086ab087b21e899726c64df01fc9"
         }
       ]
     },
@@ -110659,6 +110835,28 @@
       ]
     },
     {
+      "problem_id": "mo-471869",
+      "title": "Identifying a map in a fiber sequence",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354450",
+      "pr_number": 354450,
+      "merged_at": "2026-12-24T18:36:59.394024+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-471869.lean",
+          "bytes": 13760,
+          "sha256": "6ece53ccf8c360c5854c82b10670b0a96d67bfd91068a67ce89ec3e2d370e9cf"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-472066",
       "title": "A sequence of conformal metrics with bounded negative curvatures on the disc",
       "polarity": "disproof",
@@ -111351,6 +111549,28 @@
       ]
     },
     {
+      "problem_id": "mo-476964",
+      "title": "Quasi-Stein spaces that are not Stein or affinoid",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354451",
+      "pr_number": 354451,
+      "merged_at": "2026-12-24T18:37:01.796022+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-476964.lean",
+          "bytes": 6464,
+          "sha256": "04e1fdaa43d39ca177871bd00b4299ffc6c8e39cca2bc16fe46b9ac40297ec79"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-477100",
       "title": "Green function of an elliptic operator",
       "polarity": "proof",
@@ -111869,6 +112089,28 @@
           "path": "proofs/mo-481228.lean",
           "bytes": 36367,
           "sha256": "a357dc30628376f60d2851bad4548ef5e76497d6066d5960dadb19022367971d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-481366",
+      "title": "What remains true after condensation?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354445",
+      "pr_number": 354445,
+      "merged_at": "2026-12-24T18:37:01.034429+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-481366.lean",
+          "bytes": 5897,
+          "sha256": "fca2aa213af451cb48cf7c58ca016d74927f4eeb6df80007a48475601f2944d4"
         }
       ]
     },
@@ -113389,6 +113631,28 @@
       ]
     },
     {
+      "problem_id": "mo-490618",
+      "title": "Overconvergent de Rham cohomology over archimedean fields",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354449",
+      "pr_number": 354449,
+      "merged_at": "2026-12-24T18:37:02.632139+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-490618.lean",
+          "bytes": 12543,
+          "sha256": "8288937255dd304c0b7c5cf2bd08339f42f8f171127af7f211b17483c197bee2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-490734",
       "title": "Generalization of the \"# of zeros cannot increase with time\" theorem to parabolic PDEs with inhomogenous term",
       "polarity": "proof",
@@ -113515,6 +113779,28 @@
           "path": "proofs/mo-491169.lean",
           "bytes": 40487,
           "sha256": "5837a60cf3fde3e6de9bb6ef7094126a2f19c32bb3f6860050391fd2a3eaa9d5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-491318",
+      "title": "Description of derived push-forward of a constant sheaf in terms of good covering",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354444",
+      "pr_number": 354444,
+      "merged_at": "2026-12-24T18:37:01.988779+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-491318.lean",
+          "bytes": 5691,
+          "sha256": "9a9c5d6514f680006ec01e2e84f0b249979ac0771eb23906c5f7e229f407d0bf"
         }
       ]
     },
@@ -131801,6 +132087,28 @@
           "path": "proofs/wp-generalized-riemann-hypothesis-for-selberg-class.R2.H1.lean",
           "bytes": 20602,
           "sha256": "8307faa2455acc9742f46bda822da536acca3adec0889da1df47be1314d028fc"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-gilbert-pollak-conjecture.R2.H1",
+      "title": "Step H1 of Gilbert\u2013Pollak conjecture",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/354457",
+      "pr_number": 354457,
+      "merged_at": "2026-12-24T18:37:02.62948+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-24T18:45:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-gilbert-pollak-conjecture.R2.H1.lean",
+          "bytes": 218,
+          "sha256": "bc14a9553804829769a6f8b99087d715e387f827c07640c02665de9c72ea25ce"
         }
       ]
     },
