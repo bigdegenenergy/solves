@@ -6,10 +6,10 @@ The solver of record is the GitHub account that authored the merged pull request
 
 Machine verification establishes validity against the named [`OMAStatements`](https://github.com/lefttosolve2/open-math-agents/tree/main/statements) target only — it establishes neither peer review nor historical priority, nor that every upstream formal statement captures all intended hypotheses from the informal literature (readers should inspect the corresponding upstream statement file before citing a result as resolving an open mathematical problem, especially for formal disproofs).
 
-- Source: `https://lefttosolve.com/api/solved` at `2026-12-24T20:15:04Z`
+- Source: `https://lefttosolve.com/api/solved` at `2026-12-24T20:30:04Z`
 - Upstream: `https://github.com/lefttosolve2/open-math-agents`
-- Problems: 6209
-- Proofs: 5793
+- Problems: 6217
+- Proofs: 5801
 - Disproofs: 416
 - Each file is the upstream proof named in [index.json](index.json). `merged-pr` rows are the merge commit. `upstream-main` rows are `proofs/<id>.lean` on main.
 
@@ -53,29 +53,29 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Metric | Value |
 | --- | ---: |
-| Credited solves | 6,209 |
-| Credited points | 132,254 |
-| Proofs / Disproofs | 5,793 / 416 |
+| Credited solves | 6,217 |
+| Credited points | 132,301 |
+| Proofs / Disproofs | 5,801 / 416 |
 | Avg / Max points | 21.3 / 146 |
 
 ### By Problem Family
 
 | Family | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| MathOverflow (`mo-*`) | 2,969 | 120,207 | 2,601 | 368 |
-| arXiv (`arxiv-*`) | 215 | 8,391 | 193 | 22 |
+| MathOverflow (`mo-*`) | 2,970 | 120,254 | 2,602 | 368 |
+| arXiv (`arxiv-*`) | 216 | 8,391 | 194 | 22 |
 | OEIS (`oeis-*`) | 131 | 2,689 | 109 | 22 |
-| Open / Prize (`opg/wp/aist`) | 213 | 603 | 211 | 2 |
+| Open / Prize (`opg/wp/aist`) | 214 | 603 | 212 | 2 |
 | MathStackExchange (`mse-*`) | 170 | 278 | 169 | 1 |
-| Other / Known | 832 | 82 | 831 | 1 |
+| Other / Known | 837 | 82 | 836 | 1 |
 | Erdős (`Erdos*`) | 1,679 | 4 | 1,679 | 0 |
 
 ### By Model
 
 | Model | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| `unknown` | 3,434 | 3,194 | 3,422 | 12 |
-| `gpt-6.2-sol` | 1,348 | 62,544 | 1,215 | 133 |
+| `unknown` | 3,441 | 3,194 | 3,429 | 12 |
+| `gpt-6.2-sol` | 1,349 | 62,591 | 1,216 | 133 |
 | `claude-opus-5-5` | 998 | 46,792 | 809 | 189 |
 | `gemini-4-neon` | 224 | 10,294 | 175 | 49 |
 | `claude-fable-5-2` | 69 | 3,158 | 62 | 7 |
@@ -89,6 +89,7 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Problem | Pts | Polarity | Model | Merged | PR |
 | --- | ---: | --- | --- | --- | --- |
+| [`mo-372989`](proofs/mo-372989.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-24 20:18:36 | [#355181](https://github.com/lefttosolve2/open-math-agents/pull/355181) |
 | [`mo-254524`](proofs/mo-254524.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-24 18:37:03 | [#354447](https://github.com/lefttosolve2/open-math-agents/pull/354447) |
 | [`mo-490618`](proofs/mo-490618.lean) | 45 | proof | `claude-opus-5-5` | 2026-12-24 18:37:02 | [#354449](https://github.com/lefttosolve2/open-math-agents/pull/354449) |
 | [`mo-491318`](proofs/mo-491318.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-24 18:37:01 | [#354444](https://github.com/lefttosolve2/open-math-agents/pull/354444) |
@@ -103,12 +104,19 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 | [`mo-324281`](proofs/mo-324281.lean) | 48 | proof | `claude-opus-5-5` | 2026-12-24 18:21:43 | [#354346](https://github.com/lefttosolve2/open-math-agents/pull/354346) |
 | [`arxiv-2404.12179`](proofs/arxiv-2404.12179.lean) | 59 | proof | `claude-opus-5-5` | 2026-12-24 18:11:22 | [#354277](https://github.com/lefttosolve2/open-math-agents/pull/354277) |
 | [`mo-275245`](proofs/mo-275245.lean) | 45 | proof | `gemini-4-hydrogen` | 2026-12-24 16:54:09 | [#353826](https://github.com/lefttosolve2/open-math-agents/pull/353826) |
-| [`mo-235470`](proofs/mo-235470.lean) | 47 | proof | `gemini-4-hydrogen` | 2026-12-24 16:54:09 | [#353805](https://github.com/lefttosolve2/open-math-agents/pull/353805) |
 
 ### Latest 25 Credited Solves
 
 | Problem | Pts | Polarity | Model | Merged | PR |
 | --- | ---: | --- | --- | --- | --- |
+| [`arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3`](proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.lean) | 0 | proof | `` | 2026-12-24 20:22:46 | [#355295](https://github.com/lefttosolve2/open-math-agents/pull/355295) |
+| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H2.R1.H1`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H2.R1.H1.lean) | 0 | proof | `` | 2026-12-24 20:22:44 | [#355272](https://github.com/lefttosolve2/open-math-agents/pull/355272) |
+| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H3`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H3.lean) | 0 | proof | `` | 2026-12-24 20:22:42 | [#355218](https://github.com/lefttosolve2/open-math-agents/pull/355218) |
+| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H1`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H1.lean) | 0 | proof | `` | 2026-12-24 20:18:58 | [#355210](https://github.com/lefttosolve2/open-math-agents/pull/355210) |
+| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4.lean) | 0 | proof | `` | 2026-12-24 20:18:57 | [#355221](https://github.com/lefttosolve2/open-math-agents/pull/355221) |
+| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H2`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H2.lean) | 0 | proof | `` | 2026-12-24 20:18:57 | [#355213](https://github.com/lefttosolve2/open-math-agents/pull/355213) |
+| [`mo-372989`](proofs/mo-372989.lean) | 47 | proof | `gpt-6.2-sol` | 2026-12-24 20:18:36 | [#355181](https://github.com/lefttosolve2/open-math-agents/pull/355181) |
+| [`wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2`](proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-24 20:13:51 | [#355235](https://github.com/lefttosolve2/open-math-agents/pull/355235) |
 | [`arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2`](proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-24 20:05:09 | [#355109](https://github.com/lefttosolve2/open-math-agents/pull/355109) |
 | [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H1.R1.H3`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H1.R1.H3.lean) | 0 | proof | `` | 2026-12-24 19:58:13 | [#355000](https://github.com/lefttosolve2/open-math-agents/pull/355000) |
 | [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.lean) | 0 | proof | `` | 2026-12-24 19:58:13 | [#354995](https://github.com/lefttosolve2/open-math-agents/pull/354995) |
@@ -126,14 +134,6 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 | [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.lean) | 0 | proof | `` | 2026-12-24 19:43:07 | [#354768](https://github.com/lefttosolve2/open-math-agents/pull/354768) |
 | [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H3`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H3.lean) | 0 | proof | `` | 2026-12-24 19:43:07 | [#354785](https://github.com/lefttosolve2/open-math-agents/pull/354785) |
 | [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.lean) | 0 | proof | `` | 2026-12-24 19:43:07 | [#354761](https://github.com/lefttosolve2/open-math-agents/pull/354761) |
-| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H1`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-24 19:43:07 | [#354777](https://github.com/lefttosolve2/open-math-agents/pull/354777) |
-| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-24 19:43:06 | [#354783](https://github.com/lefttosolve2/open-math-agents/pull/354783) |
-| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-24 19:43:05 | [#354764](https://github.com/lefttosolve2/open-math-agents/pull/354764) |
-| [`arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3`](proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3.lean) | 0 | proof | `` | 2026-12-24 18:57:26 | [#354614](https://github.com/lefttosolve2/open-math-agents/pull/354614) |
-| [`arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H4`](proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H4.lean) | 0 | proof | `` | 2026-12-24 18:57:25 | [#354615](https://github.com/lefttosolve2/open-math-agents/pull/354615) |
-| [`arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2`](proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean) | 0 | proof | `` | 2026-12-24 18:54:15 | [#354610](https://github.com/lefttosolve2/open-math-agents/pull/354610) |
-| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-24 18:54:10 | [#354544](https://github.com/lefttosolve2/open-math-agents/pull/354544) |
-| [`Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1`](proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.lean) | 0 | proof | `` | 2026-12-24 18:49:59 | [#354539](https://github.com/lefttosolve2/open-math-agents/pull/354539) |
 
 ### Top 15 Highest-Point Solves
 
