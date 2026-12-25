@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T01:30:04Z",
+  "fetched_at": "2026-12-25T01:45:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6370,
+  "count": 6373,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -58415,6 +58415,50 @@
       ]
     },
     {
+      "problem_id": "arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357731",
+      "pr_number": 357731,
+      "merged_at": "2026-12-25T01:28:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:45:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 7701,
+          "sha256": "9712c40edc86fb2ffcb90fe99d8c448a62e272384a7544af488f5f30d74ea426"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2",
+      "title": "Step H2 of arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357735",
+      "pr_number": 357735,
+      "merged_at": "2026-12-25T01:32:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:45:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.lean",
+          "bytes": 18732,
+          "sha256": "1cd59fa31c2e674f1e8164a230aaeff852663c7770ad8c127ec0ac72ade8aa88"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2010.00648",
       "title": "Boundary layer models of the Hou-Luo scenario",
       "polarity": "proof",
@@ -80037,6 +80081,28 @@
           "path": "proofs/mo-257665.R1.H3.R1.H2.lean",
           "bytes": 8002,
           "sha256": "3dc80c16c3015e590bfc8fcaf00e18f8194555ecd73e001fdce0a935518ece6d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-257665.R2.H1",
+      "title": "Step H1 of Postnikov Classes of Lie Groups",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357794",
+      "pr_number": 357794,
+      "merged_at": "2026-12-25T01:35:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-257665.R2.H1.lean",
+          "bytes": 1375,
+          "sha256": "0375689ce379d6fa871c6eeb3d6ac34a597b185dbeb3e180f4333cbe37e60120"
         }
       ]
     },
