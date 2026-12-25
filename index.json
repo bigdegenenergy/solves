@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T13:30:04Z",
+  "fetched_at": "2026-12-25T13:45:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6832,
+  "count": 6844,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -1283,6 +1283,28 @@
       ]
     },
     {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H2",
+      "title": "Step H2 of EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363721",
+      "pr_number": 363721,
+      "merged_at": "2026-12-25T13:32:47.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H2.lean",
+          "bytes": 24360,
+          "sha256": "6c7ed081e7d210115cfc905f97d396ae86a76bb598156b126192e88978616d5a"
+        }
+      ]
+    },
+    {
       "problem_id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R2.H2",
       "title": "Step H2 of Some conjectures about ranks of elliptic curves over \u211a \u2014  08375 le density rank zero one",
       "polarity": "proof",
@@ -1389,6 +1411,50 @@
           "path": "proofs/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R2.H2.lean",
           "bytes": 137832,
           "sha256": "919ac93db34549788de12334d5a48a81100081bb057933be213470ce48f3ce1d"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1.R2.H2",
+      "title": "Step H2 of EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363730",
+      "pr_number": 363730,
+      "merged_at": "2026-12-25T13:32:47.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1.R2.H2.lean",
+          "bytes": 218687,
+          "sha256": "0f51e94a36b17be78f1a2f0de468f66d0e5f746dcdba4a7cb118b7c2f6da3361"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1.R2.H3",
+      "title": "Step H3 of EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363747",
+      "pr_number": 363747,
+      "merged_at": "2026-12-25T13:32:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1.R2.H3.lean",
+          "bytes": 8498,
+          "sha256": "15b6b33e7d12183835bb14c31c9f0a4d5dd3404dbc9360760a8c4f00a6954322"
         }
       ]
     },
@@ -111927,6 +111993,28 @@
       ]
     },
     {
+      "problem_id": "mo-396784.R1.H3.R1.H1",
+      "title": "Step H1 of mo-396784.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363667",
+      "pr_number": 363667,
+      "merged_at": "2026-12-25T13:29:18.328424+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-396784.R1.H3.R1.H1.lean",
+          "bytes": 30491,
+          "sha256": "771f44d5f422ed0bb0cb206c4435d5aa5581b474ab26f5ddd079fc1135898487"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-39700",
       "title": "A question in R.C.Penner's paper about Teichmuller space",
       "polarity": "proof",
@@ -118341,6 +118429,28 @@
           "path": "proofs/mo-437816.lean",
           "bytes": 915,
           "sha256": "9737638151073e24a570f028ec8121c9c36aa3934655dd937d6303d7294db79b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-437849.R1.H1.R1.H2",
+      "title": "Step H2 of mo-437849.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363672",
+      "pr_number": 363672,
+      "merged_at": "2026-12-25T13:29:16.539216+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-437849.R1.H1.R1.H2.lean",
+          "bytes": 612,
+          "sha256": "64762580b33a6aaecfca48d5d87dd67805a9ea09a234483954ae35f23e7f63c2"
         }
       ]
     },
@@ -129033,6 +129143,50 @@
       ]
     },
     {
+      "problem_id": "mo-503713.R1.H2.R1.H1",
+      "title": "Step H1 of mo-503713.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363678",
+      "pr_number": 363678,
+      "merged_at": "2026-12-25T13:29:15.017927+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-503713.R1.H2.R1.H1.lean",
+          "bytes": 4470,
+          "sha256": "1cf5d51157592c759df51e7d1aa2e55257444c841ba1234d25fb96e6e50963e6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-503713.R1.H2.R1.H2",
+      "title": "Step H2 of mo-503713.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363685",
+      "pr_number": 363685,
+      "merged_at": "2026-12-25T13:29:16.060789+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-503713.R1.H2.R1.H2.lean",
+          "bytes": 14818,
+          "sha256": "856c93c7b5b3a3023c8d9775896bc3ccd092396a526aa6d569f91bfd96544247"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-503717",
       "title": "Universally adhesive pairs and adic spaces",
       "polarity": "disproof",
@@ -130351,6 +130505,28 @@
           "path": "proofs/mo-509906.lean",
           "bytes": 87395,
           "sha256": "5b2463094108dc5cd4d705c72ee1f5e5a9354d4f26f2c7e4ce2e1aa02889545d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-509919.R1.H1.R2.H1",
+      "title": "Step H1 of mo-509919.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363691",
+      "pr_number": 363691,
+      "merged_at": "2026-12-25T13:29:16.649432+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-509919.R1.H1.R2.H1.lean",
+          "bytes": 90377,
+          "sha256": "6adb2cf9c494904c85451f754f7e07ba5e682f7094f49c91d0130c8f819b3323"
         }
       ]
     },
@@ -138981,6 +139157,28 @@
       ]
     },
     {
+      "problem_id": "mse-1803721.R1.H2.R2.H1",
+      "title": "Step H1 of mse-1803721.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363694",
+      "pr_number": 363694,
+      "merged_at": "2026-12-25T13:29:18.312555+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mse-1803721.R1.H2.R2.H1.lean",
+          "bytes": 13076,
+          "sha256": "e07b1de9f400e880db876f8d6c8d907f2cc00377da523142358067c68e024fb2"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-191023",
       "title": "Strict positivity on the diagonal of a particular integral kernel: A question from Simon's Schr\u00f6dinger Semigroups",
       "polarity": "proof",
@@ -140827,6 +141025,28 @@
       ]
     },
     {
+      "problem_id": "mse-3683851.R1.H2.R1.H1",
+      "title": "Step H1 of mse-3683851.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363700",
+      "pr_number": 363700,
+      "merged_at": "2026-12-25T13:29:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mse-3683851.R1.H2.R1.H1.lean",
+          "bytes": 201395,
+          "sha256": "6bbafbd1f750ab4d35ff4c2c509b4b8cb732f6b2f99e82d3cef9214c811b489b"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-3897185.R3.H1",
       "title": "Step H1 of Is $X = (n-1)^n + n$ always composite for $n \\geq 4 \\in \\Bbb Z$?",
       "polarity": "proof",
@@ -141087,6 +141307,50 @@
           "path": "proofs/mse-5116875.lean",
           "bytes": 3667,
           "sha256": "d3f7f62fbf8c932a00294e355221b8802696cfa8166ff0c74270d4aa7ca1f48c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-95119.R1.H1.R1.H2",
+      "title": "Step H2 of mse-95119.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363705",
+      "pr_number": 363705,
+      "merged_at": "2026-12-25T13:29:13.652421+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mse-95119.R1.H1.R1.H2.lean",
+          "bytes": 1723,
+          "sha256": "6db68cfb8c136125e70c4c91fefcd399b1c4a01afd6f4afb91709dbd83cbd781"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-95119.R1.H1.R1.H3",
+      "title": "Step H3 of mse-95119.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363713",
+      "pr_number": 363713,
+      "merged_at": "2026-12-25T13:32:47.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T13:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mse-95119.R1.H1.R1.H3.lean",
+          "bytes": 3110,
+          "sha256": "de41b4a64650b2ee2ec4487e83992821d9969943e39783d14836e889e0c92189"
         }
       ]
     },
