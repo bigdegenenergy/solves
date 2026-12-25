@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T17:15:04Z",
+  "fetched_at": "2026-12-25T17:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 7118,
+  "count": 7122,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -38177,6 +38177,72 @@
       ]
     },
     {
+      "problem_id": "Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H1",
+      "title": "Step H1 of Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366145",
+      "pr_number": 366145,
+      "merged_at": "2026-12-25T17:17:32.011861+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T17:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H1.lean",
+          "bytes": 55873,
+          "sha256": "576a81285043675dbb03b8e8ab91f0e5ad23570ae5a8116c0e0861175f5e4cd3"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H2",
+      "title": "Step H2 of Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366151",
+      "pr_number": 366151,
+      "merged_at": "2026-12-25T17:17:38.968322+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T17:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H2.lean",
+          "bytes": 285578,
+          "sha256": "93b68d9966e83c5eeb54f66f026212e143ab211b474de77fb89249d35797c890"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H3",
+      "title": "Step H3 of Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366157",
+      "pr_number": 366157,
+      "merged_at": "2026-12-25T17:17:36.764665+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T17:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H3.lean",
+          "bytes": 74538,
+          "sha256": "872d495a9dad72808ad16d317efedbb3f9d17f847af5e59e7b13eb61d7e6515c"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.H2.R1.H1",
       "title": "Step H1 of Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.H2",
       "polarity": "proof",
@@ -39581,6 +39647,28 @@
           "path": "proofs/Erdos687.erdos_687.variants.fgkmt.R2.H4.lean",
           "bytes": 522401,
           "sha256": "76ec276350a03b2e304ef0bdb469597e683bee64682653a5bec1de8858223837"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos743.erdos_743.variants.almost_linear_degree.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos743.erdos_743.variants.almost_linear_degree.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366161",
+      "pr_number": 366161,
+      "merged_at": "2026-12-25T17:17:37.858704+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T17:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos743.erdos_743.variants.almost_linear_degree.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 37697,
+          "sha256": "dcb5ac34e198c5c9473607cdc807129c7032d410ad504824bd83b906a1e7a579"
         }
       ]
     },
