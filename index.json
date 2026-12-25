@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T11:30:04Z",
+  "fetched_at": "2026-12-25T11:45:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6737,
+  "count": 6763,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -56745,6 +56745,248 @@
       ]
     },
     {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1.H4.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363079",
+      "pr_number": 363079,
+      "merged_at": "2026-12-25T11:29:32.619806+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1.H4.R1.H1.lean",
+          "bytes": 397820,
+          "sha256": "be3622942cc2d875ad190809687caecf0a10999072c57a394e024b666056c787"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H1.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363066",
+      "pr_number": 363066,
+      "merged_at": "2026-12-25T11:29:32.578159+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H1.R1.H1.lean",
+          "bytes": 137566,
+          "sha256": "be3b67f19cd911e8a67b759c075756bdf7d5c41513698943986bf5bde3be14b9"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H1.R1.H4",
+      "title": "Step H4 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363085",
+      "pr_number": 363085,
+      "merged_at": "2026-12-25T11:29:32.015789+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H1.R1.H4.lean",
+          "bytes": 26793,
+          "sha256": "7c8718dd154ceb681cdd1172b9a4c1edc591ee2b2d4e9aca95a167df615b44ba"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H2.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363086",
+      "pr_number": 363086,
+      "merged_at": "2026-12-25T11:29:31.863414+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H2.R1.H1.lean",
+          "bytes": 129221,
+          "sha256": "6555a7cfef94e24b08beeb00a4fe3fb5a571f97cd51b1e04da9325f4b3f38099"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H2.R1.H4",
+      "title": "Step H4 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363075",
+      "pr_number": 363075,
+      "merged_at": "2026-12-25T11:29:31.160963+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H2.R1.H4.lean",
+          "bytes": 24609,
+          "sha256": "c20def48fe6bdf18bd3bc8c412d97391ad203a9c56fafaca60dcceb84a975788"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363073",
+      "pr_number": 363073,
+      "merged_at": "2026-12-25T11:29:31.643916+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3.R1.H1.lean",
+          "bytes": 21226,
+          "sha256": "7d9893c18259cdda260a7ccd6d35071bb7eb5ee61b6e50a74bc7eb72af7e31b2"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2",
+      "title": "Step H2 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363077",
+      "pr_number": 363077,
+      "merged_at": "2026-12-25T11:29:31.296957+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2.lean",
+          "bytes": 401091,
+          "sha256": "30b1dce09355a27fd2396fcf5e98e3b17be76b952fd29434e4ed4155411f88a4"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3.R1.H3",
+      "title": "Step H3 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363078",
+      "pr_number": 363078,
+      "merged_at": "2026-12-25T11:29:30.296284+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H3.R1.H3.lean",
+          "bytes": 137637,
+          "sha256": "fd07caa7bba7b261032ceda24b385f279ce623c7a22cf2a47245c43d70334664"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363082",
+      "pr_number": 363082,
+      "merged_at": "2026-12-25T11:29:30.981754+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4.R1.H1.lean",
+          "bytes": 20703,
+          "sha256": "a525f5c85dc3149f79ddc1c6d5fc1e8b6261d1b8a7fe86bfe7ca490cf9f1fd25"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4.R1.H2",
+      "title": "Step H2 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363088",
+      "pr_number": 363088,
+      "merged_at": "2026-12-25T11:29:32.555605+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4.R1.H2.lean",
+          "bytes": 287862,
+          "sha256": "61657122967e77a21c5977e0a1d92affe52037d0dcd51e3aaf812cae54fcb515"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4.R1.H3",
+      "title": "Step H3 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363090",
+      "pr_number": 363090,
+      "merged_at": "2026-12-25T11:29:32.149411+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H4.R1.H4.R1.H3.lean",
+          "bytes": 228536,
+          "sha256": "13e19fbb70b6c085913929b9a7afb8d02662af671568847bf841ab53cba4498f"
+        }
+      ]
+    },
+    {
       "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H1",
       "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1",
       "polarity": "proof",
@@ -62485,6 +62727,50 @@
       ]
     },
     {
+      "problem_id": "arxiv-2010.11135",
+      "title": "Filling braided links with trisected surfaces",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363120",
+      "pr_number": 363120,
+      "merged_at": "2026-12-25T11:37:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2010.11135.lean",
+          "bytes": 8762,
+          "sha256": "661417138dab84b8987879218eaa4c2ede7c7c1704a36ad13ff4fb26c717ce6d"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2010.13162",
+      "title": "4-dimensional aspects of tight contact 3-manifolds",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363125",
+      "pr_number": 363125,
+      "merged_at": "2026-12-25T11:37:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2010.13162.lean",
+          "bytes": 13613,
+          "sha256": "9a1d63a3e34f49bc26ca5a76f961cf828b55ea3617d589126eaf90e24bbd7e68"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2010.14754",
       "title": "On the May Spectral Sequence at the prime 2",
       "polarity": "proof",
@@ -62701,6 +62987,28 @@
           "path": "proofs/arxiv-2103.14143.lean",
           "bytes": 4639,
           "sha256": "576cff521d6935877f04a382afde4de716e358e961ce1208f81ea8b54ad12860"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2104.07119",
+      "title": "Multidimensional scaling and visualization of patterns in distribution of nontrivial zeros of the zeta-function",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363113",
+      "pr_number": 363113,
+      "merged_at": "2026-12-25T11:37:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2104.07119.lean",
+          "bytes": 9880,
+          "sha256": "06efd29913d87f9bec0a35c150b7c3073f29c03c2cc8ff4cb498941f2b2f9274"
         }
       ]
     },
@@ -63555,6 +63863,28 @@
           "path": "proofs/arxiv-2302.10044.lean",
           "bytes": 664,
           "sha256": "759f797e829f6214d84a18897e13d6c94c62594e6113f5f8f847e45c0c0f63e0"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2303.03823",
+      "title": "Desingulization of Quasi-smooth Derived Schemes and Virtual Fundamental Classes",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363116",
+      "pr_number": 363116,
+      "merged_at": "2026-12-25T11:37:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2303.03823.lean",
+          "bytes": 5957,
+          "sha256": "f0fc70909256e219cf7af01bd4ecbb76c813991dd3c34db5d44488a0543e700d"
         }
       ]
     },
@@ -72833,6 +73163,28 @@
           "path": "proofs/mo-168638.lean",
           "bytes": 62140,
           "sha256": "87a4a062361114d9127926008c1d2476150f82ff6699884500d6076e2b37c095"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-168645",
+      "title": "paper by Nakata on 2-adic Galois representations",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363114",
+      "pr_number": 363114,
+      "merged_at": "2026-12-25T11:37:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-168645.lean",
+          "bytes": 11326,
+          "sha256": "1d811c76e532dc3da9f5a2d6617d157607d91769c5df778f378facedc2da5e7f"
         }
       ]
     },
@@ -96591,6 +96943,28 @@
       ]
     },
     {
+      "problem_id": "mo-321163",
+      "title": "Program to solve Optimization Problem",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363119",
+      "pr_number": 363119,
+      "merged_at": "2026-12-25T11:37:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-321163.lean",
+          "bytes": 5701,
+          "sha256": "2f1738ac0923ef0cee5e1a0f2246a5b5d44ce04cba665fe0a944f40844e8ceb1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-321687.R1.H1",
       "title": "Step H1 of Holonomic D-module is locally artinian, what about the other implication?",
       "polarity": "proof",
@@ -103233,6 +103607,28 @@
       ]
     },
     {
+      "problem_id": "mo-359913",
+      "title": "The state of art of the singular Levi problem -- and hyperk\u00e4hler quotients",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363186",
+      "pr_number": 363186,
+      "merged_at": "2026-12-25T11:41:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-359913.lean",
+          "bytes": 9601,
+          "sha256": "15e94f47d236a9f8ed09e58c3b0d6f757c9c1b1f24459bfec9d31e7cb7697604"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-359939",
       "title": "Is there Hodge isomorphism between Dolbeault and Harmonic on noncompact manifold",
       "polarity": "disproof",
@@ -103577,6 +103973,28 @@
           "path": "proofs/mo-361513.lean",
           "bytes": 7004,
           "sha256": "bf3fe4a4f31e201634e57c3d4cfbd2148425e1157726ac676358038b6d79e2a7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-361723.R1.H3",
+      "title": "Step H3 of Graphs with vanishing homology and behaviour of the suspension of that graphs",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/360728",
+      "pr_number": 360728,
+      "merged_at": "2026-12-25T09:04:19.330424+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-361723.R1.H3.lean",
+          "bytes": 506268,
+          "sha256": "981bceed45bc02c9a5f550844c0feeee0accaa2dfd59327ac9a45977d5be24d1"
         }
       ]
     },
@@ -107235,6 +107653,28 @@
       ]
     },
     {
+      "problem_id": "mo-379489.R1.H3.R1.H1",
+      "title": "Step H1 of mo-379489.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363181",
+      "pr_number": 363181,
+      "merged_at": "2026-12-25T11:41:38.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-379489.R1.H3.R1.H1.lean",
+          "bytes": 39219,
+          "sha256": "71e25e5ad3a4f0ad51c35c7b788ed29c0c354af4188253e371fd5ec7d7a8d431"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-379489.R1.H3.R1.H2",
       "title": "Step H2 of mo-379489.R1.H3",
       "polarity": "proof",
@@ -109993,6 +110433,28 @@
       ]
     },
     {
+      "problem_id": "mo-396018.R1.H1",
+      "title": "Step H1 of Happy ending problem \u2013 Why not a proof by induction?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363170",
+      "pr_number": 363170,
+      "merged_at": "2026-12-25T11:37:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-396018.R1.H1.lean",
+          "bytes": 42571,
+          "sha256": "63a67c6b714da05e4d649bfbee2b2a50d9c8b4ece951f46168c665582462e800"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-396196.R1.H1",
       "title": "Step H1 of Homogeneous Carnot group, its Lie algebra and Carnot-Carath\u00e9odory ball",
       "polarity": "proof",
@@ -110141,6 +110603,28 @@
           "path": "proofs/mo-396712.lean",
           "bytes": 11859,
           "sha256": "48ba551887952ffce666efa070633c3d81c8f746e707f92a49639a5ca09ff7d2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-39700",
+      "title": "A question in R.C.Penner's paper about Teichmuller space",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363121",
+      "pr_number": 363121,
+      "merged_at": "2026-12-25T11:37:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-39700.lean",
+          "bytes": 2038,
+          "sha256": "1fa64a7fd6dac9e034453d87b8630d63792fc881e6adaf1c55d0ca1696087be4"
         }
       ]
     },
@@ -111081,6 +111565,28 @@
       ]
     },
     {
+      "problem_id": "mo-403931",
+      "title": "Self study guide to Hamiltonian Monte Carlo",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363115",
+      "pr_number": 363115,
+      "merged_at": "2026-12-25T11:37:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-403931.lean",
+          "bytes": 4865,
+          "sha256": "68bed2eaf70e38f3eae5b7303195c619106db39e55acf1ed44931133d32e195d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-403999",
       "title": "From semi-categories to categories via pro-categories",
       "polarity": "proof",
@@ -111293,6 +111799,28 @@
           "path": "proofs/mo-404710.lean",
           "bytes": 3435,
           "sha256": "b17d35a1f3859bce92205f25c0aeb84f1219bb0c31819e99fe263d3eca97b1b4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-404791",
+      "title": "How to use Manuel Lerman's framework of priority method as blackbox?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363185",
+      "pr_number": 363185,
+      "merged_at": "2026-12-25T11:41:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-404791.lean",
+          "bytes": 7615,
+          "sha256": "1f70b7c44fdc1d0f2350c5088ce2bcf3bb1c0ace9d266b47875e5f6a1db27a40"
         }
       ]
     },
@@ -132139,6 +132667,28 @@
       ]
     },
     {
+      "problem_id": "mo-61901",
+      "title": "Geometric bound on the first eigenvalue of Laplace-Beltrami on forms",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363187",
+      "pr_number": 363187,
+      "merged_at": "2026-12-25T11:41:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-61901.lean",
+          "bytes": 8925,
+          "sha256": "c9f5acc7ca6756d437e4c282acbcab5e1b736af94b663030e3422d3a6ad349e2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-62719",
       "title": "regarding metric and symplectic forms",
       "polarity": "proof",
@@ -133551,6 +134101,28 @@
           "path": "proofs/mo-79126.R1.H1.lean",
           "bytes": 10174,
           "sha256": "1dfef67382c63f0ed6242335caa8b013080e059d1bce6336b1560571f149aeb7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-79565",
+      "title": "Forcing the nonexistence of a certain set",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363117",
+      "pr_number": 363117,
+      "merged_at": "2026-12-25T11:37:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T11:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-79565.lean",
+          "bytes": 6691,
+          "sha256": "12288b61dfa457952e1a5ec44dd8c9ce8bcd2c333216e3d00135f7b5e2021866"
         }
       ]
     },
