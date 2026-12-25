@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T08:15:04Z",
+  "fetched_at": "2026-12-25T08:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6555,
+  "count": 6558,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -51465,6 +51465,28 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H4",
+      "title": "Step H4 of Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361213",
+      "pr_number": 361213,
+      "merged_at": "2026-12-25T08:15:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H4.lean",
+          "bytes": 516537,
+          "sha256": "b84751eb64b2b743e100673f8ae40578b882a9cfad47f83c70e41d32098eb7e0"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1.H1",
       "title": "Step H1 of Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4",
       "polarity": "proof",
@@ -51483,6 +51505,28 @@
           "path": "proofs/Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1.H1.lean",
           "bytes": 505394,
           "sha256": "eefc6d1d2466fa4ff95997f221270ca5a240927a57d4732bc89b0e411883ed4a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361217",
+      "pr_number": 361217,
+      "merged_at": "2026-12-25T08:15:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1.H2.lean",
+          "bytes": 510113,
+          "sha256": "aeae04bf45499bab8a2c1579c4d00ccdef50a6eb05847bd2e01fc49ca79b5adc"
         }
       ]
     },
@@ -117767,6 +117811,28 @@
           "path": "proofs/mo-470507.lean",
           "bytes": 3112,
           "sha256": "bbcfe0d63be1e9d714fc03ba7e01d085e32a665f67892ea1c623af42f6b76437"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-470574",
+      "title": "Do the points in a closed Lorentzian manifold at which the exponential map is undefined on some spacelike vector form an open set?",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://lefttosolve.com/r/122943#proofs/mo-470574.lean",
+      "pr_number": null,
+      "merged_at": "2026-12-25T08:16:09.323357+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-470574.lean",
+          "bytes": 182957,
+          "sha256": "448173cd4693194e38165912bfdefba0f33abe343ea78e8ee3ca951db371b2e7"
         }
       ]
     },
