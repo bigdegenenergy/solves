@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T02:30:05Z",
+  "fetched_at": "2026-12-25T02:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6398,
+  "count": 6401,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -70057,6 +70057,28 @@
       ]
     },
     {
+      "problem_id": "mo-181158",
+      "title": "The Klee Trick for subsets of $\\mathbb{R}^3$",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://lefttosolve.com/r/123513#proofs/mo-181158.lean",
+      "pr_number": null,
+      "merged_at": "2026-12-25T02:27:22.483422+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T02:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-181158.lean",
+          "bytes": 132446,
+          "sha256": "155e55910ddeb8a4cf4d6b7aa3a57262c9eca3729fd57329faf602e22fa706f4"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-181460",
       "title": "Differentiability of Nemytskii operator on Sobolev space",
       "polarity": "proof",
@@ -109509,6 +109531,28 @@
       ]
     },
     {
+      "problem_id": "mo-434190",
+      "title": "Model structure for dga of (endormorphism) vector bundle valued differential forms",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/358251",
+      "pr_number": 358251,
+      "merged_at": "2026-12-25T02:28:57.883385+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T02:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-434190.lean",
+          "bytes": 2768,
+          "sha256": "b51b6a31d3c196a524bdb3347871ca2b1ae19235450510c2fbe91ca89cf0b458"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-434375",
       "title": "Equivariant K-theory for products of groups?",
       "polarity": "proof",
@@ -114233,6 +114277,28 @@
           "path": "proofs/mo-464660.lean",
           "bytes": 5962,
           "sha256": "5ac35192d620ac5f859871b67c58f7291d45f2cae61c41112dc1dde05877ad06"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-464786",
+      "title": "Riemannian structure on connected Hilbert manifolds",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://lefttosolve.com/r/123430#proofs/mo-464786.lean",
+      "pr_number": null,
+      "merged_at": "2026-12-25T02:27:22.483422+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T02:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-464786.lean",
+          "bytes": 107794,
+          "sha256": "47065ed5f8ea005176fe2f68018e05142f772d95acd1d64324ad4f45be8764f4"
         }
       ]
     },
