@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T00:15:04Z",
+  "fetched_at": "2026-12-25T00:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6343,
+  "count": 6344,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -137411,6 +137411,28 @@
           "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.lean",
           "bytes": 236431,
           "sha256": "fa44d122f8372cc3e2640b90105157d40a861c0c05f503894d5990ced20be4aa"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357015",
+      "pr_number": 357015,
+      "merged_at": "2026-12-25T00:14:48.71942+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T00:30:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 39018,
+          "sha256": "33b29112026817f2be3e86acd519d68d242a33878c4831e972de575670f3254b"
         }
       ]
     },
