@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T11:45:03Z",
+  "fetched_at": "2026-12-25T12:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6763,
+  "count": 6773,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -60705,6 +60705,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1801.03467",
+      "title": "Infinity-operads and Day convolution in Goodwillie calculus",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363194",
+      "pr_number": 363194,
+      "merged_at": "2026-12-25T11:45:25.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1801.03467.lean",
+          "bytes": 56879,
+          "sha256": "64280af377dcc20d3df7ccc1aa5afbb18e340d0a2f60e6e662936c7458126fc1"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1801.08071",
       "title": "An $A_{\\infty}$-coalgebra Structure on a Closed Compact Surface",
       "polarity": "proof",
@@ -69511,6 +69533,28 @@
       ]
     },
     {
+      "problem_id": "mo-132679",
+      "title": "What can be done with computability logic that previous logic systems can't?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363188",
+      "pr_number": 363188,
+      "merged_at": "2026-12-25T11:45:25.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-132679.lean",
+          "bytes": 1347,
+          "sha256": "127a089807be96f72438ff66c6380289bf37f19198b28a34681ab18dd6a9650a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-132857",
       "title": "Virtual Lefschetz motive",
       "polarity": "proof",
@@ -69767,6 +69811,28 @@
           "path": "proofs/mo-134324.lean",
           "bytes": 10098,
           "sha256": "f9502cf548896548908aed7c5020bb50fa57075099f9a1ddcd9c853d4326431a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-134493",
+      "title": "Quantum Cellular Automata on Riemannian manifolds and geometric group theory",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363251",
+      "pr_number": 363251,
+      "merged_at": "2026-12-25T11:54:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-134493.lean",
+          "bytes": 16032,
+          "sha256": "bf3792f2e31fc19f420fea901ad85287af57c92ece4c85ff310840f7f7c52a81"
         }
       ]
     },
@@ -78969,6 +79035,28 @@
       ]
     },
     {
+      "problem_id": "mo-217638.R1.H2.R1.H2.R1.H3.R1.H1",
+      "title": "Step H1 of mo-217638.R1.H2.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363233",
+      "pr_number": 363233,
+      "merged_at": "2026-12-25T11:50:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-217638.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+          "bytes": 25659,
+          "sha256": "71d3225b1ad91a5b65c799170a4eaf9b21677269ae2dcc75763b096bda008b42"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-217654",
       "title": "Primes with prescribed digits in two bases",
       "polarity": "proof",
@@ -79423,6 +79511,28 @@
           "path": "proofs/mo-220233.lean",
           "bytes": 2507,
           "sha256": "78d66345bd07867e905b74a966d39e46e69953f87029de31b8e118e38a1360d6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-220309",
+      "title": "Quantitative version of the splitting theorem",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363250",
+      "pr_number": 363250,
+      "merged_at": "2026-12-25T11:54:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-220309.lean",
+          "bytes": 9752,
+          "sha256": "215926d8e5b2ba7e09a35d7d4d251f11873e9a03c4870dbd2e1b5f00da7123d0"
         }
       ]
     },
@@ -87883,6 +87993,28 @@
       ]
     },
     {
+      "problem_id": "mo-269738",
+      "title": "Attempts to Solve the Euclidean TSP in the Complex Plane",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363245",
+      "pr_number": 363245,
+      "merged_at": "2026-12-25T11:50:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-269738.lean",
+          "bytes": 12969,
+          "sha256": "32c4a05e67201eed35f99c0d2f7000778245ad1cbf436ce6cf5e5f3b1378be32"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-269749",
       "title": "Hurewicz fibration among categories",
       "polarity": "proof",
@@ -91521,6 +91653,72 @@
           "path": "proofs/mo-289562.R1.H4.R1.H2.R1.H1.lean",
           "bytes": 48654,
           "sha256": "37c48fe42f7d035fd3deba57f5284b5e2f0d27820de1d577b664c5715f261e06"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-289562.R1.H4.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of mo-289562.R1.H4.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363238",
+      "pr_number": 363238,
+      "merged_at": "2026-12-25T11:50:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-289562.R1.H4.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 62337,
+          "sha256": "617a429f9feda9737ee55a9dcf9913d924ed9e5c49b51e4279a3ee66478ae3da"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-289562.R1.H4.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of mo-289562.R1.H4.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363240",
+      "pr_number": 363240,
+      "merged_at": "2026-12-25T11:50:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-289562.R1.H4.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 12642,
+          "sha256": "7fb5e82c209a8824d45b99eaca0104c1b8da6b55658db19f4e557b9309a30a66"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-289562.R1.H4.R1.H2.R1.H2.R1.H3",
+      "title": "Step H3 of mo-289562.R1.H4.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363244",
+      "pr_number": 363244,
+      "merged_at": "2026-12-25T11:50:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-289562.R1.H4.R1.H2.R1.H2.R1.H3.lean",
+          "bytes": 52799,
+          "sha256": "fb3a4167e93474ed32009e86b9003caea86ca8e5835edb135f3d0caf87d0088e"
         }
       ]
     },
@@ -117689,6 +117887,28 @@
           "path": "proofs/mo-440755.lean",
           "bytes": 1461,
           "sha256": "e6755d3d9730f526afc2b34158b3ed72b706a4e2b537b9483893fbc016cf1efa"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-441024",
+      "title": "Handle attachment information from Morse function and triangulation",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363246",
+      "pr_number": 363246,
+      "merged_at": "2026-12-25T11:54:43.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-441024.lean",
+          "bytes": 8649,
+          "sha256": "fb81cd8d36fa8583f161c5fd7fefb2232d1b116541cc1e2fd0c8dc58b7e0acd9"
         }
       ]
     },
