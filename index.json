@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T06:30:03Z",
+  "fetched_at": "2026-12-25T06:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6505,
+  "count": 6513,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -1785,6 +1785,28 @@
           "path": "proofs/Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R2.H2.R1.H1.R1.H1.R1.H1.lean",
           "bytes": 7736,
           "sha256": "0708b342767490471383648e0c5263fa6de64227e1b6e9984d64fd410fbc870a"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos11.erdos_11.R1.H1.R1.H2.R2.H1",
+      "title": "Step H1 of Erdos11.erdos_11.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 5,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310039",
+      "pr_number": 310039,
+      "merged_at": "2026-12-25T06:43:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos11.erdos_11.R1.H1.R1.H2.R2.H1.lean",
+          "bytes": 72302,
+          "sha256": "e78b0713dafb64046986f7a1541e7563f6ef119a3c53905262bfbc4623f53a20"
         }
       ]
     },
@@ -35361,6 +35383,28 @@
       ]
     },
     {
+      "problem_id": "Erdos366.erdos_366.variants.weaker.R1.H2.R2.H1",
+      "title": "Step H1 of Erdos366.erdos_366.variants.weaker.R1.H2",
+      "polarity": "proof",
+      "points": 8,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309800",
+      "pr_number": 309800,
+      "merged_at": "2026-12-25T06:43:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos366.erdos_366.variants.weaker.R1.H2.R2.H1.lean",
+          "bytes": 26117,
+          "sha256": "04f1605e7378d230bdf0f55e03f2094d6df17837f8996834964001a8a42e2a7f"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos389.erdos_389.R2.H1",
       "title": "Step H1 of Erd\u0151s Problem 389",
       "polarity": "proof",
@@ -49415,6 +49459,50 @@
           "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2.R1.H2.R1.H1.R1.H4.R1.H1.lean",
           "bytes": 208696,
           "sha256": "286856f7b959dbe749b474e91b9e40b3848f6803cd87c305790633af16587a25"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2.R1.H2.R1.H1.R1.H4.R1.H2.R1.H1",
+      "title": "Step H1 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2.R1.H2.R1.H1.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/360487",
+      "pr_number": 360487,
+      "merged_at": "2026-12-25T06:37:28.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2.R1.H2.R1.H1.R1.H4.R1.H2.R1.H1.lean",
+          "bytes": 424971,
+          "sha256": "a4fe363bc29ebab80ca142b098f253e6cb3a2273354102ceb2bd3c9588ae39d3"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2.R1.H2.R1.H1.R1.H4.R1.H2.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2.R1.H2.R1.H1.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/360491",
+      "pr_number": 360491,
+      "merged_at": "2026-12-25T06:37:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H3.R1.H2.R1.H2.R1.H1.R1.H4.R1.H2.R1.H2.lean",
+          "bytes": 429117,
+          "sha256": "2a1786f2f3ee9336a107d0d23a8b1771ce6259e2c6b350eadc31f7cda720046b"
         }
       ]
     },
@@ -65383,6 +65471,28 @@
       ]
     },
     {
+      "problem_id": "mo-120452.R1.H2",
+      "title": "Step H2 of Does the braid group act faithfully on the quantized enveloping algebra?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309075",
+      "pr_number": 309075,
+      "merged_at": "2026-12-25T06:43:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-120452.R1.H2.lean",
+          "bytes": 16900,
+          "sha256": "03cf8941fc2c75e396871f0084504b9bb399859b87fe3c77b9f016f68c24a7a0"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-120593",
       "title": "Choosing a base where a given digit of a given number appears the most times",
       "polarity": "proof",
@@ -74657,6 +74767,28 @@
           "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.lean",
           "bytes": 195252,
           "sha256": "f69c3d92a6fdf9ef57669ddbc9c085f8007468c263ada93da08e212625224ac6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
+      "title": "Step H1 of mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/360507",
+      "pr_number": 360507,
+      "merged_at": "2026-12-25T06:37:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean",
+          "bytes": 84282,
+          "sha256": "6c05cee2dc81516ea7fefc72018cecf54703fb65c850962763330fafc4727227"
         }
       ]
     },
@@ -136491,6 +136623,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a398769.R1.H1.R1.H1",
+      "title": "Step H1 of oeis-a398769.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/309995",
+      "pr_number": 309995,
+      "merged_at": "2026-12-25T06:43:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a398769.R1.H1.R1.H1.lean",
+          "bytes": 63620,
+          "sha256": "5139b096d9b00490f806724b8925ab97b50a49d1938df73ae346fc0277a4dfc3"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a399300",
       "title": "A399300: a(n) is the least even number whose n-th smallest Goldbach prime equals A398545(n).",
       "polarity": "proof",
@@ -140975,6 +141129,28 @@
           "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2.lean",
           "bytes": 84837,
           "sha256": "d1fdea44e4a6afde28bc205abd3468fe52dbe6279b8979f9c9ffc84669f2e2f6"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2.R1.H3",
+      "title": "Step H3 of wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/360367",
+      "pr_number": 360367,
+      "merged_at": "2026-12-25T06:28:22.423547+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H2.R1.H3.lean",
+          "bytes": 49654,
+          "sha256": "9becf8c304d13733c9c13bd0e3ae4fddadb74d8e99a12a0a5fa2f1ec9ccb5660"
         }
       ]
     },
