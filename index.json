@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T09:45:04Z",
+  "fetched_at": "2026-12-25T10:15:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6629,
+  "count": 6633,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -1235,6 +1235,28 @@
           "path": "proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R2.H2.lean",
           "bytes": 399298,
           "sha256": "1cc8af0fe117d9d1abb5dc01898196fcdf8ce1bd06a869fc2bbb19e1c199a1d4"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R2.H3.R1.H1",
+      "title": "Step H1 of EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/362132",
+      "pr_number": 362132,
+      "merged_at": "2026-12-25T10:06:28.230424+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T10:15:03Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R2.H3.R1.H1.lean",
+          "bytes": 423780,
+          "sha256": "aef6ce689418c7f3911860efc62659410609011d0c231491aa9ba4997b2a8af5"
         }
       ]
     },
@@ -68207,6 +68229,28 @@
       ]
     },
     {
+      "problem_id": "mo-137335",
+      "title": "Computing with Graphs in Surfaces",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/362061",
+      "pr_number": 362061,
+      "merged_at": "2026-12-25T09:58:26.432587+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T10:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-137335.lean",
+          "bytes": 35766,
+          "sha256": "cad195a4c36f3a5487de52339147c760ebc4806aa49ce90687f845da7d7a1be0"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-137834",
       "title": "Obtaining a pointwise bound on the convolution of two singular measures",
       "polarity": "proof",
@@ -82247,6 +82291,28 @@
           "path": "proofs/mo-250903.lean",
           "bytes": 4827,
           "sha256": "fe5e4d4f05c49c507382394019b027e6ce72bdf461574b09ce77b4706e451929"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-251558.R1.H2.R1.H1",
+      "title": "Step H1 of mo-251558.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/362106",
+      "pr_number": 362106,
+      "merged_at": "2026-12-25T10:02:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T10:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-251558.R1.H2.R1.H1.lean",
+          "bytes": 92042,
+          "sha256": "05f5e2b1b5e3a7e152f1075ce4b2a8c0d0ce89ae86d66f8f3422e294e25c3157"
         }
       ]
     },
@@ -101707,6 +101773,28 @@
           "path": "proofs/mo-361935.R1.H2.R1.H1.lean",
           "bytes": 86594,
           "sha256": "b3175636cfbad57602c4e69b48e11493f9d81a22a946969255c6d6f0fcc0f9a4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-361935.R1.H2.R1.H2",
+      "title": "Step H2 of mo-361935.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/362110",
+      "pr_number": 362110,
+      "merged_at": "2026-12-25T10:02:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T10:15:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-361935.R1.H2.R1.H2.lean",
+          "bytes": 71784,
+          "sha256": "ecf3934fa8e8367c5fde984a2e92be5eef14ebfeaf063c2aae164225f08de41d"
         }
       ]
     },
