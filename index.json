@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T05:15:03Z",
+  "fetched_at": "2026-12-25T05:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6452,
+  "count": 6459,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -1213,6 +1213,28 @@
           "path": "proofs/EllipticCurveRank.RatEllipticCurve._02062_le_density_rank_zero.R2.H1.lean",
           "bytes": 1344,
           "sha256": "d1adaa74c35f934dd9d436fa3b0a14f5ba7e2c773edf2963d06bcd79a9604f35"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H1.R2.H2.R1.H1",
+      "title": "Step H1 of EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H1.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/308186",
+      "pr_number": 308186,
+      "merged_at": "2026-12-25T05:22:08.570288+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:30:04Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H1.R2.H2.R1.H1.lean",
+          "bytes": 90726,
+          "sha256": "77d5a73891654d704ebcbef83fa21cd465580147f37ea675049680d00e04952b"
         }
       ]
     },
@@ -51113,6 +51135,28 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H4",
+      "title": "Step H4 of Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359582",
+      "pr_number": 359582,
+      "merged_at": "2026-12-25T05:13:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H4.lean",
+          "bytes": 523670,
+          "sha256": "f810d20d2bcc74b08fe1d8441f4c779a0765cc6d2068670b842b043aa555ea8a"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1.H1",
       "title": "Step H1 of Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4",
       "polarity": "proof",
@@ -68633,6 +68677,28 @@
       ]
     },
     {
+      "problem_id": "mo-157746.R1.H2.R2.H2",
+      "title": "Step H2 of mo-157746.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359737",
+      "pr_number": 359737,
+      "merged_at": "2026-12-25T05:26:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-157746.R1.H2.R2.H2.lean",
+          "bytes": 38373,
+          "sha256": "c619f9a96c83bbab9a1068383b7a658a11a2dd0838314a6965d3ef9d72ade2f2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-157983",
       "title": "Isometric representation semisimple?",
       "polarity": "proof",
@@ -72561,6 +72627,28 @@
       ]
     },
     {
+      "problem_id": "mo-196319.R1.H2",
+      "title": "Step H2 of Infinite counter-examples to Borsuk conjecture",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359527",
+      "pr_number": 359527,
+      "merged_at": "2026-12-25T05:09:58.286717+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-196319.R1.H2.lean",
+          "bytes": 523964,
+          "sha256": "fb8ff1ea1a0e093382efb4813bda54bd1e1df71b63e8a98edc40432c0096f78b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-196352",
       "title": "Connes' correspondences of two $L^\\infty$-algebras",
       "polarity": "proof",
@@ -75031,6 +75119,28 @@
       ]
     },
     {
+      "problem_id": "mo-217638.R1.H1",
+      "title": "Step H1 of Quasi-algebraically closed field",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359697",
+      "pr_number": 359697,
+      "merged_at": "2026-12-25T05:26:56.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-217638.R1.H1.lean",
+          "bytes": 14157,
+          "sha256": "c963461e3b351a9b61e680a4af02fb2c31238cfdc286a9f45409502496ef08b0"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-217654",
       "title": "Primes with prescribed digits in two bases",
       "polarity": "proof",
@@ -75923,6 +76033,28 @@
           "path": "proofs/mo-223769.lean",
           "bytes": 7477,
           "sha256": "7c07a41352dd3cc8e877171ce22217aa9a290c9448ac7f5f4b3f5a43f199e86d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-223834.R1.H2",
+      "title": "Step H2 of Is the reciprocal of this Kummer theorem true?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359704",
+      "pr_number": 359704,
+      "merged_at": "2026-12-25T05:26:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-223834.R1.H2.lean",
+          "bytes": 42130,
+          "sha256": "61e14f28b097c10fee4807fe5a86aa8bf5856c8d386c1d952f6f90c9833e40b7"
         }
       ]
     },
@@ -139809,6 +139941,28 @@
           "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.lean",
           "bytes": 172486,
           "sha256": "4eb8565063eb3b47f037fa69244b5f4c5170bc6e048eb04d31997cb0758a8a7e"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1",
+      "title": "Step H1 of wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359609",
+      "pr_number": 359609,
+      "merged_at": "2026-12-25T05:13:51.121837+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:30:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1.lean",
+          "bytes": 510562,
+          "sha256": "68990e7770cd124f99a240fcba81acdc74c6b59b25222816055ffb321b37ef42"
         }
       ]
     },
