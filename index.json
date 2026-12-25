@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T04:45:05Z",
+  "fetched_at": "2026-12-25T05:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6447,
+  "count": 6450,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -53203,6 +53203,28 @@
       ]
     },
     {
+      "problem_id": "Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H1",
+      "title": "Step H1 of Kourovka.8.8.kourovka_8_8a.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359346",
+      "pr_number": 359346,
+      "merged_at": "2026-12-25T04:49:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H1.lean",
+          "bytes": 57990,
+          "sha256": "432d052ffd4a0a0d451bae9d42c1a153529ea32a4b6c3395c845f20361d11725"
+        }
+      ]
+    },
+    {
       "problem_id": "Mersenne.new_mersenne_conjecture.variants.prime.R2.H1",
       "title": "Step H1 of Conjectures about Mersenne primes",
       "polarity": "proof",
@@ -53617,6 +53639,28 @@
           "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H2.R1.H1.R1.H3.lean",
           "bytes": 272690,
           "sha256": "0f2c6706f4e1a89e45b664a26731ab0c935ddca24b1bb0253293776894bb393d"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359268",
+      "pr_number": 359268,
+      "merged_at": "2026-12-25T04:43:57.83947+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 40613,
+          "sha256": "642b93ca733761b477b9847967a1ec041403f5c7c147519dd7002dada91e7c77"
         }
       ]
     },
@@ -109969,6 +110013,28 @@
           "path": "proofs/mo-432233.lean",
           "bytes": 9609,
           "sha256": "2cf3815300cba705c2c506e4232ef29b130922caefeb2f9b8d7582044a5dea16"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-432251",
+      "title": "Zeros of inverse of dilogarithm",
+      "polarity": "proof",
+      "points": 45,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/359278",
+      "pr_number": 359278,
+      "merged_at": "2026-12-25T04:44:03.6194+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-432251.lean",
+          "bytes": 35630,
+          "sha256": "35e76662e486609113c7e9bdf35660dd13a75ed2655bde3030df1b0756342b5e"
         }
       ]
     },
