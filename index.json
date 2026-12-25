@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T12:15:03Z",
+  "fetched_at": "2026-12-25T12:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6774,
+  "count": 6779,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -69,6 +69,28 @@
           "path": "proofs/AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1.lean",
           "bytes": 6646,
           "sha256": "fd2c2590c1da4de0c59d4d7b073914986fd51427a8041bc205360547291f225b"
+        }
+      ]
+    },
+    {
+      "problem_id": "Arxiv.2607.05739.tan_arctan_sum_not_integer.R2.H2.R1.H1",
+      "title": "Step H1 of Arxiv.2607.05739.tan_arctan_sum_not_integer.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363384",
+      "pr_number": 363384,
+      "merged_at": "2026-12-25T12:25:22.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:30:05Z",
+      "files": [
+        {
+          "path": "proofs/Arxiv.2607.05739.tan_arctan_sum_not_integer.R2.H2.R1.H1.lean",
+          "bytes": 58806,
+          "sha256": "4a71ad2c5b9c1e0eb9c6d2b941408ff458ac9745057fcb56656c116c8b5d63d6"
         }
       ]
     },
@@ -72347,6 +72369,28 @@
       ]
     },
     {
+      "problem_id": "mo-158533",
+      "title": "Green's function for *GJMS* operator",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363300",
+      "pr_number": 363300,
+      "merged_at": "2026-12-25T12:15:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-158533.lean",
+          "bytes": 2757,
+          "sha256": "c8a714593e6e62d58be34af474a3d89646b899751639b80c095c8753b2b5d4d7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-158540",
       "title": "Groups of operators between local unitaries and full unitaries",
       "polarity": "disproof",
@@ -89863,6 +89907,28 @@
           "path": "proofs/mo-281490.R1.H1.lean",
           "bytes": 4799,
           "sha256": "82809defcfc0796c026ce616ace7b0fcaf870d8ebb35f6ba08b55523d305816c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-281750",
+      "title": "Extensions of Fried's Theorem: Surface bundles over Circles and Flows on 3 Manifolds",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363366",
+      "pr_number": 363366,
+      "merged_at": "2026-12-25T12:25:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-281750.lean",
+          "bytes": 10860,
+          "sha256": "a6a4441ac99f096d6cdfd2f4547d85a707596ec306eb8c3925d450e6533f4641"
         }
       ]
     },
@@ -112525,6 +112591,28 @@
       ]
     },
     {
+      "problem_id": "mo-407338",
+      "title": "Is there a classification of the first geodesic nets?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363363",
+      "pr_number": 363363,
+      "merged_at": "2026-12-25T12:25:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-407338.lean",
+          "bytes": 7655,
+          "sha256": "e1894c4721c156f735e2af196cfe5d7b9af93de75105ad061b94cefc24869e3a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-407382",
       "title": "Principal bundles with no trivializable extensions",
       "polarity": "proof",
@@ -127359,6 +127447,28 @@
           "path": "proofs/mo-501096.lean",
           "bytes": 6883,
           "sha256": "f549084e52aaa24f785aa63c0b707802f95240b6e7b904e3e198fcd8381eb892"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-501111",
+      "title": "The dual group of a G-variety",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/363328",
+      "pr_number": 363328,
+      "merged_at": "2026-12-25T12:20:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T12:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-501111.lean",
+          "bytes": 907,
+          "sha256": "6011f6f513490c9b57fff3a1960789c968856c58f3c771b0abf6a831dca8de68"
         }
       ]
     },
