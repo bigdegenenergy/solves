@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T07:15:04Z",
+  "fetched_at": "2026-12-25T07:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6541,
+  "count": 6544,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -53771,6 +53771,28 @@
           "path": "proofs/OeisA238902.conjecture_1.R1.H1.R2.H2.lean",
           "bytes": 393281,
           "sha256": "1a35bea350b86302ce5e46beb40f39d2c0fcd3282df49fe1d26f693617377b54"
+        }
+      ]
+    },
+    {
+      "problem_id": "OeisA243512.conjecture.R2.H2.R1.H3",
+      "title": "Step H3 of OeisA243512.conjecture.R2.H2",
+      "polarity": "proof",
+      "points": 6,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310120",
+      "pr_number": 310120,
+      "merged_at": "2026-12-25T07:26:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/OeisA243512.conjecture.R2.H2.R1.H3.lean",
+          "bytes": 1981,
+          "sha256": "cfad793a80e491e97cee79cb32d676b3a843454122255f52b506c55a906c350d"
         }
       ]
     },
@@ -135347,6 +135369,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a164338.R1.H1",
+      "title": "Step H1 of A164338: Conway's creeper sequence.",
+      "polarity": "proof",
+      "points": 11,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310759",
+      "pr_number": 310759,
+      "merged_at": "2026-12-25T07:26:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a164338.R1.H1.lean",
+          "bytes": 65292,
+          "sha256": "1535d6630f0ad039872067a8bcd1c1c81b2a37dfc56ef46550d29b37653257ee"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a166597",
       "title": "A166597: Let p = largest prime <= n, with p(0)=p(1)=0, and let q = smallest prime > n; then a(n) = q-p.",
       "polarity": "disproof",
@@ -142977,6 +143021,28 @@
           "path": "proofs/wpc-homological-mirror-symmetry.lean",
           "bytes": 438,
           "sha256": "19870d0f15c7adc24f66c57905d9d84a9cd057510d2cdc73a3a078357b546328"
+        }
+      ]
+    },
+    {
+      "problem_id": "wpc-kalai-3d-conjecture.R1.H2.R2.H1",
+      "title": "Step H1 of wpc-kalai-3d-conjecture.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/310068",
+      "pr_number": 310068,
+      "merged_at": "2026-12-25T07:26:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T07:30:04Z",
+      "files": [
+        {
+          "path": "proofs/wpc-kalai-3d-conjecture.R1.H2.R2.H1.lean",
+          "bytes": 18381,
+          "sha256": "434dea8aaab66002b5be5845dc7e33482fe4ec379cb10ef044be52104f86ada8"
         }
       ]
     },
