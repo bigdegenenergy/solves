@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T01:00:04Z",
+  "fetched_at": "2026-12-25T01:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6345,
+  "count": 6352,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -57997,6 +57997,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357608",
+      "pr_number": 357608,
+      "merged_at": "2026-12-25T01:12:21.20456+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:15:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 6593,
+          "sha256": "5f899b9a2834b04b841490c1ee81aa3c11d3173c38afab5a06155d8a7e0d0043"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2010.00648",
       "title": "Boundary layer models of the Hou-Luo scenario",
       "polarity": "proof",
@@ -74629,6 +74651,28 @@
       ]
     },
     {
+      "problem_id": "mo-225260",
+      "title": "Almost sure convergence of double nonconventional ergodic averages with respect to $L^p$ function",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357497",
+      "pr_number": 357497,
+      "merged_at": "2026-12-25T01:02:45.409147+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-225260.lean",
+          "bytes": 4747,
+          "sha256": "88d30f0830ec128da57fbc0c5783f5d85baef6495fd9b8a7e15f20cd4c1c16e1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-225285",
       "title": "A continuous path between two Sobolev functions",
       "polarity": "disproof",
@@ -79553,6 +79597,50 @@
           "path": "proofs/mo-257665.R1.H2.lean",
           "bytes": 20356,
           "sha256": "f2f26928e06ece6c26a767cab82cb05a827b096780537719a62c175090ca307a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-257665.R1.H3.R1.H1",
+      "title": "Step H1 of mo-257665.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357449",
+      "pr_number": 357449,
+      "merged_at": "2026-12-25T00:58:41.999908+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-257665.R1.H3.R1.H1.lean",
+          "bytes": 8802,
+          "sha256": "854cc57cf44b1b789e13a0243dda502e6f0aaaad94ebedd2af97b83d2187894c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-257665.R1.H3.R1.H2",
+      "title": "Step H2 of mo-257665.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357453",
+      "pr_number": 357453,
+      "merged_at": "2026-12-25T00:58:39.780742+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-257665.R1.H3.R1.H2.lean",
+          "bytes": 8002,
+          "sha256": "3dc80c16c3015e590bfc8fcaf00e18f8194555ecd73e001fdce0a935518ece6d"
         }
       ]
     },
@@ -100559,6 +100647,28 @@
           "path": "proofs/mo-382740.lean",
           "bytes": 11208,
           "sha256": "f69b3926b07e044c2094c38cf1981dbdf0b3aefefd12c7a6059cf99cf65fffe1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-382879",
+      "title": "Blowing up the zero section for \"Chasse au Canard\" (some new kind of geometric canards)",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357476",
+      "pr_number": 357476,
+      "merged_at": "2026-12-25T00:58:42.474798+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-382879.lean",
+          "bytes": 11350,
+          "sha256": "6a2bbda5c7be04d1e183a5c8344f42a2d0a64941b31d5227b679f93b18d6f096"
         }
       ]
     },
@@ -137455,6 +137565,50 @@
           "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H1.lean",
           "bytes": 39018,
           "sha256": "33b29112026817f2be3e86acd519d68d242a33878c4831e972de575670f3254b"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1",
+      "title": "Step H1 of wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357536",
+      "pr_number": 357536,
+      "merged_at": "2026-12-25T01:02:45.421551+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:15:05Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H1.lean",
+          "bytes": 68970,
+          "sha256": "1d54ed359d8ea858e1e14f5528a2fe392bad85954b028d6784c813fd4bd8835c"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H2",
+      "title": "Step H2 of wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/357541",
+      "pr_number": 357541,
+      "merged_at": "2026-12-25T01:02:45.438513+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T01:15:05Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H4.R1.H2.R1.H2.lean",
+          "bytes": 80530,
+          "sha256": "aa003f56be50353695f2d14b37c83dbc70fb9c62faf6105fae091132a3e0bbe0"
         }
       ]
     },
