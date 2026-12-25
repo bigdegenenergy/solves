@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T08:45:03Z",
+  "fetched_at": "2026-12-25T09:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6560,
+  "count": 6576,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -75365,6 +75365,94 @@
       ]
     },
     {
+      "problem_id": "mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361296",
+      "pr_number": 361296,
+      "merged_at": "2026-12-25T08:47:08.461423+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 90720,
+          "sha256": "65f0e0a19cabc266008e11b4e857ba2d0ed2b785d7a7eb951c73715bea89fdbf"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2",
+      "title": "Step H2 of mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361301",
+      "pr_number": 361301,
+      "merged_at": "2026-12-25T08:47:07.725255+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.lean",
+          "bytes": 59283,
+          "sha256": "82c2fb4a6aa451072c5de465b457261ec38855b65f6bfee077a0b64ee690550c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4",
+      "title": "Step H4 of mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361305",
+      "pr_number": 361305,
+      "merged_at": "2026-12-25T08:47:07.743569+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.lean",
+          "bytes": 25334,
+          "sha256": "5e9b71996db41f9f7867ca59db2baea18cb2d0fc1bf24f4e9337e030919953a6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1",
+      "title": "Step H1 of mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361307",
+      "pr_number": 361307,
+      "merged_at": "2026-12-25T08:47:07.777062+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3.R1.H1.lean",
+          "bytes": 90720,
+          "sha256": "348c8613bb41cb20e5458c6db980043b444ef8e53b282363206980f8c77b2484"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H1",
       "title": "Step H1 of mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1",
       "polarity": "proof",
@@ -85193,6 +85281,28 @@
           "path": "proofs/mo-269876.lean",
           "bytes": 31503,
           "sha256": "fb7ab947027f985bdbe93304e8a3fb33a7435b3e03143fb1cf49720aa25eb41b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-26988",
+      "title": "Surfaces whose geodesics are algebraic",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361322",
+      "pr_number": 361322,
+      "merged_at": "2026-12-25T08:51:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-26988.lean",
+          "bytes": 14233,
+          "sha256": "89031c9f0ddbd40e78ac5e6cd5a32fb924f7894246ade2b8dc6db5b77d491116"
         }
       ]
     },
@@ -100809,6 +100919,50 @@
       ]
     },
     {
+      "problem_id": "mo-364543.R1.H1",
+      "title": "Step H1 of Can a generic rope exert the same force as a rope with loops?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361321",
+      "pr_number": 361321,
+      "merged_at": "2026-12-25T08:51:21.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-364543.R1.H1.lean",
+          "bytes": 33092,
+          "sha256": "17cde6fff83ad6e7e3fc470b36bb485b87cfe18ad8a8dbe80d9a0ff83c38d9dd"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-364543.R1.H2",
+      "title": "Step H2 of Can a generic rope exert the same force as a rope with loops?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361331",
+      "pr_number": 361331,
+      "merged_at": "2026-12-25T08:51:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-364543.R1.H2.lean",
+          "bytes": 79353,
+          "sha256": "496ecda6deb28fc0b7b5e972f0aa3f42b51fad8ac5cba2f1e3fb22ca98201015"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-364548",
       "title": "Atiyah-Singer theorem in heat kernels and Dirac operators",
       "polarity": "proof",
@@ -102651,6 +102805,28 @@
       ]
     },
     {
+      "problem_id": "mo-373281.R1.H2",
+      "title": "Step H2 of Exotic smooth structures on Calabi-Yau manifolds",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361354",
+      "pr_number": 361354,
+      "merged_at": "2026-12-25T08:54:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-373281.R1.H2.lean",
+          "bytes": 36008,
+          "sha256": "0a2bb7ce22e808f620707926a00b645c291793e952d617dfe1ba0016e1549fd5"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-373573",
       "title": "Is there a contact instanton connection on the tangent bundle of the 5-sphere?",
       "polarity": "proof",
@@ -102951,6 +103127,50 @@
           "path": "proofs/mo-375124.lean",
           "bytes": 9497,
           "sha256": "01d4c6c3c8ac1a5e89c18166838d73439d9151cdfe1a8ca52cf1400aa188d35d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-375198.R1.H1",
+      "title": "Step H1 of Infinitely many distinct minimal tori",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361363",
+      "pr_number": 361363,
+      "merged_at": "2026-12-25T08:54:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-375198.R1.H1.lean",
+          "bytes": 37038,
+          "sha256": "d1a71a3a4445cb9d1d0bca9ba6176ef2de332adca11123ba565b1b3ed00a57a2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-375198.R1.H2",
+      "title": "Step H2 of Infinitely many distinct minimal tori",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361365",
+      "pr_number": 361365,
+      "merged_at": "2026-12-25T08:54:41.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-375198.R1.H2.lean",
+          "bytes": 61834,
+          "sha256": "8489a27ff1451db7e21c8938dcf8458bd21e189fe06b7f051478515dc898a976"
         }
       ]
     },
@@ -103711,6 +103931,28 @@
           "path": "proofs/mo-379277.lean",
           "bytes": 9673,
           "sha256": "2af979e6831b9eac98dd2cba29be6c729e327f4c9f0c24cbb1892815c90a753a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-379489.R1.H2",
+      "title": "Step H2 of Is Kakeya conjecture open with some additional regularity condition on Kakeya map?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361368",
+      "pr_number": 361368,
+      "merged_at": "2026-12-25T08:54:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-379489.R1.H2.lean",
+          "bytes": 70271,
+          "sha256": "b8e8ca7073ad955356019010ee6c08c8cfaeee110ac4bc4e36c316d4881def6f"
         }
       ]
     },
@@ -110285,6 +110527,28 @@
       ]
     },
     {
+      "problem_id": "mo-423338",
+      "title": "Is this recursion theoretic analogue of a criterion of weakly compact cardinal accurate?",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361330",
+      "pr_number": 361330,
+      "merged_at": "2026-12-25T08:51:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-423338.lean",
+          "bytes": 1160,
+          "sha256": "95789a2a5bfacae101d7f13ab78cdaecddfdcd7953c82a663f3bb3040575f357"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-423477",
       "title": "Chekanov-Eliashberg Legendrian DGA with positive grading?",
       "polarity": "proof",
@@ -112945,6 +113209,28 @@
           "path": "proofs/mo-439218.lean",
           "bytes": 6904,
           "sha256": "999fa2558e882c04caa2e75ee61a85b21497f86ad54c52d8dcfe09a8fd6e7d90"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-439222",
+      "title": "Is the face poset of a compact intersection of cylinders and half-spaces shellable?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361324",
+      "pr_number": 361324,
+      "merged_at": "2026-12-25T08:51:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-439222.lean",
+          "bytes": 32842,
+          "sha256": "8b643db2b26a69177c123b1552e63093108633b2d4558d035c9c1500fa206454"
         }
       ]
     },
@@ -121765,6 +122051,28 @@
       ]
     },
     {
+      "problem_id": "mo-495550",
+      "title": "Using dilators to formalize the intuitions about the size of small uncomputable ordinals",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361325",
+      "pr_number": 361325,
+      "merged_at": "2026-12-25T08:51:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-495550.lean",
+          "bytes": 1937,
+          "sha256": "1c7d17425aa77d5ada03eb2358c9590006b2e01b9ae7ecae11612b44018406df"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-495702",
       "title": "When is module category determined by its subcategory of finitely generated modules?",
       "polarity": "proof",
@@ -125687,6 +125995,28 @@
       ]
     },
     {
+      "problem_id": "mo-512297",
+      "title": "What is a good approximating space for the following space of pairs of functions?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361326",
+      "pr_number": 361326,
+      "merged_at": "2026-12-25T08:51:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-512297.lean",
+          "bytes": 9085,
+          "sha256": "1998ff9811b081693e8895a63aa93c7328fc9ee9fe70c909559d8db9dbc17afd"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-512328",
       "title": "Question about Erdmann's definition of almost split exact sequences",
       "polarity": "proof",
@@ -128549,6 +128879,28 @@
           "path": "proofs/mo-63306.lean",
           "bytes": 582,
           "sha256": "c796901c464ba252f270cf39e11dfca75b16a41cc53279019833daac6f6fe369"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-63964",
+      "title": "Given a branched cover with branch cycle description $(g_1,...,g_r)$, does $g_i$ generate some decomposition group?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361323",
+      "pr_number": 361323,
+      "merged_at": "2026-12-25T08:51:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-63964.lean",
+          "bytes": 12659,
+          "sha256": "15ecc68cb8fd06427b60793751f424a73c0abae0666f834b69bd4b4b04712d44"
         }
       ]
     },
