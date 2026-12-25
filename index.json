@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T20:45:05Z",
+  "fetched_at": "2026-12-25T21:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 7318,
+  "count": 7349,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -54171,6 +54171,116 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368571",
+      "pr_number": 368571,
+      "merged_at": "2026-12-25T20:46:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 297395,
+          "sha256": "a4fa1f5a2d23094c8184327000fe960106c826dc5d10d05c5a19b51bf711caa5"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368584",
+      "pr_number": 368584,
+      "merged_at": "2026-12-25T20:46:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 292351,
+          "sha256": "16dde53c32393d486a87450e41485d11b7b8e0632b30f979f712d8c4f72e342d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3",
+      "title": "Step H3 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368589",
+      "pr_number": 368589,
+      "merged_at": "2026-12-25T20:50:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+          "bytes": 291265,
+          "sha256": "b9073673fa9498dfdfd1ec6df90ab9379ac5831271398755fe51a2e840e6cf93"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H4",
+      "title": "Step H4 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368593",
+      "pr_number": 368593,
+      "merged_at": "2026-12-25T20:50:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H4.lean",
+          "bytes": 291516,
+          "sha256": "fe8b89ff2d99b17f1e6fedd7d6bc1307445007bafc42479e8af0725a83ec7a02"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3",
+      "title": "Step H3 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368598",
+      "pr_number": 368598,
+      "merged_at": "2026-12-25T20:50:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.lean",
+          "bytes": 372462,
+          "sha256": "111b28afa77232d52b812956fb0431cf4b37533a3a802b255d6711ed908cb572"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R2.H3.R1.H1.R1.H1",
       "title": "Step H1 of Green14.W_3_17.R2.H3.R1.H1",
       "polarity": "proof",
@@ -70825,6 +70935,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1802.04840",
+      "title": "The $S^1$-Equivariant signature for semi-free actions as an index formula",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368533",
+      "pr_number": 368533,
+      "merged_at": "2026-12-25T20:42:08.512784+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1802.04840.lean",
+          "bytes": 954,
+          "sha256": "531cd399adaac76f66fbbadad73d0bdf7f25a6909bf6d3b4499c0fabcd93dd50"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1802.08750",
       "title": "Spectral stability of traveling fronts for nonlinear hyperbolic equations of bistable type",
       "polarity": "proof",
@@ -71309,6 +71441,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1901.07252",
+      "title": "Gradings of Lie algebras, magical spin geometries and matrix factorizations",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368534",
+      "pr_number": 368534,
+      "merged_at": "2026-12-25T20:42:08.292116+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1901.07252.lean",
+          "bytes": 1764,
+          "sha256": "1fe6b306ef9c530f22c74f0eb2e10d486312924e7e250d1afd5387560b293a23"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1902.01291",
       "title": "On Anti-Powers in Aperiodic Recurrent Words",
       "polarity": "proof",
@@ -71485,6 +71639,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1904.12086",
+      "title": "Global mild solutions of the Landau and non-cutoff Boltzmann equations",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368540",
+      "pr_number": 368540,
+      "merged_at": "2026-12-25T20:42:09.688471+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1904.12086.lean",
+          "bytes": 1736,
+          "sha256": "8a729e5691ba2d601126ada8a2e190b0b3cbaa5fa174b57e2703203e35ea8e56"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1904.12523",
       "title": "Geodesic completeness of the $H^{3/2}$ metric on $\\mathrm{Diff}(S^{1})$",
       "polarity": "proof",
@@ -71657,6 +71833,28 @@
           "path": "proofs/arxiv-1907.04555.lean",
           "bytes": 940,
           "sha256": "72eafdc2dbf441d4555ff26f1a05475a668536c2a56bb7d37b305a784685ee1a"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1907.09056",
+      "title": "A Remark on the Matter-Vacuum Matching Problem for Axisymmetric Metrics Governed by the Einstein-Euler Equations",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368539",
+      "pr_number": 368539,
+      "merged_at": "2026-12-25T20:42:10.180743+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1907.09056.lean",
+          "bytes": 1864,
+          "sha256": "a8fcf9c2fc4d39482a828991b4fb79d37799190b1222839edab1c925583a04d7"
         }
       ]
     },
@@ -72051,6 +72249,28 @@
           "path": "proofs/arxiv-2006.10209.lean",
           "bytes": 4056,
           "sha256": "3a375df87d599deb36cd45cbbcfb322ed448a43f9866e2fa13b9c905c3f390bd"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2007.12119",
+      "title": "Deformation and Unobstructedness of Determinantal Schemes",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368535",
+      "pr_number": 368535,
+      "merged_at": "2026-12-25T20:42:08.428087+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2007.12119.lean",
+          "bytes": 931,
+          "sha256": "8477e844c34247dc80e89e1f781e0b8f702c1c686d89ff8bb26553bee598457e"
         }
       ]
     },
@@ -73023,6 +73243,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2103.00094",
+      "title": "Monoidal Abelian Envelopes with a quotient property",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368532",
+      "pr_number": 368532,
+      "merged_at": "2026-12-25T20:42:08.512926+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2103.00094.lean",
+          "bytes": 1305,
+          "sha256": "7c44ed35785aeafb5bebcf2bc2b0046635092e323cfbb0275cad4d2ec3d1d66d"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2103.10117",
       "title": "On the noncommutative Poisson geometry of certain wild character varieties",
       "polarity": "proof",
@@ -73129,6 +73371,50 @@
           "path": "proofs/arxiv-2105.04695.lean",
           "bytes": 10008,
           "sha256": "b41fca2668fd689990ef8f538524df32f9e52cafce042fc968c05ac292802cfc"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2105.11704",
+      "title": "Resolution a la Kronheimer of $\\mathbb{C}^3/\u0393$ singularities and the Monge-Ampere equation for Ricci-flat Kaehler metrics in view of D3-brane solutions of supergravity",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368537",
+      "pr_number": 368537,
+      "merged_at": "2026-12-25T20:42:10.280456+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2105.11704.lean",
+          "bytes": 4547,
+          "sha256": "36d2691239a21370c23d14a92cca2221bd07d6138dae805a876c7c8080cdc78e"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2106.00383",
+      "title": "The Landau and Non-cutoff Boltzmann Equation in Union of Cubes",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368563",
+      "pr_number": 368563,
+      "merged_at": "2026-12-25T20:46:13.248781+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2106.00383.lean",
+          "bytes": 2007,
+          "sha256": "99d27820559fc5e59918dbbb3ae283fe3b7bdfe2d83e65c7e9ef799ff0676942"
         }
       ]
     },
@@ -73547,6 +73833,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2205.12814",
+      "title": "The isomorphism problem for Grassmannian Schubert varieties",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368550",
+      "pr_number": 368550,
+      "merged_at": "2026-12-25T20:42:10.462615+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2205.12814.lean",
+          "bytes": 1320,
+          "sha256": "0ceec4a64dabf62110333061c2cf0cd316bb4f6e5681e67adadb104df12c6113"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2206.08246",
       "title": "Weak solutions of Mullins-Sekerka flow as a Hilbert space gradient flow",
       "polarity": "proof",
@@ -73701,6 +74009,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2207.07559",
+      "title": "Polyhedral approximations of Riemannian manifolds",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368561",
+      "pr_number": 368561,
+      "merged_at": "2026-12-25T20:46:13.31283+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2207.07559.lean",
+          "bytes": 578,
+          "sha256": "d5d5a3a98a7530e40db4f1eeae8df7d0da1a0e20dd8983188b59d73de3392599"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2207.10072",
       "title": "Isolated singularities of hypersurfaces",
       "polarity": "proof",
@@ -73829,6 +74159,28 @@
           "path": "proofs/arxiv-2209.12142.lean",
           "bytes": 3007,
           "sha256": "a8b685801e607b2c33e06fc282701c0a9447229b7d5e2782e4b4eed89fe7bb3e"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2212.10781",
+      "title": "On $J$-folded alcove paths and combinatorial representations of affine Hecke algebras",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368543",
+      "pr_number": 368543,
+      "merged_at": "2026-12-25T20:42:09.766791+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2212.10781.lean",
+          "bytes": 989,
+          "sha256": "577f5a741ef22286239dd21f17164d13b61af4a9cc9807fa8bc92db419407de6"
         }
       ]
     },
@@ -73965,6 +74317,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2305.12968",
+      "title": "Rigorous asymptotic analysis for the Riemann problem of the defocusing nonlinear Schr\u00f6dinger hydrodynamics",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368541",
+      "pr_number": 368541,
+      "merged_at": "2026-12-25T20:42:09.888424+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2305.12968.lean",
+          "bytes": 547,
+          "sha256": "56e0c4b063b00abdfda77451c3dc6f9af0509411944231753d1b355634098001"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2306.05025",
       "title": "Integer sequences from elliptic curves",
       "polarity": "disproof",
@@ -74093,6 +74467,28 @@
           "path": "proofs/arxiv-2307.09736.R3.H1.lean",
           "bytes": 2490,
           "sha256": "eed252978e98ec264ea45905aa99dd2c61cdcc567faf5783c7ddabc0d14c6b37"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2308.00494",
+      "title": "The Non-cutoff Boltzmann Equation in Bounded Domains",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368556",
+      "pr_number": 368556,
+      "merged_at": "2026-12-25T20:46:15.166439+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2308.00494.lean",
+          "bytes": 3461,
+          "sha256": "3a9c90084258ca4ad676cc7cbe5de3fe125b5763beed0787cecd80d3223e3f35"
         }
       ]
     },
@@ -74337,6 +74733,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2312.05064",
+      "title": "Sharp bounds on the height of K-semistable Fano varieties II, the log case",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368564",
+      "pr_number": 368564,
+      "merged_at": "2026-12-25T20:46:14.557777+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2312.05064.lean",
+          "bytes": 1739,
+          "sha256": "70051e361ff882afa62e5bd82b0e6820bd290fe0ee54b2906d8cb5abe3f4694a"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2312.06076",
       "title": "On the H-type deviation of step two Carnot groups",
       "polarity": "proof",
@@ -74403,6 +74821,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2401.04387",
+      "title": "On the ill-posedness for the Navier--Stokes equations in the weakest Besov spaces",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368551",
+      "pr_number": 368551,
+      "merged_at": "2026-12-25T20:42:09.347194+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2401.04387.lean",
+          "bytes": 4747,
+          "sha256": "6f8f24b9c79d600448e72ed33a8e79b2d0bc939f4ede446a6a3565247d78306e"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2401.11015",
       "title": "Topological complexity of Milnor fibration",
       "polarity": "disproof",
@@ -74465,6 +74905,28 @@
           "path": "proofs/arxiv-2403.10727.R1.H1.lean",
           "bytes": 7086,
           "sha256": "7bff19f8c6192c17ea45fa601c171c7073356dfabc50b09143b33f46a44b92f7"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2403.11242",
+      "title": "Transverse Magnetic ENZ Resonators: Robustness and Optimal Shape Design",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368546",
+      "pr_number": 368546,
+      "merged_at": "2026-12-25T20:42:10.016488+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2403.11242.lean",
+          "bytes": 1346,
+          "sha256": "8a767fd0252bd04f1988128f7a399bb29bb26a19c5c2c5c5f711525addc262bf"
         }
       ]
     },
@@ -75919,6 +76381,50 @@
       ]
     },
     {
+      "problem_id": "arxiv-2511.12584",
+      "title": "$(-1)$-Shifted Darboux theorem of derived schemes in characteristic $p>2$",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368560",
+      "pr_number": 368560,
+      "merged_at": "2026-12-25T20:46:14.042445+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2511.12584.lean",
+          "bytes": 300,
+          "sha256": "d6623c1a494b835537d49bfd964c71411af5797443df093523d847ef71ceced0"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2511.21014",
+      "title": "Stated Skeins and DAHAs",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368553",
+      "pr_number": 368553,
+      "merged_at": "2026-12-25T20:46:13.848576+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2511.21014.lean",
+          "bytes": 3807,
+          "sha256": "c79181ca81435922655acd64f5f631abc5f6b47ef43c20923fb2564192bd3131"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2511.23074",
       "title": "Monotonicity of Perelman $\\mathcal{W}$-Entropy of Mean Curvature Flow",
       "polarity": "disproof",
@@ -76029,6 +76535,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2603.02868",
+      "title": "The stabilizing effect of the microstructure on the 3D magneto-micropolar equations",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368552",
+      "pr_number": 368552,
+      "merged_at": "2026-12-25T20:42:08.57742+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2603.02868.lean",
+          "bytes": 746,
+          "sha256": "00335e29ecc6e27aab8c09d6f5a24f1df52e1cf21255ed6a10b3184079a1d1c0"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2603.21457",
       "title": "Local linear stability of dual-pairing summation-by-parts methods for nonlinear conservation laws",
       "polarity": "proof",
@@ -76069,6 +76597,28 @@
           "path": "proofs/arxiv-2604.01245.lean",
           "bytes": 43781,
           "sha256": "59e9f1b42e721f04f675ababebbf441b6c3c6b53d7e68db4ad64732840c6cdd5"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2604.26696",
+      "title": "Scalar-flat K\u00e4hler surfaces whose Weyl tensor annihilates the Ricci form",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368548",
+      "pr_number": 368548,
+      "merged_at": "2026-12-25T20:42:08.92282+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2604.26696.lean",
+          "bytes": 2465,
+          "sha256": "cd3b21ecca89e0ff35284e6cb4e2152e32f73d0fae8b5891fd7652eba872fb88"
         }
       ]
     },
@@ -76249,6 +76799,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2607.05592",
+      "title": "Polarised noncrossing partititions and the coherent self-dual $\u03c9$-equivalence",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368547",
+      "pr_number": 368547,
+      "merged_at": "2026-12-25T20:42:10.49742+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2607.05592.lean",
+          "bytes": 597,
+          "sha256": "9adde62fe2421a977dd9e0a2b9f09421ff8b7a588f8fa22946e59e2c2b73c46a"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2607.06434",
       "title": "Finite groups with simple or $p$-nilpotent maximal subgroups",
       "polarity": "proof",
@@ -76267,6 +76839,50 @@
           "path": "proofs/arxiv-2607.06434.lean",
           "bytes": 9649,
           "sha256": "43dac80cbb65b4ab46959435c04da160e3ec4d859920e04d955ca7f485f4afad"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2607.21328",
+      "title": "Magnetic relaxation for the MHD equations via the stable manifold method",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368559",
+      "pr_number": 368559,
+      "merged_at": "2026-12-25T20:46:13.43811+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2607.21328.lean",
+          "bytes": 407,
+          "sha256": "c894cdc7bb8464a373d7c4d69525be025c9e69c107241570e736769afea34c8a"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2608.14410",
+      "title": "One-sided type-D Ricci-flat multi-centre metrics",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368549",
+      "pr_number": 368549,
+      "merged_at": "2026-12-25T20:42:10.296109+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2608.14410.lean",
+          "bytes": 1528,
+          "sha256": "f997724106b586ce98e64b019d48a4385ed268465851e75fdee264038f429537"
         }
       ]
     },
@@ -76377,6 +76993,28 @@
           "path": "proofs/arxiv-2610.37520.lean",
           "bytes": 2635,
           "sha256": "59ec7ad6939f3827ac082781c11e22cc703ed2ed5b8b1b725c0de13b15e826e0"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2611.00997",
+      "title": "Canonical quantum curve I",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368536",
+      "pr_number": 368536,
+      "merged_at": "2026-12-25T20:42:08.022295+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2611.00997.lean",
+          "bytes": 390,
+          "sha256": "4693c9ce87b5c3148119294c55c55884bf6ebaa1d05ac2ecc07b966781e2caec"
         }
       ]
     },
@@ -88803,6 +89441,50 @@
           "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.lean",
           "bytes": 49739,
           "sha256": "b4e351203c3f1b4e850716705937e69279300c810c99c7959e3c2eb347e21922"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H4.R1.H1",
+      "title": "Step H1 of mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368607",
+      "pr_number": 368607,
+      "merged_at": "2026-12-25T20:50:41.22691+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H4.R1.H1.lean",
+          "bytes": 104698,
+          "sha256": "fc5366031e643ccd2f84f15fa1307d066fa868ed0eb214257553012023bf8292"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H4.R1.H3",
+      "title": "Step H3 of mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368615",
+      "pr_number": 368615,
+      "merged_at": "2026-12-25T20:54:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T21:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-209953.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H4.R1.H3.lean",
+          "bytes": 516467,
+          "sha256": "96d7f224046589d851ab822394c438bc549a111278d472d21a1fb1aae771d20e"
         }
       ]
     },
