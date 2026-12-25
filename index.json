@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T16:30:04Z",
+  "fetched_at": "2026-12-25T16:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 7102,
+  "count": 7104,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -26887,6 +26887,28 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.lean",
           "bytes": 109681,
           "sha256": "f00976411949a37dc08708ef38748987da7763399e72ece47eb293bd464ece60"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H4.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/365711",
+      "pr_number": 365711,
+      "merged_at": "2026-12-25T16:30:40.064798+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H4.R1.H2.R1.H1.lean",
+          "bytes": 109681,
+          "sha256": "978a6c0fad86eba0232cba9928deae94033d02af5123bb681e43604b69b355a1"
         }
       ]
     },
@@ -55729,6 +55751,28 @@
           "path": "proofs/Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H2.lean",
           "bytes": 290628,
           "sha256": "0628dfbd40084094e6eb544cbd0af642de2fa4fe785cab5ecabd248401f27b77"
+        }
+      ]
+    },
+    {
+      "problem_id": "Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H3.R1.H2",
+      "title": "Step H2 of Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/365774",
+      "pr_number": 365774,
+      "merged_at": "2026-12-25T16:38:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H3.R1.H2.lean",
+          "bytes": 360248,
+          "sha256": "1d778740952d2d2e99f6052b62b4cecbfc457b3768dda45e0b6cb6e2af5128cd"
         }
       ]
     },
