@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-25T08:00:04Z",
+  "fetched_at": "2026-12-25T08:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 6549,
+  "count": 6555,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -1213,6 +1213,28 @@
           "path": "proofs/EllipticCurveRank.RatEllipticCurve._02062_le_density_rank_zero.R2.H1.lean",
           "bytes": 1344,
           "sha256": "d1adaa74c35f934dd9d436fa3b0a14f5ba7e2c773edf2963d06bcd79a9604f35"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R2.H2",
+      "title": "Step H2 of Some conjectures about ranks of elliptic curves over \u211a \u2014  08375 le density rank zero one",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361140",
+      "pr_number": 361140,
+      "merged_at": "2026-12-25T07:57:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R2.H2.lean",
+          "bytes": 399298,
+          "sha256": "1cc8af0fe117d9d1abb5dc01898196fcdf8ce1bd06a869fc2bbb19e1c199a1d4"
         }
       ]
     },
@@ -51421,6 +51443,28 @@
       ]
     },
     {
+      "problem_id": "Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361189",
+      "pr_number": 361189,
+      "merged_at": "2026-12-25T08:06:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H2.lean",
+          "bytes": 510947,
+          "sha256": "43f7b67fac2a5bf0fc5a17ee0ccb148f194239209f9bdb472a394320a8095e2d"
+        }
+      ]
+    },
+    {
       "problem_id": "Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1.H1",
       "title": "Step H1 of Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4",
       "polarity": "proof",
@@ -53617,6 +53661,28 @@
           "path": "proofs/Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H2.lean",
           "bytes": 290628,
           "sha256": "0628dfbd40084094e6eb544cbd0af642de2fa4fe785cab5ecabd248401f27b77"
+        }
+      ]
+    },
+    {
+      "problem_id": "MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.H1",
+      "title": "Step H1 of MathOverflow434111.restricted_prime_number_theorem.R2.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311670",
+      "pr_number": 311670,
+      "merged_at": "2026-12-25T08:06:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.H1.lean",
+          "bytes": 89647,
+          "sha256": "4000a0528821ef27e2fe2a050e7b9dbb9eec37325720dda322e213a74ee00b72"
         }
       ]
     },
@@ -100893,6 +100959,50 @@
       ]
     },
     {
+      "problem_id": "mo-365710.R1.H1",
+      "title": "Step H1 of On the Gelfand-Kirillov Conjecture",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361128",
+      "pr_number": 361128,
+      "merged_at": "2026-12-25T07:56:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-365710.R1.H1.lean",
+          "bytes": 77760,
+          "sha256": "1295fdf8e0fa88a6392da9c2c0f11d88b484105f5daebd42ac58daeb5b7a4c49"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-365710.R1.H2",
+      "title": "Step H2 of On the Gelfand-Kirillov Conjecture",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361130",
+      "pr_number": 361130,
+      "merged_at": "2026-12-25T07:56:56.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-365710.R1.H2.lean",
+          "bytes": 92373,
+          "sha256": "8c1ba56f853e449a640a3d5ce7e3e02ae8b45da883df47b48abedf7504da18c8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-365790",
       "title": "Does the Whitehead torsion of a homotopy equivalence depend on the CW structure?",
       "polarity": "proof",
@@ -102229,6 +102339,28 @@
           "path": "proofs/mo-372573.lean",
           "bytes": 5111,
           "sha256": "76a408c9c926b5ee95a650fc8128d0d2d18507f41dbb909321174428a3b95170"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-372593.R1.H2",
+      "title": "Step H2 of A non-K\u00e4hler compact complex manifold with negative sectional curvature",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361136",
+      "pr_number": 361136,
+      "merged_at": "2026-12-25T07:57:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-25T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-372593.R1.H2.lean",
+          "bytes": 49437,
+          "sha256": "06ad495a817d6f60f52d08ce3b5c1f61e1fc122908b30dc1a5f6965590cbf0bc"
         }
       ]
     },
