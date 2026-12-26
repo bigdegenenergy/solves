@@ -1134,6 +1134,7 @@
 24e2ff62327a36eb2d9da9c6929328f2758a44e1d8408aefa1baae8d65c1a445  proofs/mo-76075.lean
 24e313c85a54fab3f481c8660bed3fa60be87b3cf8f8a0308851cb5d9e63a47c  proofs/mse-3534503.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean
 24ea5fa5dc3a0d82d6c179a9333e29b25d6cb663f38cea4d7622ef5ecf0ffecc  proofs/mo-212683.lean
+250c6baea1ccbfb9b2758c25aa897022bbcf98a691755e320d9b9775ea790679  proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R1.H2.R1.H2.R2.H3.lean
 251c7f8060b0ea1d4947f6dee6d11e9a5a5b15c8fb57867c6a4a42bff808764d  proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1.H3.R1.H2.R1.H3.lean
 2520cf9150386dc58b2a1f5762f24e25865300d296fd07d72a98d9a3eb64d120  proofs/opg-the-borodin-kostochka-conjecture.R3.H1.R1.H3.R2.H3.R1.H1.lean
 2525c8073e83e953edfcf545ddaeaae1e4da8275b12229fac818c24283a5bd80  proofs/mo-425350.lean
@@ -1688,6 +1689,7 @@
 36c7009d3d7104df9fe0e6d65fe7d719ac1ac290ada91bd5045afb68062bac56  proofs/mo-252545.lean
 36cb7f0f8839ad1a98757e68ddccd73a3e2fdb5e412d448b55cd6c64efa02970  proofs/mo-489655.lean
 36ccd3ca48c45dcb5b4eb6d86e80f67fb02bf1499e464fa60325efd55ab0a738  proofs/mo-511453.lean
+36d0f9ea7dc7b92d3686906bc6adf9d07541b895a43e7bbc60a03e3095fe7e3a  proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R1.H2.R1.H2.R2.H1.lean
 36d15aab6cd5eb55970b83f97273c522b1153d3749712e0b3e6540314843607f  proofs/mo-310057.lean
 36d2691239a21370c23d14a92cca2221bd07d6138dae805a876c7c8080cdc78e  proofs/arxiv-2105.11704.lean
 36ea0e4d390403a3c0721fffbf44b0d1428db02264a0d081be46cb5b47c7ac9a  proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.lean
@@ -4045,6 +4047,7 @@
 83b9ed4cc82c6791ae14e6af480a6871fd2bcef81020d00a29542afc0407c852  proofs/mo-211315.R1.H2.lean
 83c1f4d86d1c4b9fb165a2d20afd5036bffe5152b4370271ed25b5122c6454b5  proofs/DensityHypothesis.guth_maynard_zero_density.R2.H2.R2.H1.R1.H2.R1.H2.R1.H1.R1.H4.lean
 83c8b56595b3245a1e2502c9b1c7bee1160ef8f8b5716fc7ec0807b5dea0ccd3  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.lean
+83cae8caf59a378bdd7ee70dc2b052b851f8796adc73d4ab96acb9e2aa78d283  proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R1.H2.R1.H2.R2.H2.lean
 83cb8b0862f2f0bdb7eb58e94c383bf7754fa632820a0639f41b458c77b9f26d  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H2.R1.H3.R1.H4.R1.H4.R1.H2.lean
 83d1ddfaaff368f0e1eef563bbc0836e5f6fbcbd8916c3139b2b1eb08445aad4  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H2.R1.H2.R1.H1.R1.H3.lean
 83d1edfc8836d0686faf14c050eb21ea2e85ffbbd86fe1a80579f23045b5d702  proofs/mo-509986.R1.H2.R1.H1.R1.H4.R1.H2.R1.H3.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.lean
