@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-26T21:45:05Z",
+  "fetched_at": "2026-12-26T22:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 8604,
+  "count": 8610,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -71089,6 +71089,50 @@
       ]
     },
     {
+      "problem_id": "Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H4.R1.H2",
+      "title": "Step H2 of Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/379388",
+      "pr_number": 379388,
+      "merged_at": "2026-12-26T21:42:08.571265+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H4.R1.H2.lean",
+          "bytes": 25500,
+          "sha256": "f588712fa4a8e5eae333f22e276b47bf07774d410a527e73f6348d761368cdfb"
+        }
+      ]
+    },
+    {
+      "problem_id": "Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H4.R1.H4",
+      "title": "Step H4 of Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/379393",
+      "pr_number": 379393,
+      "merged_at": "2026-12-26T21:45:35.940436+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H4.R1.H3.R1.H4.R1.H1.R1.H3.R1.H4.R1.H4.lean",
+          "bytes": 3076,
+          "sha256": "aed8586d2206513fd6616a1c414112ec7d2de35e5cd52addbc0672cc5ae3b666"
+        }
+      ]
+    },
+    {
       "problem_id": "Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H4.R1.H3.R1.H4.R1.H2",
       "title": "Step H2 of Kourovka.8.8.kourovka_8_8a.R2.H2.R1.H4.R1.H3.R1.H4",
       "polarity": "proof",
@@ -86683,6 +86727,50 @@
           "path": "proofs/arxiv-1809.05975.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean",
           "bytes": 54394,
           "sha256": "3fe7b3d537f058655743a7752e21af33cd363a3c3cd47e687403f32ee17edce1"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1809.05975.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1",
+      "title": "Step H1 of arxiv-1809.05975.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/379397",
+      "pr_number": 379397,
+      "merged_at": "2026-12-26T21:45:36.721827+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1809.05975.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+          "bytes": 370710,
+          "sha256": "9959e3c0c22c5deb2269cda43a2371bdfe664ba52ad9526de9a5546a42256034"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1809.05975.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3",
+      "title": "Step H3 of arxiv-1809.05975.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/379398",
+      "pr_number": 379398,
+      "merged_at": "2026-12-26T21:45:35.332441+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1809.05975.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3.lean",
+          "bytes": 1477,
+          "sha256": "1b28f8b43c80da88eab6182a6760f9c1a6bb3f1e2649f9824dd9e29d448f5348"
         }
       ]
     },
@@ -139933,6 +140021,50 @@
           "path": "proofs/mo-375198.R1.H3.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H3.lean",
           "bytes": 269484,
           "sha256": "02aa6f914e2ae4e4f01fee3ff6f95817d1472597b8fd6fb66a8d6626b717cde9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-375198.R1.H3.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of mo-375198.R1.H3.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/379400",
+      "pr_number": 379400,
+      "merged_at": "2026-12-26T21:45:36.367454+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-375198.R1.H3.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 254470,
+          "sha256": "11ecb4f28e904f9fe8a27bb027efbe4ceafeb87c2465ea9adfa68d34f919992e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-375198.R1.H3.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H4.R1.H2",
+      "title": "Step H2 of mo-375198.R1.H3.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/379403",
+      "pr_number": 379403,
+      "merged_at": "2026-12-26T21:45:36.793514+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T22:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-375198.R1.H3.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H4.R1.H2.lean",
+          "bytes": 25081,
+          "sha256": "98b268d3a088735178c08134c0d422881894b63b54a89e61faf9171724968f0e"
         }
       ]
     },
