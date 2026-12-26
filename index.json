@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-26T17:45:04Z",
+  "fetched_at": "2026-12-26T18:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 8412,
+  "count": 8422,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -47391,6 +47391,28 @@
           "path": "proofs/Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H2.R1.H4.lean",
           "bytes": 138520,
           "sha256": "9d6c4119d8bd9e4335bf72f39f08b1e9af29460ba2ea0449af224a3d69a5c185"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H3.R1.H1",
+      "title": "Step H1 of Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377545",
+      "pr_number": 377545,
+      "merged_at": "2026-12-26T17:40:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H3.R1.H1.lean",
+          "bytes": 485834,
+          "sha256": "a9891b85416600f6b59a37d37aeaac5f5e39d9cf43ead2311c8fffb5d30e9b6e"
         }
       ]
     },
@@ -101411,6 +101433,28 @@
       ]
     },
     {
+      "problem_id": "mo-191889.R2.H2.R1.H4.R1.H2",
+      "title": "Step H2 of mo-191889.R2.H2.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377703",
+      "pr_number": 377703,
+      "merged_at": "2026-12-26T17:55:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-191889.R2.H2.R1.H4.R1.H2.lean",
+          "bytes": 29602,
+          "sha256": "5581a740f5e1ed057939c5fc36a602c13790e980425fc0ccd68409fecab7e221"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-192093",
       "title": "Cesaro mean of products of converging matrices",
       "polarity": "proof",
@@ -104883,6 +104927,28 @@
           "path": "proofs/mo-214595.R1.H2.R3.H1.lean",
           "bytes": 67721,
           "sha256": "d9fef1834d44ec86a323e2fab520892f4eb39dbeb70c4be87961598f31c8b437"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-214595.R1.H2.R3.H2.R1.H1",
+      "title": "Step H1 of mo-214595.R1.H2.R3.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377710",
+      "pr_number": 377710,
+      "merged_at": "2026-12-26T17:56:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-214595.R1.H2.R3.H2.R1.H1.lean",
+          "bytes": 5061,
+          "sha256": "159c005f12d1b9c20208218c01ced93e3d8186ffe932ec4bc37887b922afceee"
         }
       ]
     },
@@ -143157,6 +143223,28 @@
       ]
     },
     {
+      "problem_id": "mo-403860.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of mo-403860.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377555",
+      "pr_number": 377555,
+      "merged_at": "2026-12-26T17:40:21.76863+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-403860.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 313922,
+          "sha256": "5a6f6c6d5b6486934b2df0f42f9295f0e2d0ae606a831630bb34a377862f0072"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-403860.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H2.R1.H1",
       "title": "Step H1 of mo-403860.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H2",
       "polarity": "proof",
@@ -153005,6 +153093,28 @@
           "path": "proofs/mo-459505.lean",
           "bytes": 6552,
           "sha256": "f4d2a3424d4061f79b5cbd881ff56223ea3b87f0db33120a694a7c6e45621f64"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-459658.R1.H1",
+      "title": "Step H1 of Research directions related to the Hilbert-Smith conjecture",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377645",
+      "pr_number": 377645,
+      "merged_at": "2026-12-26T17:48:23.309669+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-459658.R1.H1.lean",
+          "bytes": 13886,
+          "sha256": "95ee3f9e52ddf496e019b41f3fc7c7ebb55222118542cf22ab3ed18c03887f45"
         }
       ]
     },
@@ -163417,6 +163527,50 @@
       ]
     },
     {
+      "problem_id": "mo-506971.R1.H2.R1.H1",
+      "title": "Step H1 of mo-506971.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377672",
+      "pr_number": 377672,
+      "merged_at": "2026-12-26T17:52:35.067989+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-506971.R1.H2.R1.H1.lean",
+          "bytes": 9679,
+          "sha256": "d0e5f1db703b10487df218553f2dc66562b6d61d343dd47bcfbc769b6f1cbb33"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-506971.R1.H2.R1.H3",
+      "title": "Step H3 of mo-506971.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377679",
+      "pr_number": 377679,
+      "merged_at": "2026-12-26T17:52:37.304087+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-506971.R1.H2.R1.H3.lean",
+          "bytes": 6337,
+          "sha256": "0d94a57c4a846d4dd26abbe910f91930795c3e57d3f19cfa63f3b4c51fd6e693"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-507013",
       "title": "Sheafification of derived functors",
       "polarity": "proof",
@@ -164043,6 +164197,50 @@
       ]
     },
     {
+      "problem_id": "mo-509392.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of mo-509392.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377719",
+      "pr_number": 377719,
+      "merged_at": "2026-12-26T17:56:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-509392.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 9171,
+          "sha256": "d282fa0c426f90a7f311b2f3b266b45d64dd12552fda49ea334b557ecdd5d5ac"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-509392.R1.H2.R1.H1.R1.H4",
+      "title": "Step H4 of mo-509392.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377721",
+      "pr_number": 377721,
+      "merged_at": "2026-12-26T17:56:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-509392.R1.H2.R1.H1.R1.H4.lean",
+          "bytes": 13131,
+          "sha256": "eff6f16216b33d58d05c5a46a000faa7f723b887562cf66d8d9f3ed5f585fd93"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-509392.R1.H2.R1.H2",
       "title": "Step H2 of mo-509392.R1.H2",
       "polarity": "proof",
@@ -164149,6 +164347,28 @@
           "path": "proofs/mo-509575.lean",
           "bytes": 17293,
           "sha256": "5391e385afede31a201cb24869131407f2e649d916e5faac35d5d6ed4a4254ff"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-509588.R1.H1.R1.H2",
+      "title": "Step H2 of mo-509588.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/377684",
+      "pr_number": 377684,
+      "merged_at": "2026-12-26T17:55:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-509588.R1.H1.R1.H2.lean",
+          "bytes": 25888,
+          "sha256": "97dec7637b90722b6fc32f9d5a62b0b92d21ddc7b31cf433e601e44093eee031"
         }
       ]
     },
