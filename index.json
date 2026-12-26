@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-26T10:45:04Z",
+  "fetched_at": "2026-12-26T11:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 7942,
+  "count": 7951,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -34591,6 +34591,28 @@
       ]
     },
     {
+      "problem_id": "Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374254",
+      "pr_number": 374254,
+      "merged_at": "2026-12-26T10:43:26.839702+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.R1.H1.lean",
+          "bytes": 430409,
+          "sha256": "363e0a510faba4f30d504f82495c192634db49d62c2e18c29c71a5f9451730a7"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos1182.erdos_1182.variants.small_values.R2.H2.R2.H1",
       "title": "Step H1 of Erdos1182.erdos_1182.variants.small_values.R2.H2",
       "polarity": "proof",
@@ -63693,6 +63715,28 @@
           "path": "proofs/Green97.green_97.variants.bowtell_keevash.R1.H2.R1.H2.R1.H2.lean",
           "bytes": 64530,
           "sha256": "f1d6d00680d8c938080fd173de1d9882402cb336bfcaf05761fca52dcaab2d22"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green97.green_97.variants.bowtell_keevash.R1.H2.R1.H2.R1.H3",
+      "title": "Step H3 of Green97.green_97.variants.bowtell_keevash.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374259",
+      "pr_number": 374259,
+      "merged_at": "2026-12-26T10:43:26.877215+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/Green97.green_97.variants.bowtell_keevash.R1.H2.R1.H2.R1.H3.lean",
+          "bytes": 35150,
+          "sha256": "a5b7a21456f345cc59566fcb8fdd70bab0fa980a04964ae58ea584c2d0d8c802"
         }
       ]
     },
@@ -110809,6 +110853,28 @@
       ]
     },
     {
+      "problem_id": "mo-283568.R1.H4.R1.H2.R1.H2",
+      "title": "Step H2 of mo-283568.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374260",
+      "pr_number": 374260,
+      "merged_at": "2026-12-26T10:43:27.22579+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-283568.R1.H4.R1.H2.R1.H2.lean",
+          "bytes": 98224,
+          "sha256": "8bfad96de36d81c0e41b46e5d51f03d447cfd05e379784f2f347b921dbfa0200"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-283568.R1.H4.R1.H3",
       "title": "Step H3 of mo-283568.R1.H4",
       "polarity": "proof",
@@ -127579,6 +127645,50 @@
       ]
     },
     {
+      "problem_id": "mo-365710.R1.H4.R1.H1.R1.H1",
+      "title": "Step H1 of mo-365710.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374266",
+      "pr_number": 374266,
+      "merged_at": "2026-12-26T10:46:48.021435+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-365710.R1.H4.R1.H1.R1.H1.lean",
+          "bytes": 24214,
+          "sha256": "632c140b869e586aefc83eb408c9d7462cb62bf8ed38c511835427948392212b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-365710.R1.H4.R1.H1.R1.H3",
+      "title": "Step H3 of mo-365710.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374272",
+      "pr_number": 374272,
+      "merged_at": "2026-12-26T10:46:48.573249+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-365710.R1.H4.R1.H1.R1.H3.lean",
+          "bytes": 281131,
+          "sha256": "05c91c2969b264911729e3c220ca9721268e6f81626744d551fccca9afed2090"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-365790",
       "title": "Does the Whitehead torsion of a homotopy equivalence depend on the CW structure?",
       "polarity": "proof",
@@ -143995,6 +144105,50 @@
       ]
     },
     {
+      "problem_id": "mo-454107.R1.H3.R1.H3.R1.H1",
+      "title": "Step H1 of mo-454107.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374274",
+      "pr_number": 374274,
+      "merged_at": "2026-12-26T10:50:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-454107.R1.H3.R1.H3.R1.H1.lean",
+          "bytes": 16355,
+          "sha256": "70e2c8e82620071a5d28d27078fbfcdffd16940de62e4ab3125485f87da0a5ef"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-454107.R1.H3.R1.H3.R1.H2",
+      "title": "Step H2 of mo-454107.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374279",
+      "pr_number": 374279,
+      "merged_at": "2026-12-26T10:50:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-454107.R1.H3.R1.H3.R1.H2.lean",
+          "bytes": 8708,
+          "sha256": "11a96407256e7793d663c1a4d73843f0b52e02ea18be413e9fb753c682b40ec8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-454274",
       "title": "Possible questions about the Tate-Shafarevich subgroup of a Galois hypercohomology group?",
       "polarity": "proof",
@@ -147585,6 +147739,50 @@
           "path": "proofs/mo-474516.R1.H3.R1.H2.lean",
           "bytes": 1929,
           "sha256": "899ad4f2dafd125d47068804ac50aa65ff390c76b01fd8a50cb29b3a5c0b0652"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-474516.R1.H3.R1.H3.R1.H1",
+      "title": "Step H1 of mo-474516.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374290",
+      "pr_number": 374290,
+      "merged_at": "2026-12-26T10:50:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-474516.R1.H3.R1.H3.R1.H1.lean",
+          "bytes": 12641,
+          "sha256": "0ff226fe5522edd5a62ff8b489ba27fa8ade1c84369abcce959c6b4600179fde"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-474516.R1.H3.R1.H3.R1.H2",
+      "title": "Step H2 of mo-474516.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374302",
+      "pr_number": 374302,
+      "merged_at": "2026-12-26T10:50:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T11:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-474516.R1.H3.R1.H3.R1.H2.lean",
+          "bytes": 9120,
+          "sha256": "7d583bca5dcc8a78254a7bdd193a48377ef95b5ab907ed8bd12c26bd76a6ae5a"
         }
       ]
     },
