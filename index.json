@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-26T02:45:03Z",
+  "fetched_at": "2026-12-26T03:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 7635,
+  "count": 7640,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -34019,6 +34019,28 @@
       ]
     },
     {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/371109",
+      "pr_number": 371109,
+      "merged_at": "2026-12-26T02:46:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T03:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 1121,
+          "sha256": "80266c7cab3e38bb94b57e8478d914b89f083071337dde918b3ff49ca01dcee8"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H2.R1.H2",
       "title": "Step H2 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H2",
       "polarity": "proof",
@@ -44003,6 +44025,72 @@
           "path": "proofs/Erdos78.erdos_78.variants.li.R1.H1.R1.H2.lean",
           "bytes": 34361,
           "sha256": "8ec1e299fdcb986ea094a38236d8dbdb0ea20507398b0c52c14b828f42055c75"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos78.erdos_78.variants.li.R2.H1.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos78.erdos_78.variants.li.R2.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/371159",
+      "pr_number": 371159,
+      "merged_at": "2026-12-26T02:50:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T03:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos78.erdos_78.variants.li.R2.H1.R1.H1.R1.H2.lean",
+          "bytes": 106845,
+          "sha256": "6a10f44139eecd4c7bdd6414ac008f488ae2b1c4f10b11bdc0ff9b884012b6ea"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos78.erdos_78.variants.li.R2.H1.R1.H1.R1.H3",
+      "title": "Step H3 of Erdos78.erdos_78.variants.li.R2.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/371162",
+      "pr_number": 371162,
+      "merged_at": "2026-12-26T02:50:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T03:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos78.erdos_78.variants.li.R2.H1.R1.H1.R1.H3.lean",
+          "bytes": 84757,
+          "sha256": "6f1d372e6befbfd6d8edddd35e740449f37451e61a57af17b83f5119494dcc36"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos78.erdos_78.variants.li.R2.H1.R1.H1.R1.H4",
+      "title": "Step H4 of Erdos78.erdos_78.variants.li.R2.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/371167",
+      "pr_number": 371167,
+      "merged_at": "2026-12-26T02:50:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T03:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos78.erdos_78.variants.li.R2.H1.R1.H1.R1.H4.lean",
+          "bytes": 15181,
+          "sha256": "21b0ffebfa595333ea2f652c5d55f7a0110e0f854e0013e3771cb2540ab6c06b"
         }
       ]
     },
@@ -153257,6 +153345,28 @@
           "path": "proofs/mo-82892.lean",
           "bytes": 10543,
           "sha256": "075038160269f36e1e40fc780c0fa7dd50f6c7be78525473e86b04648df53fa1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-82972.R1.H1",
+      "title": "Step H1 of Antichains of Cardinals in ZF Without Choice...",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/371133",
+      "pr_number": 371133,
+      "merged_at": "2026-12-26T02:50:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-26T03:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-82972.R1.H1.lean",
+          "bytes": 14598,
+          "sha256": "abc714532afbf7541565a5c8c1f569ebf6add399d568489cc833d5b07afaeab7"
         }
       ]
     },
