@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T02:30:04Z",
+  "fetched_at": "2026-12-27T02:45:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 8794,
+  "count": 8798,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -6229,6 +6229,28 @@
           "path": "proofs/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R2.H3.R1.H3.R1.H1.R1.H2.R1.H1.lean",
           "bytes": 419865,
           "sha256": "2615494cbc120b14372e4929c529156c5d54c928c80847b7546b3c3bb27544f5"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R2.H3.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R2.H3.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/381366",
+      "pr_number": 381366,
+      "merged_at": "2026-12-27T02:37:09.873558+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T02:45:03Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R2.H3.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 25649,
+          "sha256": "d4f9bbaf2f9b717d0ee25a0a54e942843772385912612f0c6e3ce3cd4965cd89"
         }
       ]
     },
@@ -167173,6 +167195,28 @@
       ]
     },
     {
+      "problem_id": "mo-496032.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of mo-496032.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/381354",
+      "pr_number": 381354,
+      "merged_at": "2026-12-27T02:37:09.067415+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T02:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-496032.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 6311,
+          "sha256": "c16da6e1a1809861f6cb32a35f6d78512dd59a1f8f81372db96d3fe0a232d346"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-496032.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3",
       "title": "Step H3 of mo-496032.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
       "polarity": "proof",
@@ -167563,6 +167607,28 @@
           "path": "proofs/mo-496227.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean",
           "bytes": 9086,
           "sha256": "b6535e139db22dbac66def3b23e7c848da947b6e3bdfd205c3809a7b65117eb0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-496227.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+      "title": "Step H1 of mo-496227.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/381358",
+      "pr_number": 381358,
+      "merged_at": "2026-12-27T02:37:09.052765+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T02:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-496227.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+          "bytes": 3908,
+          "sha256": "c37ae6ddbfdabf2d3ac5c729daeff36d39db227241f9fdf484c0707b1e951462"
         }
       ]
     },
@@ -169051,6 +169117,28 @@
           "path": "proofs/mo-50022.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3.R1.H1.R1.H3.lean",
           "bytes": 248575,
           "sha256": "6568cab143d9f04d6136ac747b775e0ad5ee0159914a65fb73ae3626030d3c09"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-50022.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of mo-50022.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/381361",
+      "pr_number": 381361,
+      "merged_at": "2026-12-27T02:37:10.039908+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T02:45:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-50022.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 254905,
+          "sha256": "a2cef23a961b70cd0988a86960b4038764f86fb9777d827e57771141d85ba77a"
         }
       ]
     },
