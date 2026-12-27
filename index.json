@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T03:00:04Z",
+  "fetched_at": "2026-12-27T03:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 8815,
+  "count": 8816,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -105513,6 +105513,28 @@
           "path": "proofs/mo-198749.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H2.lean",
           "bytes": 2972,
           "sha256": "c07f2e2ebac5631697d70a653e92d6d13d15cacdd64df8d702a7deaeb87a67c9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-198749.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H1",
+      "title": "Step H1 of mo-198749.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/381540",
+      "pr_number": 381540,
+      "merged_at": "2026-12-27T03:01:46.924196+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T03:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-198749.R1.H2.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H1.lean",
+          "bytes": 7530,
+          "sha256": "ecc82aadf4983ad064699e3d9c061ae8b25a5eae8dd9c323bc2880b60a1ca644"
         }
       ]
     },
