@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T15:00:05Z",
+  "fetched_at": "2026-12-27T15:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 9928,
+  "count": 9931,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -33289,6 +33289,50 @@
           "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1.lean",
           "bytes": 110881,
           "sha256": "908e5137bad8e069bbe049461799df0f588d3b7585de6f38f70887bc5d4168e7"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/386178",
+      "pr_number": 386178,
+      "merged_at": "2026-12-27T15:34:19.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T15:45:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 106528,
+          "sha256": "cda534894237dcd0dfdd6288d2f28d092b4335c5cc81ffc6a11adb2e5e327ed9"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3",
+      "title": "Step H3 of Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/386174",
+      "pr_number": 386174,
+      "merged_at": "2026-12-27T15:34:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T15:45:05Z",
+      "files": [
+        {
+          "path": "proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.lean",
+          "bytes": 314711,
+          "sha256": "b5bbcec450cc853b13de34e5e8506c0a9e72ab90b6b987e35661385a809d73aa"
         }
       ]
     },
@@ -187741,6 +187785,28 @@
           "path": "proofs/mo-483186.lean",
           "bytes": 11627,
           "sha256": "14333a7dfd509f0c71993c8c52745e43bab23ed6e5acebdad40accbb0afb10be"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-483282.R2.H3",
+      "title": "Step H3 of Causality of Killing vector fields in a Lorentzian Ricci flat spacetime",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/386215",
+      "pr_number": 386215,
+      "merged_at": "2026-12-27T15:38:32.981232+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T15:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-483282.R2.H3.lean",
+          "bytes": 192139,
+          "sha256": "eeb786ec33f2ffb1ac50639fb2bcffedfd390869c09a2cec29261b6d2ae94d05"
         }
       ]
     },
