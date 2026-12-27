@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T15:45:05Z",
+  "fetched_at": "2026-12-27T16:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 9931,
+  "count": 9935,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -112119,6 +112119,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1908.05879.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of arxiv-1908.05879.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/386231",
+      "pr_number": 386231,
+      "merged_at": "2026-12-27T15:42:55.055025+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T16:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1908.05879.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 205,
+          "sha256": "e9255aa3d8fe29de9fba5a41788fbbfadabc8f7a1b29da90fea019c8bac78b1c"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1908.09677",
       "title": "An analytic version of the Langlands correspondence for complex curves",
       "polarity": "proof",
@@ -153805,6 +153827,28 @@
           "path": "proofs/mo-32345.lean",
           "bytes": 2384,
           "sha256": "c71d726c759f09a9869cf131fa67692aa3b32dcd63f800d25de3763d328e5316"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-323537.R2.H2.R1.H2.R1.H1",
+      "title": "Step H1 of mo-323537.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/386232",
+      "pr_number": 386232,
+      "merged_at": "2026-12-27T15:42:51.361432+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T16:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-323537.R2.H2.R1.H2.R1.H1.lean",
+          "bytes": 28130,
+          "sha256": "1f4ed1637dd9e90036b460f7ee9ee4f077d090c42fb7ecd3842b75f928fd0007"
         }
       ]
     },
@@ -198613,6 +198657,28 @@
       ]
     },
     {
+      "problem_id": "mo-514678.R1.H1.R2.H2.R1.H1",
+      "title": "Step H1 of mo-514678.R1.H1.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/386239",
+      "pr_number": 386239,
+      "merged_at": "2026-12-27T15:42:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T16:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-514678.R1.H1.R2.H2.R1.H1.lean",
+          "bytes": 5589,
+          "sha256": "e7f1daa2012f2fd34d9d85c9313d5f66d4fac394035470dc710e384c53135d24"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-514705.R1.H2.R1.H1.R1.H1",
       "title": "Step H1 of mo-514705.R1.H2.R1.H1",
       "polarity": "proof",
@@ -203781,6 +203847,28 @@
           "path": "proofs/mo-93601.R1.H1.lean",
           "bytes": 31260,
           "sha256": "02eda81724aa9e3e275bab658eb02ef6cab6902161f9ddea32176e8e1da789e1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-93972.R1.H2.R1.H1",
+      "title": "Step H1 of mo-93972.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/386224",
+      "pr_number": 386224,
+      "merged_at": "2026-12-27T15:42:56.913332+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T16:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-93972.R1.H2.R1.H1.lean",
+          "bytes": 5955,
+          "sha256": "db83acc81c92924940624d3d9522decc5d410e64636dc5b643c369dd4b2e72d8"
         }
       ]
     },
