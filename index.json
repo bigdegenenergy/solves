@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T08:15:04Z",
+  "fetched_at": "2026-12-27T08:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 8853,
+  "count": 8856,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -60459,6 +60459,28 @@
           "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2.R1.H3.R1.H4.R1.H3.lean",
           "bytes": 188503,
           "sha256": "89f8cd31f183a1ac0a907c13c18463d83519cf4deff36d97be7bc4a56de23f5e"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2.R1.H3.R1.H4.R1.H4",
+      "title": "Step H4 of Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2.R1.H3.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/352532",
+      "pr_number": 352532,
+      "merged_at": "2026-12-24T14:25:42.562999+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2.R1.H3.R1.H4.R1.H4.lean",
+          "bytes": 495735,
+          "sha256": "c8012de37768d8abddd9676894f1393607d0ee3d65c1120e54455f2747221c32"
         }
       ]
     },
@@ -151557,6 +151579,28 @@
       ]
     },
     {
+      "problem_id": "mo-423070",
+      "title": "Are crystalline cohomology obsolete?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/383037",
+      "pr_number": 383037,
+      "merged_at": "2026-12-27T07:50:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-423070.lean",
+          "bytes": 6864,
+          "sha256": "87386ebb311cb3d6a69909f7ded815591d4a416f2b9290e4ff77f6b5f9102b07"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-423121",
       "title": "Algebras which admit tensor calculus and (pseudo-)Riemannian geometry",
       "polarity": "proof",
@@ -162193,6 +162237,28 @@
           "path": "proofs/mo-473805.R1.H1.lean",
           "bytes": 8525,
           "sha256": "fbb895b0ed107778d75eef18ae7e96b71333c47f84aa30ed2c305b25897f92d6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-473844",
+      "title": "Question on the construction of transversely oriented foliation on a sutured 3-manifold",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/383034",
+      "pr_number": 383034,
+      "merged_at": "2026-12-27T07:45:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-473844.lean",
+          "bytes": 5746,
+          "sha256": "4a4c5a399d37f005bf66c7bcd4b29ff28618241628dac7373e5f98dbe8f67143"
         }
       ]
     },
