@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T21:00:04Z",
+  "fetched_at": "2026-12-27T21:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 10180,
+  "count": 10190,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -42793,6 +42793,94 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3.lean",
           "bytes": 464076,
           "sha256": "bd88af63492ad78b71b40c9a03c6a03e19ad8c15ebe26a3eb8e74d2c8c2f7acc"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388157",
+      "pr_number": 388157,
+      "merged_at": "2026-12-27T20:57:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.lean",
+          "bytes": 342821,
+          "sha256": "e5941f724e9e0210e2a3f7da0c7bbb7108a4b9cd7f70be0e55749a2380a522d3"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388156",
+      "pr_number": 388156,
+      "merged_at": "2026-12-27T20:57:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.lean",
+          "bytes": 283236,
+          "sha256": "c5b095b2231174a5186fa811ff91145eb73cd8d46cc5d1a071f028a68bbca6bd"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3",
+      "title": "Step H3 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388158",
+      "pr_number": 388158,
+      "merged_at": "2026-12-27T20:57:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.lean",
+          "bytes": 260534,
+          "sha256": "a895db3db281e3140bf9439bf5d752d8dc6802ff4695d1fca8b0fe076a67a0e9"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4",
+      "title": "Step H4 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388159",
+      "pr_number": 388159,
+      "merged_at": "2026-12-27T20:57:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.lean",
+          "bytes": 295225,
+          "sha256": "34d0ce35397c91bd261d434e16613b0229744cca161c1c873db101c24aed106b"
         }
       ]
     },
@@ -123277,6 +123365,28 @@
       ]
     },
     {
+      "problem_id": "mo-101651",
+      "title": "inverse M-matrix times mixed-sign vector",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388153",
+      "pr_number": 388153,
+      "merged_at": "2026-12-27T21:08:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-101651.lean",
+          "bytes": 1186,
+          "sha256": "50e735465275872263de52de91ddc7c470a0a88affdd293a469249d19dca0383"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-102400",
       "title": "Explicit Computations of Dynkin Diagrams of Isolated Singularities",
       "polarity": "proof",
@@ -143351,6 +143461,28 @@
       ]
     },
     {
+      "problem_id": "mo-248389",
+      "title": "When is the entropy of a $\\sigma$-algebra finite?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388120",
+      "pr_number": 388120,
+      "merged_at": "2026-12-27T20:57:08.811723+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-248389.lean",
+          "bytes": 1393,
+          "sha256": "7d7ceb43cd7856ce8272598d2f4b6f05199e5e155106d252ff4fe52a47302e68"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-248443",
       "title": "How close can one get to factoring a braid into twists on strands to the left and twists on the strands to the right?",
       "polarity": "proof",
@@ -154617,6 +154749,28 @@
           "path": "proofs/mo-299256.lean",
           "bytes": 11094,
           "sha256": "1fc5374d29372d3342abede6a1cf9af529baa1bd7266c397490807b2de7345bc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-299263",
+      "title": "Algebraic sum of relative commutants in a finite von Neumann algebra",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388174",
+      "pr_number": 388174,
+      "merged_at": "2026-12-27T21:08:28.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-299263.lean",
+          "bytes": 4863,
+          "sha256": "aa4d6b3b1f0aa7afb248e8fdf2a89c2524c594cf16ea29b0b19d058b8619bf45"
         }
       ]
     },
@@ -190193,6 +190347,28 @@
       ]
     },
     {
+      "problem_id": "mo-470949",
+      "title": "Random matrix with power law decay in eigenvalues",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388176",
+      "pr_number": 388176,
+      "merged_at": "2026-12-27T21:08:28.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-470949.lean",
+          "bytes": 2525,
+          "sha256": "d91e48ecf4158eecdd754b922088f91c548310324d5059135c0fa1b776be3340"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-471145",
       "title": "When is an unbounded averaging operator on $\\mathbb{R}\\to \\mathbb{R}$ closed?",
       "polarity": "proof",
@@ -191513,6 +191689,28 @@
           "path": "proofs/mo-477100.lean",
           "bytes": 5882,
           "sha256": "8040d2fcbcadf3df423a45fe8b7596faf3fe7752c316e0a59527b0f3a6ff70f9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-477164",
+      "title": "Splitting in additive categories",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-fable-5-2",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388175",
+      "pr_number": 388175,
+      "merged_at": "2026-12-27T21:08:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-477164.lean",
+          "bytes": 2681,
+          "sha256": "63e90ebd50e26eedded6ac92c474fa3790220f30bd06d49a327a826aa2cda1f0"
         }
       ]
     },
@@ -193895,6 +194093,28 @@
           "path": "proofs/mo-485683.R1.H3.R1.H4.lean",
           "bytes": 10558,
           "sha256": "37abb0b6c6b62df1fd39a13ee54d952ed13f58e8f31c6eb6a6199de837c8e13e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-485705",
+      "title": "Sublocales corresponding to filters",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/388177",
+      "pr_number": 388177,
+      "merged_at": "2026-12-27T21:08:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T21:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-485705.lean",
+          "bytes": 3567,
+          "sha256": "8db2152f008467aff6d2333e63bef9b5c64f37210ae3108ce74bd55865634976"
         }
       ]
     },
