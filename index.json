@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T08:30:04Z",
+  "fetched_at": "2026-12-27T08:45:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 8856,
+  "count": 8859,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -45085,6 +45085,28 @@
       ]
     },
     {
+      "problem_id": "Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/350368",
+      "pr_number": 350368,
+      "merged_at": "2026-12-24T09:57:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:45:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 54656,
+          "sha256": "6e3f9d19ca5395b02eb6376d1a239dbd06ecc224e9b43ea62e4cd5467bcc93db"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1",
       "title": "Step H1 of Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2",
       "polarity": "proof",
@@ -79709,6 +79731,28 @@
           "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H1.lean",
           "bytes": 77649,
           "sha256": "ffcf515f9a84fde5d51b93d383eb74055d98d17ce792fd625ef652e29c87658e"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H2",
+      "title": "Step H2 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/360986",
+      "pr_number": 360986,
+      "merged_at": "2026-12-25T15:15:53.39952+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:45:03Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H2.lean",
+          "bytes": 468477,
+          "sha256": "e13e83faa0d9b3625b6d696d503eb28bba163a263e0d02a60d9031e7f7b7390d"
         }
       ]
     },
@@ -189991,6 +190035,28 @@
           "path": "proofs/topp-2-quadratic-kinetic-voronoi.R1.H1.lean",
           "bytes": 41325,
           "sha256": "4d26ae65a3def21300b83e672427d4b5cdb4d169e664b062d0a5933b5cfcec5f"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-baum-connes-conjecture",
+      "title": "Baum\u2013Connes conjecture",
+      "polarity": "proof",
+      "points": 65,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/383172",
+      "pr_number": 383172,
+      "merged_at": "2026-12-27T08:30:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:45:03Z",
+      "files": [
+        {
+          "path": "proofs/wp-baum-connes-conjecture.lean",
+          "bytes": 1171,
+          "sha256": "c3c5f892f3fc723d5644747dca5edb92fa4cd7d06f6ea8f2cd51a4edaa2080ae"
         }
       ]
     },
