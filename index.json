@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T08:00:04Z",
+  "fetched_at": "2026-12-27T08:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 8849,
+  "count": 8853,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -4183,6 +4183,28 @@
           "path": "proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H1.R1.H1.R1.H1.lean",
           "bytes": 72553,
           "sha256": "6598bcd3fb079a93301878fb0a45b85e13c6aa6182e2d3333e566beb8c43515e"
+        }
+      ]
+    },
+    {
+      "problem_id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1",
+      "title": "Step H1 of ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/370740",
+      "pr_number": 370740,
+      "merged_at": "2026-12-26T06:00:24.28644+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.lean",
+          "bytes": 144400,
+          "sha256": "fe8d91d31d49fd4f0d99350794a0ded32414ba0c637a5681f2929f603ad1843b"
         }
       ]
     },
@@ -51619,6 +51641,28 @@
       ]
     },
     {
+      "problem_id": "Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R1.H1.R1.H1",
+      "title": "Step H1 of Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/365038",
+      "pr_number": 365038,
+      "merged_at": "2026-12-25T19:15:12.053424+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R1.H1.R1.H1.lean",
+          "bytes": 389449,
+          "sha256": "1c3633ec1c4da45152ef411dc2d9cc75374573b26a02709c4f857ac65b570eab"
+        }
+      ]
+    },
+    {
       "problem_id": "Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R1.H1.R1.H1.R1.H1",
       "title": "Step H1 of Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R1.H1.R1.H1",
       "polarity": "proof",
@@ -51835,6 +51879,28 @@
           "path": "proofs/Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R2.H2.R1.H4.lean",
           "bytes": 91792,
           "sha256": "0581cb40447361b0b556dac71aa687ac97149b8bd466738a875b3fe66ce980e2"
+        }
+      ]
+    },
+    {
+      "problem_id": "Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R2.H3.R1.H1",
+      "title": "Step H1 of Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366587",
+      "pr_number": 366587,
+      "merged_at": "2026-12-26T04:37:19.161798+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R2.H3.R1.H1.lean",
+          "bytes": 389449,
+          "sha256": "13312c92a4de210544c42ed8c92c01570aa2a37c2b1a89cf48a6e099faf7fd46"
         }
       ]
     },
@@ -70271,6 +70337,28 @@
           "path": "proofs/Kakeya.kakeya_3d.R1.H2.R1.H2.R1.H1.R1.H1.lean",
           "bytes": 23518,
           "sha256": "8a2ab56be12ffa39081724eb45ff70254e562ee9afa4f85cd8dab869767e92ef"
+        }
+      ]
+    },
+    {
+      "problem_id": "Kakeya.kakeya_3d.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of Kakeya.kakeya_3d.R1.H2.R1.H2.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/373271",
+      "pr_number": 373271,
+      "merged_at": "2026-12-26T11:41:38.749528+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T08:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Kakeya.kakeya_3d.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 122427,
+          "sha256": "941adb47ce86676e3ec88d1bc42263c73ff431f618882a113c7fdef7cf37400f"
         }
       ]
     },
