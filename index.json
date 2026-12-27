@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-27T20:00:04Z",
+  "fetched_at": "2026-12-27T20:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 10117,
+  "count": 10121,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -85895,6 +85895,72 @@
       ]
     },
     {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/387876",
+      "pr_number": 387876,
+      "merged_at": "2026-12-27T20:08:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T20:15:04Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 387591,
+          "sha256": "9266f3833f344e59fb66b1555bb5d913415831d2a55059e7080f75a1b8aeef11"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/387868",
+      "pr_number": 387868,
+      "merged_at": "2026-12-27T20:08:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T20:15:04Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H1.lean",
+          "bytes": 390382,
+          "sha256": "f205c70677ee6d2fa23a94438b3a46525c2ea382a90e9327145ebd6bdc116ff5"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H3",
+      "title": "Step H3 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/387882",
+      "pr_number": 387882,
+      "merged_at": "2026-12-27T20:08:16.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T20:15:04Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H3.lean",
+          "bytes": 154572,
+          "sha256": "c3db1ca9389d06d53fdf4dd7070c065a9c9697a3df2a338a1bd3a622023fa19b"
+        }
+      ]
+    },
+    {
       "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3.R1.H1",
       "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3",
       "polarity": "proof",
@@ -117587,6 +117653,28 @@
           "path": "proofs/arxiv-2203.16658.R2.H1.lean",
           "bytes": 6281,
           "sha256": "98cc8140791218c821f5921225e6e8b4b130742ad0a5edfb55f08ece8e3c72cd"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2204.04299.R2.H1.R1.H1",
+      "title": "Step H1 of arxiv-2204.04299.R2.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/387812",
+      "pr_number": 387812,
+      "merged_at": "2026-12-27T19:59:56.594423+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-27T20:15:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2204.04299.R2.H1.R1.H1.lean",
+          "bytes": 62961,
+          "sha256": "287bc5593f6bf040f2e385bfbf5a03e9ab96df79120039f7b699c8448ce50f8c"
         }
       ]
     },
