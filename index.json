@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-28T02:30:07Z",
+  "fetched_at": "2026-12-28T02:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 10416,
+  "count": 10418,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -216087,6 +216087,50 @@
           "path": "proofs/mse-1595838.R1.H2.R2.H2.R1.H3.R1.H2.R1.H3.R1.H2.lean",
           "bytes": 16887,
           "sha256": "5bba0475f190936ba5de33a61ccd9f6582354137e65162b402b55beb18cd8486"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-1595838.R1.H2.R2.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H1",
+      "title": "Step H1 of mse-1595838.R1.H2.R2.H2.R1.H3.R1.H2.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/390246",
+      "pr_number": 390246,
+      "merged_at": "2026-12-28T02:37:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T02:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-1595838.R1.H2.R2.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+          "bytes": 145595,
+          "sha256": "23ba7cab89dfef19ef29161d1f9bcbae0f733e9a1453bd5e42bfbe5a47677827"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-1595838.R1.H2.R2.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2",
+      "title": "Step H2 of mse-1595838.R1.H2.R2.H2.R1.H3.R1.H2.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/390251",
+      "pr_number": 390251,
+      "merged_at": "2026-12-28T02:37:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T02:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-1595838.R1.H2.R2.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2.lean",
+          "bytes": 15317,
+          "sha256": "5f2433cba9fa4e986495caaeeae93488d3392586abc2e316120e67a536945f53"
         }
       ]
     },
