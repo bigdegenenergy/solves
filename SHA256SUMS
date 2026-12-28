@@ -7530,6 +7530,7 @@ ada821a92ea36035dd2064d36c0079767e7c1d0b30bcae2f5e6dadadf84ca27f  proofs/RamseyN
 adb0d4737b7bdbdb1dbbac0328c126a605f1ede21bf8794885a5941fe84cf524  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H3.R1.H2.R1.H4.R1.H2.R1.H4.R1.H3.lean
 adc1e0b3fb80f3ed5de5ba4e1114126b5bba2e372562328668adab91a1566fc6  proofs/mo-50022.R1.H2.R1.H3.R1.H1.lean
 adc2de204420f010c4f8fbf0bb1c14f02796c61ce5aadf6696fbdf9ae9c24c3f  proofs/mo-461981.lean
+adc753f354061a97cff3e3064444a0e2c82b7d70d165b5b81d6c040eb551604c  proofs/arxiv-2504.16678.R1.H3.R1.H3.lean
 add456392d7f4a64f066d55b102f42fb140e3ffba72871b38d8553cd9aaaa16f  proofs/mo-509986.R1.H2.R1.H1.R1.H4.R1.H2.R1.H3.R1.H4.R1.H3.lean
 add7b7c38f1b46ed41eaf8658d844d579c03db3f8c63e50841b06c8e9b94758c  proofs/mo-244490.R1.H3.R1.H3.R1.H4.R1.H1.lean
 add96b44c195c8135ab4f561e901d80d8124599ed06fece2bb9a3cba96e3e6b8  proofs/mo-186364.lean
