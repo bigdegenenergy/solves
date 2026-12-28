@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-28T16:30:03Z",
+  "fetched_at": "2026-12-28T16:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11132,
+  "count": 11137,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -44073,6 +44073,28 @@
       ]
     },
     {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H3.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H3.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/396248",
+      "pr_number": 396248,
+      "merged_at": "2026-12-28T16:42:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H3.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 409818,
+          "sha256": "6ccc47efedd657eeac15d4a5f50df5a9e3b0923ae3df997df9b8c46587374086"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4.R1.H1",
       "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4",
       "polarity": "proof",
@@ -45785,6 +45807,28 @@
           "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H4.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean",
           "bytes": 33241,
           "sha256": "4f19814ead96d51e86733a3eb2fe0cbe77caff6368014ce8456d17d49f057cd1"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H4.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H4.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/394039",
+      "pr_number": 394039,
+      "merged_at": "2026-12-28T16:37:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H4.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean",
+          "bytes": 512340,
+          "sha256": "49a057c790eb7dff0bb993f4a03bf86c6563fdc5fc44afbc284135bf6f1a9e78"
         }
       ]
     },
@@ -145017,6 +145061,28 @@
       ]
     },
     {
+      "problem_id": "mo-130013",
+      "title": "Bezout's theorem for non-proper intersections?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/396178",
+      "pr_number": 396178,
+      "merged_at": "2026-12-28T16:29:27.24744+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-130013.lean",
+          "bytes": 215985,
+          "sha256": "0c94c8fd2aff638d739726a8c5e2489e51f60a5160f1a85cc5230090e707e5ef"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-130089.R2.H1",
       "title": "Step H1 of Orders in number fields",
       "polarity": "proof",
@@ -160951,6 +161017,28 @@
           "path": "proofs/mo-243113.R1.H1.lean",
           "bytes": 4391,
           "sha256": "f5b3fc1c1054be25299439d8beeda304dadbc3cef14e2ea6b283e72f29419c7c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-243113.R3.H4",
+      "title": "Step H4 of Inverse limit of Noetherian rings",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/396176",
+      "pr_number": 396176,
+      "merged_at": "2026-12-28T16:29:27.707344+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-243113.R3.H4.lean",
+          "bytes": 195613,
+          "sha256": "7c5b8ffacace07666c3fcf03539980b9e14a573016d04cdfde6ebb7168577598"
         }
       ]
     },
@@ -177547,6 +177635,28 @@
           "path": "proofs/mo-320319.R1.H1.R1.H2.lean",
           "bytes": 2459,
           "sha256": "51aa3b93b1babf05892d5fc252fd25c909955b2703616e34e1a12f77af47e355"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-320319.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of mo-320319.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/396197",
+      "pr_number": 396197,
+      "merged_at": "2026-12-28T16:33:20.535392+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T16:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-320319.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 8409,
+          "sha256": "e48c9898d73a0fcaa307a4adfbcf87bdd772af2e4cb085b08e03b39cfbca92d3"
         }
       ]
     },
