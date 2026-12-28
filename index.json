@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-28T17:15:04Z",
+  "fetched_at": "2026-12-28T17:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11141,
+  "count": 11144,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -54519,6 +54519,28 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 128747,
           "sha256": "43f05413eb16da7c6fe65fd99c09b46cf0c9bfe4a73130648fd111c79b41822b"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/396444",
+      "pr_number": 396444,
+      "merged_at": "2026-12-28T17:29:19.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T17:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 130011,
+          "sha256": "6bbc2deb590ab3fae67766de15cc40ecc7dd43abadec8f0355caf04e15b4b3ef"
         }
       ]
     },
@@ -165127,6 +165149,28 @@
       ]
     },
     {
+      "problem_id": "mo-263319.R1.H2.R1.H2",
+      "title": "Step H2 of mo-263319.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/396493",
+      "pr_number": 396493,
+      "merged_at": "2026-12-28T17:33:52.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T17:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-263319.R1.H2.R1.H2.lean",
+          "bytes": 339979,
+          "sha256": "476b74ea259570df127143f3696035887b587ec1529328ec4fad24037ec7db93"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-263382",
       "title": "Fully residual free groups and surface groups",
       "polarity": "proof",
@@ -211731,6 +211775,28 @@
           "path": "proofs/mo-478297.R1.H2.R1.H4.R1.H4.R1.H1.R1.H3.lean",
           "bytes": 52774,
           "sha256": "db207b879e6deb2a002b899a39075d33714c7e0d2f816bc1ab504d5c6e848908"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-478297.R1.H2.R1.H4.R1.H4.R1.H1.R1.H4",
+      "title": "Step H4 of mo-478297.R1.H2.R1.H4.R1.H4.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/376870",
+      "pr_number": 376870,
+      "merged_at": "2026-12-26T18:50:14.085791+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T17:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-478297.R1.H2.R1.H4.R1.H4.R1.H1.R1.H4.lean",
+          "bytes": 128391,
+          "sha256": "3eb17bd647e0bec2c9f5d53b09395dbbea65a113bd46a08da9f63c786defa7fb"
         }
       ]
     },
