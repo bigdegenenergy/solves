@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-28T15:00:04Z",
+  "fetched_at": "2026-12-28T15:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11115,
+  "count": 11116,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -141277,6 +141277,28 @@
           "path": "proofs/de-bruijn-minimum-discrepancy.R2.H2.R1.H4.R1.H3.R1.H2.R1.H1.R1.H1.lean",
           "bytes": 18548,
           "sha256": "f0ca27819fe5e7c3070ec9cf12cd561d1f3b90cc8262186fd0b55ec357913457"
+        }
+      ]
+    },
+    {
+      "problem_id": "de-bruijn-minimum-discrepancy.R2.H2.R1.H4.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of de-bruijn-minimum-discrepancy.R2.H2.R1.H4.R1.H3.R1.H2.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/395670",
+      "pr_number": 395670,
+      "merged_at": "2026-12-28T14:56:05.168152+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T15:15:05Z",
+      "files": [
+        {
+          "path": "proofs/de-bruijn-minimum-discrepancy.R2.H2.R1.H4.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 24140,
+          "sha256": "3e0d7bcf73124e1ceb22db61ef01bd8afef25ee5fb716c9d1b1de7efa41597b1"
         }
       ]
     },
