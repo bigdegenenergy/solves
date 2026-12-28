@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-28T06:45:04Z",
+  "fetched_at": "2026-12-28T07:00:03Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 10689,
+  "count": 10696,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -44425,6 +44425,28 @@
       ]
     },
     {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/392096",
+      "pr_number": 392096,
+      "merged_at": "2026-12-28T06:49:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T07:00:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 2917,
+          "sha256": "2a7717adbb38f3e360fcc78027869c53e441ef0246b3769c5819ad7d21637cc3"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H3.R1.H3.R1.H3.R1.H1",
       "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H3.R1.H3.R1.H3",
       "polarity": "proof",
@@ -51861,6 +51883,28 @@
       ]
     },
     {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H3.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/392071",
+      "pr_number": 392071,
+      "merged_at": "2026-12-28T06:49:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T07:00:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 331556,
+          "sha256": "77cfc6d31b43d3b20e5709516c281ed36f009f5d3ff3c8cbdc3c877d95786346"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H4.R1.H1",
       "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H4",
       "polarity": "proof",
@@ -51879,6 +51923,28 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H4.R1.H1.lean",
           "bytes": 276278,
           "sha256": "564716931ec64be101fe1bbda62a57f2091e364cd3b00a3cb22de8ce38e6b1b7"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H4.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H4.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/392109",
+      "pr_number": 392109,
+      "merged_at": "2026-12-28T06:52:27.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T07:00:03Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H1.R2.H3.R1.H4.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 339242,
+          "sha256": "5e77302d98335d8cff4c7a0dadf94474cae14b5b030e6fa1d7f699e1040f9443"
         }
       ]
     },
@@ -173799,6 +173865,28 @@
       ]
     },
     {
+      "problem_id": "mo-346293.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of mo-346293.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/392128",
+      "pr_number": 392128,
+      "merged_at": "2026-12-28T06:52:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T07:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-346293.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 19633,
+          "sha256": "bbdcd08be0ccf20a118986ce4c01cd11c0d8764d597fcb53622517bedd54cd20"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-346405",
       "title": "Clarification on definition of closed $\\mathcal{C}$-module for a category $\\mathcal{C}$",
       "polarity": "proof",
@@ -186107,6 +186195,28 @@
           "path": "proofs/mo-396712.lean",
           "bytes": 11859,
           "sha256": "48ba551887952ffce666efa070633c3d81c8f746e707f92a49639a5ca09ff7d2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-396784",
+      "title": "Can maximal filters of nowhere meager subsets of Cantor space be countably complete?",
+      "polarity": "proof",
+      "points": 4,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/361112",
+      "pr_number": 361112,
+      "merged_at": "2026-12-26T03:02:35.417938+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T07:00:03Z",
+      "files": [
+        {
+          "path": "proofs/mo-396784.lean",
+          "bytes": 18758,
+          "sha256": "b71b6c4e29ce135ba1a610de78595819929993d6a79a9c4d4ba4dffa2e7c098e"
         }
       ]
     },
@@ -228865,6 +228975,50 @@
           "path": "proofs/opg-high-connectivity-no-k-n.R2.H1.lean",
           "bytes": 32821,
           "sha256": "55c1896bba9ded037954627b927d93a1ad93fda4bdb3704274e60d787043bbe9"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R3.H2.R1.H1",
+      "title": "Step H1 of opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R3.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/392120",
+      "pr_number": 392120,
+      "merged_at": "2026-12-28T06:52:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T07:00:03Z",
+      "files": [
+        {
+          "path": "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R3.H2.R1.H1.lean",
+          "bytes": 20374,
+          "sha256": "4ee6b65439771fcfa5d611e6a55dd04be37a0493afd863a65f53180174e04ba8"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R3.H2.R1.H2",
+      "title": "Step H2 of opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R3.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/392122",
+      "pr_number": 392122,
+      "merged_at": "2026-12-28T06:52:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T07:00:03Z",
+      "files": [
+        {
+          "path": "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R3.H2.R1.H2.lean",
+          "bytes": 18225,
+          "sha256": "e15f45941dade8e1bad3612f9e19824196a768897e8f8f7b111c81b3b610d03e"
         }
       ]
     },
