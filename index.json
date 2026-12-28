@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-28T06:15:04Z",
+  "fetched_at": "2026-12-28T06:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 10685,
+  "count": 10687,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -132985,6 +132985,28 @@
       ]
     },
     {
+      "problem_id": "extremal-square-free-four-letters.R1.H1.R2.H1.R1.H2",
+      "title": "Step H2 of extremal-square-free-four-letters.R1.H1.R2.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/391960",
+      "pr_number": 391960,
+      "merged_at": "2026-12-28T06:14:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T06:30:04Z",
+      "files": [
+        {
+          "path": "proofs/extremal-square-free-four-letters.R1.H1.R2.H1.R1.H2.lean",
+          "bytes": 4899,
+          "sha256": "c5a01a7618f2a71f5548a40d4a17547cd7ee1055e0b0a931119e3b6c6db1f9ff"
+        }
+      ]
+    },
+    {
       "problem_id": "extremal-square-free-four-letters.R1.H1.R2.H2.R1.H2",
       "title": "Step H2 of extremal-square-free-four-letters.R1.H1.R2.H2",
       "polarity": "proof",
@@ -170635,6 +170657,28 @@
           "path": "proofs/mo-332357.lean",
           "bytes": 2095,
           "sha256": "8ae55a3fa9c0145ede86e599c64e6b3390f306942d9875eb8f95ca8d383ea34d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-332387.R1.H2.R1.H2",
+      "title": "Step H2 of mo-332387.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/391958",
+      "pr_number": 391958,
+      "merged_at": "2026-12-28T06:14:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-28T06:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-332387.R1.H2.R1.H2.lean",
+          "bytes": 18725,
+          "sha256": "f1d4db7258fad508262fa573f45eddb4b366d3b66089e9e2639e66e8f4c16326"
         }
       ]
     },
