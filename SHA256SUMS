@@ -8019,6 +8019,7 @@ b5279505e9bf67247bf214301d280e1c6a2b3eb77ae866f5693b4037a2036a4b  proofs/RamseyN
 b52f768bc2912883d0b8e6bc1e1e5baad1514a6edfef25f9e38bbf7b7ee5860d  proofs/mo-254115.lean
 b531fa3ba3298148675d7956eec66253d99160ec05a6b4b4af4bb3a9fbc56c9f  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.lean
 b533733f808a9bae6214af27653a4d8f2f167fe8c9d550de92532bd8092e155e  proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.lean
+b5345ff3238eec8784fa549aab298579a3193be4c43bcf21de7678b7ca430f6d  proofs/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R2.H3.R1.H2.R1.H3.lean
 b542adbb8eaf602ec51562d461a78dffcab475f6ab44d313f062dda292879725  proofs/wp-osserman-conjecture.R2.H2.R1.H2.R1.H1.R1.H4.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.lean
 b54be92542614bd197370de440d670c05b8a08ffdc4c774182d053d7411d08b6  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H1.R1.H3.R1.H2.lean
 b54fc0af8f7eab49f3371b2e0552fc514e8d574abc0b3c4a85899a3f54b5af02  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3.R1.H1.R1.H2.R1.H3.R1.H2.R1.H4.R1.H1.R1.H1.lean
