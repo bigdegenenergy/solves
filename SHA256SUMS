@@ -3311,6 +3311,7 @@
 4a799e0d4ca4b5bda00d4b51ee36fa931ea16e461de95ebea4b115b2eabccef2  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3.R1.H1.R1.H2.R1.H3.R1.H4.R1.H1.lean
 4a7abe43f93edfb6633b7e3d788028f59ea3bccd7faee4c846ccd2e059c86bff  proofs/Green14.W_3_16.R3.H2.R1.H2.R1.H3.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.R1.H2.lean
 4a7fac2721165c4015f8ff09c88114a5ab0ca62256a744fa5208dab272c0aac6  proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.lean
+4a81fce25d17d713e94e2a71f2b35d77b0cce075d33388863813564692fab959  proofs/opg-odd-cycle-transversal-in-triangle-free-graphs.R2.H2.R1.H1.lean
 4a84e279542d7eb9f449695dde4f36c4262e1181c274c04173d96edb84229730  proofs/mo-515472.R2.H1.lean
 4a8e62560a75e95c810208ab0e478957e8e9e575f20c7889e70a70caacf0846a  proofs/mo-445309.lean
 4a94d0cd007598cc2a965c22d180275663dc8b94258a32a99d517a81926f23c3  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H4.R1.H1.R1.H2.lean
@@ -9440,6 +9441,7 @@ d59b5ed6fe0235d5694625d8d07eae7e4af6e11a982c6beffa2bbac2c6f9fe4e  proofs/Erdos11
 d59c4112f75eadbabc390e579582ad487ff09de4dd21e0570d157547780ba45f  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3.R1.H2.R1.H2.R1.H2.lean
 d5a0683881f3ec90be327a2cf29fe7125edebf48cdbf677bb696cc554cf5de81  proofs/Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.lean
 d5a24d8f3039aed36d2da7092d6ebea6d50dd3519e16af393e64510eb2125160  proofs/mo-287155.lean
+d5a7a811318410dd7fcd33393665303eba7cc60b337214bb4f56ff5a6cfa9aaa  proofs/CernyConjecture.cerny_conjecture.R3.H2.R2.H2.R1.H3.lean
 d5a9ddad027882361425507289963451db4aaad63fd9bc8fdbf0dc685e96417d  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H2.R1.H4.R1.H1.R1.H2.R1.H1.lean
 d5adb6041c8b506285ce0a0621ef1cd81a1f254a5d585db90aaa3bfeccaa1df4  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.lean
 d5c899bde69ad065616846a7a228c978a19358c809a6c100486f72c91464adf3  proofs/mo-376700.lean
