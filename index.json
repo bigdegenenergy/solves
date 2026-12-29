@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T21:15:05Z",
+  "fetched_at": "2026-12-29T21:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11437,
+  "count": 11447,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -5877,6 +5877,50 @@
           "path": "proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H2.lean",
           "bytes": 24360,
           "sha256": "6c7ed081e7d210115cfc905f97d396ae86a76bb598156b126192e88978616d5a"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H1",
+      "title": "Step H1 of EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366570",
+      "pr_number": 366570,
+      "merged_at": "2026-12-29T21:17:07.440532+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H1.lean",
+          "bytes": 213773,
+          "sha256": "f26230dee30b58e7d4421ba5e07e0b0a234cd8c65f451ea2a12ac2ef0aa357e3"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H2",
+      "title": "Step H2 of EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366576",
+      "pr_number": 366576,
+      "merged_at": "2026-12-29T21:21:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H2.lean",
+          "bytes": 399390,
+          "sha256": "553764432f9a8d186bdc457e4f5bb30cf768991d16742cd67e8deb2d3c3620da"
         }
       ]
     },
@@ -70451,6 +70495,28 @@
       ]
     },
     {
+      "problem_id": "Erdos86.erdos_86.R1.H2.R1.H2.R1.H1.R1.H3.R1.H1",
+      "title": "Step H1 of Erdos86.erdos_86.R1.H2.R1.H2.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/404094",
+      "pr_number": 404094,
+      "merged_at": "2026-12-29T21:25:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos86.erdos_86.R1.H2.R1.H2.R1.H1.R1.H3.R1.H1.lean",
+          "bytes": 38847,
+          "sha256": "cb51fc5fdbab507e08c48bf267b165dfe9323b9ca73d4bb95c99bd04757b2184"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos893.erdos_893.R1.H2.R2.H1.R1.H1",
       "title": "Step H1 of Erdos893.erdos_893.R1.H2.R2.H1",
       "polarity": "proof",
@@ -70579,6 +70645,50 @@
           "path": "proofs/Firoozbakht.firoozbakht_conjecture_consequence.R1.H1.R1.H1.R1.H1.R1.H1.lean",
           "bytes": 90986,
           "sha256": "bdea09e5a28946672b4eea03e88dbc4abc1f993f6f71d44f9569f626af06e491"
+        }
+      ]
+    },
+    {
+      "problem_id": "Firoozbakht.firoozbakht_conjecture_consequence.R1.H1.R1.H1.R1.H1.R1.H2",
+      "title": "Step H2 of Firoozbakht.firoozbakht_conjecture_consequence.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366754",
+      "pr_number": 366754,
+      "merged_at": "2026-12-29T21:25:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Firoozbakht.firoozbakht_conjecture_consequence.R1.H1.R1.H1.R1.H1.R1.H2.lean",
+          "bytes": 111357,
+          "sha256": "7a24df07d4c2079a4c4c7814d935cd0faf6c99821997db3f03aa123baa9c9260"
+        }
+      ]
+    },
+    {
+      "problem_id": "Firoozbakht.firoozbakht_conjecture_consequence.R1.H1.R1.H1.R1.H1.R1.H3",
+      "title": "Step H3 of Firoozbakht.firoozbakht_conjecture_consequence.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366760",
+      "pr_number": 366760,
+      "merged_at": "2026-12-29T21:25:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Firoozbakht.firoozbakht_conjecture_consequence.R1.H1.R1.H1.R1.H1.R1.H3.lean",
+          "bytes": 108613,
+          "sha256": "010f55d6b07a79d2e71205bcad2c21751401e12a7a1c3b181d2d93f2d8b252d4"
         }
       ]
     },
@@ -138321,6 +138431,72 @@
       ]
     },
     {
+      "problem_id": "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+      "title": "Step H1 of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/404107",
+      "pr_number": 404107,
+      "merged_at": "2026-12-29T21:25:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+          "bytes": 137276,
+          "sha256": "b021a123ccc7aa315bfeabc3de736cd34c79e5596a4dfa052406b372e58554ff"
+        }
+      ]
+    },
+    {
+      "problem_id": "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2",
+      "title": "Step H2 of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/404118",
+      "pr_number": 404118,
+      "merged_at": "2026-12-29T21:25:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.lean",
+          "bytes": 273997,
+          "sha256": "6640be4ee1b4d06e69cf351d8a97bae43531f702f92261a3401109bbebb24cc0"
+        }
+      ]
+    },
+    {
+      "problem_id": "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3",
+      "title": "Step H3 of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/404122",
+      "pr_number": 404122,
+      "merged_at": "2026-12-29T21:25:26.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3.lean",
+          "bytes": 42642,
+          "sha256": "757a469bfbe60253f07ecee33531674d19d144f305fa851ae3e858526cdf7f86"
+        }
+      ]
+    },
+    {
       "problem_id": "WrittenOnTheWallII.GraphConjecture133.conjecture133.R2.H1.R1.H1",
       "title": "Step H1 of WrittenOnTheWallII.GraphConjecture133.conjecture133.R2.H1",
       "polarity": "proof",
@@ -191405,6 +191581,28 @@
       ]
     },
     {
+      "problem_id": "mo-361723.R1.H4.R1.H2.R1.H1",
+      "title": "Step H1 of mo-361723.R1.H4.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366474",
+      "pr_number": 366474,
+      "merged_at": "2026-12-29T21:11:48.862422+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-361723.R1.H4.R1.H2.R1.H1.lean",
+          "bytes": 163901,
+          "sha256": "29a36a0ad709df7d07b848ea4eb70651d1cc31d8405ac820a4eae3562b060fb7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-361723.R1.H4.R1.H2.R1.H2",
       "title": "Step H2 of mo-361723.R1.H4.R1.H2",
       "polarity": "proof",
@@ -191423,6 +191621,28 @@
           "path": "proofs/mo-361723.R1.H4.R1.H2.R1.H2.lean",
           "bytes": 402135,
           "sha256": "4524fb30c4c46722d6a3f62768d2d6821d84cc24aff392ea38b3b15ecdf566cd"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-361723.R1.H4.R1.H3.R1.H1",
+      "title": "Step H1 of mo-361723.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366489",
+      "pr_number": 366489,
+      "merged_at": "2026-12-29T21:11:52.199423+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-361723.R1.H4.R1.H3.R1.H1.lean",
+          "bytes": 471070,
+          "sha256": "df52c83559bc4cc363cab1d1dbdd9db7103c11090f54642ccc3977761d99e487"
         }
       ]
     },
