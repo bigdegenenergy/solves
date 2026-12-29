@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T20:45:06Z",
+  "fetched_at": "2026-12-29T21:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11425,
+  "count": 11433,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -3527,6 +3527,72 @@
       ]
     },
     {
+      "problem_id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/403921",
+      "pr_number": 403921,
+      "merged_at": "2026-12-29T20:45:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:00:05Z",
+      "files": [
+        {
+          "path": "proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 99510,
+          "sha256": "c9154500788f2eb2c0dee06693c94b62252bd23478b5488b173fa9cc258b334f"
+        }
+      ]
+    },
+    {
+      "problem_id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/403923",
+      "pr_number": 403923,
+      "merged_at": "2026-12-29T20:45:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:00:05Z",
+      "files": [
+        {
+          "path": "proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 5787,
+          "sha256": "26a196c1ded801b2c3a553427bb3a174706027469c028a37331670be06d90826"
+        }
+      ]
+    },
+    {
+      "problem_id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2.R1.H3",
+      "title": "Step H3 of BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/403925",
+      "pr_number": 403925,
+      "merged_at": "2026-12-29T20:45:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:00:05Z",
+      "files": [
+        {
+          "path": "proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+          "bytes": 97361,
+          "sha256": "5a2d71b5c7440a9b1d569437a8f81966ddd99adbbe17f1ae1d51e9ba03f31784"
+        }
+      ]
+    },
+    {
       "problem_id": "BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n.R1.H2.R2.H2",
       "title": "Step H2 of BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n.R1.H2",
       "polarity": "proof",
@@ -4271,6 +4337,50 @@
           "path": "proofs/Bugeaud32.adamczewski_faverjon.R1.H2.R2.H3.R1.H3.lean",
           "bytes": 28767,
           "sha256": "1035f322ea4240ea3ecc760e3171907236d9ab95d11f47e38e7f042445f518f1"
+        }
+      ]
+    },
+    {
+      "problem_id": "CernyConjecture.cerny_conjecture.R3.H2.R2.H2.R1.H2.R1.H1",
+      "title": "Step H1 of CernyConjecture.cerny_conjecture.R3.H2.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/403926",
+      "pr_number": 403926,
+      "merged_at": "2026-12-29T20:45:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:00:05Z",
+      "files": [
+        {
+          "path": "proofs/CernyConjecture.cerny_conjecture.R3.H2.R2.H2.R1.H2.R1.H1.lean",
+          "bytes": 13235,
+          "sha256": "f74fce7c6686c363e2740f9a8c829d8ac94c6324d04c361d9d7dd239f6838ff3"
+        }
+      ]
+    },
+    {
+      "problem_id": "CernyConjecture.cerny_conjecture.R3.H2.R2.H2.R1.H2.R1.H2",
+      "title": "Step H2 of CernyConjecture.cerny_conjecture.R3.H2.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/403928",
+      "pr_number": 403928,
+      "merged_at": "2026-12-29T20:45:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:00:05Z",
+      "files": [
+        {
+          "path": "proofs/CernyConjecture.cerny_conjecture.R3.H2.R2.H2.R1.H2.R1.H2.lean",
+          "bytes": 23580,
+          "sha256": "08ac89d33704ec7d34d66cbab87789385e8689ebb0b0bc3f6f172b39cfc987e7"
         }
       ]
     },
@@ -89349,6 +89459,50 @@
       ]
     },
     {
+      "problem_id": "HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/403929",
+      "pr_number": 403929,
+      "merged_at": "2026-12-29T20:45:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:00:05Z",
+      "files": [
+        {
+          "path": "proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 4227,
+          "sha256": "5ed0604f5fd868bb883ef73b7034868b47043523e62db753321cc404f66e8e8b"
+        }
+      ]
+    },
+    {
+      "problem_id": "HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H2",
+      "title": "Step H2 of HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/403931",
+      "pr_number": 403931,
+      "merged_at": "2026-12-29T20:45:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:00:05Z",
+      "files": [
+        {
+          "path": "proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+          "bytes": 25969,
+          "sha256": "297408752b3fb09177f407f5ede7a8221e149cbd10c993f659cd5682319bc2b1"
+        }
+      ]
+    },
+    {
       "problem_id": "HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R1.H1.R1.H1.R1.H1",
       "title": "Step H1 of HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R1.H1.R1.H1",
       "polarity": "proof",
@@ -164475,6 +164629,28 @@
           "path": "proofs/mo-239499.R1.H2.R2.H1.lean",
           "bytes": 39272,
           "sha256": "8a902c0bc8d83cadaaf055ef87b3c0d7527b1f989e1b1288fac595772f00f77f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-239499.R1.H2.R2.H2.R1.H1",
+      "title": "Step H1 of mo-239499.R1.H2.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/366455",
+      "pr_number": 366455,
+      "merged_at": "2026-12-29T20:50:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T21:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-239499.R1.H2.R2.H2.R1.H1.lean",
+          "bytes": 105450,
+          "sha256": "2450a971e027badb24b9b744c5df918815f5312867ca91efb1b950c198962924"
         }
       ]
     },
