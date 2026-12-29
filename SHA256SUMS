@@ -10464,6 +10464,7 @@ ebc98909acbe99d3eba9935e66b611dd0436b43c04fc63bcc8d6f0bb80fafb42  proofs/Green14
 ebcaa9e915eb0be68ebe428054411923b8ac13b55c594694ec08c21a9cfc68f5  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1.R1.H3.R1.H3.R1.H3.lean
 ebcd530935ed1847beeebd4d5d72e7ad5201ba895c51b6f7e78fbc384619ea4c  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1.H3.R1.H1.R1.H3.lean
 ebd110512226294b3892acb87d8fdd0ebee7b5da5b0a74616b5db0ec248a19e8  proofs/mo-229283.lean
+ebd8dc866f270067e27e7861f4c6d5fbbcf2086c75e2be48e992e305844a3242  proofs/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R2.H3.R1.H2.R1.H4.R1.H4.R1.H3.lean
 ebdfbb363133c4a0d7bc95ddc5daa057153ed980ffbb09f51e2c6b89f29b9e60  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1.R1.H4.R1.H1.R1.H4.lean
 ebdffce5ef2e4c3b64d2fdcdf6c2eb9be36ac2e44187d18f069effe44e1451f6  proofs/mo-218328.lean
 ebe2acf2fd14e64322720376ddcff693b595ab83830886704a66a9c12ccc2a12  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H2.lean
