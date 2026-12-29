@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T12:15:04Z",
+  "fetched_at": "2026-12-29T12:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11371,
+  "count": 11381,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -3435,6 +3435,28 @@
           "path": "proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.R2.H1.lean",
           "bytes": 13829,
           "sha256": "e0b3f065de810badfec7c9438ba8c4a71eaa1f9088b067d5b6066de164654c97"
+        }
+      ]
+    },
+    {
+      "problem_id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/400973",
+      "pr_number": 400973,
+      "merged_at": "2026-12-29T12:14:13.965841+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 16028,
+          "sha256": "62f4efbdd14ac6c3e453d0973cb0c252e63ee4cf8625ecfe15eea8d34914a39b"
         }
       ]
     },
@@ -43897,6 +43919,28 @@
       ]
     },
     {
+      "problem_id": "Erdos1191.erdos_1191.parts.i.R1.H2.R3.H1.R1.H2.R1.H3",
+      "title": "Step H3 of Erdos1191.erdos_1191.parts.i.R1.H2.R3.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/400991",
+      "pr_number": 400991,
+      "merged_at": "2026-12-29T12:14:13.948781+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos1191.erdos_1191.parts.i.R1.H2.R3.H1.R1.H2.R1.H3.lean",
+          "bytes": 6394,
+          "sha256": "c1a3cd36d1efbdb649c8cc631a814353e2b3e21c1101ac59227d06c1f499e269"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos128.erdos_128.R1.H2.R1.H1.R1.H2.R1.H1",
       "title": "Step H1 of Erdos128.erdos_128.R1.H2.R1.H1.R1.H2",
       "polarity": "proof",
@@ -69747,6 +69791,50 @@
       ]
     },
     {
+      "problem_id": "Erdos86.erdos_86.R1.H2.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos86.erdos_86.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/400995",
+      "pr_number": 400995,
+      "merged_at": "2026-12-29T12:14:14.235591+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos86.erdos_86.R1.H2.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 8673,
+          "sha256": "4c9f998763ce3e8cb85d6d24a1d807b02d1897b6bf546fa87404e71c6a1e12e2"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos86.erdos_86.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of Erdos86.erdos_86.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/400999",
+      "pr_number": 400999,
+      "merged_at": "2026-12-29T12:14:13.674625+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos86.erdos_86.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 15462,
+          "sha256": "05190a4a2bdb2006bb47e434943e3beaf95b9e06a6c3d3ba5b884cde64cd8d7f"
+        }
+      ]
+    },
+    {
       "problem_id": "Erdos893.erdos_893.R1.H2.R2.H1.R1.H1",
       "title": "Step H1 of Erdos893.erdos_893.R1.H2.R2.H1",
       "polarity": "proof",
@@ -91087,6 +91175,50 @@
       ]
     },
     {
+      "problem_id": "Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/401005",
+      "pr_number": 401005,
+      "merged_at": "2026-12-29T12:14:14.038415+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 16450,
+          "sha256": "8db3c8929a3e87995abfddbfa3c9d2ff2aecbcec20d0f7c9808a3d6787b0bfcc"
+        }
+      ]
+    },
+    {
+      "problem_id": "Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/401012",
+      "pr_number": 401012,
+      "merged_at": "2026-12-29T12:14:13.261411+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 4753,
+          "sha256": "36b78ea0470e8b89491c98debfc8d6c1ce5cac35c085e6c693288e4786955e21"
+        }
+      ]
+    },
+    {
       "problem_id": "MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.H1",
       "title": "Step H1 of MathOverflow434111.restricted_prime_number_theorem.R2.H1",
       "polarity": "proof",
@@ -91523,6 +91655,28 @@
           "path": "proofs/PartitionParity.ono_swaminathan.quadratic.R1.H1.R1.H1.lean",
           "bytes": 272174,
           "sha256": "d359dc52e91bcca20af389d8248f91b2f6e2848fc1781115cb58c3f48752175f"
+        }
+      ]
+    },
+    {
+      "problem_id": "PerfectNumbers.infinitely_many_perfect.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of PerfectNumbers.infinitely_many_perfect.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/401022",
+      "pr_number": 401022,
+      "merged_at": "2026-12-29T12:19:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/PerfectNumbers.infinitely_many_perfect.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 4499,
+          "sha256": "c6884e77d8dc4551684153441b7ef1ddce178251c8f9b751f58ea302f54c4a70"
         }
       ]
     },
@@ -245127,6 +245281,50 @@
       ]
     },
     {
+      "problem_id": "wp-1-factorization-conjecture.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1",
+      "title": "Step H1 of wp-1-factorization-conjecture.R1.H2.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/401040",
+      "pr_number": 401040,
+      "merged_at": "2026-12-29T12:19:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-1-factorization-conjecture.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.lean",
+          "bytes": 108250,
+          "sha256": "a8f634a59397c727e7bcdfea907694a9939c56c7dc577a2af5fe9f6edb2bb7ae"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-1-factorization-conjecture.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of wp-1-factorization-conjecture.R1.H2.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/401042",
+      "pr_number": 401042,
+      "merged_at": "2026-12-29T12:19:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-1-factorization-conjecture.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 9588,
+          "sha256": "33f7b40de828f5c0df4d65234d5982885e28a2a94399773bc0e42f79519122ce"
+        }
+      ]
+    },
+    {
       "problem_id": "wp-baum-connes-conjecture",
       "title": "Baum\u2013Connes conjecture",
       "polarity": "proof",
@@ -248731,6 +248929,28 @@
           "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H2.R1.H3.R1.H4.lean",
           "bytes": 15619,
           "sha256": "fa173a69dee381d6d6942a8b7c27960bd726478dec8647dd7ec0b73d44552731"
+        }
+      ]
+    },
+    {
+      "problem_id": "wp-osserman-conjecture.R2.H3.R1.H3",
+      "title": "Step H3 of wp-osserman-conjecture.R2.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/352120",
+      "pr_number": 352120,
+      "merged_at": "2026-12-24T13:03:36.094848+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/wp-osserman-conjecture.R2.H3.R1.H3.lean",
+          "bytes": 249707,
+          "sha256": "ce02334d101302891688aeb8081a7f56a71ad59439971e9432d3fb635f66cebb"
         }
       ]
     },
