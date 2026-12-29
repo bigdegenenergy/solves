@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T12:45:05Z",
+  "fetched_at": "2026-12-29T13:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11382,
+  "count": 11385,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -3457,6 +3457,50 @@
           "path": "proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1.R1.H1.lean",
           "bytes": 16028,
           "sha256": "62f4efbdd14ac6c3e453d0973cb0c252e63ee4cf8625ecfe15eea8d34914a39b"
+        }
+      ]
+    },
+    {
+      "problem_id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1.R1.H2",
+      "title": "Step H2 of BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/400975",
+      "pr_number": 400975,
+      "merged_at": "2026-12-29T12:53:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+          "bytes": 11037,
+          "sha256": "a5ed62c69513e91b8bc93d4d1b42e2f509949dd18e6fc4753aec0e12e2afe40a"
+        }
+      ]
+    },
+    {
+      "problem_id": "BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1.R1.H3",
+      "title": "Step H3 of BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/400977",
+      "pr_number": 400977,
+      "merged_at": "2026-12-29T12:53:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2.R1.H1.R1.H3.lean",
+          "bytes": 3547,
+          "sha256": "68754c103a7002063ac79646c04b23b86a4688e9c28cb367118b80d506e75ff1"
         }
       ]
     },
@@ -56389,6 +56433,28 @@
           "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.lean",
           "bytes": 180817,
           "sha256": "be89e5ec40877a547740b1fb8b708bfbf93fff4ac4cbbf4370c8b701adb83126"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1.H4.R1.H1.R1.H1.R1.H1.R1.H1",
+      "title": "Step H1 of Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1.H4.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/335086",
+      "pr_number": 335086,
+      "merged_at": "2026-12-29T12:53:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1.H4.R1.H1.R1.H1.R1.H1.R1.H1.lean",
+          "bytes": 160864,
+          "sha256": "4807d2d601c6c64066309a317e363c36137bf8bcdfd51e7072b6771bc9d470aa"
         }
       ]
     },
