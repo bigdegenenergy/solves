@@ -2373,6 +2373,7 @@
 35193512a312361cd27262e84c641594511e95ad436c91a6d07fabd4908d1624  proofs/mo-375198.R1.H3.R1.H1.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.lean
 35222f648b4e1e8f854bd9f4bb8a95c57cf9c884ea9b4165dd32df9491684d1e  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean
 3526f1c7e6922e275f1a143eeb0fe5683a46dac4b4d6a7c121bdb1cb1e9de88b  proofs/mo-198808.lean
+3527893cc827c1f87c4768f4d5f8ceee654dd556e6eac9e85ba9f77da9b0cb92  proofs/is-there-a-run-of-eight-terms-with-the-same-digit-product-un-p-0128.lean
 3529549e923f4c4af82ec810279b9f12c8878470dff23a487c55010669f3fa9b  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H3.R1.H3.R1.H1.R1.H4.lean
 3529590e61dc6ae7a21fa9e988fb7c983fdd25a2acf28701b7ecb78ac6c757f4  proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1.H1.R1.H3.R1.H3.R1.H1.R1.H1.lean
 3529c4c5e65a606a9825b566aa09ee5f84da58c68082f6b5d7ab06b454187ad5  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.lean
@@ -3489,6 +3490,7 @@
 4ed4f5bb86d864956f844555faed8e9aaf104d3aec9c25a6dcb5014cc8326908  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.lean
 4edc7622a2ca4e6f7b2550477b3b4a6b308baab15c6f8883467bd3d9bcf0e71e  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3.R1.H4.R1.H1.lean
 4edc900cc668637e828e8f9b5b3c0ed7e56b13c450f99479a5e757a0257ee85d  proofs/mo-471381.lean
+4ede50198c5d69606daab63ddb21d91831b68af20a503c4738d0ceb15fd492a8  proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R2.H2.lean
 4ee6b65439771fcfa5d611e6a55dd04be37a0493afd863a65f53180174e04ba8  proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R3.H2.R1.H1.lean
 4eeb67f250d97ad726e5d93ddba506f5ccbcdbcd04671b2af2b0b8ef139f7b1b  proofs/mo-255435.lean
 4eed3decf008d04aa8f979f85e0e0b34f39f2e6202d9f290d50e6adf2e3d46eb  proofs/finance-monotone-count-vector-blocks.R2.H2.R1.H1.lean
@@ -5351,6 +5353,7 @@
 7914d25e5e0b3517c1f4a1c28d8c16d09659ba87c0ac438ec7781584b9b4e05e  proofs/mo-198088.lean
 79157b30e2404005310e7ff4e48b4977b094b9098000c9b06607f6f082986d86  proofs/mo-472915.lean
 7916c8f6941d43e6b4ff68c76d83ac4533c1bfcd3175459be432d59a65928cf4  proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H4.lean
+791f4bf92592197da4573bbfe3711889c8ca88febd61867b0540c3c42e80da06  proofs/linear-mds-length-conjecture.lean
 791f524019012589902f3ba052672258c6b0905a5bc1abc3103a867096dfa7d4  proofs/mo-135115.lean
 79224b76f870e382f81dd568407db30df652569eedd2270e60a8a399e758920a  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H4.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.lean
 792613c3c1db059c3ee617b8593f4c497c206ea78a7057475e70adec9431ea42  proofs/KaplanskyUInvariant.u_invariant_values.variants.karpenko.R3.H3.R1.H3.R2.H1.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.lean
@@ -5582,6 +5585,7 @@
 7de1d78bce2cf2d4f5e7758a3f240d7f95a8fe55e8d2a83424b64e074d314418  proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H4.lean
 7dea5e9d3d1814e85f56ec0dd3eecb15e6ae7c8dc0b94b8ef44ba498cb6b62b9  proofs/mo-283730.lean
 7dec90cfd062561eb4f5e0ea12270b9441ff7fd2693734fff217b30218aeb862  proofs/mo-442829.lean
+7dee04177fe95ed84bec98c730ae325a5a07e1a629149719ce9a9c070fb3df88  proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R2.H3.lean
 7df760c55eaedfa583df2fdb26a7771e5f61239c319219f25d2f2a5b7ab133ba  proofs/mo-255793.lean
 7e0450ed4ab9520dbbe656bdff58aab02564312e7e76c20894c1c6f44b57ec75  proofs/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n.R1.H2.R2.H2.lean
 7e0b8ec92f9d51777ff7aed14b2f20e4f7c2a9988f17815d965d7376a568733b  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.lean
@@ -7905,6 +7909,7 @@ b1c847097c85e9d000dc48c0a0c7bc502a3387e0e76cc868d940d757d73ecc40  proofs/RamseyN
 b1ccee6694463274c3e139816bd1f5053385ae2acc7fe62aaf64d3f73d24b424  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.lean
 b1cfb8940106247a1f9a6323bd8a234e61e39046e87192832ec1c750c1f1fe42  proofs/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R2.H3.R1.H2.R1.H4.R1.H2.lean
 b1d18c9ef7d3a2299392d148a6f05631f750cefe4c0cc58fbbc243d28fd96571  proofs/RiemannHypothesis.weil_positivity_criterion_rhs.R1.H1.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H2.lean
+b1d30c173adf143a7c21b2fec5bf47d0e0af578be1d3bd96ae046c1fb0bc8bec  proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R2.H1.lean
 b1d9a8b2c94bfbc36b0fbc3f8994182221605ed948be76b914180d28532100b1  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1.R1.H4.R1.H4.R1.H1.lean
 b1daedc6bce7c72282cdd5ee3db129455f90088743c8ec8d7b0be6ab256ada51  proofs/mo-51393.lean
 b1de0c41d9257fd98ecb6c88d027d50afc77031226fbdf24396ae287ceb160f4  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3.R1.H1.R1.H3.R1.H4.R1.H3.R1.H1.lean
@@ -10211,6 +10216,7 @@ e43d4b3ee5fe6d9c54cefa1d1b4227ad4924d662ada10719de9c8fba2879f30b  proofs/arxiv-1
 e43f4cea63e90160a58acb8ea48485065ce456ceb819afcab5a15dc0d04b3f46  proofs/mo-365710.R1.H4.R1.H1.R1.H2.R1.H1.lean
 e443f89e6494a4a18ea2570f51ceaefa234581a458e1e0ae2d63aeccdea3579f  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H4.R1.H4.R1.H3.R1.H1.lean
 e44c9913f9ef0f6ebc4980bb0f5757661789b050828f3ebfbaac29388edbc03d  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H3.R1.H1.R1.H4.R1.H1.lean
+e451232de3ebccab54a3af9392008499f1bc5e0ee85420045754c6d36b68f0b1  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H3.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H2.lean
 e4587f85e8cf9791dea1357ac2557056c092ef4d69c8949b09096418bc932cbc  proofs/arxiv-2411.07234.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H4.lean
 e458d06f7ff5118366ca886ea60d8d340fda27021ac64c0dbae9858b11b68519  proofs/wp-osserman-conjecture.R2.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H3.R1.H3.R1.H1.lean
 e45a6590d5ea8768f9bb1361537aa9d063f7b0c5ca3af68b3aef18b545d23b49  proofs/mo-177663.lean
@@ -10582,6 +10588,7 @@ ec09a798ea83b196668c2c0eedb3df13373f1281b3661a54b9f0787196d96e26  proofs/Ellipti
 ec0f2711e8783c606a3ba0588de6e0474275912c70f1cadc6e2ae185b5b06d05  proofs/Erdos19.erdos_19.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1.lean
 ec19fbff299c8d33fefe53d6fe3574ef0227e6dc760551047da59e579183280c  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H4.R1.H3.R1.H3.R1.H2.lean
 ec2a3d1b5ad23b40df67de3ff7fd54656212adc5ddbd14ec86e42721ab603f6d  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1.H4.R1.H3.R1.H3.lean
+ec30e8d4aa3c68b46424700b4749310b040199d926a542020958846301bc144e  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H3.R1.H4.R1.H2.R1.H3.R1.H4.R1.H2.R1.H3.lean
 ec33e3ac1b4ba5ab18354f0b26cef91c39bee754f46c1d091a261c5fef5febbe  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R2.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.lean
 ec33f5c1336b0389b13a85df1b50bb8bd006c9a44ef6cebbee417bbfbfcc0955  proofs/arxiv-2506.09840.lean
 ec35dbc48650e7f214667a7eb71150dd7223beb471777ff9014b240e079feaad  proofs/Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.H2.R1.H2.lean
