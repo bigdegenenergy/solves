@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T22:30:04Z",
+  "fetched_at": "2026-12-29T22:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11464,
+  "count": 11466,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -84901,6 +84901,28 @@
           "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.lean",
           "bytes": 406087,
           "sha256": "f57c194870dfcb4d4228881b9688b2ba6f6c8d8c641be42a378f6657075a2302"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2",
+      "title": "Step H2 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/367990",
+      "pr_number": 367990,
+      "merged_at": "2026-12-29T22:31:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T22:45:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.lean",
+          "bytes": 397750,
+          "sha256": "804a68d704cdb98051f68033b76421ab3e38eb1f7c738d55ee1354f0d2ee7d4e"
         }
       ]
     },
@@ -210087,6 +210109,28 @@
           "path": "proofs/mo-442036.lean",
           "bytes": 8147,
           "sha256": "46da46f58610c1bd4da1862328a53f0aaf5728ada7788d543d3889ba5d721e21"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-442186-c2.R1.H1",
+      "title": "Step H1 of Maximal orders and surface subgroups of even genus",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/404448",
+      "pr_number": 404448,
+      "merged_at": "2026-12-29T22:32:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T22:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-442186-c2.R1.H1.lean",
+          "bytes": 75484,
+          "sha256": "97a92ee8c979bde5bf92cfabf1f8e2cc37bd5efca06d1dc14634a50d52912c3f"
         }
       ]
     },
