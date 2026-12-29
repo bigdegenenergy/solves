@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T06:00:06Z",
+  "fetched_at": "2026-12-29T06:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11244,
+  "count": 11245,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -172307,6 +172307,28 @@
           "path": "proofs/mo-288833.lean",
           "bytes": 4392,
           "sha256": "7bc28b62527db5aae25bc68fead7c03ae89e119c58ff8d5d9b25b9ca94f3584c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-288976",
+      "title": "Question about the term $\\sum_{ \\rho} \\frac{X^{\\rho}}{\\rho}$ in the explicit formula of $\\sum_{n \\leq X} \\Lambda(n) \\chi(n)$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/399858",
+      "pr_number": 399858,
+      "merged_at": "2026-12-29T06:11:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T06:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-288976.lean",
+          "bytes": 232914,
+          "sha256": "2f6fe980f32fabb263a9de802a7ecfce806e464db26f96de9cf8462dd0535fd8"
         }
       ]
     },
