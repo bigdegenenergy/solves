@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T15:45:04Z",
+  "fetched_at": "2026-12-29T16:15:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11403,
+  "count": 11407,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -45477,6 +45477,50 @@
           "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 2902,
           "sha256": "3aea12ca646f6b6afa6de2382741e501a050e4f8a7485122a8024a15a6f8c89c"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/402471",
+      "pr_number": 402471,
+      "merged_at": "2026-12-29T15:56:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 1909,
+          "sha256": "e642ba0d3104079f503da956f08232c5a2e7bd47d9e50d7c45a2b572293ce0d9"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R2.H1",
+      "title": "Step H1 of Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/402465",
+      "pr_number": 402465,
+      "merged_at": "2026-12-29T15:56:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R2.H1.lean",
+          "bytes": 3151,
+          "sha256": "f93a1d4023bd2aae8b0290e3aad03ede3946939767ec773d1a694a339b82e973"
         }
       ]
     },
@@ -230863,6 +230907,28 @@
       ]
     },
     {
+      "problem_id": "mo-515364.R1.H1",
+      "title": "Step H1 of Elliptic orbital integrals and square integrable representations",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/402488",
+      "pr_number": 402488,
+      "merged_at": "2026-12-29T16:01:13.571081+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-515364.R1.H1.lean",
+          "bytes": 10817,
+          "sha256": "a807f3ee143e45f695c3fa66c141acd0c5bb413bd16ca4abb6d661e08db279df"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-515429",
       "title": "Is there an enriched Grothendieck construction for pseudofunctors valued in spectrally enriched categories",
       "polarity": "proof",
@@ -235271,6 +235337,28 @@
           "path": "proofs/mo-99853.lean",
           "bytes": 13407,
           "sha256": "25f694b235def83315791d7dc8f7355cf33507cdf7611a957a9c1046b28e2f1c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mother-of-giants-1rc.R1.H1",
+      "title": "Step H1 of Mother of Giants, child 1RC: does this 5-state machine ever settle into fewer states?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/402489",
+      "pr_number": 402489,
+      "merged_at": "2026-12-29T16:01:16.302593+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mother-of-giants-1rc.R1.H1.lean",
+          "bytes": 11596,
+          "sha256": "e303fd56d306e7014b1a642632888d33bd75c207bbd490fb3110e9d71e99f4e2"
         }
       ]
     },
