@@ -4688,6 +4688,7 @@
 6af9e3ad9f961b03db2a73ce66f6bf1980ebd1797ac65659f269c1cac2aa6e2c  proofs/wp-sphere-packing.R2.H1.lean
 6afb556a4039cb880acbd98e79d9fa5200b18fdb9e7a50fa8c5ef5b24085f5d6  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H1.R1.H2.lean
 6afda25a66ecfea5332f754b2a7b9120e39e3e7e7d4bcf5a9c02ce242e591109  proofs/mo-387119.lean
+6b02e0cfa3b8afe70d79c6c98479216735e7380ede584f8fa2e3de49101ca7fe  proofs/swm-committee-probability-three-valued-approval-complexity.R1.H3.lean
 6b0954e90eb8b07bebb651efdb2155ad60caf8c8ce354e6fa9274cb7fd76cef6  proofs/arxiv-2009.08622.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean
 6b0d3ecbb9be8afd4adb4a8f1f10f3dd725192471ef217c74ff49a8ccb8def46  proofs/mo-176907.lean
 6b18a06ea51371698e8850b69f03d038990cab91ccac994263e2235c4dd8f819  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H4.R1.H4.R1.H2.R1.H4.R1.H3.lean
@@ -8117,6 +8118,7 @@ b8026f10768e7cbc706ea78f40b64d3b2175548b5fff5dca2df41a0bd81fb7ba  proofs/Erdos5.
 b80aab4971670c7b603933b674204f723a222cb4e22a18e556dcb464ef7a8f36  proofs/Firoozbakht.firoozbakht_conjecture_consequence.R2.H1.R2.H3.R1.H1.R1.H2.lean
 b815d49649acee1ecf16c847e5ec90df66fa63131465594c3b7ecea0810e74a0  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3.lean
 b81d09da3e084d91a4a3759a8ee4fe54f214ca9b99f5f77d7ab73010365adb98  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.lean
+b8298f70b76a6ae81e6692b2e79934d463346f39c9d17d8ca685b1ca2b5a99a7  proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1.H4.R1.H1.R1.H1.R1.H2.R1.H3.lean
 b829ce6e8c83a1dfd61ca961ad1c1480750bbfeda954dfa812c272b5ad8ed9e2  proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H2.lean
 b82a7a5ca7cd10b8d8e8ff9b2c937455839d065cbfd4d849702d087ca416441b  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H2.R1.H2.R1.H4.R1.H3.R1.H4.R1.H4.R1.H3.lean
 b82e464db9cdd1652779b5dc14278bd7ad869166780b2964696722690897057a  proofs/mo-514705.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.lean
