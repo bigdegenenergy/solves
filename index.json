@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T03:15:05Z",
+  "fetched_at": "2026-12-29T03:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11239,
+  "count": 11241,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -43717,6 +43717,28 @@
           "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.R1.H1.lean",
           "bytes": 430409,
           "sha256": "363e0a510faba4f30d504f82495c192634db49d62c2e18c29c71a5f9451730a7"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.R1.H2",
+      "title": "Step H2 of Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/374378",
+      "pr_number": 374378,
+      "merged_at": "2026-12-26T21:27:05.887417+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T03:30:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.R1.H2.lean",
+          "bytes": 461588,
+          "sha256": "a99a5863c7a442bc33050372444e9ab477c3fab0df5b4d702de9c62e5e39e9c0"
         }
       ]
     },
@@ -227583,6 +227605,28 @@
           "path": "proofs/mo-514705.R1.H2.R2.H2.R1.H1.lean",
           "bytes": 188474,
           "sha256": "7f256af8d26ce2dd30caad320db30e4c8250e32e1ebb981347dd61987e8c9ffb"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-514705.R1.H2.R2.H2.R1.H2.R1.H1",
+      "title": "Step H1 of mo-514705.R1.H2.R2.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/352042",
+      "pr_number": 352042,
+      "merged_at": "2026-12-24T12:53:09.248161+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T03:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-514705.R1.H2.R2.H2.R1.H2.R1.H1.lean",
+          "bytes": 374948,
+          "sha256": "f36b96fcd237654085697fe1e0628c66e10d45f65b9eb0482eee6c5ab98ec3f6"
         }
       ]
     },
