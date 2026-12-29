@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T20:30:06Z",
+  "fetched_at": "2026-12-29T20:45:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11424,
+  "count": 11425,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -136909,6 +136909,28 @@
           "path": "proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.lean",
           "bytes": 515311,
           "sha256": "f557dd8f1b295547b461fab6bef9526e943538397d988983c18110bd7b595bef"
+        }
+      ]
+    },
+    {
+      "problem_id": "ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1",
+      "title": "Step H1 of ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.H2.R1.H1.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/403786",
+      "pr_number": 403786,
+      "merged_at": "2026-12-29T20:24:57.014378+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T20:45:06Z",
+      "files": [
+        {
+          "path": "proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.lean",
+          "bytes": 259696,
+          "sha256": "2e93e0450dd6faec406440a2c722fdc2e3c7eb5e3a6b8da8ea2e75f908b711d6"
         }
       ]
     },
