@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T15:15:05Z",
+  "fetched_at": "2026-12-29T15:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11399,
+  "count": 11402,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -243127,6 +243127,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a367711-c2",
+      "title": "A367711: a(1) = 2; for n > 2, a(n) is the smallest positive number that has not yet appeared that has a common factor k > 1 with A001414(a(",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/402175",
+      "pr_number": 402175,
+      "merged_at": "2026-12-29T15:16:03.732792+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T15:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a367711-c2.lean",
+          "bytes": 9960,
+          "sha256": "f6b9fc0dfc3c5e925e9dafca591122ed7b75b308e308714048b989ae20140eb9"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a370047.R1.H1",
       "title": "Step H1 of A370047: a(1) = 1; a(2) = 2; for n > 2, a(n) is smallest unused number such that a(n) shares a factor with a(n-1) and sopfr(a(n)) shares a ",
       "polarity": "proof",
@@ -243145,6 +243167,50 @@
           "path": "proofs/oeis-a370047.R1.H1.lean",
           "bytes": 16709,
           "sha256": "ebf3d70c4be9dfe68ce7aadafa4009557aab21934ed4cc40eb32fdff525adf99"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a372975-c2",
+      "title": "A372975: a(1) = 1, a(2) = 2; for n > 2, a(n) is the smallest unused positive number such that a(n) shares a factor with a(n-1) while omega(",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/402187",
+      "pr_number": 402187,
+      "merged_at": "2026-12-29T15:16:03.352406+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T15:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a372975-c2.lean",
+          "bytes": 11952,
+          "sha256": "f26170273f28b726be9cc083b19e273ec9b966007cc1913495a9c807ee8824e3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a373860-c2",
+      "title": "A373860: a(n) = n for n <= 4; for n > 4, a(n) is the smallest unused positive number that shares a factor with the most recently appearing ",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/402197",
+      "pr_number": 402197,
+      "merged_at": "2026-12-29T15:19:42.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T15:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a373860-c2.lean",
+          "bytes": 10171,
+          "sha256": "a09af001d6dafc5cc52e4bd72a6b4f157cc73fe7062934e805eb6fd65d199c1c"
         }
       ]
     },
