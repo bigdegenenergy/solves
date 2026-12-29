@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-29T10:45:04Z",
+  "fetched_at": "2026-12-29T11:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11348,
+  "count": 11350,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -145175,6 +145175,28 @@
       ]
     },
     {
+      "problem_id": "bb6-strange-ternary.R1.H1",
+      "title": "Step H1 of A 6-state machine that runs a strange ternary counter",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/400534",
+      "pr_number": 400534,
+      "merged_at": "2026-12-29T08:40:50.026763+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T11:00:04Z",
+      "files": [
+        {
+          "path": "proofs/bb6-strange-ternary.R1.H1.lean",
+          "bytes": 24882,
+          "sha256": "1445f061a1807e17662595389c98210884fcd9cbbafea1c0366c54fa187265b3"
+        }
+      ]
+    },
+    {
       "problem_id": "beauville-voisin-filtration-kum-n-type-hyperkaehler",
       "title": "Bloch\u2019s conjecture for symplectic birational automorphisms of Kum\u2099-type hyperk\u00e4hler varieties",
       "polarity": "proof",
@@ -209341,6 +209363,28 @@
           "path": "proofs/mo-448123.lean",
           "bytes": 8438,
           "sha256": "3f05ba154c848e1e2c1d85f54c54e92a5c7e7be68e63a1ff47d87d45fb355f83"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-448220-c2",
+      "title": "Is there a strictly coassociative resolution of polynomial growth, for a finite group?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/400527",
+      "pr_number": 400527,
+      "merged_at": "2026-12-29T09:03:19.578721+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-29T11:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-448220-c2.lean",
+          "bytes": 508731,
+          "sha256": "bd2d52e64bbf6c5c4e8595780608cfad4c4661408d1f35d027d6c76f45712371"
         }
       ]
     },
