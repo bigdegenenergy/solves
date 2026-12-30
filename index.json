@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-30T02:45:04Z",
+  "fetched_at": "2026-12-30T03:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11520,
+  "count": 11526,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -6145,6 +6145,28 @@
       ]
     },
     {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H3.R1.H1",
+      "title": "Step H1 of EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/372946",
+      "pr_number": 372946,
+      "merged_at": "2026-12-30T02:45:02.396821+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T03:00:05Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H3.R1.H1.lean",
+          "bytes": 108987,
+          "sha256": "7b407a1b2d8eec6751325a24d349c68413d16dfd8638c63b622c2aabd70c42df"
+        }
+      ]
+    },
+    {
       "problem_id": "EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H3.R1.H2.R1.H2",
       "title": "Step H2 of EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H3.R1.H3.R1.H2",
       "polarity": "proof",
@@ -7065,6 +7087,28 @@
           "path": "proofs/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1.R1.H1.R2.H3.R1.H4.lean",
           "bytes": 4442,
           "sha256": "21b64e04a3967938c0a0933d13d9a4e4a696327593ae7a3202291026cdc6a486"
+        }
+      ]
+    },
+    {
+      "problem_id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1.R2.H1.R1.H3.R1.H2",
+      "title": "Step H2 of EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1.R2.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/372979",
+      "pr_number": 372979,
+      "merged_at": "2026-12-30T02:54:35.559424+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T03:00:05Z",
+      "files": [
+        {
+          "path": "proofs/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R1.H1.R2.H1.R1.H3.R1.H2.lean",
+          "bytes": 422685,
+          "sha256": "bfb14d83685b570be6fb3c8b96b1fd78322f54b1cce53532fd176919f49d1425"
         }
       ]
     },
@@ -111723,6 +111767,50 @@
       ]
     },
     {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H3.R1.H1.R1.H2",
+      "title": "Step H2 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H3.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/372753",
+      "pr_number": 372753,
+      "merged_at": "2026-12-30T02:41:54.384777+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T03:00:05Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H3.R1.H1.R1.H2.lean",
+          "bytes": 329851,
+          "sha256": "9878d0e4b721503cc657680fc19d432df833976f613e6925119bcb33f47cf30b"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H4",
+      "title": "Step H4 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/372757",
+      "pr_number": 372757,
+      "merged_at": "2026-12-30T02:41:54.532345+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T03:00:05Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H3.R1.H2.R1.H4.lean",
+          "bytes": 327451,
+          "sha256": "3a1ebee039da838c9227aa950b87ae6e8e06eff1fe4884298974c45c64b85a93"
+        }
+      ]
+    },
+    {
       "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H4.R1.H2.R1.H4",
       "title": "Step H4 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H4.R1.H2",
       "polarity": "proof",
@@ -155777,6 +155865,28 @@
       ]
     },
     {
+      "problem_id": "mo-171388.R1.H1",
+      "title": "Step H1 of Formal vs analytic trivializations of line bundles",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/405826",
+      "pr_number": 405826,
+      "merged_at": "2026-12-30T02:41:54.380421+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T03:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-171388.R1.H1.lean",
+          "bytes": 2245,
+          "sha256": "52244ce1b1b83e65cd4e44bcfa991d8a8add2deeffd33042ed26858d2b751296"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-171417",
       "title": "Adjoint action of semi-direct product",
       "polarity": "proof",
@@ -169191,6 +169301,28 @@
           "path": "proofs/mo-249969.lean",
           "bytes": 141989,
           "sha256": "eba0f07c64fcd1b880d776230f8de5213eacc6b01cb8066eeafb64ea5b3fe3c5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-250386.R1.H1",
+      "title": "Step H1 of Two ways a manifold can have little symmetry",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/405902",
+      "pr_number": 405902,
+      "merged_at": "2026-12-30T02:48:21.180464+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T03:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-250386.R1.H1.lean",
+          "bytes": 15074,
+          "sha256": "9ccad926773ad43c3167620825232a54829fdf56dba8b00b7348fc1eec63f02f"
         }
       ]
     },
