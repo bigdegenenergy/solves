@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-30T06:15:04Z",
+  "fetched_at": "2026-12-30T06:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11585,
+  "count": 11590,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -90009,6 +90009,28 @@
       ]
     },
     {
+      "problem_id": "Green74.green_74.variants.large.R2.H2",
+      "title": "Step H2 of Ben Green's Open Problem 74 \u2014 large",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407865",
+      "pr_number": 407865,
+      "merged_at": "2026-12-30T06:14:13.232915+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/Green74.green_74.variants.large.R2.H2.lean",
+          "bytes": 11700,
+          "sha256": "981d274f1498784580fb5c6268ca89b3d87694f867351ff506f14afac1f3233c"
+        }
+      ]
+    },
+    {
       "problem_id": "Green76.green_76.variants.exists_constant",
       "title": "Ben Green's Open Problem 76 \u2014 exists constant",
       "polarity": "proof",
@@ -149331,6 +149353,28 @@
       ]
     },
     {
+      "problem_id": "ltf-degree1-weight-bks.R1.H1",
+      "title": "Step H1 of Benjamini\u2013Kalai\u2013Schramm conjecture: every linear threshold function has W^{\u22641} \u2265 2/\u03c0",
+      "polarity": "proof",
+      "points": 32,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407866",
+      "pr_number": 407866,
+      "merged_at": "2026-12-30T06:14:13.201792+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/ltf-degree1-weight-bks.R1.H1.lean",
+          "bytes": 13345,
+          "sha256": "0c389b91302a0b06a9f3397b139f083d4476d475941bb09ed7959333b97241b1"
+        }
+      ]
+    },
+    {
       "problem_id": "maximum-four-point-circles-in-the-plane.R1.H3",
       "title": "Step H3 of The value a(13) for four-point circles in the plane (OEIS A337747)",
       "polarity": "proof",
@@ -149891,6 +149935,28 @@
           "path": "proofs/mo-106359.lean",
           "bytes": 2863,
           "sha256": "be58308e18b1ecdc330c50dee2ed17a3d9b0a5086cd57a557b598c9141087f3b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-106394.R1.H2",
+      "title": "Step H2 of How many ways can a number be Fortunate?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407867",
+      "pr_number": 407867,
+      "merged_at": "2026-12-30T06:14:12.905418+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-106394.R1.H2.lean",
+          "bytes": 1201,
+          "sha256": "cebd1e636899435241da069121e9007b6cc5616d0444c78baf89a2446ecbb489"
         }
       ]
     },
@@ -215119,6 +215185,28 @@
       ]
     },
     {
+      "problem_id": "mo-45742.R1.H1",
+      "title": "Step H1 of Are there an infinite number of prime Euclid numbers?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407872",
+      "pr_number": 407872,
+      "merged_at": "2026-12-30T06:14:12.581428+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-45742.R1.H1.lean",
+          "bytes": 4392,
+          "sha256": "170feeee19aca7b4c1b05fb627e6e75ed9bdb0640e59112c587931834accc355"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-457970",
       "title": "Calculate the Riemannian Hessian of Karcher mean problem on positive definite matrices",
       "polarity": "proof",
@@ -234863,6 +234951,28 @@
           "path": "proofs/mo-516513.R2.H1.R3.H2.lean",
           "bytes": 34040,
           "sha256": "f0e69ba86c05703fccdf97e1e472c59ef1032056e7a9e1dbfa5685b5532932aa"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-516513.R3.H2.R1.H2.R1.H1",
+      "title": "Step H1 of mo-516513.R3.H2.R1.H2",
+      "polarity": "proof",
+      "points": 5,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407824",
+      "pr_number": 407824,
+      "merged_at": "2026-12-30T06:10:28.960424+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-516513.R3.H2.R1.H2.R1.H1.lean",
+          "bytes": 1354,
+          "sha256": "823d8ea0e4184174d6c3753d07646542d343821b895e0977d2407416dbd393a8"
         }
       ]
     },
