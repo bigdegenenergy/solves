@@ -3751,6 +3751,7 @@
 543619e7c75f40f2f3a3cfb4f976078aa222478675de25f1ba6e48d0e9a2c870  proofs/mo-514705.R1.H2.R2.H1.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.R1.H3.lean
 543f9686c3fcc7b398d120c6585dae1d6c70a58b1d560425ab6789076302197b  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H1.R1.H4.lean
 5443154a2774f71f4011d2cedbde38da5f3012c056f651651c019434e9fda0fa  proofs/Erdos504.erdos_504.variants.sendov.R1.H1.R2.H2.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.R1.H2.R1.H3.lean
+544c640283273e5729f84ef8389a35d1b6a5c6874856e4f5294bb14d1a0dac11  proofs/opg-odd-cycle-transversal-in-triangle-free-graphs.R2.H2.R1.H2.R1.H2.lean
 54613d5c75487a63d0640350d6ebacc8de4d2d03a9d8cd9db839f4be6c7dcf44  proofs/Green14.W_3_16.R3.H2.R1.H2.R1.H3.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2.R1.H1.R1.H4.lean
 546fca25a873e2da25dc852efd5c3592986636684541aff62f885f4f3b36f6b1  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H3.R1.H3.R1.H2.lean
 547fac59d315d8f4fc73169e824d2837952953e689b3616a133e1c7face523f2  proofs/mo-311325.R1.H1.lean
@@ -7742,6 +7743,7 @@ ab4a6bd57443cad85682201d9cac86dbae8dad307b982f1b658a578262087817  proofs/mo-3367
 ab4dd80d6eb948f5a0a0d23d39c914a51d2120fa9148d1733a962a502ccb5597  proofs/mo-501564.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean
 ab510e1cce44f9dbe80f1ac6d81971de0cffc9d5a987f6f119368f1b532acbca  proofs/mo-44893.lean
 ab523c2835d6b21b7191a4a47164fa4d13300438e89d7e66cfeb48c785aed67f  proofs/mo-294676.lean
+ab657cee954c2aca83d8e24d89f92b919e9ad28c2b5f74f4a9160a0f460aaaaf  proofs/opg-odd-cycle-transversal-in-triangle-free-graphs.R2.H2.R1.H2.R1.H1.lean
 ab7050d54baedffe17cdfd2b590a0a5dce095687e1d231e51b707e95d2b71e25  proofs/mo-130696.lean
 ab717c2f2a216f2b462e4b14acf8859673e6caaa0fc231fecb2637acbe0e1186  proofs/Erdos128.erdos_128.R1.H2.R2.H2.R2.H4.R1.H1.R1.H3.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean
 ab7c2f261188b8b6a71f7eb1e75f74c52d463085665ee912ba920914d57b0508  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.lean
