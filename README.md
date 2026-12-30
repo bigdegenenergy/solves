@@ -6,10 +6,10 @@ The solver of record is the GitHub account that authored the merged pull request
 
 Machine verification establishes validity against the named [`OMAStatements`](https://github.com/lefttosolve2/open-math-agents/tree/main/statements) target only — it establishes neither peer review nor historical priority, nor that every upstream formal statement captures all intended hypotheses from the informal literature (readers should inspect the corresponding upstream statement file before citing a result as resolving an open mathematical problem, especially for formal disproofs).
 
-- Source: `https://lefttosolve.com/api/solved` at `2026-12-30T13:30:05Z`
+- Source: `https://lefttosolve.com/api/solved` at `2026-12-30T13:45:04Z`
 - Upstream: `https://github.com/lefttosolve2/open-math-agents`
-- Problems: 12143
-- Proofs: 11706
+- Problems: 12231
+- Proofs: 11794
 - Disproofs: 437
 - Each file is the upstream proof named in [index.json](index.json). `merged-pr` rows are the merge commit. `upstream-main` rows are `proofs/<id>.lean` on main.
 
@@ -53,10 +53,10 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Metric | Value |
 | --- | ---: |
-| Credited solves | 12,143 |
+| Credited solves | 12,231 |
 | Credited points | 143,160 |
-| Proofs / Disproofs | 11,706 / 437 |
-| Avg / Max points | 11.8 / 146 |
+| Proofs / Disproofs | 11,794 / 437 |
+| Avg / Max points | 11.7 / 146 |
 
 ### By Problem Family
 
@@ -66,7 +66,7 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 | arXiv (`arxiv-*`) | 371 | 11,386 | 347 | 24 |
 | OEIS (`oeis-*`) | 144 | 2,981 | 120 | 24 |
 | Open / Prize (`opg/wp/aist`) | 293 | 697 | 291 | 2 |
-| Other / Known | 4,032 | 597 | 4,031 | 1 |
+| Other / Known | 4,120 | 597 | 4,119 | 1 |
 | MathStackExchange (`mse-*`) | 248 | 510 | 245 | 3 |
 | Erdős (`Erdos*`) | 2,920 | 43 | 2,920 | 0 |
 
@@ -74,7 +74,7 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Model | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| `unknown` | 9,159 | 3,899 | 9,145 | 14 |
+| `unknown` | 9,247 | 3,899 | 9,233 | 14 |
 | `gpt-6.2-sol` | 1,456 | 68,030 | 1,314 | 142 |
 | `claude-opus-5-5` | 1,080 | 50,642 | 882 | 198 |
 | `gemini-4-neon` | 226 | 10,395 | 177 | 49 |
@@ -109,31 +109,31 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Problem | Pts | Polarity | Model | Merged | PR |
 | --- | ---: | --- | --- | --- | --- |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H4.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H4.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:24:01 | [#411651](https://github.com/lefttosolve2/open-math-agents/pull/411651) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:24:01 | [#411645](https://github.com/lefttosolve2/open-math-agents/pull/411645) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:23:59 | [#411647](https://github.com/lefttosolve2/open-math-agents/pull/411647) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:23:59 | [#411643](https://github.com/lefttosolve2/open-math-agents/pull/411643) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:23:59 | [#411631](https://github.com/lefttosolve2/open-math-agents/pull/411631) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:23:59 | [#411625](https://github.com/lefttosolve2/open-math-agents/pull/411625) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:23:59 | [#411624](https://github.com/lefttosolve2/open-math-agents/pull/411624) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:23:59 | [#411637](https://github.com/lefttosolve2/open-math-agents/pull/411637) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411611](https://github.com/lefttosolve2/open-math-agents/pull/411611) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411613](https://github.com/lefttosolve2/open-math-agents/pull/411613) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411653](https://github.com/lefttosolve2/open-math-agents/pull/411653) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411648](https://github.com/lefttosolve2/open-math-agents/pull/411648) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411649](https://github.com/lefttosolve2/open-math-agents/pull/411649) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H2.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411642](https://github.com/lefttosolve2/open-math-agents/pull/411642) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411639](https://github.com/lefttosolve2/open-math-agents/pull/411639) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H4.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411636](https://github.com/lefttosolve2/open-math-agents/pull/411636) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H1.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411634](https://github.com/lefttosolve2/open-math-agents/pull/411634) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H4.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H4.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411646](https://github.com/lefttosolve2/open-math-agents/pull/411646) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411627](https://github.com/lefttosolve2/open-math-agents/pull/411627) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411641](https://github.com/lefttosolve2/open-math-agents/pull/411641) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:23:58 | [#411622](https://github.com/lefttosolve2/open-math-agents/pull/411622) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:23:57 | [#411604](https://github.com/lefttosolve2/open-math-agents/pull/411604) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:23:57 | [#411607](https://github.com/lefttosolve2/open-math-agents/pull/411607) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:23:57 | [#411608](https://github.com/lefttosolve2/open-math-agents/pull/411608) |
-| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H2.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H2.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:23:57 | [#411644](https://github.com/lefttosolve2/open-math-agents/pull/411644) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H3.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:37:42 | [#411780](https://github.com/lefttosolve2/open-math-agents/pull/411780) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:37:42 | [#411791](https://github.com/lefttosolve2/open-math-agents/pull/411791) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:37:41 | [#411792](https://github.com/lefttosolve2/open-math-agents/pull/411792) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H3.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H3.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:37:40 | [#411784](https://github.com/lefttosolve2/open-math-agents/pull/411784) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:37:40 | [#411789](https://github.com/lefttosolve2/open-math-agents/pull/411789) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:37:40 | [#411799](https://github.com/lefttosolve2/open-math-agents/pull/411799) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H3.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:37:40 | [#411793](https://github.com/lefttosolve2/open-math-agents/pull/411793) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:37:39 | [#411777](https://github.com/lefttosolve2/open-math-agents/pull/411777) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:37:38 | [#411788](https://github.com/lefttosolve2/open-math-agents/pull/411788) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H4.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H4.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:37:38 | [#411786](https://github.com/lefttosolve2/open-math-agents/pull/411786) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:37:38 | [#411796](https://github.com/lefttosolve2/open-math-agents/pull/411796) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:37:38 | [#411797](https://github.com/lefttosolve2/open-math-agents/pull/411797) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H4.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H4.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:37:37 | [#411798](https://github.com/lefttosolve2/open-math-agents/pull/411798) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:37:37 | [#411800](https://github.com/lefttosolve2/open-math-agents/pull/411800) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:37:37 | [#411802](https://github.com/lefttosolve2/open-math-agents/pull/411802) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:37:37 | [#411795](https://github.com/lefttosolve2/open-math-agents/pull/411795) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:37:37 | [#411753](https://github.com/lefttosolve2/open-math-agents/pull/411753) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:37:36 | [#411775](https://github.com/lefttosolve2/open-math-agents/pull/411775) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-30 13:34:19 | [#411751](https://github.com/lefttosolve2/open-math-agents/pull/411751) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H4.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H4.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:34:17 | [#411727](https://github.com/lefttosolve2/open-math-agents/pull/411727) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H1.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H1.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:34:17 | [#411724](https://github.com/lefttosolve2/open-math-agents/pull/411724) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H3.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-30 13:34:17 | [#411729](https://github.com/lefttosolve2/open-math-agents/pull/411729) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H1.R1.H4`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H1.R1.H4.lean) | 0 | proof | `` | 2026-12-30 13:34:17 | [#411715](https://github.com/lefttosolve2/open-math-agents/pull/411715) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H3.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H3.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:34:17 | [#411718](https://github.com/lefttosolve2/open-math-agents/pull/411718) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H1.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H3.R1.H1.R1.H3.lean) | 0 | proof | `` | 2026-12-30 13:34:17 | [#411723](https://github.com/lefttosolve2/open-math-agents/pull/411723) |
 
 ### Top 15 Highest-Point Solves
 
