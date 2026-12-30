@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-30T06:30:05Z",
+  "fetched_at": "2026-12-30T06:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11590,
+  "count": 11598,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -143995,6 +143995,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2108.02185.R1.H3.R1.H3",
+      "title": "Step H3 of arxiv-2108.02185.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/408005",
+      "pr_number": 408005,
+      "merged_at": "2026-12-30T06:39:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:45:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2108.02185.R1.H3.R1.H3.lean",
+          "bytes": 34836,
+          "sha256": "3886551f3a3624bd002fb6813ccad625acb530689569ad534ebf15b46a31d0f9"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2108.09573",
       "title": "Metric dimensions vs. cyclomatic number of graphs with minimum degree at least two",
       "polarity": "proof",
@@ -145767,6 +145789,28 @@
           "path": "proofs/arxiv-2405.09349.lean",
           "bytes": 1116,
           "sha256": "134e6052fe6a703f71861430b7815421f3982560d4cb547d4bc3313ce2cad376"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2407.01164.R1.H2.R3.H1",
+      "title": "Step H1 of arxiv-2407.01164.R1.H2",
+      "polarity": "proof",
+      "points": 9,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407881",
+      "pr_number": 407881,
+      "merged_at": "2026-12-30T06:29:09.352829+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:45:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2407.01164.R1.H2.R3.H1.lean",
+          "bytes": 10355,
+          "sha256": "0014f568e0d57050ee4de6e6081cd041224fe75c379c88791f3fa959d5ac4445"
         }
       ]
     },
@@ -148779,6 +148823,28 @@
           "path": "proofs/beauville-voisin-filtration-kum-n-type-hyperkaehler.lean",
           "bytes": 5934,
           "sha256": "4ec4e3d7524defe742bc4695673c79eeb8c2baa741c628fef39c2aaab9824626"
+        }
+      ]
+    },
+    {
+      "problem_id": "binary-xrays-of-permutations-score-sequences.R1.H1.R1.H2.R1.H4",
+      "title": "Step H4 of binary-xrays-of-permutations-score-sequences.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407949",
+      "pr_number": 407949,
+      "merged_at": "2026-12-30T06:32:14.996417+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:45:05Z",
+      "files": [
+        {
+          "path": "proofs/binary-xrays-of-permutations-score-sequences.R1.H1.R1.H2.R1.H4.lean",
+          "bytes": 107414,
+          "sha256": "9e04d398e15dec8d743fe93149a8d138a804f8709a442552323181d11edfee61"
         }
       ]
     },
@@ -155309,6 +155375,28 @@
           "path": "proofs/mo-152585.lean",
           "bytes": 172,
           "sha256": "e8a634012f59b59f648966991b7a56641a4504befc48589bc416e95305e2ef54"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-152946.R2.H2.R1.H1",
+      "title": "Step H1 of mo-152946.R2.H2",
+      "polarity": "proof",
+      "points": 11,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407940",
+      "pr_number": 407940,
+      "merged_at": "2026-12-30T06:32:13.801273+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-152946.R2.H2.R1.H1.lean",
+          "bytes": 10031,
+          "sha256": "92f607e1c7693ce8e7c642da304f8fd5eae4d2ab7c53dc669282edfea6dffff4"
         }
       ]
     },
@@ -197151,6 +197239,28 @@
       ]
     },
     {
+      "problem_id": "mo-370047.R1.H1.R1.H1",
+      "title": "Step H1 of mo-370047.R1.H1",
+      "polarity": "proof",
+      "points": 11,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407886",
+      "pr_number": 407886,
+      "merged_at": "2026-12-30T06:29:08.535594+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-370047.R1.H1.R1.H1.lean",
+          "bytes": 5242,
+          "sha256": "b43b2caad82dff0b7e2634780f9470cc9b7ba147c4537091ea9805688443066d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-370077",
       "title": "Fibration on the category of Lie pseudoalgebras implementing comorphisms",
       "polarity": "proof",
@@ -225235,6 +225345,28 @@
       ]
     },
     {
+      "problem_id": "mo-491563.R1.H1.R2.H2.R1.H1.R1.H2",
+      "title": "Step H2 of mo-491563.R1.H1.R2.H2.R1.H1",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407896",
+      "pr_number": 407896,
+      "merged_at": "2026-12-30T06:29:09.963527+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-491563.R1.H1.R2.H2.R1.H1.R1.H2.lean",
+          "bytes": 194,
+          "sha256": "cfa9a5825e387bcc2720fdf84d485617cb243dfe905c4e7f28182feae1914627"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-491716.R1.H1.R3.H1",
       "title": "Step H1 of mo-491716.R1.H1",
       "polarity": "proof",
@@ -234779,6 +234911,28 @@
       ]
     },
     {
+      "problem_id": "mo-515583.R1.H3",
+      "title": "Step H3 of Can $\\pi(x) \\bmod 3$ be computed in time $O(x^{1/2-c})$?",
+      "polarity": "proof",
+      "points": 11,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407996",
+      "pr_number": 407996,
+      "merged_at": "2026-12-30T06:38:56.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-515583.R1.H3.lean",
+          "bytes": 10175,
+          "sha256": "3bd3ffee1cf6cf443309eb7e48200f433177b01e21c9b0301223896efadd47f6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-516513.R2.H1.R3.H1.R1.H1",
       "title": "Step H1 of mo-516513.R2.H1.R3.H1",
       "polarity": "proof",
@@ -234951,6 +235105,28 @@
           "path": "proofs/mo-516513.R2.H1.R3.H2.lean",
           "bytes": 34040,
           "sha256": "f0e69ba86c05703fccdf97e1e472c59ef1032056e7a9e1dbfa5685b5532932aa"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-516513.R3.H1.R1.H2.R1.H1",
+      "title": "Step H1 of mo-516513.R3.H1.R1.H2",
+      "polarity": "proof",
+      "points": 5,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/407892",
+      "pr_number": 407892,
+      "merged_at": "2026-12-30T06:29:11.09666+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T06:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-516513.R3.H1.R1.H2.R1.H1.lean",
+          "bytes": 1354,
+          "sha256": "66fa459fc2f14ad19c7e5aea6bf607a132dc6e7d88a9999179197e78a5796135"
         }
       ]
     },
