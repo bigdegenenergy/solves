@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-30T02:30:04Z",
+  "fetched_at": "2026-12-30T02:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11517,
+  "count": 11520,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -111745,6 +111745,28 @@
       ]
     },
     {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/372735",
+      "pr_number": 372735,
+      "merged_at": "2026-12-30T02:35:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T02:45:04Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 309556,
+          "sha256": "c02336a37ded55d3c27a1d11381102624a239a3cc5f62ba87a74ec5cb2faa20f"
+        }
+      ]
+    },
+    {
       "problem_id": "RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H4.R1.H1.R1.H3.R1.H4.R1.H4",
       "title": "Step H4 of RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H4.R1.H1.R1.H3.R1.H4",
       "polarity": "proof",
@@ -146887,6 +146909,28 @@
           "path": "proofs/arxiv-2604.01245.lean",
           "bytes": 43781,
           "sha256": "59e9f1b42e721f04f675ababebbf441b6c3c6b53d7e68db4ad64732840c6cdd5"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2604.14639.R1.H3.R2.H2.R1.H2.R1.H3.R1.H2.R2.H2.R1.H1",
+      "title": "Step H1 of arxiv-2604.14639.R1.H3.R2.H2.R1.H2.R1.H3.R1.H2.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/405801",
+      "pr_number": 405801,
+      "merged_at": "2026-12-30T02:38:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T02:45:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2604.14639.R1.H3.R2.H2.R1.H2.R1.H3.R1.H2.R2.H2.R1.H1.lean",
+          "bytes": 36020,
+          "sha256": "7ef02d187b9caf45af4a8a9d3420f8010b62c2441c86c09bfde4b831cb1e95d5"
         }
       ]
     },
@@ -187895,6 +187939,28 @@
           "path": "proofs/mo-336945.lean",
           "bytes": 17609,
           "sha256": "0b2656c0fb108f6401bfbb0aeb256d8cfe6ea4148c4b0f69b5b40acc04704ae9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-337031-c2.R1.H1",
+      "title": "Step H1 of Is the space of $p$-geometric rough paths is Homeomorphic to Frechet Space",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/405773",
+      "pr_number": 405773,
+      "merged_at": "2026-12-30T02:35:37.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T02:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-337031-c2.R1.H1.lean",
+          "bytes": 523857,
+          "sha256": "8a681be21f46568abeef8911bca6537c70aa37f1013adc81a26914d542f62120"
         }
       ]
     },
