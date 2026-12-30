@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-30T10:00:03Z",
+  "fetched_at": "2026-12-30T10:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11656,
+  "count": 11660,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -64375,6 +64375,28 @@
           "path": "proofs/Erdos329.erdos_329.variants.converse_implication.R2.H1.lean",
           "bytes": 7503,
           "sha256": "b96a5e494c5df835956eb91e529df6735770ff90fc2ebc5f0be2edf01f3a02ea"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos340.erdos_340.variants.co_density_zero_sub.R1.H2.R1.H2.R1.H1",
+      "title": "Step H1 of Erdos340.erdos_340.variants.co_density_zero_sub.R1.H2.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/409859",
+      "pr_number": 409859,
+      "merged_at": "2026-12-30T10:09:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T10:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos340.erdos_340.variants.co_density_zero_sub.R1.H2.R1.H2.R1.H1.lean",
+          "bytes": 3319,
+          "sha256": "334e4a8147657d1ea3c294e46a00ae5958a908b55be44431c101d3b54e49f448"
         }
       ]
     },
@@ -197425,6 +197447,72 @@
           "path": "proofs/mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H3.lean",
           "bytes": 3708,
           "sha256": "a17901de768bfb9d8ec49b0e198cfd66e3c2a7aab45b16d6f0edaa36190999a1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4.R1.H1",
+      "title": "Step H1 of mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/409805",
+      "pr_number": 409805,
+      "merged_at": "2026-12-30T10:05:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T10:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4.R1.H1.lean",
+          "bytes": 271313,
+          "sha256": "8311a23b16ca3d25443b6332794b9996f0897e6014d3743e3b37bea3ec388293"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4.R1.H2",
+      "title": "Step H2 of mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/409806",
+      "pr_number": 409806,
+      "merged_at": "2026-12-30T10:05:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T10:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4.R1.H2.lean",
+          "bytes": 1473,
+          "sha256": "26d1fa3c6402283523ec1d95e78930167ca5ec88ad29a588ed306a65a83c3457"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4.R1.H3",
+      "title": "Step H3 of mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/409807",
+      "pr_number": 409807,
+      "merged_at": "2026-12-30T10:05:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T10:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-366273.R1.H2.R2.H3.R1.H3.R1.H4.R1.H4.R1.H4.R1.H3.lean",
+          "bytes": 4447,
+          "sha256": "024c601e7ba999d34645d9e4c19135cf363d643f9b0257a16fbc7c88a6367292"
         }
       ]
     },
