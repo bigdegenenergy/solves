@@ -6,10 +6,10 @@ The solver of record is the GitHub account that authored the merged pull request
 
 Machine verification establishes validity against the named [`OMAStatements`](https://github.com/lefttosolve2/open-math-agents/tree/main/statements) target only — it establishes neither peer review nor historical priority, nor that every upstream formal statement captures all intended hypotheses from the informal literature (readers should inspect the corresponding upstream statement file before citing a result as resolving an open mathematical problem, especially for formal disproofs).
 
-- Source: `https://lefttosolve.com/api/solved` at `2026-12-30T06:45:05Z`
+- Source: `https://lefttosolve.com/api/solved` at `2026-12-30T07:15:04Z`
 - Upstream: `https://github.com/lefttosolve2/open-math-agents`
-- Problems: 11598
-- Proofs: 11162
+- Problems: 11608
+- Proofs: 11172
 - Disproofs: 436
 - Each file is the upstream proof named in [index.json](index.json). `merged-pr` rows are the merge commit. `upstream-main` rows are `proofs/<id>.lean` on main.
 
@@ -53,9 +53,9 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Metric | Value |
 | --- | ---: |
-| Credited solves | 11,598 |
+| Credited solves | 11,608 |
 | Credited points | 143,059 |
-| Proofs / Disproofs | 11,162 / 436 |
+| Proofs / Disproofs | 11,172 / 436 |
 | Avg / Max points | 12.3 / 146 |
 
 ### By Problem Family
@@ -65,8 +65,8 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 | MathOverflow (`mo-*`) | 4,118 | 126,889 | 3,736 | 382 |
 | arXiv (`arxiv-*`) | 371 | 11,386 | 347 | 24 |
 | OEIS (`oeis-*`) | 144 | 2,981 | 120 | 24 |
-| Open / Prize (`opg/wp/aist`) | 282 | 697 | 280 | 2 |
-| Other / Known | 3,518 | 588 | 3,517 | 1 |
+| Open / Prize (`opg/wp/aist`) | 285 | 697 | 283 | 2 |
+| Other / Known | 3,525 | 588 | 3,524 | 1 |
 | MathStackExchange (`mse-*`) | 247 | 475 | 244 | 3 |
 | Erdős (`Erdos*`) | 2,918 | 43 | 2,918 | 0 |
 
@@ -74,7 +74,7 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Model | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| `unknown` | 8,615 | 3,833 | 8,602 | 13 |
+| `unknown` | 8,625 | 3,833 | 8,612 | 13 |
 | `gpt-6.2-sol` | 1,456 | 68,030 | 1,314 | 142 |
 | `claude-opus-5-5` | 1,080 | 50,642 | 882 | 198 |
 | `gemini-4-neon` | 226 | 10,395 | 177 | 49 |
@@ -109,6 +109,16 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Problem | Pts | Polarity | Model | Merged | PR |
 | --- | ---: | --- | --- | --- | --- |
+| [`opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.R2.H3`](proofs/opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.R2.H3.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408273](https://github.com/lefttosolve2/open-math-agents/pull/408273) |
+| [`opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.R2.H2`](proofs/opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.R2.H2.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408270](https://github.com/lefttosolve2/open-math-agents/pull/408270) |
+| [`opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.R2.H1`](proofs/opg-chords-of-longest-cycles.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.R2.H1.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408269](https://github.com/lefttosolve2/open-math-agents/pull/408269) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408263](https://github.com/lefttosolve2/open-math-agents/pull/408263) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3.R1.H3.R1.H3.R1.H2`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3.R1.H3.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408264](https://github.com/lefttosolve2/open-math-agents/pull/408264) |
+| [`RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3.R1.H3.R1.H3.R1.H1`](proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H4.R1.H3.R1.H3.R1.H3.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408262](https://github.com/lefttosolve2/open-math-agents/pull/408262) |
+| [`GracefulLabeling.graceful_tree_conjecture.R3.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H4.R3.H2.R1.H3`](proofs/GracefulLabeling.graceful_tree_conjecture.R3.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H4.R3.H2.R1.H3.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408280](https://github.com/lefttosolve2/open-math-agents/pull/408280) |
+| [`GracefulLabeling.graceful_tree_conjecture.R3.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H4.R3.H2.R1.H2`](proofs/GracefulLabeling.graceful_tree_conjecture.R3.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H4.R3.H2.R1.H2.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408278](https://github.com/lefttosolve2/open-math-agents/pull/408278) |
+| [`GracefulLabeling.graceful_tree_conjecture.R3.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H4.R3.H2.R1.H1`](proofs/GracefulLabeling.graceful_tree_conjecture.R3.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H4.R3.H2.R1.H1.lean) | 0 | proof | `` | 2026-12-30 07:07:43 | [#408277](https://github.com/lefttosolve2/open-math-agents/pull/408277) |
+| [`uniform-rwise-t-intersection-extremal.R1.H1`](proofs/uniform-rwise-t-intersection-extremal.R1.H1.lean) | 0 | proof | `` | 2026-12-30 07:04:44 | [#408241](https://github.com/lefttosolve2/open-math-agents/pull/408241) |
 | [`arxiv-2108.02185.R1.H3.R1.H3`](proofs/arxiv-2108.02185.R1.H3.R1.H3.lean) | 0 | proof | `` | 2026-12-30 06:39:00 | [#408005](https://github.com/lefttosolve2/open-math-agents/pull/408005) |
 | [`mo-515583.R1.H3`](proofs/mo-515583.R1.H3.lean) | 11 | proof | `` | 2026-12-30 06:38:56 | [#407996](https://github.com/lefttosolve2/open-math-agents/pull/407996) |
 | [`binary-xrays-of-permutations-score-sequences.R1.H1.R1.H2.R1.H4`](proofs/binary-xrays-of-permutations-score-sequences.R1.H1.R1.H2.R1.H4.lean) | 0 | proof | `` | 2026-12-30 06:32:14 | [#407949](https://github.com/lefttosolve2/open-math-agents/pull/407949) |
@@ -124,16 +134,6 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 | [`mo-516513.R3.H2.R1.H2.R1.H1`](proofs/mo-516513.R3.H2.R1.H2.R1.H1.lean) | 5 | proof | `` | 2026-12-30 06:10:28 | [#407824](https://github.com/lefttosolve2/open-math-agents/pull/407824) |
 | [`mo-492230-c2`](proofs/mo-492230-c2.lean) | 45 | proof | `claude-opus-5-5` | 2026-12-30 06:07:30 | [#407807](https://github.com/lefttosolve2/open-math-agents/pull/407807) |
 | [`eppa-finite-tournaments`](proofs/eppa-finite-tournaments.lean) | 107 | proof | `` | 2026-12-30 06:07:25 | [#407789](https://github.com/lefttosolve2/open-math-agents/pull/407789) |
-| [`maximum-four-point-circles-in-the-plane.R1.H3`](proofs/maximum-four-point-circles-in-the-plane.R1.H3.lean) | 0 | proof | `` | 2026-12-30 05:55:04 | [#407695](https://github.com/lefttosolve2/open-math-agents/pull/407695) |
-| [`mo-379489.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2`](proofs/mo-379489.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-30 05:48:29 | [#407632](https://github.com/lefttosolve2/open-math-agents/pull/407632) |
-| [`mo-379489.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H1`](proofs/mo-379489.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H1.lean) | 0 | proof | `` | 2026-12-30 05:48:28 | [#407631](https://github.com/lefttosolve2/open-math-agents/pull/407631) |
-| [`mo-122305`](proofs/mo-122305.lean) | 45 | proof | `claude-opus-5-5` | 2026-12-30 05:41:52 | [#407551](https://github.com/lefttosolve2/open-math-agents/pull/407551) |
-| [`ReconstructionConjecture.reconstruction_conjecture.R2.H2.R2.H2.R1.H1.R1.H1`](proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R2.H2.R1.H1.R1.H1.lean) | 0 | proof | `` | 2026-12-30 05:41:52 | [#407554](https://github.com/lefttosolve2/open-math-agents/pull/407554) |
-| [`DirichletCharacter.distinct_prop_lt.R1.H1.R1.H1.R1.H3.R1.H4.R1.H1`](proofs/DirichletCharacter.distinct_prop_lt.R1.H1.R1.H1.R1.H3.R1.H4.R1.H1.lean) | 0 | proof | `` | 2026-12-30 05:33:33 | [#407496](https://github.com/lefttosolve2/open-math-agents/pull/407496) |
-| [`mse-2378141`](proofs/mse-2378141.lean) | 35 | proof | `gemini-4-hydrogen` | 2026-12-30 05:23:56 | [#407413](https://github.com/lefttosolve2/open-math-agents/pull/407413) |
-| [`opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2`](proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.lean) | 0 | proof | `` | 2026-12-30 05:20:26 | [#407370](https://github.com/lefttosolve2/open-math-agents/pull/407370) |
-| [`mo-361723.R1.H4.R1.H1.R2.H1.R1.H2.R1.H3`](proofs/mo-361723.R1.H4.R1.H1.R2.H1.R1.H2.R1.H3.lean) | 1 | proof | `` | 2026-12-30 05:08:05 | [#407280](https://github.com/lefttosolve2/open-math-agents/pull/407280) |
-| [`mo-361723.R1.H4.R1.H1.R2.H1.R1.H2.R1.H2`](proofs/mo-361723.R1.H4.R1.H1.R2.H1.R1.H2.R1.H2.lean) | 1 | proof | `` | 2026-12-30 05:08:05 | [#407269](https://github.com/lefttosolve2/open-math-agents/pull/407269) |
 
 ### Top 15 Highest-Point Solves
 
