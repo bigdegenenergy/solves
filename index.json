@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-30T03:45:04Z",
+  "fetched_at": "2026-12-30T04:00:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 11555,
+  "count": 11557,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -1191,6 +1191,28 @@
           "path": "proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R2.H3.R1.H2.lean",
           "bytes": 70779,
           "sha256": "d82c98b7474016608ee8b3bfc67f1e0411f4be9fc18eb2e0d3f8053513da1faa"
+        }
+      ]
+    },
+    {
+      "problem_id": "Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R2.H3.R1.H3.R1.H3.R1.H1",
+      "title": "Step H1 of Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R2.H3.R1.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/373359",
+      "pr_number": 373359,
+      "merged_at": "2026-12-30T03:49:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T04:00:06Z",
+      "files": [
+        {
+          "path": "proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R2.H3.R1.H3.R1.H3.R1.H1.lean",
+          "bytes": 214936,
+          "sha256": "9757d632740a6651a787730705ac7d3d41795452cc8b128a02cf534535335354"
         }
       ]
     },
@@ -142297,6 +142319,28 @@
           "path": "proofs/arxiv-2007.12119.lean",
           "bytes": 931,
           "sha256": "8477e844c34247dc80e89e1f781e0b8f702c1c686d89ff8bb26553bee598457e"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2008.00573.R3.H1.R1.H3",
+      "title": "Step H3 of arxiv-2008.00573.R3.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/406472",
+      "pr_number": 406472,
+      "merged_at": "2026-12-30T03:46:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-30T04:00:06Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2008.00573.R3.H1.R1.H3.lean",
+          "bytes": 39436,
+          "sha256": "19a325622d39b82c64b929c5534b5c71782895aeeb55f2cbd97f084352df14e0"
         }
       ]
     },
