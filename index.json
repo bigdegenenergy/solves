@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-31T09:45:05Z",
+  "fetched_at": "2026-12-31T10:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 13923,
+  "count": 13998,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -107961,6 +107961,28 @@
       ]
     },
     {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/411492",
+      "pr_number": 411492,
+      "merged_at": "2026-12-30T16:16:54.730799+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean",
+          "bytes": 1088462,
+          "sha256": "bce8ad193d75a965353505bdc90cfdc0a9f8f26cb607ff5e3e5da4024cac0541"
+        }
+      ]
+    },
+    {
       "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
       "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1",
       "polarity": "proof",
@@ -108089,6 +108111,28 @@
           "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H4.lean",
           "bytes": 480604,
           "sha256": "2f28099f01630022f9b4090604322e873930e5269ca1b19f21824db0998de037"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/411468",
+      "pr_number": 411468,
+      "merged_at": "2026-12-30T16:16:59.970919+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean",
+          "bytes": 1718997,
+          "sha256": "5c07455ab30c878ac97a3cf6258efafac8281b947bb45cdef3ce5492c5f8381f"
         }
       ]
     },
@@ -189537,6 +189581,28 @@
       ]
     },
     {
+      "problem_id": "WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H3.R1.H1",
+      "title": "Step H1 of WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311254",
+      "pr_number": 311254,
+      "merged_at": "2026-12-31T08:25:06.434618+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H3.R1.H1.lean",
+          "bytes": 146232,
+          "sha256": "6ab4dfdf6e0307f8627642228e52b74af90395fc65fa633ff4a7ce1060c60b72"
+        }
+      ]
+    },
+    {
       "problem_id": "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H1",
       "title": "Step H1 of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3",
       "polarity": "proof",
@@ -196413,6 +196479,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2506.21383-c2",
+      "title": "On zero-sum subsequences in a finite abelian group of length not exceeding a given number",
+      "polarity": "disproof",
+      "points": 60,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420314",
+      "pr_number": 420314,
+      "merged_at": "2026-12-31T08:25:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2506.21383-c2.lean",
+          "bytes": 4952,
+          "sha256": "e8cd39be759388aaadefa924f427957f96596d98891d7cdbd55e8c17c2f58c4f"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2507.03676.R1.H1",
       "title": "Step H1 of Robustness of the Sauer-Spencer Theorem",
       "polarity": "proof",
@@ -198063,6 +198151,72 @@
       ]
     },
     {
+      "problem_id": "bounded-cfl-inherent-ambiguity-decidable.R1.H1",
+      "title": "Step H1 of Is inherent ambiguity decidable for bounded context-free languages?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419665",
+      "pr_number": 419665,
+      "merged_at": "2026-12-31T04:43:38.034422+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/bounded-cfl-inherent-ambiguity-decidable.R1.H1.lean",
+          "bytes": 170070,
+          "sha256": "27e13aea708aff60cb1f5ff3377e303b805d93d1bbb8a3a94ba0fc75f9b44d24"
+        }
+      ]
+    },
+    {
+      "problem_id": "bounded-cfl-inherent-ambiguity-decidable.R1.H2",
+      "title": "Step H2 of Is inherent ambiguity decidable for bounded context-free languages?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419851",
+      "pr_number": 419851,
+      "merged_at": "2026-12-31T05:36:22.502687+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/bounded-cfl-inherent-ambiguity-decidable.R1.H2.lean",
+          "bytes": 152512,
+          "sha256": "578d4832641496a7a2a321cf05fe8f16d8ec5dd67ffd42a364b8edbfa0d1c2f2"
+        }
+      ]
+    },
+    {
+      "problem_id": "bounded-cfl-inherent-ambiguity-decidable.R1.H4",
+      "title": "Step H4 of Is inherent ambiguity decidable for bounded context-free languages?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419881",
+      "pr_number": 419881,
+      "merged_at": "2026-12-31T05:53:02.429931+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/bounded-cfl-inherent-ambiguity-decidable.R1.H4.lean",
+          "bytes": 45241,
+          "sha256": "2a127f2e1206e4df2b9c934d60e58dab5900f44c10607907b9d85f271604e7bc"
+        }
+      ]
+    },
+    {
       "problem_id": "can-several-blocks-resting-on-a-table-give-a-greater-overhan-p-0049.R3.H2.R1.H1",
       "title": "Step H1 of can-several-blocks-resting-on-a-table-give-a-greater-overhan-p-0049.R3.H2",
       "polarity": "proof",
@@ -198147,6 +198301,28 @@
           "path": "proofs/de-bruijn-minimum-discrepancy.R2.H2.R1.H4.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.lean",
           "bytes": 24140,
           "sha256": "3e0d7bcf73124e1ceb22db61ef01bd8afef25ee5fb716c9d1b1de7efa41597b1"
+        }
+      ]
+    },
+    {
+      "problem_id": "e-coloring-sqrt-delta.R1.H1.R1.H1",
+      "title": "Step H1 of e-coloring-sqrt-delta.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419713",
+      "pr_number": 419713,
+      "merged_at": "2026-12-31T04:57:28.683803+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/e-coloring-sqrt-delta.R1.H1.R1.H1.lean",
+          "bytes": 2999,
+          "sha256": "ec2253d95a211c19f6dc5e5443cf089ad4e98edad43fa09b3841dca49241644c"
         }
       ]
     },
@@ -198497,6 +198673,50 @@
           "path": "proofs/g-dmn-metric-regularity.R1.H1.lean",
           "bytes": 3028,
           "sha256": "609bc1c34a50764e635606b6844f71e4324d2c692a24be4974a16ed15f6e483d"
+        }
+      ]
+    },
+    {
+      "problem_id": "hadwiger-s-conjecture-for-t-7-p-0114.R1.H2.R1.H2",
+      "title": "Step H2 of hadwiger-s-conjecture-for-t-7-p-0114.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420583",
+      "pr_number": 420583,
+      "merged_at": "2026-12-31T10:07:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/hadwiger-s-conjecture-for-t-7-p-0114.R1.H2.R1.H2.lean",
+          "bytes": 416610,
+          "sha256": "36e19a30838252cdb9a548f4ab18975b995854e18a4dac268c560934b124f284"
+        }
+      ]
+    },
+    {
+      "problem_id": "hadwiger-s-conjecture-for-t-7-p-0114.R1.H2.R1.H3",
+      "title": "Step H3 of hadwiger-s-conjecture-for-t-7-p-0114.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420547",
+      "pr_number": 420547,
+      "merged_at": "2026-12-31T09:50:34.96002+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/hadwiger-s-conjecture-for-t-7-p-0114.R1.H2.R1.H3.lean",
+          "bytes": 58054,
+          "sha256": "e4dc92da894b536049ae96026c902fccbb656f85f0426581fb974acc9c30814a"
         }
       ]
     },
@@ -200747,6 +200967,28 @@
           "path": "proofs/mo-117472.lean",
           "bytes": 2909,
           "sha256": "6f0f1d43783c633c9797530b52f3785fb65b5d4b1fd801f74a7692302834aa1e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-117562-c2",
+      "title": "Graph of $S_n$ with respect to transposition",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420327",
+      "pr_number": 420327,
+      "merged_at": "2026-12-31T08:25:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-117562-c2.lean",
+          "bytes": 12704,
+          "sha256": "5fe44b3deaa31d9d7759a450087248f6d1047055b84c9c43347f558006878d33"
         }
       ]
     },
@@ -205329,6 +205571,28 @@
       ]
     },
     {
+      "problem_id": "mo-160530-c2",
+      "title": "Nonextendable partial Hadamard matrices",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420330",
+      "pr_number": 420330,
+      "merged_at": "2026-12-31T08:28:43.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-160530-c2.lean",
+          "bytes": 17532,
+          "sha256": "a38edab5639269555b1c6b1948c224e955a5d88636ef949da271e0ed4b93d130"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-160646",
       "title": "Inverse of Polylogarithm",
       "polarity": "disproof",
@@ -208253,6 +208517,28 @@
       ]
     },
     {
+      "problem_id": "mo-187396-c2",
+      "title": "Does this equation has a closed-form solution for $t$? ($(1-p)\\sum_{i=0}^{n}t^i = p\\sum_{i=0}^{n}(1-t)^i)$)",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420315",
+      "pr_number": 420315,
+      "merged_at": "2026-12-31T08:25:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-187396-c2.lean",
+          "bytes": 10241,
+          "sha256": "dfe5f326c67ba9ea51fc9cf49383cd4b8111934e9c93abcc9f57026d1b3f5e33"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-187429",
       "title": "Can one classify irreducible unitary representations of the Weyl algebra?",
       "polarity": "proof",
@@ -209051,6 +209337,28 @@
           "path": "proofs/mo-194247.lean",
           "bytes": 5055,
           "sha256": "fb28ef115d53f105a3098f36415fad5e9c480469998817b6ec92684d18274e1c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-194409-c2",
+      "title": "Polynomial expressions of roots of unity with integer norm",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419786",
+      "pr_number": 419786,
+      "merged_at": "2026-12-31T05:20:09.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-194409-c2.lean",
+          "bytes": 8042,
+          "sha256": "52002cc4d4d6397dadb0da698847d2496b25b5d5e4a0fc3f0feaa1448836cc50"
         }
       ]
     },
@@ -213061,6 +213369,28 @@
       ]
     },
     {
+      "problem_id": "mo-216351-c2",
+      "title": "Effective Realization of GCD of middle binomials?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419515",
+      "pr_number": 419515,
+      "merged_at": "2026-12-31T04:00:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-216351-c2.lean",
+          "bytes": 5945,
+          "sha256": "16c31984b3c7518711de18dba2e693bfd8736fbb85241493b3fe10b13278b219"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-217425",
       "title": "Homogeneous regular manifolds",
       "polarity": "proof",
@@ -215137,6 +215467,28 @@
       ]
     },
     {
+      "problem_id": "mo-230382-c2",
+      "title": "Optimization on Binomial coefficients",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419620",
+      "pr_number": 419620,
+      "merged_at": "2026-12-31T04:26:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-230382-c2.lean",
+          "bytes": 599,
+          "sha256": "8d87f7b0b05980be9406dee1115ebb5d56a0800277e730fdf1e707414818f712"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-230541",
       "title": "splitting property of etale covering",
       "polarity": "proof",
@@ -215657,6 +216009,28 @@
           "path": "proofs/mo-234091.lean",
           "bytes": 3713,
           "sha256": "33d73c27e29b732f434781329544e9595900f98adc6e6c662ba6001c89dc91d5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-234111-c2",
+      "title": "Eliminating a variable from a two-variable linear recurrence",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419925",
+      "pr_number": 419925,
+      "merged_at": "2026-12-31T06:07:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-234111-c2.lean",
+          "bytes": 3014,
+          "sha256": "ee324eac786900c037eaac308f14caee11933dc89d50d1cdd3bbbeecc5abc8e5"
         }
       ]
     },
@@ -217631,6 +218005,28 @@
       ]
     },
     {
+      "problem_id": "mo-240253-c2",
+      "title": "Generating function for numbers divisible by some primes",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419789",
+      "pr_number": 419789,
+      "merged_at": "2026-12-31T05:22:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-240253-c2.lean",
+          "bytes": 11016,
+          "sha256": "1e92ef3ce5e56490c614aebbb7b61751e25c4efde3c5986f07fc44904a68323b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-240323",
       "title": "Explicit diffeomorphism between an infinite dimensional sphere its product with itself",
       "polarity": "proof",
@@ -219165,6 +219561,28 @@
       ]
     },
     {
+      "problem_id": "mo-244907-c2",
+      "title": "A specific spanning property of a family of vectors",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419792",
+      "pr_number": 419792,
+      "merged_at": "2026-12-31T05:23:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-244907-c2.lean",
+          "bytes": 2365,
+          "sha256": "0ea1a2bd9eeb85a13b2b8d4ce822efbdce85613946f0a4a0e963cf00faba9764"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-245082.R1.H1",
       "title": "Step H1 of Coming up with a represenation for sum of functions in the Fourier algebra",
       "polarity": "proof",
@@ -220033,6 +220451,28 @@
           "path": "proofs/mo-251944.lean",
           "bytes": 37148,
           "sha256": "42f192bf794c11f19458c0c0e33fe9649aa50b90fffb292d3bb8ee7553feae52"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-252088-c2",
+      "title": "The functional equation $f(x) = qx + qxf(x) - f(x^2)$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419545",
+      "pr_number": 419545,
+      "merged_at": "2026-12-31T04:10:29.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-252088-c2.lean",
+          "bytes": 9090,
+          "sha256": "e4e79cb89984b73b8c2c07fa578774b7d5c1ad928acdcfd24c5c9ab7024a2496"
         }
       ]
     },
@@ -221193,6 +221633,28 @@
       ]
     },
     {
+      "problem_id": "mo-258384-c2",
+      "title": "Existence of solution of a variational inequality",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419965",
+      "pr_number": 419965,
+      "merged_at": "2026-12-31T06:17:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-258384-c2.lean",
+          "bytes": 10008,
+          "sha256": "8a9c494bb4154d57e216794af30301149cebced4be393b2a10ca25681d7ea1cc"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-258652",
       "title": "Modern dictionary for \"old\" homological terms",
       "polarity": "proof",
@@ -222237,6 +222699,28 @@
       ]
     },
     {
+      "problem_id": "mo-263535-c2",
+      "title": "Diameter of trivalent graph",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420320",
+      "pr_number": 420320,
+      "merged_at": "2026-12-31T08:25:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-263535-c2.lean",
+          "bytes": 6846,
+          "sha256": "678754beb97ed53c1dd5103be89514b791c35adca72773fdc50450083c7ae13a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-263722",
       "title": "When are free modules on sheaves of sets quasicoherent?",
       "polarity": "disproof",
@@ -222925,6 +223409,28 @@
           "path": "proofs/mo-265852.lean",
           "bytes": 17840,
           "sha256": "a7525ce89c1d5765ea42ca6fb78a37d3e1b50d7ba5895d1531563a3c2694aa67"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-265886-c2",
+      "title": "Is this set empty?",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419962",
+      "pr_number": 419962,
+      "merged_at": "2026-12-31T06:13:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-265886-c2.lean",
+          "bytes": 4889,
+          "sha256": "344fb9b5a469c67dfec19b2236517dac5fe4bc81cf0541d08d1d0fc7488a2055"
         }
       ]
     },
@@ -225015,6 +225521,28 @@
       ]
     },
     {
+      "problem_id": "mo-277808-c2",
+      "title": "Special vertices in chordal graphs",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420328",
+      "pr_number": 420328,
+      "merged_at": "2026-12-31T08:25:02.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-277808-c2.lean",
+          "bytes": 14502,
+          "sha256": "93e0cabd99731b083e2bbe89a25a3e9090b23c5a48e920290dcc2d15c0a0dc30"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-277841",
       "title": "Second-Order Taylor Expansion of Wasserstein Metric and Related Metrics",
       "polarity": "proof",
@@ -227053,6 +227581,28 @@
       ]
     },
     {
+      "problem_id": "mo-285782-c2",
+      "title": "Counting sparse union-closed families",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420308",
+      "pr_number": 420308,
+      "merged_at": "2026-12-31T08:25:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-285782-c2.lean",
+          "bytes": 6596,
+          "sha256": "e0c147d927e12d84d0b126f6de8d01526516daa8800706506dd99e158935a68f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-285967",
       "title": "A general theory of Kan extensions",
       "polarity": "proof",
@@ -228911,6 +229461,28 @@
           "path": "proofs/mo-290597.lean",
           "bytes": 28995,
           "sha256": "82b22aab090f401b60c6fab1fa13fb5a5d366b90e7c0ac92b88160e274a3a26b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-291012-c2",
+      "title": "Cycle index of $S_n \\times S_m$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419799",
+      "pr_number": 419799,
+      "merged_at": "2026-12-31T05:23:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-291012-c2.lean",
+          "bytes": 16175,
+          "sha256": "826fdc740f8cce66f70b1c86ee45ffe5b3941a55869f3d25ebefad184acea557"
         }
       ]
     },
@@ -232529,6 +233101,28 @@
       ]
     },
     {
+      "problem_id": "mo-304151-c2",
+      "title": "Bounding a sum of products of binomial coefficients",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419862",
+      "pr_number": 419862,
+      "merged_at": "2026-12-31T05:43:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-304151-c2.lean",
+          "bytes": 34388,
+          "sha256": "ef406c51969e89d83a6b505abf5967a0c43bfc6c8f38e7c05f991a913aa6421e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-304251.R2.H1",
       "title": "Step H1 of Conjectural nonvanishing of some combinatorial sums (6j symbols)",
       "polarity": "proof",
@@ -234529,6 +235123,28 @@
           "path": "proofs/mo-316102.lean",
           "bytes": 7497,
           "sha256": "fc3fee07820cede6728baaedecc65f6497417c20e5d4627eac9a5132c9908308"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-316142-c2",
+      "title": "A conjectural lower bound for $|\\{\\sum_{k=1}^nka_k:\\ a_1,\\ldots,a_n\\ \\text{are distinct elements of }\\ A\\}|$",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419678",
+      "pr_number": 419678,
+      "merged_at": "2026-12-31T04:43:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-316142-c2.lean",
+          "bytes": 1566,
+          "sha256": "f6e50ba8a30b11efda67d28447dff39a7c5654714e2deeee4d84d9464ddbc25c"
         }
       ]
     },
@@ -242171,6 +242787,28 @@
       ]
     },
     {
+      "problem_id": "mo-356417-c2",
+      "title": "Unique products of integers in fixed-size intervals",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420310",
+      "pr_number": 420310,
+      "merged_at": "2026-12-31T08:25:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-356417-c2.lean",
+          "bytes": 7925,
+          "sha256": "a9e43ad0cb5f0f58bbb87037d386f0c4e14fc28c23d270c5c13289d5d6296cb9"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-356444",
       "title": "Conceptual definition of derived functors allowing for quick proof of comparison theorems for sheaf cohomology",
       "polarity": "proof",
@@ -244485,6 +245123,28 @@
           "path": "proofs/mo-365192.lean",
           "bytes": 5032,
           "sha256": "e1200a84364993ac79b61ffca6fc368642f16480b4fda7f124a8ded75efe30e0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-365299-c2",
+      "title": "Distance of two points in Grassmannian using Pl\u00fccker coordinate",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420321",
+      "pr_number": 420321,
+      "merged_at": "2026-12-31T08:25:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-365299-c2.lean",
+          "bytes": 11774,
+          "sha256": "dc703f0e356bc615429396962ce140f9201d4e399a454f2d7827652a5f018589"
         }
       ]
     },
@@ -249883,6 +250543,28 @@
       ]
     },
     {
+      "problem_id": "mo-379135-c2",
+      "title": "The kronecker symbol and factorization of $n=\\frac{B^N-1}{B-1}$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420316",
+      "pr_number": 420316,
+      "merged_at": "2026-12-31T08:25:02.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-379135-c2.lean",
+          "bytes": 5437,
+          "sha256": "d48b8bd1ef16fe720646f0990a3e321f5323777241b23b4031b9d3d62b3334aa"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-379144",
       "title": "Is the secondary Euler characteristic a categorical trace?",
       "polarity": "proof",
@@ -252741,6 +253423,28 @@
       ]
     },
     {
+      "problem_id": "mo-391321.R1.H2",
+      "title": "Step H2 of Torsion-free subgroups in arbitrary lattices",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420479",
+      "pr_number": 420479,
+      "merged_at": "2026-12-31T09:26:05.809011+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-391321.R1.H2.lean",
+          "bytes": 98263,
+          "sha256": "33fcfd0a06fc20e0cff49ae75cbbf247282ec0e869c5f4ac20e507970da34778"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-391455",
       "title": "Superfluous axioms for ribbon Hopf algebra",
       "polarity": "proof",
@@ -254567,6 +255271,28 @@
           "path": "proofs/mo-402357.lean",
           "bytes": 2964,
           "sha256": "c2ea83e1aec4f76f988463cc33a8f3d8573244e82567e867619d8a7d6f1fa865"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-402428.R1.H1",
+      "title": "Step H1 of Betti numbers of resolutions of homeomorphic singularities",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420442",
+      "pr_number": 420442,
+      "merged_at": "2026-12-31T09:16:06.670291+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-402428.R1.H1.lean",
+          "bytes": 1427907,
+          "sha256": "3dd33bf18d82f295235e3b4a1226a57875c766e7404d4e31420a6b31d17e9982"
         }
       ]
     },
@@ -265345,6 +266071,28 @@
       ]
     },
     {
+      "problem_id": "mo-457010-c2",
+      "title": "Efficiently computing $\\sum_k x^{k^2}$ modulo $p$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419540",
+      "pr_number": 419540,
+      "merged_at": "2026-12-31T04:10:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-457010-c2.lean",
+          "bytes": 3107,
+          "sha256": "770022419c000b5ed8cd12347f7bcf1a8b70dbb922ddd74092bd390a6abd792f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-45742.R1.H1",
       "title": "Step H1 of Are there an infinite number of prime Euclid numbers?",
       "polarity": "proof",
@@ -270999,6 +271747,28 @@
           "path": "proofs/mo-478633.lean",
           "bytes": 15658,
           "sha256": "5da4c889de7c48bb5e66f9372649be30676db0f3a70dc5e38c46cd0c24370620"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-479120-c2",
+      "title": "upper and lower bounds on rowlands sequence",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419613",
+      "pr_number": 419613,
+      "merged_at": "2026-12-31T04:26:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-479120-c2.lean",
+          "bytes": 625,
+          "sha256": "755cd3955d1f40e8167a9a85e11aad0f6b372b77b6f6ebcbb92b686b92d6c471"
         }
       ]
     },
@@ -286601,6 +287371,28 @@
       ]
     },
     {
+      "problem_id": "mo-66478-c2",
+      "title": "Powers of maps on finite sets",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420312",
+      "pr_number": 420312,
+      "merged_at": "2026-12-31T08:25:03.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-66478-c2.lean",
+          "bytes": 7070,
+          "sha256": "ce17a6c428a6dc8d0902d364a39a86b194ed4c21609494844494d0dc56ac6217"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-67051",
       "title": "$Ext$ functor, filtered complexes and spectral sequences",
       "polarity": "proof",
@@ -287165,6 +287957,28 @@
           "path": "proofs/mo-72764.lean",
           "bytes": 6015,
           "sha256": "df3f0e32b52ebffb829537ccd1d5841da7cf7cf938119a252896f8a17ba4c724"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-72801-c2",
+      "title": "What are the eigenvectors of the Lagrange interpolation matrix?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420492",
+      "pr_number": 420492,
+      "merged_at": "2026-12-31T09:32:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-72801-c2.lean",
+          "bytes": 5745,
+          "sha256": "0f56d1160764dc065a8223ef0a9c7fb4bff69404d8c938a005f72489a8be3829"
         }
       ]
     },
@@ -288969,6 +289783,28 @@
       ]
     },
     {
+      "problem_id": "mo-92112-c2",
+      "title": "Vandermonde matrices and general position",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420376",
+      "pr_number": 420376,
+      "merged_at": "2026-12-31T08:43:25.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-92112-c2.lean",
+          "bytes": 10686,
+          "sha256": "c8f16f6ace9641a548460ff1e7cc63b37fdf91ba1484ba34cf6b85b0a3293832"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-92207",
       "title": "Atkin\u2013Lehner operator for GL(3)?",
       "polarity": "proof",
@@ -289439,6 +290275,28 @@
           "path": "proofs/mo-98038.lean",
           "bytes": 3393,
           "sha256": "60df71a12de9f3a7151d425bd283661a90b7f53b0c2dd0684578fd51225777fa"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-98330-c2",
+      "title": "What is the smallest $k$  such that two disjoint sets remain unequal when elements are considered modulo $k$?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420311",
+      "pr_number": 420311,
+      "merged_at": "2026-12-31T08:25:02.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-98330-c2.lean",
+          "bytes": 5394,
+          "sha256": "a2299c031b5c16cb6bb9c625277d9facb2351cc332079f6c8c36390a03335294"
         }
       ]
     },
@@ -295311,6 +296169,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a068073-c2",
+      "title": "A068073: Period 4 sequence [ 1, 2, 3, 2, ...].",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419924",
+      "pr_number": 419924,
+      "merged_at": "2026-12-31T06:07:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a068073-c2.lean",
+          "bytes": 3544,
+          "sha256": "e438b897343de6ef71bfbdb133dedea30fee158c4032633745c59989a12fcbed"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a068307",
       "title": "A068307: From Goldbach problem: number of decompositions of n into a sum of three primes.",
       "polarity": "proof",
@@ -295531,6 +296411,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a091338-c2",
+      "title": "A091338: a(n) = (3/n), where (k/n) is the Kronecker symbol.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419932",
+      "pr_number": 419932,
+      "merged_at": "2026-12-31T06:07:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a091338-c2.lean",
+          "bytes": 2869,
+          "sha256": "f8a67a657c7239981379ee05ab50eeaca881d8d477b6d32939f10e5559abde6f"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a097704",
       "title": "A097704: Terms of A097703 that are not of the form 3*k + 1.",
       "polarity": "proof",
@@ -295571,6 +296473,28 @@
           "path": "proofs/oeis-a101513.lean",
           "bytes": 7801,
           "sha256": "40076ad4e888137aa0559ecad7678be16e87e041e563c6cd3628a95332d8a544"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a107750-c2",
+      "title": "A107750: If n=0 then 0, else smallest number greater than its predecessor and having either more or fewer zeros in its binary representatio",
+      "polarity": "proof",
+      "points": 26,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419604",
+      "pr_number": 419604,
+      "merged_at": "2026-12-31T04:26:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a107750-c2.lean",
+          "bytes": 6393,
+          "sha256": "e5f35b79179f8fa8fbafd1e7cf6e104ef20f28ccfdc787e6052efc5f6433097e"
         }
       ]
     },
@@ -296051,6 +296975,28 @@
           "path": "proofs/oeis-a188541.lean",
           "bytes": 6568,
           "sha256": "1bae78dc1c345707e9357ac1788794f8b4984eedde3b20b0ee6c1c6df53603f8"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a188789-c2",
+      "title": "A188789: Number of 6-step self-avoiding walks on an n X n X n X n 4-cube summed over all starting positions.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419935",
+      "pr_number": 419935,
+      "merged_at": "2026-12-31T06:10:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a188789-c2.lean",
+          "bytes": 6535,
+          "sha256": "ff3de383841861483a7180f62407aaa2bbda7052351e6fe7c20475daa2667c74"
         }
       ]
     },
@@ -296599,6 +297545,50 @@
       ]
     },
     {
+      "problem_id": "oeis-a267186-c2",
+      "title": "A267186: Column 3 of the square array in A267181.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419599",
+      "pr_number": 419599,
+      "merged_at": "2026-12-31T04:23:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a267186-c2.lean",
+          "bytes": 2160,
+          "sha256": "403a0d99fedc60a7c033b8872531f47cb14844e0100d7f770a5d303ebc86ae98"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a267187-c2",
+      "title": "A267187: Column 4 of the square array in A267181.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419598",
+      "pr_number": 419598,
+      "merged_at": "2026-12-31T04:26:30.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a267187-c2.lean",
+          "bytes": 2069,
+          "sha256": "c9482be5b3e9e7214baef637a95e670260601ee5877d7810bc27ad8c3ed0379d"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a267876-c2",
       "title": "A267876: Binary representation of the n-th iteration of the \"Rule 233\" elementary cellular automaton starting with a single ON (black) cell",
       "polarity": "proof",
@@ -296727,6 +297717,28 @@
           "path": "proofs/oeis-a272606.lean",
           "bytes": 59764,
           "sha256": "96a6ba56390d879c0eebd14b2a5b248c1a49940d4cdd31ac9969ee09c8cb9c67"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a273309-c2",
+      "title": "A273309: Number of active (ON, black) cells in n-th stage of growth of two-dimensional cellular automaton defined by \"Rule 641\", based on t",
+      "polarity": "proof",
+      "points": 18,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419893",
+      "pr_number": 419893,
+      "merged_at": "2026-12-31T05:56:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a273309-c2.lean",
+          "bytes": 6897,
+          "sha256": "256c73778b9bb66f3e116b95070d932a3d98d577d00c4f3d1bfab1c072748944"
         }
       ]
     },
@@ -296881,6 +297893,72 @@
       ]
     },
     {
+      "problem_id": "oeis-a279498-c2",
+      "title": "A279498: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419885",
+      "pr_number": 419885,
+      "merged_at": "2026-12-31T05:53:02.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a279498-c2.lean",
+          "bytes": 37200,
+          "sha256": "58e6f272becb0721f87df3f4a001e8c77df06d856cd8003556df64fea640ae6c"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a279499-c2",
+      "title": "A279499: Binary representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419960",
+      "pr_number": 419960,
+      "merged_at": "2026-12-31T06:13:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a279499-c2.lean",
+          "bytes": 37111,
+          "sha256": "de6df615059391a90f3b54253baef73a83999ad73bd5b905aeb7ddc238e3780b"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a279501-c2",
+      "title": "A279501: Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellul",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419959",
+      "pr_number": 419959,
+      "merged_at": "2026-12-31T06:13:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a279501-c2.lean",
+          "bytes": 36783,
+          "sha256": "25eb05285693e5be5bc27652074fd0e7906854293cfcc5acb0f0630fde38f5d9"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a280074.R2.H1",
       "title": "Step H1 of A280074: Numbers k such that Sum{d|k} tau(d) = Sum{d|k+1} tau(d).",
       "polarity": "proof",
@@ -296899,6 +297977,204 @@
           "path": "proofs/oeis-a280074.R2.H1.lean",
           "bytes": 15810,
           "sha256": "b49a69a40a887a5aa0bedb76c451db004736b34a0b4594a670e92526a7126d6f"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a280371-c2",
+      "title": "A280371: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419804",
+      "pr_number": 419804,
+      "merged_at": "2026-12-31T05:26:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a280371-c2.lean",
+          "bytes": 11100,
+          "sha256": "bf73b65af2422f9bda76a2d113c39e2e61fd322aaea52d060c6bd29f19969d36"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a280606-c2",
+      "title": "A280606: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419796",
+      "pr_number": 419796,
+      "merged_at": "2026-12-31T05:23:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a280606-c2.lean",
+          "bytes": 34762,
+          "sha256": "8ae1c59bf1ddea3d0fab82104177d2636d11953652012ad836aabdf656d304a0"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a280607-c2",
+      "title": "A280607: Binary representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419795",
+      "pr_number": 419795,
+      "merged_at": "2026-12-31T05:23:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a280607-c2.lean",
+          "bytes": 14236,
+          "sha256": "876469f3cb2145c60b4d92266792c65232f126572ddad2b3265360b4e3f7e193"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a280608-c2",
+      "title": "A280608: Decimal representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419810",
+      "pr_number": 419810,
+      "merged_at": "2026-12-31T05:26:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a280608-c2.lean",
+          "bytes": 7753,
+          "sha256": "24bc08041e9566e716ef6df9ab233b9a3e6caa1775b90877e6764807cf4989bf"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a282411-c2",
+      "title": "A282411: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419926",
+      "pr_number": 419926,
+      "merged_at": "2026-12-31T06:07:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a282411-c2.lean",
+          "bytes": 31655,
+          "sha256": "5d68a6209bf90cff6cca691cb466c634f6002b054c771eefb4b959fb289dcad3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a282653-c2",
+      "title": "A282653: Binary representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419969",
+      "pr_number": 419969,
+      "merged_at": "2026-12-31T06:23:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a282653-c2.lean",
+          "bytes": 63707,
+          "sha256": "84b38f536d06fcccfd61c233ff4afaac2503a7110667eea86321bbfa63d4f924"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a282654-c2",
+      "title": "A282654: Decimal representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419972",
+      "pr_number": 419972,
+      "merged_at": "2026-12-31T06:26:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a282654-c2.lean",
+          "bytes": 63640,
+          "sha256": "f61bc4e04141b60cece0a960381d675a32edfa23d518c6ff7415fe09b097c621"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a282655-c2",
+      "title": "A282655: Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellul",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419970",
+      "pr_number": 419970,
+      "merged_at": "2026-12-31T06:26:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a282655-c2.lean",
+          "bytes": 63623,
+          "sha256": "ba198e639e1f454767fd4e1d0caabf78e21de5b1b517c71cf0cdbdcd18c265f3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a282871-c2",
+      "title": "A282871: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419803",
+      "pr_number": 419803,
+      "merged_at": "2026-12-31T05:26:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a282871-c2.lean",
+          "bytes": 59088,
+          "sha256": "551a0e37dd06e3825a6165eff14cc50fce4396188b0da105d99d123cda0c49a5"
         }
       ]
     },
@@ -296947,6 +298223,160 @@
       ]
     },
     {
+      "problem_id": "oeis-a283348-c2",
+      "title": "A283348: Binary representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419843",
+      "pr_number": 419843,
+      "merged_at": "2026-12-31T05:32:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a283348-c2.lean",
+          "bytes": 12679,
+          "sha256": "6b4e742eb046cdc8076b3dec58d3b52f263672a28de9ace6769689bc42770dc5"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a283349-c2",
+      "title": "A283349: Decimal representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419806",
+      "pr_number": 419806,
+      "merged_at": "2026-12-31T05:25:32.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a283349-c2.lean",
+          "bytes": 35188,
+          "sha256": "38f41d8f28bdc609cedc1aa59d57ef362f806e9ef92ebc67626da18438ec0385"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a283350-c2",
+      "title": "A283350: Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellul",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419805",
+      "pr_number": 419805,
+      "merged_at": "2026-12-31T05:26:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a283350-c2.lean",
+          "bytes": 34955,
+          "sha256": "92791632ed77d049c1b3f6f29725eeb74d366bfbe78f1638ea40fa66799860a7"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a283355-c2",
+      "title": "A283355: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419814",
+      "pr_number": 419814,
+      "merged_at": "2026-12-31T05:26:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a283355-c2.lean",
+          "bytes": 35619,
+          "sha256": "3562fff5d183672743cd94916bd9c1fabcbab1f8162c9148042aab1c0af3bf5b"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a283356-c2",
+      "title": "A283356: Binary representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419831",
+      "pr_number": 419831,
+      "merged_at": "2026-12-31T05:29:45.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a283356-c2.lean",
+          "bytes": 10532,
+          "sha256": "8cdfd4a6d35e38be92bf2b9e22ec47e4e810dca6bbf851e647aa38a1923d554d"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a283357-c2",
+      "title": "A283357: Decimal representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419809",
+      "pr_number": 419809,
+      "merged_at": "2026-12-31T05:26:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a283357-c2.lean",
+          "bytes": 35462,
+          "sha256": "b2bd6e57030901a0d3594cba51417bae8e7764fc664645850aa4e88909b4a250"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a283358-c2",
+      "title": "A283358: Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellul",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419807",
+      "pr_number": 419807,
+      "merged_at": "2026-12-31T05:26:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a283358-c2.lean",
+          "bytes": 35158,
+          "sha256": "5771b48a741aab60cfd447d41265a7d6abc1eb95a9438d94a9523aa7eab26d5b"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a284516",
       "title": "A284516: Lexicographically earliest sequence of unique numbers such that for each digit \"d\" the gap to the nearest other digit \"d\" is equal",
       "polarity": "proof",
@@ -296965,6 +298395,138 @@
           "path": "proofs/oeis-a284516.lean",
           "bytes": 60079,
           "sha256": "5f592aa9b075685cb196b013fad19a9cdfd5ad1614f30e426d2ee776f06cbe66"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a285643-c2",
+      "title": "A285643: Binary representation of the diagonal from the corner to the origin of the n-th stage of growth of the two-dimensional cellular au",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419828",
+      "pr_number": 419828,
+      "merged_at": "2026-12-31T05:29:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a285643-c2.lean",
+          "bytes": 10818,
+          "sha256": "4cbe9e9c0e44c39800956979c4d046bfae67de855fcb45bb7fab5dd94e8c0903"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a285644-c2",
+      "title": "A285644: Binary representation of the diagonal from the origin to the corner of the n-th stage of growth of the two-dimensional cellular au",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419837",
+      "pr_number": 419837,
+      "merged_at": "2026-12-31T05:29:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a285644-c2.lean",
+          "bytes": 9251,
+          "sha256": "72aae71588d55e625bb7f940e92d50e827d29711a97ab7a68bd0c6d31b75c01b"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a285645-c2",
+      "title": "A285645: Decimal representation of the diagonal from the corner to the origin of the n-th stage of growth of the two-dimensional cellular a",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419841",
+      "pr_number": 419841,
+      "merged_at": "2026-12-31T05:32:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a285645-c2.lean",
+          "bytes": 8496,
+          "sha256": "20f6d5178aeb94680b3b3a25c49b762a922d713ed73330060f1fe4b84c426854"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a285646-c2",
+      "title": "A285646: Decimal representation of the diagonal from the origin to the corner of the n-th stage of growth of the two-dimensional cellular a",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419839",
+      "pr_number": 419839,
+      "merged_at": "2026-12-31T05:32:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a285646-c2.lean",
+          "bytes": 8242,
+          "sha256": "3a97f23215b78a4a6f760531cfebbb97e59a7edd3cffa451fbffe6e86a657a71"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a285834-c2",
+      "title": "A285834: Decimal representation of the diagonal from the corner to the origin of the n-th stage of growth of the two-dimensional cellular a",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419936",
+      "pr_number": 419936,
+      "merged_at": "2026-12-31T06:10:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a285834-c2.lean",
+          "bytes": 33720,
+          "sha256": "9cc28dffc86dde40bcfde2539daa2011bb20f25210ed4c2ade3fa40a4e47e533"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a285835-c2",
+      "title": "A285835: Decimal representation of the diagonal from the origin to the corner of the n-th stage of growth of the two-dimensional cellular a",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419931",
+      "pr_number": 419931,
+      "merged_at": "2026-12-31T06:10:14.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a285835-c2.lean",
+          "bytes": 35588,
+          "sha256": "4cd3d5432aea51b90d4a2088ccf87802b5d40b583c40d39a1c1a133dba140991"
         }
       ]
     },
@@ -297031,6 +298593,28 @@
           "path": "proofs/oeis-a288762-c2.lean",
           "bytes": 21353,
           "sha256": "fbf262cba37ef7e25aa45217db9b26a18e020f4f63ad965dfe6464dc8a446dc3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a288763-c2",
+      "title": "A288763: Decimal representation of the diagonal from the origin to the corner of the n-th stage of growth of the two-dimensional cellular a",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419934",
+      "pr_number": 419934,
+      "merged_at": "2026-12-31T06:10:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a288763-c2.lean",
+          "bytes": 34136,
+          "sha256": "8d1b6e976f8d8d3de807a1b04b29204bb50663c1820ca424c67970a3a824775c"
         }
       ]
     },
@@ -300563,6 +302147,72 @@
           "path": "proofs/pythagorean-triples-that-survive-one-application-of-euler-s-p-0075.R1.H2.R1.H1.lean",
           "bytes": 4771,
           "sha256": "1ebb576be5c7884aeb0a7159013e26b8a2401a9ea2bfebb9f67c31770d129f38"
+        }
+      ]
+    },
+    {
+      "problem_id": "segment-number-three-nontrivial-knots.R1.H1.R1.H2",
+      "title": "Step H2 of segment-number-three-nontrivial-knots.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420550",
+      "pr_number": 420550,
+      "merged_at": "2026-12-31T09:50:40.064019+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/segment-number-three-nontrivial-knots.R1.H1.R1.H2.lean",
+          "bytes": 149584,
+          "sha256": "fdb8c08f70dcc84e17ca2ff96dd1c19554792cee610b00105fe589d80c628e69"
+        }
+      ]
+    },
+    {
+      "problem_id": "segment-number-three-nontrivial-knots.R1.H1.R1.H3.R1.H1",
+      "title": "Step H1 of segment-number-three-nontrivial-knots.R1.H1.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420359",
+      "pr_number": 420359,
+      "merged_at": "2026-12-31T08:43:26.054729+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/segment-number-three-nontrivial-knots.R1.H1.R1.H3.R1.H1.lean",
+          "bytes": 60352,
+          "sha256": "c669624fd27f5e449256bb023b2813fd2c0fa989f053aa7d7db2daca7f76006c"
+        }
+      ]
+    },
+    {
+      "problem_id": "segment-number-three-nontrivial-knots.R1.H2",
+      "title": "Step H2 of Every non-trivial knot has segment number three",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420445",
+      "pr_number": 420445,
+      "merged_at": "2026-12-31T09:12:53.677778+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T10:15:05Z",
+      "files": [
+        {
+          "path": "proofs/segment-number-three-nontrivial-knots.R1.H2.lean",
+          "bytes": 70519,
+          "sha256": "16c06f7070991961b76c62689d2f4a60a7bef6144abef429258a0855a8d29835"
         }
       ]
     },
