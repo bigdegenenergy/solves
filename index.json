@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-31T03:45:04Z",
+  "fetched_at": "2026-12-31T04:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 13897,
+  "count": 13914,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -204111,6 +204111,28 @@
       ]
     },
     {
+      "problem_id": "mo-147431-c2",
+      "title": "A set with not too many integers of the form $\\alpha \\beta^n + r$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419137",
+      "pr_number": 419137,
+      "merged_at": "2026-12-31T02:31:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-147431-c2.lean",
+          "bytes": 11857,
+          "sha256": "0503d4ae7850ff61160bc3e2e3ccee4b5a669f6628beb39e8812d27a198b3339"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-148526",
       "title": "Bounds on dimension of cokernel of $Sym^2(H^0(X,D)) \\to H^0(X,2D)$?",
       "polarity": "proof",
@@ -258127,6 +258149,28 @@
       ]
     },
     {
+      "problem_id": "mo-421790.R1.H2",
+      "title": "Step H2 of For measure-preserving systems, is countable generatability of the invariant $\\sigma$-algebra equivalent to almost all points being periodic?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/417089",
+      "pr_number": 417089,
+      "merged_at": "2026-12-30T22:34:20.898482+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-421790.R1.H2.lean",
+          "bytes": 324,
+          "sha256": "c3c294c08e0c6e5b5d09695c115d4b0b568d88d54ee1bfbfbc836f01d3a20b22"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-421814",
       "title": "Smoothness of Radon transform",
       "polarity": "proof",
@@ -281715,6 +281759,28 @@
       ]
     },
     {
+      "problem_id": "mo-509920-c2",
+      "title": "Partition of Fibonacci decompositions according to Zeckendorf blocks",
+      "polarity": "proof",
+      "points": 31,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/418959",
+      "pr_number": 418959,
+      "merged_at": "2026-12-31T02:02:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-509920-c2.lean",
+          "bytes": 7360,
+          "sha256": "953ba6e02a56224c9ade95b0177b8190d1aa19d49e9ca3c3303884a6a94bdf09"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-509986.R1.H2.R1.H1.R1.H1",
       "title": "Step H1 of mo-509986.R1.H2.R1.H1",
       "polarity": "proof",
@@ -283291,6 +283357,50 @@
       ]
     },
     {
+      "problem_id": "mo-514660.R1.H3",
+      "title": "Step H3 of On Kohnen's version of the Shimura lift",
+      "polarity": "proof",
+      "points": 11,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/417713",
+      "pr_number": 417713,
+      "merged_at": "2026-12-30T23:48:35.87698+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-514660.R1.H3.lean",
+          "bytes": 3159,
+          "sha256": "6966273d2197c7a06c0cc1af13cd85d44aacdcfe5690cbcaa202cf12191aade4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-514660.R1.H4",
+      "title": "Step H4 of On Kohnen's version of the Shimura lift",
+      "polarity": "proof",
+      "points": 11,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/418117",
+      "pr_number": 418117,
+      "merged_at": "2026-12-31T00:48:11.064811+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-514660.R1.H4.lean",
+          "bytes": 8514,
+          "sha256": "2b096856d9d27ab83a898f58ad0ce85dc7dd68ab767521e1c9627f331a9013e5"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-514678.R1.H1.R2.H2.R1.H1",
       "title": "Step H1 of mo-514678.R1.H1.R2.H2",
       "polarity": "proof",
@@ -284671,6 +284781,28 @@
           "path": "proofs/mo-515272.R1.H1.lean",
           "bytes": 2403,
           "sha256": "9c52f6e479fb83eccee3ede7259396d8a800c96676edc6eba4f1f0aeb5929945"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-515349.R1.H1.R1.H1",
+      "title": "Step H1 of mo-515349.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419371",
+      "pr_number": 419371,
+      "merged_at": "2026-12-31T03:20:27.631738+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-515349.R1.H1.R1.H1.lean",
+          "bytes": 101072,
+          "sha256": "c648802a46ab3d937996a27576e245ece0c6705966c592e134269236c5cff7df"
         }
       ]
     },
@@ -287525,6 +287657,28 @@
           "path": "proofs/mo-81523.lean",
           "bytes": 13812,
           "sha256": "a48ef2eccd904e3951532a207ded6d423965c78f55f79d7e1739715b7626615a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-81816-c2",
+      "title": "A question on divisibility of a product of primes",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419121",
+      "pr_number": 419121,
+      "merged_at": "2026-12-31T02:28:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-81816-c2.lean",
+          "bytes": 5383,
+          "sha256": "781f82025e72800f3c2cf52c1f0013435964b82a83a7fef02e72f4e181f940f2"
         }
       ]
     },
@@ -294893,6 +295047,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a059837-c2",
+      "title": "A059837: Diagonal T(s,s) of triangle A059836.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419109",
+      "pr_number": 419109,
+      "merged_at": "2026-12-31T02:25:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a059837-c2.lean",
+          "bytes": 2726,
+          "sha256": "e0afaa379e479ed4863e0d4ad6365932909b2f428783609da4130a7620e0a4af"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a062964.R3.H1",
       "title": "Step H1 of A062964: Pi in hexadecimal.",
       "polarity": "proof",
@@ -294955,6 +295131,94 @@
           "path": "proofs/oeis-a068307.lean",
           "bytes": 5260,
           "sha256": "4023645a2816d44a7789df542f06e1383fd3f37960d8908c92c888920f711a91"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a071281-c2",
+      "title": "A071281: Numerators of Peirce sequence of order 3.",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419127",
+      "pr_number": 419127,
+      "merged_at": "2026-12-31T02:31:13.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a071281-c2.lean",
+          "bytes": 4291,
+          "sha256": "e2eb6f2da093a4266f31f1963de1753bbd7a07487d71a9f22620871f1d8cd762"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a071283-c2",
+      "title": "A071283: Numerators of Peirce sequence of order 4.",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419139",
+      "pr_number": 419139,
+      "merged_at": "2026-12-31T02:31:12.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a071283-c2.lean",
+          "bytes": 4236,
+          "sha256": "cc4afd15ab37cb1f006c1eecb2968df1ef03ee64c0d478fa0d3860f53f8fb5ea"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a071285-c2",
+      "title": "A071285: Numerators of Peirce sequence of order 5.",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419123",
+      "pr_number": 419123,
+      "merged_at": "2026-12-31T02:28:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a071285-c2.lean",
+          "bytes": 14085,
+          "sha256": "e99050d49eb8c3f9446517f64c2b384fa6364a413daa48d3938bbec84f3f6013"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a071287-c2",
+      "title": "A071287: Numerators of Peirce sequence of order 6.",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419129",
+      "pr_number": 419129,
+      "merged_at": "2026-12-31T02:28:05.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a071287-c2.lean",
+          "bytes": 6596,
+          "sha256": "55dcd630334b160f86d96a8bf42c70b1f886a408b16ed17d47ffd931f70ad7e9"
         }
       ]
     },
@@ -295723,6 +295987,50 @@
       ]
     },
     {
+      "problem_id": "oeis-a210376-c2",
+      "title": "A210376: Number of 2 X 2 matrices with all terms in {0,1,...,n} and (sum of terms) = n + 4.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/418753",
+      "pr_number": 418753,
+      "merged_at": "2026-12-31T01:53:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a210376-c2.lean",
+          "bytes": 6323,
+          "sha256": "9c88d1e679c82b0b6200f0348457b8c7edcbe024d22a8b61bffa12146987d7a6"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a210377-c2",
+      "title": "A210377: Number of 2 X 2 matrices with all terms in {0,1,...,n} and (sum of terms) = n + 5.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/418752",
+      "pr_number": 418752,
+      "merged_at": "2026-12-31T01:53:18.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a210377-c2.lean",
+          "bytes": 6770,
+          "sha256": "7dd3b2f2cda77dad7b084803b86a28d356a9cfe90561ba692fcca8d6f41f6ff5"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a225913",
       "title": "A225913: Composite numbers coprime to 6 such that A179382(n) = A000265(n-1), the odd part of n-1.",
       "polarity": "proof",
@@ -296393,6 +296701,50 @@
           "path": "proofs/oeis-a280074.R2.H1.lean",
           "bytes": 15810,
           "sha256": "b49a69a40a887a5aa0bedb76c451db004736b34a0b4594a670e92526a7126d6f"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a282915-c2",
+      "title": "A282915: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/418972",
+      "pr_number": 418972,
+      "merged_at": "2026-12-31T02:05:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a282915-c2.lean",
+          "bytes": 12275,
+          "sha256": "c61b36596d250918a315b53724d2104045f6a58283397d976b0ea9b8ecaf0f44"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a282916-c2",
+      "title": "A282916: Binary representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellula",
+      "polarity": "proof",
+      "points": 20,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/418973",
+      "pr_number": 418973,
+      "merged_at": "2026-12-31T02:05:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a282916-c2.lean",
+          "bytes": 11151,
+          "sha256": "ee5e4759330697b8feb3487752b2dd9f8baa54cc83308f3fef09c643a49c72c9"
         }
       ]
     },
@@ -297419,6 +297771,28 @@
           "path": "proofs/oeis-a372975-c2.lean",
           "bytes": 11952,
           "sha256": "f26170273f28b726be9cc083b19e273ec9b966007cc1913495a9c807ee8824e3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a373163-c2",
+      "title": "A373163: a(n) = numerator of Sum_{k>=0} cos(2k*Pi/3)/n^k.",
+      "polarity": "disproof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/419122",
+      "pr_number": 419122,
+      "merged_at": "2026-12-31T02:28:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T04:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a373163-c2.lean",
+          "bytes": 3356,
+          "sha256": "5f36a89ae93c2a65a07ea0c848b0274f21e5f55bc5ade08c4465b07663cbd299"
         }
       ]
     },
