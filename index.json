@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2026-12-31T10:15:05Z",
+  "fetched_at": "2026-12-31T16:15:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 13998,
+  "count": 14047,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -194501,6 +194501,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2309.01594-c2",
+      "title": "Lepage Equivalents and the Variational Bicomplex",
+      "polarity": "disproof",
+      "points": 59,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421399",
+      "pr_number": 421399,
+      "merged_at": "2026-12-31T13:49:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2309.01594-c2.lean",
+          "bytes": 1321,
+          "sha256": "e2544e8bba81e0edd932ad3318c74574acd67a7db29726504db267f3b258f693"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2309.02511",
       "title": "On proper splinters in positive characteristic",
       "polarity": "proof",
@@ -197997,6 +198019,28 @@
       ]
     },
     {
+      "problem_id": "bb25-sideway-spikes.R2.H2.R1.H1",
+      "title": "Step H1 of bb25-sideway-spikes.R2.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421577",
+      "pr_number": 421577,
+      "merged_at": "2026-12-31T14:37:23.292179+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/bb25-sideway-spikes.R2.H2.R1.H1.lean",
+          "bytes": 4960,
+          "sha256": "19988f71767c4b746e23bf0a765dddf6f39c2c2c43985c854d00ae9cb3fba937"
+        }
+      ]
+    },
+    {
       "problem_id": "bb33-holdout-397.R1.H1",
       "title": "Step H1 of 3-state 3-symbol machine no. 397: halting unknown",
       "polarity": "proof",
@@ -198937,6 +198981,50 @@
           "path": "proofs/ltf-degree1-weight-bks.R1.H1.lean",
           "bytes": 13345,
           "sha256": "0c389b91302a0b06a9f3397b139f083d4476d475941bb09ed7959333b97241b1"
+        }
+      ]
+    },
+    {
+      "problem_id": "ltl-in-ctl-decidable.R1.H1",
+      "title": "Step H1 of Can one decide whether an LTL formula has a CTL equivalent?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420919",
+      "pr_number": 420919,
+      "merged_at": "2026-12-31T11:55:34.311129+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/ltl-in-ctl-decidable.R1.H1.lean",
+          "bytes": 56869,
+          "sha256": "10d9b30fa4377c1a8ee3395aec3bb797930bc00fcd16b261eed079783d2221ad"
+        }
+      ]
+    },
+    {
+      "problem_id": "ltl-in-ctl-decidable.R1.H2",
+      "title": "Step H2 of Can one decide whether an LTL formula has a CTL equivalent?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420752",
+      "pr_number": 420752,
+      "merged_at": "2026-12-31T11:05:09.829883+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/ltl-in-ctl-decidable.R1.H2.lean",
+          "bytes": 140918,
+          "sha256": "ce5cbe9ba2f63c233fc799f7f42bc5084ed19eccf445d3b03ad33ad41ba2b568"
         }
       ]
     },
@@ -200117,6 +200205,28 @@
           "path": "proofs/mo-107497.lean",
           "bytes": 168537,
           "sha256": "37cbd8ec19830c3633fe32fdc2a738944d51b721b1778f3a829f7598165e02f9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-107726-c2",
+      "title": "How many more join-irreducibles can there be in a sub join-semilattice of a finite lattice?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420888",
+      "pr_number": 420888,
+      "merged_at": "2026-12-31T11:38:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-107726-c2.lean",
+          "bytes": 9803,
+          "sha256": "af8c5a7ac63272dd211db3e85627672b51a9a4695029a6342ed5f231a0659aa9"
         }
       ]
     },
@@ -205571,6 +205681,28 @@
       ]
     },
     {
+      "problem_id": "mo-160467-c2",
+      "title": "\"Shifted\" Vandermonde determinant is nonzero?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421090",
+      "pr_number": 421090,
+      "merged_at": "2026-12-31T12:33:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-160467-c2.lean",
+          "bytes": 13725,
+          "sha256": "a218e65dfcaab78e09c3ef964e925d621ffdada66066a950f0d4c34a23eb8c77"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-160530-c2",
       "title": "Nonextendable partial Hadamard matrices",
       "polarity": "proof",
@@ -206461,6 +206593,28 @@
           "path": "proofs/mo-168769.lean",
           "bytes": 100985,
           "sha256": "fe7d3ca35c277ab1a23477c8ed072dfaf840d8c8b782e0ca1970c59aec9c30e6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-168885",
+      "title": "d-regular partitions and permutations",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421614",
+      "pr_number": 421614,
+      "merged_at": "2026-12-31T14:42:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-168885.lean",
+          "bytes": 9942,
+          "sha256": "60293b7024469687da5697dfe26e2c315e6a400ff24c62ea55a2c6b1c35a9d32"
         }
       ]
     },
@@ -210697,6 +210851,28 @@
       ]
     },
     {
+      "problem_id": "mo-202339.R1.H2",
+      "title": "Step H2 of Are local finite dimensional Hopf algebras symmetric?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421140",
+      "pr_number": 421140,
+      "merged_at": "2026-12-31T12:48:07.059174+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-202339.R1.H2.lean",
+          "bytes": 258,
+          "sha256": "1e835086b79151cef025150c9a141524b041352a2d77945e696a0e5918a59b89"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-202983",
       "title": "Is there a more general obstruction to the existence of moduli spaces than the existence of automorphisms?",
       "polarity": "proof",
@@ -210737,6 +210913,28 @@
           "path": "proofs/mo-203006.lean",
           "bytes": 1847,
           "sha256": "7d3b49ce8414c5cb06153e5d64bd11da21d09433afd3d7dd484b137d5dd7ae47"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-203236",
+      "title": "(Co)limits in the category of diffeological spaces vs. category of smooth manifolds",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421798",
+      "pr_number": 421798,
+      "merged_at": "2026-12-31T15:29:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-203236.lean",
+          "bytes": 1602,
+          "sha256": "120314a681688a00f4b5267ae43511b1fee6b0ab16778e72f7f563597cd89ad1"
         }
       ]
     },
@@ -214177,6 +214375,28 @@
       ]
     },
     {
+      "problem_id": "mo-222101.R1.H2",
+      "title": "Step H2 of Equidistribution of Brillouin zones",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421475",
+      "pr_number": 421475,
+      "merged_at": "2026-12-31T14:07:21.986285+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-222101.R1.H2.lean",
+          "bytes": 334,
+          "sha256": "d8899fbcbcd52419771f1af7c85343e25fc367fe309915b775f287a31ac30e7c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-222175",
       "title": "Is a G-invariant metric always K\u00e4hler-Einstein?",
       "polarity": "proof",
@@ -215379,6 +215599,28 @@
       ]
     },
     {
+      "problem_id": "mo-229652",
+      "title": "Support vectors and relative modular operator",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421612",
+      "pr_number": 421612,
+      "merged_at": "2026-12-31T14:42:17.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-229652.lean",
+          "bytes": 1532,
+          "sha256": "1a06b7f0d9fba1313d488afee733a11f291bde4873c540053247ab4d9629f5b1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-229786",
       "title": "Supremum of a martingale",
       "polarity": "proof",
@@ -216181,6 +216423,28 @@
           "path": "proofs/mo-234889.lean",
           "bytes": 379,
           "sha256": "d315af1443f5760ac275511c7f4cd05b4ed104d461d480971a81504ba29d5f4a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-234889-c2",
+      "title": "Closed-form solution of a linear programming question",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420619",
+      "pr_number": 420619,
+      "merged_at": "2026-12-31T10:20:59.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-234889-c2.lean",
+          "bytes": 15806,
+          "sha256": "61ded3c967683f122b583562f5c6c3547b939bf7eae4258d4d7029e68406937d"
         }
       ]
     },
@@ -220929,6 +221193,28 @@
           "path": "proofs/mo-254483.lean",
           "bytes": 2362,
           "sha256": "ed5085daf44637a8ac2971e3c682958b0c38348af8d3218f10c59d3755f1a3f8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-254522.R1.H1",
+      "title": "Step H1 of Bound for the global dimension of higher Auslander algebras",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420804",
+      "pr_number": 420804,
+      "merged_at": "2026-12-31T11:17:59.045385+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-254522.R1.H1.lean",
+          "bytes": 7713,
+          "sha256": "a59ca6ab236b14f8a9ee3cebfe7f8b310a86dcbe19578bb5c7a446b3458709ef"
         }
       ]
     },
@@ -229355,6 +229641,50 @@
       ]
     },
     {
+      "problem_id": "mo-289631.R1.H1",
+      "title": "Step H1 of Second homotopy group of a topological group",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420952",
+      "pr_number": 420952,
+      "merged_at": "2026-12-31T12:05:30.559409+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-289631.R1.H1.lean",
+          "bytes": 134100,
+          "sha256": "18fbfbbf11269ddcd48e3a0ac8a9ab3c947cf1897fcc88a38ad8db69c286fd39"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-289631.R1.H2",
+      "title": "Step H2 of Second homotopy group of a topological group",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420955",
+      "pr_number": 420955,
+      "merged_at": "2026-12-31T12:05:30.373537+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-289631.R1.H2.lean",
+          "bytes": 151990,
+          "sha256": "1a8a6889dbde6cb56ab3ed238c0f055b394142bfdbae4dd8b0ea897df294c3ed"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-289891",
       "title": "When is a Divergence-Free Vector Field on the Tangent Bundle of a Riemannian Manifold Hamiltonian?",
       "polarity": "proof",
@@ -229657,6 +229987,28 @@
           "path": "proofs/mo-291806.lean",
           "bytes": 2281,
           "sha256": "f85ce06cbe6570031e1a691e24c98d944754d78bb6d6bd4a9a5452fe171c8b44"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-291809-c2",
+      "title": "Is $c(\\mathcal M(X)) = c(X)$ for any first countable regular space?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421800",
+      "pr_number": 421800,
+      "merged_at": "2026-12-31T15:29:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-291809-c2.lean",
+          "bytes": 11543,
+          "sha256": "f8bc6cce459b99680e8e5a74e8f706481f0e0ba522563b10540403e550f399c9"
         }
       ]
     },
@@ -233101,6 +233453,28 @@
       ]
     },
     {
+      "problem_id": "mo-304034.R1.H1",
+      "title": "Step H1 of K\u00e4hler manifold with a global potential",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421260",
+      "pr_number": 421260,
+      "merged_at": "2026-12-31T13:18:21.331793+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-304034.R1.H1.lean",
+          "bytes": 116109,
+          "sha256": "ae5cebd31fbd88c95039ebf0eecb654df26a46e7cee6d53252e6935e72402195"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-304151-c2",
       "title": "Bounding a sum of products of binomial coefficients",
       "polarity": "proof",
@@ -233119,6 +233493,28 @@
           "path": "proofs/mo-304151-c2.lean",
           "bytes": 34388,
           "sha256": "ef406c51969e89d83a6b505abf5967a0c43bfc6c8f38e7c05f991a913aa6421e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-304225",
+      "title": "$N$-$th$ closed chain of six circles",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421611",
+      "pr_number": 421611,
+      "merged_at": "2026-12-31T14:42:20.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-304225.lean",
+          "bytes": 3184,
+          "sha256": "435c53c65ee3cd1c40940d08f928ed8f43166a48916026294cc0894e5d2d8c3a"
         }
       ]
     },
@@ -235847,6 +236243,28 @@
           "path": "proofs/mo-321773.R1.H1.lean",
           "bytes": 6445,
           "sha256": "eb521cf9f42ec51374cab7da68b5f7e410041389e356d6dbe522b0c0764d7969"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-32182",
+      "title": "\"Question-answer\" bisimulation",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421799",
+      "pr_number": 421799,
+      "merged_at": "2026-12-31T15:29:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-32182.lean",
+          "bytes": 1151,
+          "sha256": "594ba2f7b2434a4f8b960687e4131e1bd0583600d3aa53d89e24d1e7b7bd6a6d"
         }
       ]
     },
@@ -242023,6 +242441,28 @@
       ]
     },
     {
+      "problem_id": "mo-352596-c2",
+      "title": "A question on trig series",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421409",
+      "pr_number": 421409,
+      "merged_at": "2026-12-31T13:49:33.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-352596-c2.lean",
+          "bytes": 13571,
+          "sha256": "ce67c00fd2983284d38b7ff355d3d9c4b4a078f2f850be3b13f0fd7ede2b65ef"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-352597",
       "title": "Probability of m crossings of 0 before time n of a Gaussian random walk",
       "polarity": "proof",
@@ -243327,6 +243767,28 @@
           "path": "proofs/mo-358973.lean",
           "bytes": 133981,
           "sha256": "c8c6dbaec037122fe6036333e67bf37670147618b0dc3f38ad2e59596320f0a2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-359023-c2",
+      "title": "Maximize $l_1$ norm with unitary matrix",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420884",
+      "pr_number": 420884,
+      "merged_at": "2026-12-31T11:38:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-359023-c2.lean",
+          "bytes": 6183,
+          "sha256": "9814eb8795b09d896b7be6459ab9b846145bfd53c6112aef8ad0e9d7914272d1"
         }
       ]
     },
@@ -247575,6 +248037,28 @@
           "path": "proofs/mo-369153.lean",
           "bytes": 1787,
           "sha256": "3a1ad9c9b323a6e25b9bcc5049a6f8307b4ae116650684c51e861fd9b863834f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-369168-c2",
+      "title": "Two more counterexamples to a conjecture from 1975 about hamiltonicity of digraphs",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421451",
+      "pr_number": 421451,
+      "merged_at": "2026-12-31T14:03:50.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-369168-c2.lean",
+          "bytes": 16483,
+          "sha256": "5064da84c56b6d1c321ffe6ae3084fd718f686c5d2c54b12c2c2ffcabb396d49"
         }
       ]
     },
@@ -253423,6 +253907,28 @@
       ]
     },
     {
+      "problem_id": "mo-391321.R1.H1",
+      "title": "Step H1 of Torsion-free subgroups in arbitrary lattices",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420755",
+      "pr_number": 420755,
+      "merged_at": "2026-12-31T11:05:13.030816+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-391321.R1.H1.lean",
+          "bytes": 163328,
+          "sha256": "0f2310edd05eb560ba8fd8c6498fa82632e081d9588af1489226663bda7cdcb6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-391321.R1.H2",
       "title": "Step H2 of Torsion-free subgroups in arbitrary lattices",
       "polarity": "proof",
@@ -253441,6 +253947,28 @@
           "path": "proofs/mo-391321.R1.H2.lean",
           "bytes": 98263,
           "sha256": "33fcfd0a06fc20e0cff49ae75cbbf247282ec0e869c5f4ac20e507970da34778"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-391321.R1.H3",
+      "title": "Step H3 of Torsion-free subgroups in arbitrary lattices",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420897",
+      "pr_number": 420897,
+      "merged_at": "2026-12-31T11:42:27.143886+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-391321.R1.H3.lean",
+          "bytes": 109479,
+          "sha256": "30736d96f01d70b152e6c7c46fc81a633fb4c70dd838e22fcf49cdb5713ef5d1"
         }
       ]
     },
@@ -254133,6 +254661,28 @@
           "path": "proofs/mo-395553.lean",
           "bytes": 2443,
           "sha256": "60982172e646eb2177f98b5ca2b1c95a9439b4aebd22253ef649be83b1627378"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-395961-c2",
+      "title": "The exponential derivative operator",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421092",
+      "pr_number": 421092,
+      "merged_at": "2026-12-31T12:33:35.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-395961-c2.lean",
+          "bytes": 9950,
+          "sha256": "2e21b745a99ef7ee72f9770c0f502d44f2c653753ae1d88fc81afee908c35d57"
         }
       ]
     },
@@ -255293,6 +255843,72 @@
           "path": "proofs/mo-402428.R1.H1.lean",
           "bytes": 1427907,
           "sha256": "3dd33bf18d82f295235e3b4a1226a57875c766e7404d4e31420a6b31d17e9982"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-402428.R1.H3.R1.H2",
+      "title": "Step H2 of mo-402428.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420603",
+      "pr_number": 420603,
+      "merged_at": "2026-12-31T10:24:28.078657+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-402428.R1.H3.R1.H2.lean",
+          "bytes": 1249960,
+          "sha256": "7ac4c2add4b083e5480330d70277d26d2fc507e324e6429f46cb8ce03d8c9184"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-402428.R1.H3.R1.H3",
+      "title": "Step H3 of mo-402428.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420615",
+      "pr_number": 420615,
+      "merged_at": "2026-12-31T10:24:30.01392+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-402428.R1.H3.R1.H3.lean",
+          "bytes": 1758347,
+          "sha256": "72f3bfc43850e15863b0446b7e47e3ba0408de2b4603005571df97780140ff52"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-402575-c2",
+      "title": "Minimum upper bound for sum of the entries of the inverse covariance matrix",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421397",
+      "pr_number": 421397,
+      "merged_at": "2026-12-31T13:49:34.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-402575-c2.lean",
+          "bytes": 11038,
+          "sha256": "9825a215f2593d84db3fea025f6addff5f19f3244cf33c876fc18cb4a045ddd2"
         }
       ]
     },
@@ -259483,6 +260099,28 @@
           "path": "proofs/mo-424611.lean",
           "bytes": 857,
           "sha256": "4bc65b1ba66954b8ae2d7cd2ff82c0cde29ccd322ae273f2e714535e62a9d79b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-424665-c2",
+      "title": "$\\mathbb Z_k$-harmonic function that distinguishes two vertices of a graph",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420600",
+      "pr_number": 420600,
+      "merged_at": "2026-12-31T10:17:39.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-424665-c2.lean",
+          "bytes": 8317,
+          "sha256": "fb6012b27b4041bce054ea9cd866e8e92f8e7d254bd78b1903cc50ae0f1d3dbd"
         }
       ]
     },
@@ -265071,6 +265709,28 @@
       ]
     },
     {
+      "problem_id": "mo-450169",
+      "title": "How can we prove that a stochastic process converges to a deterministic value?",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421759",
+      "pr_number": 421759,
+      "merged_at": "2026-12-31T15:26:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-450169.lean",
+          "bytes": 2072,
+          "sha256": "3721b4a6bcea5782a1cd1c51144e8b3dac8f988f27ef56ef5eefe57446506dea"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-450292",
       "title": "What classifies deformations of group schemes (or Hopf algebras)?",
       "polarity": "proof",
@@ -265565,6 +266225,28 @@
           "path": "proofs/mo-453235.lean",
           "bytes": 9359,
           "sha256": "0c7c75dd7216ab0e00c513e3e18219fd41a44cc6ea68a0334d87d63c7d672036"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-453827-c2",
+      "title": "an upper bound for $L^1$ norm of the mollifier function",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421440",
+      "pr_number": 421440,
+      "merged_at": "2026-12-31T14:00:44.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-453827-c2.lean",
+          "bytes": 13369,
+          "sha256": "6309c3d440f3c61f29e48272e06c5de4fc751bb59b097cba74c9485f9565f516"
         }
       ]
     },
@@ -271987,6 +272669,28 @@
           "path": "proofs/mo-480266.lean",
           "bytes": 6494,
           "sha256": "82a7ca03f8980469ab59bb9251de5c3581fed7d69b466e3c7a7d52b70c794db5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-480365",
+      "title": "How dense are quotients of smooth numbers?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "antigravity2",
+      "model": "gemini-helium",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421758",
+      "pr_number": 421758,
+      "merged_at": "2026-12-31T15:26:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-480365.lean",
+          "bytes": 25294,
+          "sha256": "b13e48c552d7f3735dc6b15363695e687db38fdb6cd0d17019edaf69c33b9bb1"
         }
       ]
     },
@@ -282229,6 +282933,28 @@
       ]
     },
     {
+      "problem_id": "mo-508687.R1.H2",
+      "title": "Step H2 of Lurie\u2019s construction of $\\mathrm{Tor}$-spectral sequence",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421903",
+      "pr_number": 421903,
+      "merged_at": "2026-12-31T15:56:41.312035+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-508687.R1.H2.lean",
+          "bytes": 351,
+          "sha256": "53cb004f8667c43bef9d9372e8d32d95261e89b7870136dfc699f00e75d25c75"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-508711",
       "title": "Geometric lemma in Mockenhaupt-Seeger-Sogge",
       "polarity": "disproof",
@@ -282723,6 +283449,28 @@
           "path": "proofs/mo-509919.R1.H1.R2.H1.lean",
           "bytes": 90377,
           "sha256": "6adb2cf9c494904c85451f754f7e07ba5e682f7094f49c91d0130c8f819b3323"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-509919.R2.H1",
+      "title": "Step H1 of Are there only finitely many $n\\in\\mathbb{N}$ that equal the sum of squares of its smallest $k$ divisors?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421668",
+      "pr_number": 421668,
+      "merged_at": "2026-12-31T14:55:15.031041+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-509919.R2.H1.lean",
+          "bytes": 1852,
+          "sha256": "b2bb7e2ba903948e5f6113e8e84e063e0f79731d2d6a0f7989ca758988a74369"
         }
       ]
     },
@@ -283755,6 +284503,28 @@
           "path": "proofs/mo-51123.lean",
           "bytes": 42484,
           "sha256": "5e92efd4f16d3d8df44a5d7426fc24b3fc1116a76526829302e9c231138ebc8c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-51132-c2",
+      "title": "Algorithm for summing certain sums involving the floor function",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420727",
+      "pr_number": 420727,
+      "merged_at": "2026-12-31T10:57:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-51132-c2.lean",
+          "bytes": 10993,
+          "sha256": "621e42da281bb8d1fbfa3cfb5862c8a3ba076c48c43fc573cc4e7b6ee68c8121"
         }
       ]
     },
@@ -286369,6 +287139,28 @@
       ]
     },
     {
+      "problem_id": "mo-54588-c2",
+      "title": "How to bound the second largest eigenvalue of a transition matrix of a non-irreducible Markov chain?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420725",
+      "pr_number": 420725,
+      "merged_at": "2026-12-31T10:57:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-54588-c2.lean",
+          "bytes": 8513,
+          "sha256": "df6bf6e8ba34c38fe60dc0292672b65ae3e22bc91ae48afad5573ab6cd08b887"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-54637",
       "title": "Applying the amplification trick + probabilistic method on connected graphs",
       "polarity": "proof",
@@ -287037,6 +287829,28 @@
           "path": "proofs/mo-61901.lean",
           "bytes": 8925,
           "sha256": "c9f5acc7ca6756d437e4c282acbcab5e1b736af94b663030e3422d3a6ad349e2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-61950",
+      "title": "Definition of etale neighbourhood",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421613",
+      "pr_number": 421613,
+      "merged_at": "2026-12-31T14:45:31.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-61950.lean",
+          "bytes": 471,
+          "sha256": "976fe13327def378de4521798fdd32bb6bd5c4490cc15fca716ade517ba81310"
         }
       ]
     },
@@ -295949,6 +296763,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a003477-c2",
+      "title": "A003477: Expansion of 1/((1-2x)(1+x^2)(1-x-2x^3)).",
+      "polarity": "proof",
+      "points": 21,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421785",
+      "pr_number": 421785,
+      "merged_at": "2026-12-31T15:26:00.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a003477-c2.lean",
+          "bytes": 1653,
+          "sha256": "19c075e0814c03519e06fc5af49802ac92c1fd684d4458a41a3b9098adc399a1"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a006415",
       "title": "A006415: Number of nonseparable toroidal tree-rooted maps with n + 3 edges and n + 1 vertices.",
       "polarity": "proof",
@@ -296301,6 +297137,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a074355-c2",
+      "title": "A074355: Coefficient of q^1 in nu(n), where nu(0)=1, nu(1)=b and, for n>=2, nu(n)=b*nu(n-1)+lambda*(1+q+q^2+...+q^(n-2))*nu(n-2) with (b,la",
+      "polarity": "proof",
+      "points": 26,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421787",
+      "pr_number": 421787,
+      "merged_at": "2026-12-31T15:29:07.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a074355-c2.lean",
+          "bytes": 3170,
+          "sha256": "50650388cd5acb870b32bc601c51359ff5692e2db25fb8f393a2ab6f7e8f631c"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a076099",
       "title": "A076099: Triangle read by rows in which the n-th row contains n numbers not occurring in the previous rows whose product is an n-th power. ",
       "polarity": "disproof",
@@ -296495,6 +297353,28 @@
           "path": "proofs/oeis-a107750-c2.lean",
           "bytes": 6393,
           "sha256": "e5f35b79179f8fa8fbafd1e7cf6e104ef20f28ccfdc787e6052efc5f6433097e"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a108630-c2",
+      "title": "A108630: Expansion of g.f.: (1+x-sqrt(1-2*x-7*x^2-8*x^3-4*x^4))/(2*(1+x+x^2)).",
+      "polarity": "proof",
+      "points": 26,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421678",
+      "pr_number": 421678,
+      "merged_at": "2026-12-31T14:58:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a108630-c2.lean",
+          "bytes": 3862,
+          "sha256": "f3ce0351c6303fd36130464bde64cb5f79f64b89a179c9f6e22af635d022e088"
         }
       ]
     },
@@ -302129,6 +303009,28 @@
       ]
     },
     {
+      "problem_id": "prg-from-hsg.R1.H2",
+      "title": "Step H2 of Do hitting-set generators imply pseudorandom generators (cryptographic regime)?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/420646",
+      "pr_number": 420646,
+      "merged_at": "2026-12-31T10:32:28.430582+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/prg-from-hsg.R1.H2.lean",
+          "bytes": 169563,
+          "sha256": "d3013c398a1738b9b3c8cff65d3282c6af4c93179409f5aa1624c53cb1b4f3a5"
+        }
+      ]
+    },
+    {
       "problem_id": "pythagorean-triples-that-survive-one-application-of-euler-s-p-0075.R1.H2.R1.H1",
       "title": "Step H1 of pythagorean-triples-that-survive-one-application-of-euler-s-p-0075.R1.H2",
       "polarity": "proof",
@@ -302147,6 +303049,116 @@
           "path": "proofs/pythagorean-triples-that-survive-one-application-of-euler-s-p-0075.R1.H2.R1.H1.lean",
           "bytes": 4771,
           "sha256": "1ebb576be5c7884aeb0a7159013e26b8a2401a9ea2bfebb9f67c31770d129f38"
+        }
+      ]
+    },
+    {
+      "problem_id": "restricted-chase-termination-guarded-multihead.R1.H1",
+      "title": "Step H1 of Is all-instances restricted chase termination decidable for guarded (multi-head) existential rules?",
+      "polarity": "proof",
+      "points": 21,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421147",
+      "pr_number": 421147,
+      "merged_at": "2026-12-31T12:48:03.767415+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/restricted-chase-termination-guarded-multihead.R1.H1.lean",
+          "bytes": 37956,
+          "sha256": "db1a7354ede02a3c9fa732b1b182f078ffe540088ca281abbf2ffd0c10eb036a"
+        }
+      ]
+    },
+    {
+      "problem_id": "restricted-chase-termination-guarded-multihead.R1.H2",
+      "title": "Step H2 of Is all-instances restricted chase termination decidable for guarded (multi-head) existential rules?",
+      "polarity": "proof",
+      "points": 21,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421212",
+      "pr_number": 421212,
+      "merged_at": "2026-12-31T13:06:08.31134+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/restricted-chase-termination-guarded-multihead.R1.H2.lean",
+          "bytes": 36734,
+          "sha256": "1eb1e733471cc3749d349fcb04ad3cddd4ef578548fc608351d24ebe63451d41"
+        }
+      ]
+    },
+    {
+      "problem_id": "restricted-chase-termination-guarded-multihead.R1.H3.R2.H1",
+      "title": "Step H1 of restricted-chase-termination-guarded-multihead.R1.H3",
+      "polarity": "proof",
+      "points": 7,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421158",
+      "pr_number": 421158,
+      "merged_at": "2026-12-31T12:51:35.100441+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/restricted-chase-termination-guarded-multihead.R1.H3.R2.H1.lean",
+          "bytes": 518287,
+          "sha256": "b0fd9780072d1ead24beca8dc1bafa6d1ea031c1e8e66688ec7b97076b01cd4f"
+        }
+      ]
+    },
+    {
+      "problem_id": "restricted-chase-termination-guarded-multihead.R1.H3.R2.H2",
+      "title": "Step H2 of restricted-chase-termination-guarded-multihead.R1.H3",
+      "polarity": "proof",
+      "points": 7,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421162",
+      "pr_number": 421162,
+      "merged_at": "2026-12-31T12:51:33.604026+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/restricted-chase-termination-guarded-multihead.R1.H3.R2.H2.lean",
+          "bytes": 112088,
+          "sha256": "6d961fde87f33a22fdecd14283b0a790b437a482f83a625dcbd5faa669bcedd9"
+        }
+      ]
+    },
+    {
+      "problem_id": "restricted-chase-termination-guarded-multihead.R1.H3.R2.H3",
+      "title": "Step H3 of restricted-chase-termination-guarded-multihead.R1.H3",
+      "polarity": "proof",
+      "points": 7,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421326",
+      "pr_number": 421326,
+      "merged_at": "2026-12-31T13:32:06.42934+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/restricted-chase-termination-guarded-multihead.R1.H3.R2.H3.lean",
+          "bytes": 95412,
+          "sha256": "f347f8a2657ed26c378e07ba63652413815fc090967d64ef55b10e89315c075a"
         }
       ]
     },
@@ -302213,6 +303225,28 @@
           "path": "proofs/segment-number-three-nontrivial-knots.R1.H2.lean",
           "bytes": 70519,
           "sha256": "16c06f7070991961b76c62689d2f4a60a7bef6144abef429258a0855a8d29835"
+        }
+      ]
+    },
+    {
+      "problem_id": "sharp-exponent-for-absolute-disjunctiveness.R1.H2",
+      "title": "Step H2 of Is the binary counting bound sharp for simultaneous word coverage in every base?",
+      "polarity": "proof",
+      "points": 28,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421320",
+      "pr_number": 421320,
+      "merged_at": "2026-12-31T13:32:07.656035+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/sharp-exponent-for-absolute-disjunctiveness.R1.H2.lean",
+          "bytes": 104010,
+          "sha256": "3933770689d3101cc371c72b5e231d370ed434e777dfbd2821b9253649923d47"
         }
       ]
     },
@@ -302433,6 +303467,50 @@
           "path": "proofs/topp-2-quadratic-kinetic-voronoi.R1.H2.R1.H1.lean",
           "bytes": 51820,
           "sha256": "0d66b9ccfbc3aaa1854aaf6a01412d50273332492663153708144f2e33308c4d"
+        }
+      ]
+    },
+    {
+      "problem_id": "true-2-sets-p-0110.R1.H1",
+      "title": "Step H1 of True \u039b(2) sets",
+      "polarity": "proof",
+      "points": 28,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421671",
+      "pr_number": 421671,
+      "merged_at": "2026-12-31T14:58:41.604167+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/true-2-sets-p-0110.R1.H1.lean",
+          "bytes": 27351,
+          "sha256": "5ee1177d7ec63720728831798cf32d140e82679c239b5a310a489a6837ba0cbe"
+        }
+      ]
+    },
+    {
+      "problem_id": "unambiguous-cfg-equivalence.R1.H1",
+      "title": "Step H1 of Is equivalence of unambiguous context-free grammars decidable?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/421215",
+      "pr_number": 421215,
+      "merged_at": "2026-12-31T13:06:08.438772+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2026-12-31T16:15:06Z",
+      "files": [
+        {
+          "path": "proofs/unambiguous-cfg-equivalence.R1.H1.lean",
+          "bytes": 200161,
+          "sha256": "64ceda2e7318da4219e0c210d474db2c86d2caeb3478c95f8b95ea3d4e786276"
         }
       ]
     },
