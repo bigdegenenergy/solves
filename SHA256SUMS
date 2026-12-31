@@ -6167,6 +6167,7 @@
 7299e77ba8519f43cb1749e043f46290ea0ba63103bd98831f20792b6d7a71c2  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H4.R1.H2.R1.H2.R1.H1.R1.H2.lean
 72a4690e5831350800b1a9e8e1e9b0bd6fb109d50ea6dbb8cbaa56c01432ef60  proofs/mo-303540.lean
 72a680f91caf3720f069e62245de33da0c8f7f41eeb5d56a052b2a383d2f7e87  proofs/mo-498509.lean
+72a83771862d2dca154fe9739c20f55f3ee39371bb7558392ccb798afaad39ed  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H1.R1.H2.R1.H4.R1.H1.R1.H1.lean
 72b35fa2c33fdb8d7e553418697f11309e0c77cce56ac883f730778a912ad6ae  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.R1.H1.lean
 72b418c445a4bd073e4b43757d42a32bd6ec1edd68a199052039dcab8e18b0c0  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1.lean
 72b6f07b7c14808535d388ae6b7f58efd3af0aed3cd9da8cae20673c206c308c  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H4.R1.H2.R1.H1.R1.H4.lean
