@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T06:15:05Z",
+  "fetched_at": "2027-01-01T06:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14188,
+  "count": 14191,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -250165,6 +250165,50 @@
       ]
     },
     {
+      "problem_id": "mo-370516.R1.H2.R1.H1",
+      "title": "Step H1 of mo-370516.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426804",
+      "pr_number": 426804,
+      "merged_at": "2027-01-01T06:28:43.166931+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-370516.R1.H2.R1.H1.lean",
+          "bytes": 9899,
+          "sha256": "77bc08dcc325f6ef19c4a3cddeff8b89cfc25e30b335d4f2a68f7563fc15ef40"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-370516.R1.H2.R1.H2",
+      "title": "Step H2 of mo-370516.R1.H2",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426814",
+      "pr_number": 426814,
+      "merged_at": "2027-01-01T06:28:47.122331+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-370516.R1.H2.R1.H2.lean",
+          "bytes": 118026,
+          "sha256": "01f111cef876eac79766436ac92f00050d7408d3b64c51f32f9b9e108eb500e7"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-370535",
       "title": "When is an algebra derived indecomposable?",
       "polarity": "proof",
@@ -299421,6 +299465,28 @@
           "path": "proofs/oeis-a076099.lean",
           "bytes": 1043,
           "sha256": "240702035aa7315a4ece23bf6dfd37ff39e64e2d5133873354765850b660c772"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a077026-c2",
+      "title": "A077026: a(n) = Sum_{k=1..n} floor(n/k + 1)-floor(n/k + 1/2).",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426831",
+      "pr_number": 426831,
+      "merged_at": "2027-01-01T06:28:44.452058+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a077026-c2.lean",
+          "bytes": 3641,
+          "sha256": "8a0ebc5d6eac01934ea0e0388a329cc4baff8547c634783e0342b7d6cd937c51"
         }
       ]
     },
