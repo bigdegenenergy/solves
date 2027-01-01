@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T16:15:03Z",
+  "fetched_at": "2027-01-01T18:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14211,
+  "count": 14212,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -239635,6 +239635,28 @@
           "path": "proofs/mo-329982.lean",
           "bytes": 8221,
           "sha256": "e0d0ba7034391664e0785c246a067f9118dbf4a5f3ce64df9d49331d1e2e2a20"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-330084.R1.H1",
+      "title": "Step H1 of Countably compact non-compact perfect spaces",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/430794",
+      "pr_number": 430794,
+      "merged_at": "2027-01-01T17:38:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T18:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-330084.R1.H1.lean",
+          "bytes": 12747,
+          "sha256": "3f2b56b363573b8bffc29832cb6a264bb9aa90f7c8ac71b13b0987515f94c92e"
         }
       ]
     },
