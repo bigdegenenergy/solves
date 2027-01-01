@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T12:00:04Z",
+  "fetched_at": "2027-01-01T13:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14201,
+  "count": 14203,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -44333,6 +44333,28 @@
           "path": "proofs/Erdos1162.erdos_1162.variants.roney_dougal_tracey.R2.H2.R1.H2.R1.H1.lean",
           "bytes": 153467,
           "sha256": "ff843d3568db72d86bd17a89e03750d4a7bced36f8db422b2bedd149ed904dd0"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos1168.erdos_1168",
+      "title": "Erd\u0151s Problem 1168.",
+      "polarity": "proof",
+      "points": 57,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/429178",
+      "pr_number": 429178,
+      "merged_at": "2027-01-01T12:45:55.683477+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos1168.erdos_1168.lean",
+          "bytes": 198764,
+          "sha256": "6e8c9032041af270368f512d2722c094f446ce981c89a6618f5af25d25f4ddc2"
         }
       ]
     },
@@ -198565,6 +198587,28 @@
           "path": "proofs/erdos-1172.R2.H1.lean",
           "bytes": 17106,
           "sha256": "a25cf35c73f9b638e12daae86569547be09009c4acf926de7e73ed1ddf4c2884"
+        }
+      ]
+    },
+    {
+      "problem_id": "erdos-1218",
+      "title": "Erd\u0151s Problem 1218",
+      "polarity": "proof",
+      "points": 60,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/429175",
+      "pr_number": 429175,
+      "merged_at": "2027-01-01T12:45:56.430069+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T13:00:04Z",
+      "files": [
+        {
+          "path": "proofs/erdos-1218.lean",
+          "bytes": 98891,
+          "sha256": "b85528ccf686a97327a43d1762bf8573b6188571b7b68bdc175b9557d8085557"
         }
       ]
     },
