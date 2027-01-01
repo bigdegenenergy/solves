@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T23:30:05Z",
+  "fetched_at": "2027-01-01T23:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14227,
+  "count": 14229,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -244063,6 +244063,28 @@
       ]
     },
     {
+      "problem_id": "mo-348209-c2",
+      "title": "Characterisation of algebras with Euler trivial modules",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432561",
+      "pr_number": 432561,
+      "merged_at": "2027-01-01T23:37:04.393028+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T23:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-348209-c2.lean",
+          "bytes": 92418,
+          "sha256": "1e518eb0d48d28355123383438b3a69a9867d5548ccec934c68e579e1cc1f5d3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-348277",
       "title": "Does every locally convex space with a Schauder basis have the approximation property?",
       "polarity": "proof",
@@ -301809,6 +301831,28 @@
           "path": "proofs/oeis-a246919-c2.lean",
           "bytes": 8807,
           "sha256": "7611a8f47dd6b9f9f01e55e563923980179dcb053deead77b0e64ef687576dd1"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a247000-c2",
+      "title": "A247000: Maximal number of palindromes in a circular binary word of length n.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432562",
+      "pr_number": 432562,
+      "merged_at": "2027-01-01T23:37:05.449843+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T23:45:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a247000-c2.lean",
+          "bytes": 243972,
+          "sha256": "e808332fb37440e387d589462951ee34ba1c2e0ae1f17f504a885bd965bd940a"
         }
       ]
     },
