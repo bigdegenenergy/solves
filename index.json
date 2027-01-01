@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T20:00:05Z",
+  "fetched_at": "2027-01-01T20:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14215,
+  "count": 14216,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -305249,6 +305249,28 @@
           "path": "proofs/opg-oriented-trees-in-n-chromatic-digraphs.R2.H1.lean",
           "bytes": 14762,
           "sha256": "042632b1aba6371f899a77f6491cf32bc5db7ec8adf0abed7ff379e297c02186"
+        }
+      ]
+    },
+    {
+      "problem_id": "opg-seymours-r-graph-conjecture",
+      "title": "Seymour's r-graph conjecture",
+      "polarity": "proof",
+      "points": 6,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/250152",
+      "pr_number": 250152,
+      "merged_at": "2026-12-27T06:54:05.342724+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T20:15:05Z",
+      "files": [
+        {
+          "path": "proofs/opg-seymours-r-graph-conjecture.lean",
+          "bytes": 1045763,
+          "sha256": "f517cb7c5a5a8a69491a7e48197df2961e90e039563fdf5e8813a253233feb0b"
         }
       ]
     },

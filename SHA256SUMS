@@ -13610,6 +13610,7 @@ f50d5aba3067c255439a5797ce2df12972fd2746cbbfd6fbdf4a7c370b8513c0  proofs/Green14
 f50e027eab87a406a1c86f0750b6c5bbd85b7ef35b616861a0069c0c09254f9c  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H1.R1.H4.R1.H3.lean
 f510df841fd876c581f4cfae461f9350e42fe8037a67a852e6a0c7a9a2d87d02  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.lean
 f5123ca7968abe63b1a93184427d216f12dc8ad516bac9b7742808822510490d  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H1.lean
+f517cb7c5a5a8a69491a7e48197df2961e90e039563fdf5e8813a253233feb0b  proofs/opg-seymours-r-graph-conjecture.lean
 f5262a6ce8a51af14f94bc94c01998778cf00ff1f4f711dbd1a5b33e254ce98f  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.lean
 f52c1bb6bf2d62c8fa84953fa0e1f429e786522da36b5e779caa974f7611ee02  proofs/Green14.W_3_17.R3.H2.R1.H1.R1.H4.R1.H4.R1.H2.R1.H4.R1.H2.R1.H2.lean
 f52d729bb7066a1a2038f0d4f5095737a5e02e7d8e773ef6bb496b861848ab69  proofs/RamanujanTau.ramanujan_petersson.R1.H2.R1.H2.R1.H2.R1.H2.lean
