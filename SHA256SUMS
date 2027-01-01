@@ -5991,6 +5991,7 @@
 6c74f5127e9be7c332fe71bfa12ca065eac56779e24b8bc3456fd97332f4a7f1  proofs/Arxiv.0805.3777.isGenericRank_of_le_critical.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.lean
 6c7ed081e7d210115cfc905f97d396ae86a76bb598156b126192e88978616d5a  proofs/EllipticCurveRank.RatEllipticCurve._08375_le_density_rank_zero_one.R1.H2.R2.H2.lean
 6c8532eef23aaef5b82799644b4f8d3f6ea8666c10a956c6f6ac2cd7c951f57b  proofs/mo-452255.lean
+6c8e37f058ac6cc83451a956aaa007e35ce34dd2e112412fe81e6abfacd9a81d  proofs/arxiv-1808.07923-c2.lean
 6ca53c5c19b5938bcfcae1e1233c64482b8df0301ee61e8125ab0227db41e0f5  proofs/Green14.W_3_16.R2.H3.R2.H2.R1.H1.R1.H2.R1.H3.R1.H3.R1.H1.lean
 6ca6b61918a8d470d95d8bee4d154c13f5485ea0d10d12d4ff91247a350fe25c  proofs/mse-1595838.R1.H2.R1.H2.R1.H2.R2.H2.R1.H3.R1.H1.lean
 6cafd1e62f11bee2c341301b060e64874af79335c2667ea1516697ee7ad40e3a  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H3.R1.H1.R1.H2.R1.H4.R1.H4.R1.H1.R1.H2.lean
@@ -9648,6 +9649,7 @@ ae0e82a70644219e68d901b930c5c815b23082831a16eb3d61faeed2d4ead18c  proofs/Erdos19
 ae15860cfd2f5ccc0082a2221e184ecfc308fd1f21cf2b6585a53b50f5a7c677  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1.R1.H4.R1.H4.R1.H4.lean
 ae19eb2a9f42939cbb68bbf99c2f2deab12d4af0bc757c8c380b9475570b0dc2  proofs/mo-292417.lean
 ae1cf26988b6d5a84c0f16fe15441f3619565115ad08b72b77fdf655d091f4f6  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H4.R1.H3.R1.H2.R1.H4.lean
+ae2213ee7a1929fa15754be5227626ab51a2f6fefb71f050a4a53bc580049749  proofs/oeis-a253687-c2.lean
 ae23557c865bb93b9b6f0dd05fdd0383619f6e24ac48ff84ad5985b1990cbaa1  proofs/mo-234811.lean
 ae2ce620d305ad0cd3616505452b29290507ea72de8220d9dd6076dc6ccd75bb  proofs/mo-352704.lean
 ae3302d01b3715d3560c9b1d46919b75a424cbda6d21e9e3f18fe750352d47a7  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H4.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H4.lean
