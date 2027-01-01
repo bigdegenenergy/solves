@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T08:15:04Z",
+  "fetched_at": "2027-01-01T09:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14192,
+  "count": 14194,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -250227,6 +250227,50 @@
           "path": "proofs/mo-370516.R1.H2.R1.H2.lean",
           "bytes": 118026,
           "sha256": "01f111cef876eac79766436ac92f00050d7408d3b64c51f32f9b9e108eb500e7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-370516.R1.H2.R1.H3.R1.H1",
+      "title": "Step H1 of mo-370516.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/427814",
+      "pr_number": 427814,
+      "merged_at": "2027-01-01T08:57:33.17133+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T09:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-370516.R1.H2.R1.H3.R1.H1.lean",
+          "bytes": 118489,
+          "sha256": "9cab9d8eb15bd8d87bad5f61b8ae8f29905af3acae1097553230ac6dbdb9565c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-370516.R1.H2.R1.H3.R1.H2",
+      "title": "Step H2 of mo-370516.R1.H2.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/427816",
+      "pr_number": 427816,
+      "merged_at": "2027-01-01T09:00:35.086678+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T09:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-370516.R1.H2.R1.H3.R1.H2.lean",
+          "bytes": 115033,
+          "sha256": "95fcafabfe47577c93c49540e93a8d582684e8c0acea9fdfa44139beadf29d3d"
         }
       ]
     },
