@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T21:45:05Z",
+  "fetched_at": "2027-01-01T22:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14220,
+  "count": 14223,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -191231,6 +191231,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1905.00721-c2",
+      "title": "On some average properties of convex mosaics",
+      "polarity": "disproof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432096",
+      "pr_number": 432096,
+      "merged_at": "2027-01-01T22:06:24.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T22:15:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1905.00721-c2.lean",
+          "bytes": 48362,
+          "sha256": "bc0dca6a40540f573bc01891893b90a5834dadc53379ba84fb210148177f06fd"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1905.11390",
       "title": "Towards the full classification of exceptional scattered polynomials",
       "polarity": "proof",
@@ -197161,6 +197183,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2511.16335-c2",
+      "title": "Zero forcing propagation time intervals and graphs with fixed propagation time",
+      "polarity": "disproof",
+      "points": 40,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432154",
+      "pr_number": 432154,
+      "merged_at": "2027-01-01T22:11:27.905118+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T22:15:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2511.16335-c2.lean",
+          "bytes": 16791,
+          "sha256": "c887195265099626a7554ce7989697c2d1d360a7cc2b247f2d08fd8a70e5e0d2"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2511.21014",
       "title": "Stated Skeins and DAHAs",
       "polarity": "proof",
@@ -198081,6 +198125,28 @@
           "path": "proofs/arxiv-2609.15591.R1.H2.R2.H3.lean",
           "bytes": 9555,
           "sha256": "86cf46e6dc7a9a2ca57091aa144ecf90c6562e6851ce9947f6571a5819ba331f"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2610.10894-c2",
+      "title": "Splitting fields of complex hyperbolic groups: matrix extraction, Hermitian descent, and spectral fields",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432155",
+      "pr_number": 432155,
+      "merged_at": "2027-01-01T22:11:26.628824+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T22:15:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2610.10894-c2.lean",
+          "bytes": 3233,
+          "sha256": "eb752d00f8a0a741e013de9e0458c06a6403777ac09aa80462f9e541170ea9bd"
         }
       ]
     },
