@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T05:30:05Z",
+  "fetched_at": "2027-01-01T06:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14178,
+  "count": 14188,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -228751,6 +228751,28 @@
       ]
     },
     {
+      "problem_id": "mo-283633-c2",
+      "title": "Is there a bimonad on the category of sets that is exact?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426547",
+      "pr_number": 426547,
+      "merged_at": "2027-01-01T05:47:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-283633-c2.lean",
+          "bytes": 6610,
+          "sha256": "91d6f2c07b7756595a17430c70e210d901930628f1192b0b04aa4d88f9e08a63"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-283655",
       "title": "A Well-Known Splitting of a Fundamental Group of a Polygon of Groups",
       "polarity": "proof",
@@ -229467,6 +229489,28 @@
           "path": "proofs/mo-286234.lean",
           "bytes": 2121,
           "sha256": "44f0e117100b6926f576ad024b34c753b94aa134089b0465317d5749cc920179"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-286423-c2",
+      "title": "Cubic analogue of a quadratic norm result",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426561",
+      "pr_number": 426561,
+      "merged_at": "2027-01-01T05:51:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-286423-c2.lean",
+          "bytes": 7793,
+          "sha256": "4778b11ba16d64e6ed12cae990a9f96989f75b08089fd68d45e92c52aafe2af4"
         }
       ]
     },
@@ -234579,6 +234623,28 @@
           "path": "proofs/mo-301594.lean",
           "bytes": 637,
           "sha256": "a625dd9c074c5787378ddd602ee4863b2959da67d4b73cdf8fbe310fba5f313d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-301691-c2",
+      "title": "Algebraic version of unilateral shift",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426560",
+      "pr_number": 426560,
+      "merged_at": "2027-01-01T05:51:11.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-301691-c2.lean",
+          "bytes": 9740,
+          "sha256": "99ffdbbbd23555848430b7346f6fc058907c43e70faca3424041ae1f7aea157c"
         }
       ]
     },
@@ -299381,6 +299447,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a087324-c2",
+      "title": "A087324: Numbers n such that n and its 9's complement both have the same prime signature.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426542",
+      "pr_number": 426542,
+      "merged_at": "2027-01-01T05:47:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a087324-c2.lean",
+          "bytes": 4891,
+          "sha256": "2d1be6e410c2cb2f88b0cc2a5c60f279d47f2b32b49557041646675d38249350"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a087481",
       "title": "A087481: Number of polynomials of the form x^n +- x^(n-1) +- x^(n-2) +- ... +- 1 irreducible over the integers.",
       "polarity": "proof",
@@ -300453,6 +300541,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a207872-c2",
+      "title": "A207872: Denominator of Z(n,1/2), where Z(n,x) is the n-th Zeckendorf polynomial.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426544",
+      "pr_number": 426544,
+      "merged_at": "2027-01-01T05:47:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a207872-c2.lean",
+          "bytes": 6498,
+          "sha256": "103b8cf1f69b9e3fd2be9776b78d81f17dd8dac4e222a06766def2eb35af8aa0"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a210376-c2",
       "title": "A210376: Number of 2 X 2 matrices with all terms in {0,1,...,n} and (sum of terms) = n + 4.",
       "polarity": "proof",
@@ -301323,6 +301433,28 @@
           "path": "proofs/oeis-a275122.lean",
           "bytes": 656,
           "sha256": "a0e3d6648a2c1e5ba9cf4e0c81a4a939e3af6a258753a734b87fbc2ede2b9b0b"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a275482-c2",
+      "title": "A275482: The sum of the last digit of a(n) and the first digit of a(n+1) is a divisor of a(n) and a(n+1) concatenated.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426551",
+      "pr_number": 426551,
+      "merged_at": "2027-01-01T05:51:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a275482-c2.lean",
+          "bytes": 9599,
+          "sha256": "f5bd34c0bbecfaa8a31ee62dd1f7e46697204363d9c34db5524bef4cf306c0ec"
         }
       ]
     },
@@ -302205,6 +302337,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a288925-c2",
+      "title": "A288925: a(n) = a(n-1) + a(n-2) + 3*a(n-4) - 2*a(n-5) for n >= 5, where a(0) = 2, a(1) = 4, a(2) = 8, a(3) = 13, a(4) = 26.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426540",
+      "pr_number": 426540,
+      "merged_at": "2027-01-01T05:47:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a288925-c2.lean",
+          "bytes": 3266,
+          "sha256": "7ac8c4073b1c387edbe51b8ca02a1f56535bc113d2c791e927845736562dd12f"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a293858",
       "title": "A293858: Let n be even; m = n/2 and p a prime such that p<=m with n-p nonprime. The sequence contains the successive positive maxima of val",
       "polarity": "proof",
@@ -302723,6 +302877,28 @@
           "path": "proofs/oeis-a335080.lean",
           "bytes": 18065,
           "sha256": "ff9a225cebda6dfee6dc6c1f7307da546ba5bb545da6536ecb520194a6eb80cb"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a335756-c2",
+      "title": "A335756: A cup filling problem starting with 2 empty cups of sizes 3 and n, where a(n) is the number of unreachable states (see details in ",
+      "polarity": "proof",
+      "points": 18,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426557",
+      "pr_number": 426557,
+      "merged_at": "2027-01-01T05:51:10.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a335756-c2.lean",
+          "bytes": 8737,
+          "sha256": "1fedb522d84801aa4b7574de9ca08f14f09e3baa6f6d5311bd6524d89d5907a7"
         }
       ]
     },
@@ -303271,6 +303447,50 @@
           "path": "proofs/oeis-a377098-c2.lean",
           "bytes": 207474,
           "sha256": "796b4bf664ff4384b5b86315b8d66e3bfad12378cceb66d8376c194b1d0054aa"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a377115-c2",
+      "title": "A377115: a(n) = coefficient of sqrt(3) in the expansion of (3 + sqrt(2) + sqrt(3))^n.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426549",
+      "pr_number": 426549,
+      "merged_at": "2027-01-01T05:47:57.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a377115-c2.lean",
+          "bytes": 4479,
+          "sha256": "8df901982706b0d7d323738e5f34c870b1fbdce2017745878947810b4675f9aa"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a377118-c2",
+      "title": "A377118: a(n) = coefficient of 2^(1/3) in the expansion of (2^(1/3) + 2^(2/3))^n.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426548",
+      "pr_number": 426548,
+      "merged_at": "2027-01-01T05:47:58.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T06:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a377118-c2.lean",
+          "bytes": 3902,
+          "sha256": "9bd237c53888da1daa0ee1f4ff8078920a9b8c4f085a7d6fcd1da6d45b0c2e63"
         }
       ]
     },
