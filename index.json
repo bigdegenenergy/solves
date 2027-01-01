@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T10:45:04Z",
+  "fetched_at": "2027-01-01T11:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14197,
+  "count": 14199,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -211579,6 +211579,28 @@
       ]
     },
     {
+      "problem_id": "mo-198847-c2",
+      "title": "Neighborly family of coins",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/428494",
+      "pr_number": 428494,
+      "merged_at": "2027-01-01T11:12:34.577126+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T11:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-198847-c2.lean",
+          "bytes": 5895,
+          "sha256": "f71b9615bf5a2f392c58d92c43d97f09c52bd265f08379791f17f8e6b340bca6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-199110",
       "title": "When an elliptic curve is a quotient of $\\mathbb{G}_a$?",
       "polarity": "proof",
@@ -260459,6 +260481,28 @@
           "path": "proofs/mo-413105-c2.lean",
           "bytes": 3835,
           "sha256": "6351ef4d7c0e88a7a8a9dde12fd2f7527fb6af665c869e3c530045d2c757116b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-413403-c2",
+      "title": "Zeros of functions of the form $F(z) = \\int_I g(t-z) f(t) \\, dt$ with $g$ entire and $f \\in L^1(I)$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/428492",
+      "pr_number": 428492,
+      "merged_at": "2027-01-01T11:12:33.746394+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T11:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-413403-c2.lean",
+          "bytes": 6422,
+          "sha256": "01c8ffc6355ed5628566fece3f4e0158a6a7fc4814a8768c22fdf28398f82953"
         }
       ]
     },
