@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T04:30:04Z",
+  "fetched_at": "2027-01-01T05:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14170,
+  "count": 14178,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -198415,6 +198415,50 @@
       ]
     },
     {
+      "problem_id": "e-congest-sssp",
+      "title": "Exact SSSP in \u00d5(\u221an + D) CONGEST rounds",
+      "polarity": "disproof",
+      "points": 65,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426346",
+      "pr_number": 426346,
+      "merged_at": "2027-01-01T05:00:40.400667+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T05:30:05Z",
+      "files": [
+        {
+          "path": "proofs/e-congest-sssp.lean",
+          "bytes": 706573,
+          "sha256": "687484de042ae7e228590373d8d7d7c229809eddafc3e3e2bfdae2f4798841dc"
+        }
+      ]
+    },
+    {
+      "problem_id": "e-stream-reach",
+      "title": "Directed reachability in semi-streaming with polylog passes",
+      "polarity": "disproof",
+      "points": 65,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426300",
+      "pr_number": 426300,
+      "merged_at": "2027-01-01T04:45:53.673725+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T05:30:05Z",
+      "files": [
+        {
+          "path": "proofs/e-stream-reach.lean",
+          "bytes": 699605,
+          "sha256": "cbc90d95f05b7d21a76766def30b9d8d57f29b059bcdbdfe9f1b9c2bf0dbd712"
+        }
+      ]
+    },
+    {
       "problem_id": "eppa-finite-tournaments",
       "title": "Do finite tournaments have the extension property for partial automorphisms (EPPA)?",
       "polarity": "proof",
@@ -237699,6 +237743,28 @@
       ]
     },
     {
+      "problem_id": "mo-320540.R1.H2",
+      "title": "Step H2 of Can semisimple orbits be written $\\exp(\\mathfrak{g})\\cdot x$?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426367",
+      "pr_number": 426367,
+      "merged_at": "2027-01-01T05:07:35.296817+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T05:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-320540.R1.H2.lean",
+          "bytes": 249,
+          "sha256": "7399c308518c946f3b949365177860bbe274c5766e46d3c59994384cd1571c1f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-320766",
       "title": "Is this Related to Tannakian Formalism?",
       "polarity": "proof",
@@ -268797,6 +268863,28 @@
       ]
     },
     {
+      "problem_id": "mo-458321-c2",
+      "title": "Recover unknown vector through shifted argmax queries",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426302",
+      "pr_number": 426302,
+      "merged_at": "2027-01-01T04:45:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T05:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-458321-c2.lean",
+          "bytes": 15248,
+          "sha256": "7c85e23afee81308cca811562fcb1cdba02024be78589ddfcb189e1a924a1bfc"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-458404",
       "title": "Casson's knot invariant",
       "polarity": "proof",
@@ -283973,6 +284061,28 @@
           "path": "proofs/mo-506146-c2.lean",
           "bytes": 4855,
           "sha256": "1c2a5fe5dd9816ef00d22bcbae98d4b9d6195e9467dc81c7380ad2dc963e0101"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-506155-c2",
+      "title": "Non-equivalent norms in the Picard\u2013Lindel\u00f6f fixed-point argument",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426281",
+      "pr_number": 426281,
+      "merged_at": "2027-01-01T04:38:42.433446+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T05:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-506155-c2.lean",
+          "bytes": 30878,
+          "sha256": "ba9996302772a424ea7b3276494143685345e32cb2ffe5b4cb18d766b2246923"
         }
       ]
     },
@@ -299403,6 +299513,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a098301-c2",
+      "title": "A098301: Member r=16 of the family of Chebyshev sequences S_r(n) defined in A092184.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426304",
+      "pr_number": 426304,
+      "merged_at": "2027-01-01T04:45:51.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T05:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a098301-c2.lean",
+          "bytes": 12014,
+          "sha256": "9be0c0ab2c41609345953e084e24a319899b8fa4cb8c55d9b5395491ed63c378"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a100665-c2",
       "title": "A100665: a(n) = round(sqrt(Fibonacci(n))).",
       "polarity": "proof",
@@ -299421,6 +299553,28 @@
           "path": "proofs/oeis-a100665-c2.lean",
           "bytes": 2068,
           "sha256": "db24d7e660f9656df43768079de8d4dc8ab2847704ebf97ab683ac726d262203"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a100682-c2",
+      "title": "A100682: Floor of 4th root of pentatope numbers.",
+      "polarity": "disproof",
+      "points": 26,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426292",
+      "pr_number": 426292,
+      "merged_at": "2027-01-01T04:42:25.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T05:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a100682-c2.lean",
+          "bytes": 1294,
+          "sha256": "206b30953517cfe6360487aef664139940624cb899edb3e1b99eafc1cfbbca57"
         }
       ]
     },
@@ -300863,6 +301017,28 @@
           "path": "proofs/oeis-a261918.lean",
           "bytes": 77829,
           "sha256": "d9c3092b38bfa9c054d8ea5a652bc68aea16b4a7d468a95878ad752598663ff1"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a261957-c2",
+      "title": "A261957: Start with a single equilateral triangle for n=0; for the odd n-th generation add a triangle at each expandable side of the triang",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/426440",
+      "pr_number": 426440,
+      "merged_at": "2027-01-01T05:21:54.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T05:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a261957-c2.lean",
+          "bytes": 3250,
+          "sha256": "2ba8aff6adfbe56ee71704ddc4826a1a43668d98fb04b853c2778d9accbf7b84"
         }
       ]
     },
