@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T09:15:04Z",
+  "fetched_at": "2027-01-01T09:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14194,
+  "count": 14196,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -189603,6 +189603,28 @@
       ]
     },
     {
+      "problem_id": "WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H3.R3.H3.R2.H1.R1.H1",
+      "title": "Step H1 of WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H3.R3.H3.R2.H1",
+      "polarity": "proof",
+      "points": 1,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/311283",
+      "pr_number": 311283,
+      "merged_at": "2027-01-01T09:35:46.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H3.R3.H3.R2.H1.R1.H1.lean",
+          "bytes": 287673,
+          "sha256": "b76c9fa189003f0e98b5c93c6238cf85d4b74e37c8a7227f88c68ddfa0f2b55f"
+        }
+      ]
+    },
+    {
       "problem_id": "WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3.R1.H1",
       "title": "Step H1 of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.R1.H3",
       "polarity": "proof",
@@ -251519,6 +251541,28 @@
           "path": "proofs/mo-374118.lean",
           "bytes": 7536,
           "sha256": "f88b662f9fc2e13227480440e5a2a18cbf5995613e2899f9e252416d8e7a621d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-374371-c2",
+      "title": "Self-duality of cones associated with elementary symmetric polynomials",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/427865",
+      "pr_number": 427865,
+      "merged_at": "2027-01-01T09:09:23.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T09:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-374371-c2.lean",
+          "bytes": 4886,
+          "sha256": "05d0afbdc312e75d8c6c844bd2c0fe6ec1dc29363113f27d5fef24d69818e39e"
         }
       ]
     },

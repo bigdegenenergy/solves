@@ -337,6 +337,7 @@
 05c91c2969b264911729e3c220ca9721268e6f81626744d551fccca9afed2090  proofs/mo-365710.R1.H4.R1.H1.R1.H3.lean
 05ca92fff0dd42d94f25c1c6f777ff2429a856296477e6f04df2b2c3f6de876e  proofs/mo-50672.R1.H2.lean
 05cad0cd06e4c1b1138f1129d73db206b0c9a91c797d014f5e77ef398324e15c  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H4.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.lean
+05d0afbdc312e75d8c6c844bd2c0fe6ec1dc29363113f27d5fef24d69818e39e  proofs/mo-374371-c2.lean
 05d210e6757e1e7145f8d76be2655ff4c797939156a065cc0e36fc4056f3bbb2  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R2.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3.R1.H1.R1.H2.lean
 05d4f93c83909e1c16147ac64a4f0b9fe779701affc98551a946799ce2eb1f3a  proofs/Erdos19.erdos_19.R1.H1.R1.H1.R1.H2.R1.H4.R1.H3.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1.H2.lean
 05d7157ebf52e0d8a11898fffc4fe10c514bf685b74e64f6ac0b1d7fdb8a4f2a  proofs/Erdos1182.erdos_1182.variants.small_values.R1.H1.R2.H3.R1.H2.R1.H1.lean
@@ -10117,6 +10118,7 @@ b75a5c9889669066d252dfb79efc258aa2c77ec4a49c2f3d6a297851d0dffd31  proofs/Arxiv.0
 b7602f6d7dc09dabc478bdd6e59e1e50d94b2d6a0021404f8eb962f0b950f5c6  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H4.R1.H3.R1.H1.R1.H2.lean
 b761ea250e0d7bbfda863ccd08603968c5f037eff3c9ca2b754cfa86acad3572  proofs/mo-385298.lean
 b76ba23581bc77d5f8ea4e82b5cf8d7184be5efde9848ec91780843536d3982b  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.lean
+b76c9fa189003f0e98b5c93c6238cf85d4b74e37c8a7227f88c68ddfa0f2b55f  proofs/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H3.R3.H3.R2.H1.R1.H1.lean
 b776bfc434e12307cc3893a08824c22b53b71611f224acbd680484dc70b5e383  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.lean
 b7794ccfdb2af39f4369f0e1911d518673a8bb1c3fe248f0d44518fe5f2168df  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2.R1.H3.R1.H1.R1.H4.R1.H2.R1.H4.lean
 b779de0b996aaa2d081a348879f54b999e9a432076403e9ee2d29cd9969d8a36  proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R2.H1.R1.H1.R2.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.lean
