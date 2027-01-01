@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-01T18:30:06Z",
+  "fetched_at": "2027-01-01T20:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14214,
+  "count": 14215,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -94647,6 +94647,28 @@
           "path": "proofs/RamanujanTau.ramanujan_petersson.R1.H2.R2.H2.R1.H2.R1.H2.R1.H2.lean",
           "bytes": 111325,
           "sha256": "128cbf1c9dfccde0b23ae99086df109598496bd3e8c950434804b805595b2783"
+        }
+      ]
+    },
+    {
+      "problem_id": "RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1",
+      "title": "Step H1 of RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/308317",
+      "pr_number": 308317,
+      "merged_at": "2026-12-22T12:58:04.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-01T20:00:05Z",
+      "files": [
+        {
+          "path": "proofs/RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.lean",
+          "bytes": 445499,
+          "sha256": "b6d4386436b2a02d3f4ad90068223bb8c7b491c8fb764ec4fd7e5adfb0529f8b"
         }
       ]
     },
