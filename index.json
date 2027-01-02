@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T03:45:05Z",
+  "fetched_at": "2027-01-02T04:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14325,
+  "count": 14340,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -66553,6 +66553,28 @@
           "path": "proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R2.H1.R1.H1.R1.H2.lean",
           "bytes": 3803,
           "sha256": "6e2cfb2e35aa2d1173cb5c2eb1f576ab11b7fb62e29bedc166b31d96712125dc"
+        }
+      ]
+    },
+    {
+      "problem_id": "Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R2.H1.R1.H2",
+      "title": "Step H2 of Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R2.H1",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/342521",
+      "pr_number": 342521,
+      "merged_at": "2027-01-02T03:48:01.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R2.H1.R1.H2.lean",
+          "bytes": 248411,
+          "sha256": "142aa42428c903af363ddeb961563c04c73d8b11a5e89a4b7bb7f6275793baf0"
         }
       ]
     },
@@ -196393,6 +196415,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2504.16678.R1.H3.R1.H4.R1.H1",
+      "title": "Step H1 of arxiv-2504.16678.R1.H3.R1.H4",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/342528",
+      "pr_number": 342528,
+      "merged_at": "2027-01-02T03:48:06.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2504.16678.R1.H3.R1.H4.R1.H1.lean",
+          "bytes": 189071,
+          "sha256": "f823d60256f1d7eafe9c29bafba5bf3b049388eeb62b433f4d45e204b7ea72d4"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2504.16678.R1.H3.R1.H4.R1.H2",
       "title": "Step H2 of arxiv-2504.16678.R1.H3.R1.H4",
       "polarity": "proof",
@@ -197377,6 +197421,28 @@
           "path": "proofs/arxiv-2512.24483.lean",
           "bytes": 3421,
           "sha256": "044f3d7f6e9aa4f8e1c554b90d3a07b735be134f69c89eddf919fe63cdd34eab"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2601.00727-c2",
+      "title": "Avoiding Intersections of Dragon Curves",
+      "polarity": "proof",
+      "points": 60,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434527",
+      "pr_number": 434527,
+      "merged_at": "2027-01-02T03:51:23.208497+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2601.00727-c2.lean",
+          "bytes": 203718,
+          "sha256": "227d21e9a9b80bce0a6c2ff1701b7c15455b9584bd5f5f472312ca2437933186"
         }
       ]
     },
@@ -238185,6 +238251,28 @@
       ]
     },
     {
+      "problem_id": "mo-31560-c3",
+      "title": "complement of an infinite union of hyperplanes",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434525",
+      "pr_number": 434525,
+      "merged_at": "2027-01-02T03:51:22.559904+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-31560-c3.lean",
+          "bytes": 65893,
+          "sha256": "be0bd91cc1934cc4a4e7a87c6d8407a5b305316bd957eb898af556903a0d3b60"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-315679.R2.H1",
       "title": "Step H1 of Chen primes and permutations",
       "polarity": "proof",
@@ -248187,6 +248275,28 @@
       ]
     },
     {
+      "problem_id": "mo-361935.R1.H2",
+      "title": "Step H2 of Does the Angel have to be really smart?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/360736",
+      "pr_number": 360736,
+      "merged_at": "2026-12-25T10:13:49.965918+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-361935.R1.H2.lean",
+          "bytes": 245012,
+          "sha256": "da6b3b92e94ff93c2279c15cd9a4c5e3d09c04fbfa72f798cdc147b74908a339"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-361935.R1.H2.R1.H1",
       "title": "Step H1 of mo-361935.R1.H2",
       "polarity": "proof",
@@ -254107,6 +254217,28 @@
           "path": "proofs/mo-376469.lean",
           "bytes": 2146,
           "sha256": "9e923712b657c1a076e8bb1233f83f553e1e886f3e1e2f004dd8de8eb5d32a8b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-376481-c3",
+      "title": "Non-negative bivariate polynomials in a rectangle",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434500",
+      "pr_number": 434500,
+      "merged_at": "2027-01-02T03:48:07.744995+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-376481-c3.lean",
+          "bytes": 26947,
+          "sha256": "60c9223bc6264bae8319e7f6fa258eb0538a291f66ac7eff4dd10e2c34684c41"
         }
       ]
     },
@@ -266825,6 +266957,28 @@
       ]
     },
     {
+      "problem_id": "mo-436603-c3",
+      "title": "Training an energy-based model (EBM) using MCMC",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434499",
+      "pr_number": 434499,
+      "merged_at": "2027-01-02T03:48:05.29222+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-436603-c3.lean",
+          "bytes": 11753,
+          "sha256": "4c5ef74fee24aad0a0d0796da6e96bfd2728b47cb26beb2dfb19da6715e98373"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-437015",
       "title": "What is the subdivision corresponding to the blowup of a toric divisor of a singular toric variety?",
       "polarity": "proof",
@@ -267103,6 +267257,28 @@
           "path": "proofs/mo-438697.lean",
           "bytes": 1711,
           "sha256": "a49dd1aed9405fc561a32be8df334dd705977cb1d82e2785b8ad421512973e3d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-438749-c3",
+      "title": "Power series of the modified Bessel function of the second kind",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434544",
+      "pr_number": 434544,
+      "merged_at": "2027-01-02T03:51:21.790611+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-438749-c3.lean",
+          "bytes": 61624,
+          "sha256": "327b96783c42eb70061dbb1cd496d2193d22550b9a0de7312408a0161bae6658"
         }
       ]
     },
@@ -301625,6 +301801,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a052130-c3",
+      "title": "A052130: a(n) is the number of numbers between 1 and 2^m with m-n prime factors (counted with multiplicity), for m sufficiently large.",
+      "polarity": "proof",
+      "points": 38,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434498",
+      "pr_number": 434498,
+      "merged_at": "2027-01-02T03:48:05.909861+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a052130-c3.lean",
+          "bytes": 14273,
+          "sha256": "5efbe33cd0fbf04f1a20c42360ec85144b92e6e1d7ff1a6e635ca540ce75757a"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a055040-c2",
       "title": "A055040: Numbers of the form 3^(2i+1)*(3*j+2).",
       "polarity": "disproof",
@@ -301885,6 +302083,28 @@
           "path": "proofs/oeis-a072251-c2.lean",
           "bytes": 855,
           "sha256": "33661fff101f43e477aa4061e0cdf27a9a22b7518f9d7c8a4bf2727b7fdbb999"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a072779-c3",
+      "title": "A072779: a(n) = sigma_2(n) + phi(n) * sigma(n).",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434529",
+      "pr_number": 434529,
+      "merged_at": "2027-01-02T03:51:22.133228+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a072779-c3.lean",
+          "bytes": 10149,
+          "sha256": "b800369f1e30aa6e4e328e491129d631e4ca59db6279e227244704f082ec66a8"
         }
       ]
     },
@@ -303311,6 +303531,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a227054-c3",
+      "title": "A227054: a(n) = least triangular number t > 0 such that n*t is a triangular number, or 0 if no such t exists.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434545",
+      "pr_number": 434545,
+      "merged_at": "2027-01-02T03:54:29.804267+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a227054-c3.lean",
+          "bytes": 14333,
+          "sha256": "f1fd0fd875d5b822a8e0be1d2868d70ecaa6589ce6a2e1fc8e7ee00095957da9"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a227369-c2",
       "title": "A227369: Positions where A227183 obtains new distinct values for the first time.",
       "polarity": "proof",
@@ -304339,6 +304581,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a279859-c2",
+      "title": "A279859: a(n) is the integer r with |r| < prime(n)/2 such that (prime(n)*Sum{k=1..prime(n)-1} (3*H(k-1)^2 + 4*H(k-1)/k)/(k^2*binomial(2k,k)",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-6",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434542",
+      "pr_number": 434542,
+      "merged_at": "2027-01-02T03:51:22.122047+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a279859-c2.lean",
+          "bytes": 236025,
+          "sha256": "5ef3c8f3bd70981a4b2770d67db9d3a4024cf9899444b3d6c2a7fc466ac9e3c0"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a280074.R2.H1",
       "title": "Step H1 of A280074: Numbers k such that Sum{d|k} tau(d) = Sum{d|k+1} tau(d).",
       "polarity": "proof",
@@ -304973,6 +305237,28 @@
           "path": "proofs/oeis-a285902.lean",
           "bytes": 3747,
           "sha256": "4143ab89f449afa9b54c8259524cb413fec5ef0bba829dfe6f7f9f2a0110668f"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a288307-c3",
+      "title": "A288307: Positions of 0 in A288306; complement of A288308.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434530",
+      "pr_number": 434530,
+      "merged_at": "2027-01-02T03:51:21.830669+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a288307-c3.lean",
+          "bytes": 6263,
+          "sha256": "f8d42a58eaa9300077417aa59972388ce0e1c2666243192f7fc8855357b9230f"
         }
       ]
     },
@@ -306245,6 +306531,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a377117-c3",
+      "title": "A377117: a(n) = coefficient of the term that is independent of 2^(1/3) and 2^(2/3) in the expansion of (2^(1/3) + 2^(2/3))^n.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434526",
+      "pr_number": 434526,
+      "merged_at": "2027-01-02T03:51:22.266004+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a377117-c3.lean",
+          "bytes": 8728,
+          "sha256": "d696520e2b5aa1cb1efdf1453b4dad28880f3c4ae0dd32e5d20506eb1cbccfce"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a377118-c2",
       "title": "A377118: a(n) = coefficient of 2^(1/3) in the expansion of (2^(1/3) + 2^(2/3))^n.",
       "polarity": "proof",
@@ -306285,6 +306593,28 @@
           "path": "proofs/oeis-a380049-c2.lean",
           "bytes": 1389,
           "sha256": "9555e7c99b0eb4b4e6408fbc501036c0e72904c633278178c4c160986e722b76"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a380971-c3",
+      "title": "A380971: Irregular triangle T(n, k), n >= 0, k > 0, read by rows with row polynomials R(n, x) such that R(2n+1, x) = x*R(n, x) for n >= 0, ",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434515",
+      "pr_number": 434515,
+      "merged_at": "2027-01-02T03:51:22.428067+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a380971-c3.lean",
+          "bytes": 12949,
+          "sha256": "5d5c4026912541a3a01155fec21e31397104ba101810648847646c5129e59150"
         }
       ]
     },
