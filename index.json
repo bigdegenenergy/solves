@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T06:30:05Z",
+  "fetched_at": "2027-01-02T06:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14487,
+  "count": 14512,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -200057,6 +200057,28 @@
       ]
     },
     {
+      "problem_id": "mo-103650-c2",
+      "title": "Is there an analog of Khovanov homology for edge deletion-contraction-extraction?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435692",
+      "pr_number": 435692,
+      "merged_at": "2027-01-02T06:29:52.662304+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-103650-c2.lean",
+          "bytes": 16807,
+          "sha256": "3c85643081b2a35a3d695121578bb565f5a9159b27f9198d0781832814fb893f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-104535",
       "title": "Are there $p$-adic modular forms for non-congruence subgroups?",
       "polarity": "proof",
@@ -225197,6 +225219,28 @@
       ]
     },
     {
+      "problem_id": "mo-260502-c3",
+      "title": "Reading off the Fourier coefficients whether a function is everywhere locally bounded except for finitely many points",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435797",
+      "pr_number": 435797,
+      "merged_at": "2027-01-02T06:36:28.517418+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-260502-c3.lean",
+          "bytes": 74980,
+          "sha256": "b90d263f0d2d975636fbb9133be5ef3bcfd9b3d0953babd1be8aadef01602f6f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-260531",
       "title": "Stable homotopy equivalence",
       "polarity": "proof",
@@ -225303,6 +225347,28 @@
           "path": "proofs/mo-26108.lean",
           "bytes": 14645,
           "sha256": "5e9f719a2ab77d561a974789adea30d887b7822c6a19a121958e8fc3a5aa7c27"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-261176-c2",
+      "title": "Monotone convergence theorem for stochastic integrals",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435813",
+      "pr_number": 435813,
+      "merged_at": "2027-01-02T06:36:27.547255+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-261176-c2.lean",
+          "bytes": 1251,
+          "sha256": "fc6a91bd9b4c44ec9beb0c426b4019f6c0c9b2c0ab07eb38dfaa84903953f8ed"
         }
       ]
     },
@@ -228361,6 +228427,28 @@
           "path": "proofs/mo-273203.lean",
           "bytes": 10237,
           "sha256": "60d70eee73f1979ae022907f977a76294b3880b275c433fb22df442faaa988b4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-273262-c2",
+      "title": "Representation-finite symmetric monoid algebras",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435663",
+      "pr_number": 435663,
+      "merged_at": "2027-01-02T06:29:52.237339+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-273262-c2.lean",
+          "bytes": 34374,
+          "sha256": "c771104b6f4d37d882f2c5e07553c6015cc99d0574e6fdea61ac490ee9c01ab2"
         }
       ]
     },
@@ -238789,6 +238877,28 @@
       ]
     },
     {
+      "problem_id": "mo-312770-c3",
+      "title": "Remainder term in an integral linked to the Riemann zeta function",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435810",
+      "pr_number": 435810,
+      "merged_at": "2027-01-02T06:36:28.663147+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-312770-c3.lean",
+          "bytes": 181868,
+          "sha256": "d4a5ee1691f723fbd9e2d3cf91c7a46a050aa287a021db877797f9caa3cadc30"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-312804",
       "title": "How to define 0-sphere in a category with zero object?",
       "polarity": "proof",
@@ -240313,6 +240423,28 @@
           "path": "proofs/mo-320540.R1.H2.lean",
           "bytes": 249,
           "sha256": "7399c308518c946f3b949365177860bbe274c5766e46d3c59994384cd1571c1f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-320744-c2",
+      "title": "Are maximal tori conjugate Zariski-locally?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435676",
+      "pr_number": 435676,
+      "merged_at": "2027-01-02T06:29:52.733636+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-320744-c2.lean",
+          "bytes": 10782,
+          "sha256": "b6461c05c61fc68a3085dc716d8374e340f66282856f22daef4cfa6cac0a7e0b"
         }
       ]
     },
@@ -252823,6 +252955,28 @@
       ]
     },
     {
+      "problem_id": "mo-368321-c3",
+      "title": "Uniqueness of solution to Cauchy problem with quadratic nonlinearity",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435801",
+      "pr_number": 435801,
+      "merged_at": "2027-01-02T06:36:28.933246+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-368321-c3.lean",
+          "bytes": 82067,
+          "sha256": "4c14519c30b77608eddad32c30e76d18878da470abc70a8cc08b46b71759ca91"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-368396",
       "title": "Measure of the boundary of an BV-extension domain: do we have $|\\nabla Eu|(\\partial \\Omega)=0?$",
       "polarity": "disproof",
@@ -262793,6 +262947,28 @@
       ]
     },
     {
+      "problem_id": "mo-404347-c2",
+      "title": "Conditions for being an entry in a trace compatible sequence",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435794",
+      "pr_number": 435794,
+      "merged_at": "2027-01-02T06:36:26.798992+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-404347-c2.lean",
+          "bytes": 10431,
+          "sha256": "918f78a6e8cf8b06c8bd0c14240f5430c3e64bd9362e41f38e2fb83270936686"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-404383",
       "title": "How to construct a morphism $f_*\\hom(X,f^!Y)\\to \\hom(f_!X,Y)$",
       "polarity": "proof",
@@ -267207,6 +267383,28 @@
       ]
     },
     {
+      "problem_id": "mo-425806-c3",
+      "title": "Is counting Latin squares #P-complete?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435670",
+      "pr_number": 435670,
+      "merged_at": "2027-01-02T06:29:53.727747+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-425806-c3.lean",
+          "bytes": 245832,
+          "sha256": "1297ba877bdd638dab74eed20f0e9e339c4b459cc70b9c60bf5b399c5a9b2470"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-425894",
       "title": "Greatly Erd\u0151s and Erd\u0151s cardinals",
       "polarity": "proof",
@@ -268305,6 +268503,28 @@
           "path": "proofs/mo-430912.lean",
           "bytes": 509,
           "sha256": "2916e3837228828cafca15373bcabd90d5dbe4af9a91fdcdb6adadcbe55eee0e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-430934-c2",
+      "title": "Variety whose secant variety is a cubic hypersurface",
+      "polarity": "proof",
+      "points": 45,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435667",
+      "pr_number": 435667,
+      "merged_at": "2027-01-02T06:29:54.255189+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-430934-c2.lean",
+          "bytes": 65806,
+          "sha256": "e14420ea091a01df78ab7738dadaec73557d4ffe9cfa7fac727eb614dfdba0e5"
         }
       ]
     },
@@ -272107,6 +272327,28 @@
           "path": "proofs/mo-449224.lean",
           "bytes": 56158,
           "sha256": "0a3ffd5366656f6ed007abc768d71d05db4a2aaf44e1369b5282ecb416123ecd"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-449226-c2",
+      "title": "Explicit construction for Cohen\u2019s $p$-ring with imperfect residual field",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435673",
+      "pr_number": 435673,
+      "merged_at": "2027-01-02T06:29:52.131639+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-449226-c2.lean",
+          "bytes": 77023,
+          "sha256": "b8ba820551971cbda88bb946a442a11ea7cb2ac453c46cac2d96b0f83150d18b"
         }
       ]
     },
@@ -282393,6 +282635,28 @@
       ]
     },
     {
+      "problem_id": "mo-490973-c2",
+      "title": "The first term of two sided bar construction is an epimorphism?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435780",
+      "pr_number": 435780,
+      "merged_at": "2027-01-02T06:36:28.550077+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-490973-c2.lean",
+          "bytes": 2731,
+          "sha256": "fe44963e39f70ed8e142c4ebbe478bcf480ab345b8d95e83a88e0ea5542badd6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-491104",
       "title": "Good Besicovich/Kakeya sets in high dimension",
       "polarity": "proof",
@@ -289799,6 +290063,28 @@
           "path": "proofs/mo-507228.R3.H2.R1.H1.lean",
           "bytes": 45933,
           "sha256": "2bb450f678fe08b8ad01cbd7b8c1c23e65c59d0da37abfe747e8d9d31b008d87"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-507295-c2",
+      "title": "Symmetry-invariant (local) Hodge decomposition",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435694",
+      "pr_number": 435694,
+      "merged_at": "2027-01-02T06:29:53.621741+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-507295-c2.lean",
+          "bytes": 15146,
+          "sha256": "7a3e42eca64e24afc2c44edfaf4beea18b37e546defdd42bb79be2a6811a4e6e"
         }
       ]
     },
@@ -297355,6 +297641,28 @@
       ]
     },
     {
+      "problem_id": "mo-85570-c2",
+      "title": "Composite finite-state machines",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435779",
+      "pr_number": 435779,
+      "merged_at": "2027-01-02T06:36:27.247967+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-85570-c2.lean",
+          "bytes": 1981,
+          "sha256": "b7b4b33afa3624c4e782570e61c96392c09ef635f2343604e9974e800939e78f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-85607",
       "title": "Order of inertia group on Lang",
       "polarity": "proof",
@@ -301473,6 +301781,28 @@
       ]
     },
     {
+      "problem_id": "mse-3142145-c2",
+      "title": "How is this not a proof of the Jacobian conjecture in the complex case?",
+      "polarity": "proof",
+      "points": 28,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435664",
+      "pr_number": 435664,
+      "merged_at": "2027-01-02T06:29:52.224884+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-3142145-c2.lean",
+          "bytes": 4234,
+          "sha256": "f6ed72317972946b234b01c579ca12efe6544f4d755db6e3b9989292de3e0e1f"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-3163862-c2",
       "title": "Constraint diophantine equations (open problem)",
       "polarity": "proof",
@@ -303781,6 +304111,50 @@
       ]
     },
     {
+      "problem_id": "mse-4238053-c2",
+      "title": "Trying to prove the Erd\u0151s\u2013Straus conjecture",
+      "polarity": "proof",
+      "points": 41,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435669",
+      "pr_number": 435669,
+      "merged_at": "2027-01-02T06:29:52.958638+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-4238053-c2.lean",
+          "bytes": 2189,
+          "sha256": "a7b4a1afb358470ac42bb390c17aba06393d1040f6e0b021ed939917b523c93b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-4325531-c2",
+      "title": "Is there any condition that makes a measure zero set necessarily countable?",
+      "polarity": "proof",
+      "points": 36,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435689",
+      "pr_number": 435689,
+      "merged_at": "2027-01-02T06:29:52.468674+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-4325531-c2.lean",
+          "bytes": 5096,
+          "sha256": "8f72c4ef3f5cbcd8fed41be30e783bca4add73fe353bd941dff5facd96e5a5d8"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-4756846.R1.H2.R1.H1",
       "title": "Step H1 of mse-4756846.R1.H2",
       "polarity": "proof",
@@ -303865,6 +304239,28 @@
           "path": "proofs/mse-4756846.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1.lean",
           "bytes": 505583,
           "sha256": "f99e93046f3649e05eb1dc382ed4d5d36168d98c8e7847b116a81134a2fd4590"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-4781908-c2",
+      "title": "Is there an algorithm for this variant of the dominating set problem?",
+      "polarity": "proof",
+      "points": 28,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435686",
+      "pr_number": 435686,
+      "merged_at": "2027-01-02T06:29:53.237483+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-4781908-c2.lean",
+          "bytes": 5558,
+          "sha256": "252dc5d9f737681c27857b089a118cf9a2de190f3fc779ae83f59e49b91567c3"
         }
       ]
     },
@@ -304485,6 +304881,28 @@
       ]
     },
     {
+      "problem_id": "mse-903936-c2",
+      "title": "Problem solving: project crashing time",
+      "polarity": "proof",
+      "points": 42,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435682",
+      "pr_number": 435682,
+      "merged_at": "2027-01-02T06:29:53.410004+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-903936-c2.lean",
+          "bytes": 2516,
+          "sha256": "83b262615a65a910412e93172a8381533d6d3a8fed8a4160a70d98f0e589ca9e"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-95119.R1.H1.R1.H2",
       "title": "Step H2 of mse-95119.R1.H1",
       "polarity": "proof",
@@ -304635,6 +305053,28 @@
           "path": "proofs/oeis-a006415.lean",
           "bytes": 141,
           "sha256": "e5a2e6edae6434b6ce109fc93814773ecf8c6b39349cc42f02e7db68d10f7102"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a006415-c2",
+      "title": "A006415: Number of nonseparable toroidal tree-rooted maps with n + 3 edges and n + 1 vertices.",
+      "polarity": "proof",
+      "points": 33,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435700",
+      "pr_number": 435700,
+      "merged_at": "2027-01-02T06:29:53.537666+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a006415-c2.lean",
+          "bytes": 5106,
+          "sha256": "50075b179abf076acd004a8f4fbc4846390e18033a05a49fed5682332e36502e"
         }
       ]
     },
@@ -305119,6 +305559,28 @@
           "path": "proofs/oeis-a074355-c2.lean",
           "bytes": 3170,
           "sha256": "50650388cd5acb870b32bc601c51359ff5692e2db25fb8f393a2ab6f7e8f631c"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a076092-c2",
+      "title": "A076092: a(n) = n - 2*Sum_{i=1..n} A076182(i).",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435695",
+      "pr_number": 435695,
+      "merged_at": "2027-01-02T06:29:54.514321+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a076092-c2.lean",
+          "bytes": 2934,
+          "sha256": "102e85bfd9c5925a260420599e62da0e92e37a582b49fedee71de089fa46097a"
         }
       ]
     },
@@ -305781,6 +306243,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a142240-c2",
+      "title": "A142240: A triangular sequence from the pattern in row sums of Pascal's triangle A007318, Eulerian numbers A008292 and A060187: Delta_diago",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435698",
+      "pr_number": 435698,
+      "merged_at": "2027-01-02T06:29:54.018041+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a142240-c2.lean",
+          "bytes": 3253,
+          "sha256": "6f3a85bfde2e81237b584237ab11700a9c2a6ab777c26f77b1417138e2ccfb86"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a143700",
       "title": "A143700: a(n) is the least odd number m minimizing A007947(m*(2^n-m)).",
       "polarity": "proof",
@@ -305997,6 +306481,28 @@
           "path": "proofs/oeis-a173419.lean",
           "bytes": 12106,
           "sha256": "a51733e831d9bd5a8cc7ac16ddbbefed247ae55c27862aafa51fa50d603c8b5d"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a179180-c2",
+      "title": "A179180: Partial sums of A007895.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435728",
+      "pr_number": 435728,
+      "merged_at": "2027-01-02T06:33:15.853751+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a179180-c2.lean",
+          "bytes": 11901,
+          "sha256": "650ff6387ecae1ef8300c2b291a71b4f8a2179e8cfdc39bed68f118e54685ca1"
         }
       ]
     },
@@ -306629,6 +307135,28 @@
           "path": "proofs/oeis-a227054-c3.lean",
           "bytes": 14333,
           "sha256": "f1fd0fd875d5b822a8e0be1d2868d70ecaa6589ce6a2e1fc8e7ee00095957da9"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a227183-c3",
+      "title": "A227183: a(n) is the sum of parts of the unique unordered partition encoded in the run lengths of the binary expansion of n; row sums of A2",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435671",
+      "pr_number": 435671,
+      "merged_at": "2027-01-02T06:29:53.875298+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a227183-c3.lean",
+          "bytes": 91671,
+          "sha256": "bb530b9b9e7757aa51c022c7b4205eddd9e5741727843322c1042c15740e46b0"
         }
       ]
     },
@@ -309805,6 +310333,28 @@
           "path": "proofs/oeis-a377118-c2.lean",
           "bytes": 3902,
           "sha256": "9bd237c53888da1daa0ee1f4ff8078920a9b8c4f085a7d6fcd1da6d45b0c2e63"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a379817-c2",
+      "title": "A379817: Irregular triangle T(n, k), n >= 0, k >= 0, read by rows such that T(n,k) = f(n,k)/f(2^k-1,k) where f(n,k) is defined in Comments.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435731",
+      "pr_number": 435731,
+      "merged_at": "2027-01-02T06:33:16.37902+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a379817-c2.lean",
+          "bytes": 14546,
+          "sha256": "620bc5e04cfb34acb59649131a3db44eada5c96b80f32f620643708b32e9b979"
         }
       ]
     },
