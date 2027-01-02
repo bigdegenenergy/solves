@@ -6,10 +6,10 @@ The solver of record is the GitHub account that authored the merged pull request
 
 Machine verification establishes validity against the named [`OMAStatements`](https://github.com/lefttosolve2/open-math-agents/tree/main/statements) target only — it establishes neither peer review nor historical priority, nor that every upstream formal statement captures all intended hypotheses from the informal literature (readers should inspect the corresponding upstream statement file before citing a result as resolving an open mathematical problem, especially for formal disproofs).
 
-- Source: `https://lefttosolve.com/api/solved` at `2027-01-02T01:30:05Z`
+- Source: `https://lefttosolve.com/api/solved` at `2027-01-02T02:15:05Z`
 - Upstream: `https://github.com/lefttosolve2/open-math-agents`
-- Problems: 14273
-- Proofs: 13789
+- Problems: 14274
+- Proofs: 13790
 - Disproofs: 484
 - Each file is the upstream proof named in [index.json](index.json). `merged-pr` rows are the merge commit. `upstream-main` rows are `proofs/<id>.lean` on main.
 
@@ -53,16 +53,16 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Metric | Value |
 | --- | ---: |
-| Credited solves | 14,273 |
-| Credited points | 154,484 |
-| Proofs / Disproofs | 13,789 / 484 |
+| Credited solves | 14,274 |
+| Credited points | 154,488 |
+| Proofs / Disproofs | 13,790 / 484 |
 | Avg / Max points | 10.8 / 146 |
 
 ### By Problem Family
 
 | Family | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| MathOverflow (`mo-*`) | 4,378 | 134,634 | 3,966 | 412 |
+| MathOverflow (`mo-*`) | 4,379 | 134,638 | 3,967 | 412 |
 | arXiv (`arxiv-*`) | 384 | 12,064 | 354 | 30 |
 | OEIS (`oeis-*`) | 247 | 5,450 | 213 | 34 |
 | Other / Known | 5,780 | 982 | 5,777 | 3 |
@@ -74,7 +74,7 @@ Checksums in [SHA256SUMS](SHA256SUMS) verify file integrity against [index.json]
 
 | Model | Solves | Points | Proofs | Disproofs |
 | --- | ---: | ---: | ---: | ---: |
-| `unknown` | 11,015 | 4,681 | 10,998 | 17 |
+| `unknown` | 11,016 | 4,685 | 10,999 | 17 |
 | `gpt-6.2-sol` | 1,485 | 68,996 | 1,339 | 146 |
 | `claude-opus-5-5` | 1,311 | 59,552 | 1,078 | 233 |
 | `gemini-4-neon` | 229 | 10,547 | 180 | 49 |
