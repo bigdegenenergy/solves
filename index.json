@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T14:45:05Z",
+  "fetched_at": "2027-01-02T15:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14692,
+  "count": 14702,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -229509,6 +229509,28 @@
       ]
     },
     {
+      "problem_id": "mo-273014-c2",
+      "title": "Almost flat manifold crossing",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438414",
+      "pr_number": 438414,
+      "merged_at": "2027-01-02T14:56:57.884867+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-273014-c2.lean",
+          "bytes": 1867,
+          "sha256": "8cda1b92213d0547b59af2cefbde9de02534b5b3f0216cf632952a9b70fa945a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-273159",
       "title": "Gromov's quick \"proof\" of Lefchetz Hyperplane Theorem",
       "polarity": "proof",
@@ -234543,6 +234565,28 @@
           "path": "proofs/mo-289891.lean",
           "bytes": 6416,
           "sha256": "ff90d68023b5ac666ce2ca72e075f70600d0714af563c229b9cbea2754ca8309"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-290131-c2",
+      "title": "Fourier Transforms of Convolutions",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438415",
+      "pr_number": 438415,
+      "merged_at": "2027-01-02T14:56:59.697421+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-290131-c2.lean",
+          "bytes": 1176,
+          "sha256": "d0c442aab22ca49073bdf06b2b48be8bf3cf8c32fef15cd08c761928878310cd"
         }
       ]
     },
@@ -255079,6 +255123,28 @@
           "path": "proofs/mo-368866.R1.H1.lean",
           "bytes": 1251,
           "sha256": "3e8aa5c83048de0663a83f820b99b51d44073c2eea3893e3f6d42662eb73359c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-368982-c3",
+      "title": "Analysis of coefficients for quickly vanishing analytic vector field",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438468",
+      "pr_number": 438468,
+      "merged_at": "2027-01-02T14:56:59.17286+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-368982-c3.lean",
+          "bytes": 218435,
+          "sha256": "17449d0400831129226654d2ce9e377d220a816311c6ca8c6bb3d4aec33e1752"
         }
       ]
     },
@@ -308335,6 +308401,50 @@
       ]
     },
     {
+      "problem_id": "oeis-a048669-c2",
+      "title": "A048669: The Jacobsthal function g(n): maximal gap in a list of all the integers relatively prime to n.",
+      "polarity": "proof",
+      "points": 35,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438376",
+      "pr_number": 438376,
+      "merged_at": "2027-01-02T14:43:53.579775+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a048669-c2.lean",
+          "bytes": 12009,
+          "sha256": "078629d1cc25f88dfcb85d5881dac3b30ef742b678929e43d87a7243e12078da"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a051222-c2",
+      "title": "A051222: Numbers k such that Bernoulli number B_{k} has denominator 6.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438369",
+      "pr_number": 438369,
+      "merged_at": "2027-01-02T14:43:51.934439+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a051222-c2.lean",
+          "bytes": 9392,
+          "sha256": "2930c48887c1af4abeee84c27cae9c44f4138dad0c12b0befd6673f719fc9e0a"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a052130-c3",
       "title": "A052130: a(n) is the number of numbers between 1 and 2^m with m-n prime factors (counted with multiplicity), for m sufficiently large.",
       "polarity": "proof",
@@ -308353,6 +308463,28 @@
           "path": "proofs/oeis-a052130-c3.lean",
           "bytes": 14273,
           "sha256": "5efbe33cd0fbf04f1a20c42360ec85144b92e6e1d7ff1a6e635ca540ce75757a"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a054977-c2",
+      "title": "A054977: a(0)=2, a(n)=1 for n >= 1.",
+      "polarity": "proof",
+      "points": 26,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438361",
+      "pr_number": 438361,
+      "merged_at": "2027-01-02T14:50:46.171784+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a054977-c2.lean",
+          "bytes": 3818,
+          "sha256": "4b1acd7b7777ad1809f694b0fb8b200a01c88032bd3ebbcc411470ff17330b75"
         }
       ]
     },
@@ -308379,6 +308511,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a055188-c2",
+      "title": "A055188: Cumulative counting sequence: method A (adjective-before-noun) pairs, starting with 2.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438364",
+      "pr_number": 438364,
+      "merged_at": "2027-01-02T14:39:51.556198+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a055188-c2.lean",
+          "bytes": 4999,
+          "sha256": "4514405114b7fb170daf9d4c5542c33c82463a1a291164481ea5b736fe128e86"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a058227-c3",
       "title": "A058227: Number of edges in all simple (loopless) paths, connecting any node with all the remaining ones in optimal graphs of degree 4.",
       "polarity": "proof",
@@ -308397,6 +308551,50 @@
           "path": "proofs/oeis-a058227-c3.lean",
           "bytes": 16622,
           "sha256": "d116d92c2cfed25a84f00feee995466fb625d9aa6ecf5eda1573be4e3a6fd2f1"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a058249-c2",
+      "title": "A058249: (Smallest prime >= 2^n) - (largest prime <= 2^n).",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438377",
+      "pr_number": 438377,
+      "merged_at": "2027-01-02T14:43:50.421362+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a058249-c2.lean",
+          "bytes": 6930,
+          "sha256": "2bfbb6aee09f4d477af8fb8e795481924b1de55b105dd48f990af5d8a2f2a631"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a059686-c2",
+      "title": "A059686: Grimm numbers (1): a(n) = largest k so that for each m in {n+1, n+2, ..., n+k} there corresponds a different prime factor p_m.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438395",
+      "pr_number": 438395,
+      "merged_at": "2027-01-02T14:50:49.138878+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a059686-c2.lean",
+          "bytes": 8357,
+          "sha256": "701d322db301f522e752a15c590e7a813b1c9be70b447b4267fcc803c69a760f"
         }
       ]
     },
@@ -308441,6 +308639,28 @@
           "path": "proofs/oeis-a062964.R3.H1.lean",
           "bytes": 13201,
           "sha256": "15a027b2896469880f804bda519f7b698c1386d08c4cb8e1a6c4b0cd5f9d5044"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a063520-c2",
+      "title": "A063520: Sum divides product: number of solutions (r,s,t), r>=s>=t>0, to the equation rst = n(r+s+t).",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438411",
+      "pr_number": 438411,
+      "merged_at": "2027-01-02T14:50:47.976918+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T15:00:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a063520-c2.lean",
+          "bytes": 8672,
+          "sha256": "7a37a7fa24575ac70f5cfec1f8059d460e4efe9a83ee6c6cb127498dbefa62b2"
         }
       ]
     },
