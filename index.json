@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T00:30:05Z",
+  "fetched_at": "2027-01-02T00:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14258,
+  "count": 14261,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -253867,6 +253867,28 @@
       ]
     },
     {
+      "problem_id": "mo-378880-c3",
+      "title": "What are midway sections of simplices?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/433049",
+      "pr_number": 433049,
+      "merged_at": "2027-01-02T00:27:45.751265+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-378880-c3.lean",
+          "bytes": 175971,
+          "sha256": "b89414c6bc1b752beb0af618121e35a924302d2b65397929225c839f0669317b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-379129",
       "title": "Do gerbes induce surjections on etale fundamental groups?",
       "polarity": "proof",
@@ -255701,6 +255723,28 @@
           "path": "proofs/mo-385007.lean",
           "bytes": 11204,
           "sha256": "a14de8d01091b6621f514833e384fe452ef4b5aa7cea0c79fa3b021fdef4edae"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-385079-c3",
+      "title": "Strengthening of Freiman's theorem",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/433048",
+      "pr_number": 433048,
+      "merged_at": "2027-01-02T00:27:46.657961+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-385079-c3.lean",
+          "bytes": 33977,
+          "sha256": "07f7045e4814109a95dee1b4cef5c2367320caa32f78df50e6732bdad8465a1e"
         }
       ]
     },
@@ -261317,6 +261361,28 @@
           "path": "proofs/mo-412501.lean",
           "bytes": 951,
           "sha256": "deadf48f97ed82d61da69746c610732a8a1e29c95f47312abb362f278e20efe2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-412548-c3",
+      "title": "A generalisation of closed and bounded subsets of non-Archimedean fields to topological spaces",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/433047",
+      "pr_number": 433047,
+      "merged_at": "2027-01-02T00:27:47.476447+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-412548-c3.lean",
+          "bytes": 24481,
+          "sha256": "91148c8d80c26de84b634c1fca7358bb2f111c8f3e6ad04986968564601e477c"
         }
       ]
     },
