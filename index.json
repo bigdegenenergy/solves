@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T16:45:05Z",
+  "fetched_at": "2027-01-02T17:30:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14722,
+  "count": 14727,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -298591,6 +298591,28 @@
       ]
     },
     {
+      "problem_id": "mo-62-c2",
+      "title": "Points of a weakly locally separated algebraic space",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438842",
+      "pr_number": 438842,
+      "merged_at": "2027-01-02T17:22:34.394787+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T17:30:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-62-c2.lean",
+          "bytes": 938,
+          "sha256": "a1b4cd464d0eab5f137991717bdf6ba3b9ec3011e17cae480e98f1e8afcb3fb5"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-62719",
       "title": "regarding metric and symplectic forms",
       "polarity": "proof",
@@ -299355,6 +299377,28 @@
           "path": "proofs/mo-70757.lean",
           "bytes": 80118,
           "sha256": "041dcb7deef4dc262ae929288443750d13bfb546aa7c2cf5441d562a20959a7c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-70882-c2",
+      "title": "Annulators for minimal primes in group cohomology",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438839",
+      "pr_number": 438839,
+      "merged_at": "2027-01-02T17:22:33.826746+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T17:30:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-70882-c2.lean",
+          "bytes": 1826,
+          "sha256": "c5aa91adea2f29537120caa73cecdb0c48eb316604b5cf2702896b12387f4b8d"
         }
       ]
     },
@@ -314277,6 +314321,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a345938-c2",
+      "title": "A345938: a(n) = uphi(n) / gcd(n-1, uphi(n)), where uphi is unitary totient (or unitary phi) function, A047994.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438851",
+      "pr_number": 438851,
+      "merged_at": "2027-01-02T17:22:33.643511+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T17:30:06Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a345938-c2.lean",
+          "bytes": 2716,
+          "sha256": "caf43a239bd92e3dc3b5c7d53b1f32fa386dcec9682bab7b7dd72875e1724674"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a346071",
       "title": "A346071: a(n) is the smallest number m such that m^3 = x^3 + y^3 + z^3, x > y > z > 0, has at least n different solutions.",
       "polarity": "proof",
@@ -314361,6 +314427,28 @@
           "path": "proofs/oeis-a347529.lean",
           "bytes": 5538,
           "sha256": "e73b9db83ffb2e26894d0b87505ec50acca81a231de77ce3bef292e2555c395e"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a347834-c2",
+      "title": "A347834: An array A of the positive odd numbers, read by antidiagonals upwards, giving the present triangle T.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438846",
+      "pr_number": 438846,
+      "merged_at": "2027-01-02T17:22:35.05568+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T17:30:06Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a347834-c2.lean",
+          "bytes": 1886,
+          "sha256": "2cae037b212ed403f1b7eb7557010eff9a95ca143ef9604dee2b9bcc251cf645"
         }
       ]
     },
@@ -314601,6 +314689,28 @@
           "path": "proofs/oeis-a359859-c2.lean",
           "bytes": 4986,
           "sha256": "90261ab7b3dc3c02dae6d76d6376c75c0bf89edf6d13dad7c6f6565b279d3815"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a361515-c2",
+      "title": "A361515: a(n) = index of first appearance of n in A361511, or -1 if n never appears.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438854",
+      "pr_number": 438854,
+      "merged_at": "2027-01-02T17:22:37.000816+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T17:30:06Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a361515-c2.lean",
+          "bytes": 1476,
+          "sha256": "65fba5fdf8c25e57d3f6517a20bb056ef07f41ba56513843ce61b1d768f92fed"
         }
       ]
     },
