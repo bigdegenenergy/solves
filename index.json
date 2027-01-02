@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T10:30:04Z",
+  "fetched_at": "2027-01-02T10:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14626,
+  "count": 14633,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -190813,6 +190813,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1809.06110-c2",
+      "title": "Compactness of molecular reaction paths in quantum mechanics",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-6",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437191",
+      "pr_number": 437191,
+      "merged_at": "2027-01-02T10:27:50.698353+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1809.06110-c2.lean",
+          "bytes": 94100,
+          "sha256": "8e9aa6fba5d87cc3544cb278704108052b3cfd9f36311341d8c85b88cf926768"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1810.01210",
       "title": "On non-repetitive sequences of arithmetic progressions:the cases $k \\in \\{4,5,6,7,8\\}$",
       "polarity": "proof",
@@ -194679,6 +194701,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2303.13398-c2",
+      "title": "$SO(3)$-Berezin-Toeplitz quantization and the AJ conjecture",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437187",
+      "pr_number": 437187,
+      "merged_at": "2027-01-02T10:27:50.580527+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2303.13398-c2.lean",
+          "bytes": 33612,
+          "sha256": "fb83f0a105639b1c6ac4a8f8b07488384bddbdabb7caa8b25d9b745f513e7e9e"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2305.12968",
       "title": "Rigorous asymptotic analysis for the Riemann problem of the defocusing nonlinear Schr\u00f6dinger hydrodynamics",
       "polarity": "proof",
@@ -194895,6 +194939,28 @@
           "path": "proofs/arxiv-2308.00494.lean",
           "bytes": 3461,
           "sha256": "3a9c90084258ca4ad676cc7cbe5de3fe125b5763beed0787cecd80d3223e3f35"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2308.02649-c2",
+      "title": "On $p$-refined Friedberg-Jacquet integrals and the classical symplectic locus in the $\\mathrm{GL}_{2n}$ eigenvariety",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437189",
+      "pr_number": 437189,
+      "merged_at": "2027-01-02T10:27:50.967369+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2308.02649-c2.lean",
+          "bytes": 25029,
+          "sha256": "c449e98efad4bf0a7ec84a6bb8b61f98e0d19f4e104e98512a142e8c1a69dcf2"
         }
       ]
     },
@@ -211537,6 +211603,28 @@
       ]
     },
     {
+      "problem_id": "mo-195117-c3",
+      "title": "The level set of convolution",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437155",
+      "pr_number": 437155,
+      "merged_at": "2027-01-02T10:27:50.707253+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-195117-c3.lean",
+          "bytes": 88539,
+          "sha256": "2d87e284c7cd8ab5d097b500876b1c79ca04a08e5b3cfc0a245e79eafeb48b86"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-195174-c2",
       "title": "A question related to metric Diophantine approximation",
       "polarity": "proof",
@@ -214379,6 +214467,28 @@
           "path": "proofs/mo-209824.lean",
           "bytes": 9003,
           "sha256": "1484d3c7e903a6fd34379eb14c011f7c5f48e1f12e5e8a9ab3c4a3e78833cc66"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-209824-c2",
+      "title": "Lattice parallelogram of minimal area containing convex lattice polygon",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437196",
+      "pr_number": 437196,
+      "merged_at": "2027-01-02T10:27:49.350793+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-209824-c2.lean",
+          "bytes": 13721,
+          "sha256": "8b8c23a1b1344d7b089f03838e1df9cbc693260fb9801a347fcb3f44585877fd"
         }
       ]
     },
@@ -259163,6 +259273,28 @@
       ]
     },
     {
+      "problem_id": "mo-380878-c2",
+      "title": "Infinitesimal rigidity vs local rigidity of isometrically immersed riemannian manifolds",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437188",
+      "pr_number": 437188,
+      "merged_at": "2027-01-02T10:27:51.050441+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-380878-c2.lean",
+          "bytes": 38420,
+          "sha256": "b03ae3bf667876f8cfb9c8cedd85373efe069d8823931e02d33471a23ac48ffe"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-381130",
       "title": "Quotients of a fixed manifold by a fixed Lie group",
       "polarity": "proof",
@@ -299101,6 +299233,28 @@
           "path": "proofs/mo-78416.lean",
           "bytes": 1729,
           "sha256": "3edc8d0434fb1873834cb82f42cf3c74c11c956a5178bb8c6aaad4f89daec8e0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-78862-c3",
+      "title": "Monodromy of differential equations",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437156",
+      "pr_number": 437156,
+      "merged_at": "2027-01-02T10:27:48.67916+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-78862-c3.lean",
+          "bytes": 128741,
+          "sha256": "2a3ba1976d1af188da99cec4282f4816a73d1836bc95531e67814eba78671520"
         }
       ]
     },
