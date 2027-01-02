@@ -12374,6 +12374,7 @@ dde70fbb8e02f4bef2ebdac0bf92f097a69ebb7fb18956b0d1a1123151c47882  proofs/mo-3657
 dde79ece6333dff6964a499f298b7f08eec6722cfb95fd49c75eb1758895eb57  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1.H1.R1.H2.R1.H3.lean
 ddef8d0bee06b5dcb5f02a13cc5fa70134b93033a85d24a62310185098c6cbb7  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H1.R1.H3.R1.H3.R1.H3.R1.H2.lean
 ddf1b6d41187e37c45e63062a1d3c41cf1a1cb113b480dd4e3a58f0e5015963e  proofs/mse-1595838.R1.H2.R2.H2.R1.H3.R1.H2.R1.H3.R1.H3.R1.H3.R1.H4.R1.H2.R1.H1.lean
+ddfccfc79218f69a7ac0c7f49bc130827a51eaebca1dc9227edccd6699733131  proofs/mo-273758-c3.lean
 ddfce9704859b6d1511473bcf1ffedbdc1b349cdfc7b32cae31d02ba3fa45d06  proofs/mo-314767.lean
 de027f76152250ffafc90ecbb418dc3dae9e054fb6673a27239ca18da8720092  proofs/mse-3683851.R1.H1.R1.H2.R2.H2.R1.H3.lean
 de02c686a8547ef5cf419d6bcb77e5e5e1863e77e8a6e9cf372ae2de61a51889  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.lean
@@ -13470,6 +13471,7 @@ f0ac97c5a0edfea53d3da60a6200158b032010bbf85e7d97c99d020d5c469e68  proofs/mo-4847
 f0ad6ee39fda5ff01669862a4f0b2346be01fea051d4edf475cd71cca6ad06ff  proofs/arxiv-2511.05603.R1.H2.R1.H2.R1.H4.R1.H1.lean
 f0b71dda69d2fad204d112d6b3dc0fad8f5ca4b1ddda27ebc6927938c3865345  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4.R1.H1.R1.H3.R1.H3.lean
 f0b83d9ca7d9e6428c82ae96dd54ad128724453789527e79abda99b345daf98b  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H4.R1.H2.R1.H2.R1.H3.lean
+f0be4ae2645b44ed6f19f92f7ae3cdb39ccea2cee6b41ba2c896e216b72054ec  proofs/mo-356675-c3.lean
 f0c1bde0ed32c2bc48f6671b1bc7ed0f7d436f7f6eef4eadc7cdea62acfd88dc  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.R1.H3.lean
 f0c832e28b6bdd5658eca39a437848338a545d93b6dccb472ec97a12f0f49428  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H4.R1.H1.R1.H1.lean
 f0ca27819fe5e7c3070ec9cf12cd561d1f3b90cc8262186fd0b55ec357913457  proofs/de-bruijn-minimum-discrepancy.R2.H2.R1.H4.R1.H3.R1.H2.R1.H1.R1.H1.lean
