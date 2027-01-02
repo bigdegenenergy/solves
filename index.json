@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T12:00:05Z",
+  "fetched_at": "2027-01-02T12:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14640,
+  "count": 14670,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -190153,6 +190153,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1804.03686-c3",
+      "title": "On the centrosymmetric permutations in a class",
+      "polarity": "disproof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438008",
+      "pr_number": 438008,
+      "merged_at": "2027-01-02T12:24:54.234198+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1804.03686-c3.lean",
+          "bytes": 50404,
+          "sha256": "9c048ee71c7572f1548b85f57cf05bd1b5c16793b96620234d49585e617da30b"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1804.09702",
       "title": "On Short Sums Involving Fourier Coefficients of Maass Forms",
       "polarity": "proof",
@@ -190263,6 +190285,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1806.01163-c3",
+      "title": "VADU 2018 Open Problem Session",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437812",
+      "pr_number": 437812,
+      "merged_at": "2027-01-02T11:57:52.620333+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1806.01163-c3.lean",
+          "bytes": 32032,
+          "sha256": "2f82c573122dbd56b3331c3f3cf8be6a9c9be8f35c1b9ced6e0195032e7e79b0"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1806.05168",
       "title": "Torsion in Khovanov homology of homologically thin knots",
       "polarity": "proof",
@@ -190325,6 +190369,28 @@
           "path": "proofs/arxiv-1807.02955.R1.H1.lean",
           "bytes": 7910,
           "sha256": "de8f8ef5b1c2be0d21703857fa4b21c5b25387ff182f2c859b1c3a2d6fa4fa41"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-1807.09640-c3",
+      "title": "Root Systems and Quotients of Deformations of Simple Singularities",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437811",
+      "pr_number": 437811,
+      "merged_at": "2027-01-02T11:57:54.190983+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1807.09640-c3.lean",
+          "bytes": 89840,
+          "sha256": "1ee34b63294c0d43874cc3015fdd8931fc7e85ab0289eb5e56a3e60910f771b2"
         }
       ]
     },
@@ -219793,6 +219859,28 @@
       ]
     },
     {
+      "problem_id": "mo-234984-c3",
+      "title": "Nonzero solutions to the functional ODE $f'(x)=f(f(x))$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437929",
+      "pr_number": 437929,
+      "merged_at": "2027-01-02T12:12:03.623915+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-234984-c3.lean",
+          "bytes": 96940,
+          "sha256": "c8521a63eec28c4a9dd6b270b444eaa5f27685f64e7457a66ef9f293068d14a1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-235186",
       "title": "Is the Dieudonne module actually a cohomology group?",
       "polarity": "proof",
@@ -244077,6 +244165,28 @@
       ]
     },
     {
+      "problem_id": "mo-332122-c3",
+      "title": "Gagliardo-Nirenberg inequality for periodic functions?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437936",
+      "pr_number": 437936,
+      "merged_at": "2027-01-02T12:16:11.415914+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-332122-c3.lean",
+          "bytes": 134395,
+          "sha256": "ef50d6afd2c529a506828bdf4a4c46156cb85ec8121118719545418db21f6110"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-332231",
       "title": "What does the Grothendieck topos tell us about the homotopy type of a space?",
       "polarity": "proof",
@@ -244701,6 +244811,28 @@
           "path": "proofs/mo-334475-c3.lean",
           "bytes": 48330,
           "sha256": "92ab0bfeface821eed5101710ab015ffa128fbe4509d1dc64860ddd90d536fa8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-334521-c3",
+      "title": "$L^1$ norm of oscillatory integral operator",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437930",
+      "pr_number": 437930,
+      "merged_at": "2027-01-02T12:11:15.485904+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-334521-c3.lean",
+          "bytes": 146701,
+          "sha256": "b33cc225246895a1ace127565635de3690d237214e397c90ca60a29f2dea680d"
         }
       ]
     },
@@ -248217,6 +248349,28 @@
           "path": "proofs/mo-348531.lean",
           "bytes": 23657,
           "sha256": "451d52a77e39fb76d9fc6a1367fe88085aa1b60ac8850fb46730f2de6d6b96a4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-348574-c3",
+      "title": "What are the algebras for the ultrafilter monad on topological spaces?",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437939",
+      "pr_number": 437939,
+      "merged_at": "2027-01-02T12:24:49.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-348574-c3.lean",
+          "bytes": 31934,
+          "sha256": "e477be9c003d91c2581fca1123b6fc269cbf223c365308ebb590d1a054bbd599"
         }
       ]
     },
@@ -262933,6 +263087,28 @@
       ]
     },
     {
+      "problem_id": "mo-398071-c3",
+      "title": "Multiplicities of irreducible $U(n)$-modules in the tensor product $V_{\\lambda}\\otimes V_{\\mu}$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437932",
+      "pr_number": 437932,
+      "merged_at": "2027-01-02T12:12:45.444892+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-398071-c3.lean",
+          "bytes": 120087,
+          "sha256": "642d8a459b98b4903ca6dd50a9e82941edd82d35897b28ae0c97240da8b588c3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-398089",
       "title": "Equivalence relations, Segal groupoids and groupoid objects in an infinity category",
       "polarity": "proof",
@@ -274549,6 +274725,28 @@
           "path": "proofs/mo-450169.lean",
           "bytes": 2072,
           "sha256": "3721b4a6bcea5782a1cd1c51144e8b3dac8f988f27ef56ef5eefe57446506dea"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-450236-c3",
+      "title": "Isometric embedding of 4-element metric spaces into Riemannian manifolds and the curvature",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437938",
+      "pr_number": 437938,
+      "merged_at": "2027-01-02T12:16:46.575991+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-450236-c3.lean",
+          "bytes": 138267,
+          "sha256": "78c9921f827897f8bd49880d35e360f5c5b002d97bd21a52ab02ca87e612b433"
         }
       ]
     },
@@ -300171,6 +300369,28 @@
       ]
     },
     {
+      "problem_id": "mo-86356-c3",
+      "title": "Expected operator norm of inverse Wishart matrix",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437935",
+      "pr_number": 437935,
+      "merged_at": "2027-01-02T12:14:53.493345+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-86356-c3.lean",
+          "bytes": 102143,
+          "sha256": "70f32bc16ec7eee3dd81edf21512c50a25bb98182f07569fe8b061a27b9f7b39"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-86388",
       "title": "Vanishing of Nisnevich cohomology of K-theory over a one-dimensional local ring.",
       "polarity": "disproof",
@@ -308247,6 +308467,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a094043-c2",
+      "title": "A094043: Alternate composite and prime numbers not included earlier such that every partial concatenation is a prime: a(2n) is prime and a(",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437964",
+      "pr_number": 437964,
+      "merged_at": "2027-01-02T12:19:09.703711+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a094043-c2.lean",
+          "bytes": 3112,
+          "sha256": "2674fc291d719872d958218dff8af3555cf68e9342f42937a784c0f89d5ca9dd"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a097391-c2",
       "title": "A097391: The number of hierarchies of n labeled elements with at least one subhierarchy composed of exactly 2 levels and no subhierarchy wi",
       "polarity": "proof",
@@ -308621,6 +308863,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a131388-c2",
+      "title": "A131388: Sequence (a(n)) generated by Rule 1 (in Comments) with a(1) = 1 and d(1) = 0.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437965",
+      "pr_number": 437965,
+      "merged_at": "2027-01-02T12:19:09.700179+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a131388-c2.lean",
+          "bytes": 4865,
+          "sha256": "5425ebd536e475a02bc775cf61b7135d4e595fc305d15a1ebfc1dba21ea31c25"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a131649",
       "title": "A131649: Number of distinct improper 2-coloring of edges for odd-order cyclic graphs.",
       "polarity": "proof",
@@ -308665,6 +308929,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a133058-c2",
+      "title": "A133058: a(0) = a(1) = 1; for n > 1, a(n) = a(n-1) + n + 1 if a(n-1) and n are coprime, otherwise a(n) = a(n-1)/gcd(a(n-1),n).",
+      "polarity": "proof",
+      "points": 26,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437967",
+      "pr_number": 437967,
+      "merged_at": "2027-01-02T12:19:14.667175+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a133058-c2.lean",
+          "bytes": 3196,
+          "sha256": "a44c40ce8788f321024af341bc3c5404b9ef91bd57a1a63bb4f0af26198a402b"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a133575",
       "title": "A133575: Table, read by rows, giving the number of vertices possible in 2 X n nondegenerate classical transportation polytopes.",
       "polarity": "proof",
@@ -308687,6 +308973,50 @@
       ]
     },
     {
+      "problem_id": "oeis-a135255-c2",
+      "title": "A135255: Partial sums of A102659 read as decimal integers.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437970",
+      "pr_number": 437970,
+      "merged_at": "2027-01-02T12:19:08.620303+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a135255-c2.lean",
+          "bytes": 3634,
+          "sha256": "17e2447b377fdfad3310e4a6ffe005033eb498b8c2e11b66cbef3de7cf41ba24"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a136032-c2",
+      "title": "A136032: Number of prime factors (with multiplicity) of Mersenne composites (A065341).",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437971",
+      "pr_number": 437971,
+      "merged_at": "2027-01-02T12:19:14.363393+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a136032-c2.lean",
+          "bytes": 4514,
+          "sha256": "73b0f69b56b50da55fa9dea0e89ed84a669c7dba524ae5afa7484d294d264c59"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a136799",
       "title": "A136799: Last term in a sequence of at least 3 consecutive composite integers.",
       "polarity": "proof",
@@ -308703,6 +309033,28 @@
           "path": "proofs/oeis-a136799.lean",
           "bytes": 197414,
           "sha256": "4a0cf06b6f5bdad0a6b3386fc9f58b2a83f2d73ab94e6f8988cef0df913d1350"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a137938-c2",
+      "title": "A137938: Number of 4-way intersections in the interior of a regular 6n-gon.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437973",
+      "pr_number": 437973,
+      "merged_at": "2027-01-02T12:19:14.07722+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a137938-c2.lean",
+          "bytes": 2629,
+          "sha256": "c3ac6685706c539d6782e0752a09e4cc1282bf725d38925644bfa1fa4df291aa"
         }
       ]
     },
@@ -308795,6 +309147,50 @@
       ]
     },
     {
+      "problem_id": "oeis-a143898-c2",
+      "title": "A143898: Number of primes between n^K and (n+1)^K, where K = log(1151)/log(95).",
+      "polarity": "proof",
+      "points": 38,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437977",
+      "pr_number": 437977,
+      "merged_at": "2027-01-02T12:19:11.129396+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a143898-c2.lean",
+          "bytes": 1487,
+          "sha256": "240d09cb7d04519a0acf695851c4dd42fb1c72173966d64f245f8a4a9ae0e124"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a144652-c2",
+      "title": "A144652: Triangle, read by rows, where T(m,n) = floor((2mn+m+n)/2) with m >= n >= 1.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437972",
+      "pr_number": 437972,
+      "merged_at": "2027-01-02T12:19:12.962794+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a144652-c2.lean",
+          "bytes": 2618,
+          "sha256": "404a9afc1c0c7ebcfaaae247fa420a7951a6c89606f020e97124f4b2003b1afa"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a145819",
       "title": "A145819: Union of A145812 and A145818 with double repetition of 1, so that a(1)=1, a(2)=1.",
       "polarity": "proof",
@@ -308857,6 +309253,94 @@
           "path": "proofs/oeis-a147301.lean",
           "bytes": 1602,
           "sha256": "9f490137f8544f048a1bf863b8d1dcff068fb7e1b7a30092ba11ebb373aed0a6"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a147802-c2",
+      "title": "A147802: Least m coprime to 3 minimizing A007947(m*(3^n-m)).",
+      "polarity": "proof",
+      "points": 41,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437985",
+      "pr_number": 437985,
+      "merged_at": "2027-01-02T12:19:11.567343+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a147802-c2.lean",
+          "bytes": 3481,
+          "sha256": "7dc4028638cdf1f2833b395c6794c4cef323bbb1bc80744d9c2479ae0d101211"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a147804-c2",
+      "title": "A147804: Least m coprime to 7 minimizing A007947(m*(7^n-m)).",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437980",
+      "pr_number": 437980,
+      "merged_at": "2027-01-02T12:19:10.770785+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a147804-c2.lean",
+          "bytes": 3191,
+          "sha256": "2b9f28985d3670ef9a3f2452f6d257446bf9c1385d91d104baf069ece9fc71b6"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a152050-c2",
+      "title": "A152050: Smallest lower twin prime tp such that p + tp + 1 is prime. p ranges over the prime numbers.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437986",
+      "pr_number": 437986,
+      "merged_at": "2027-01-02T12:24:48.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a152050-c2.lean",
+          "bytes": 813,
+          "sha256": "5a659f800ef6d9d7c61f5ab6809f00f8f14786660d566e30947a8db465f300bc"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a153815-c2",
+      "title": "A153815: Indices of nontrivial zeros of the Riemann zeta function where the real part of zeta'(s) becomes negative.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437982",
+      "pr_number": 437982,
+      "merged_at": "2027-01-02T12:19:10.726636+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a153815-c2.lean",
+          "bytes": 1024,
+          "sha256": "ecd4ae58bdeff81a5d95d8cccc23d3ee3a7c5ad1ed616f0885970209240cee61"
         }
       ]
     },
@@ -308945,6 +309429,28 @@
           "path": "proofs/oeis-a164338.R1.H1.lean",
           "bytes": 65292,
           "sha256": "1535d6630f0ad039872067a8bcd1c1c81b2a37dfc56ef46550d29b37653257ee"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a164950-c2",
+      "title": "A164950: 1 if there is a winning strategy for mis\u00e8re Sprouts with n initial points, else 0.",
+      "polarity": "proof",
+      "points": 39,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437981",
+      "pr_number": 437981,
+      "merged_at": "2027-01-02T12:19:09.782999+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a164950-c2.lean",
+          "bytes": 536,
+          "sha256": "e02134c37c6726112dcf11689cd5b591227faf5b9082ab0f64efa726088c2245"
         }
       ]
     },
@@ -311709,6 +312215,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a289009-c3",
+      "title": "A289009: Positions of 1 in A289007; complement of A289008.",
+      "polarity": "disproof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437928",
+      "pr_number": 437928,
+      "merged_at": "2027-01-02T12:24:50.912072+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a289009-c3.lean",
+          "bytes": 54206,
+          "sha256": "55401d3ec68a1a75673aafd5339bb4f3205b54cac4be452be649424837ec4a24"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a289027-c3",
       "title": "A289027: Positions of 1 in A289025; complement of A289026.",
       "polarity": "proof",
@@ -311991,6 +312519,116 @@
           "path": "proofs/oeis-a308643.lean",
           "bytes": 4510,
           "sha256": "c78975f5637c55c89622d941e5c292a1776d0949d1576a008e6d7c5fc0a152b3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a308823-c3",
+      "title": "A308823: Sum of the smallest parts of the partitions of n into 5 parts.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437934",
+      "pr_number": 437934,
+      "merged_at": "2027-01-02T12:24:51.457055+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a308823-c3.lean",
+          "bytes": 13136,
+          "sha256": "0f0a195d45270629b105338f1b2df7d2e8a1a20bf4b576021af08a1af49f8bde"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a308824-c3",
+      "title": "A308824: Sum of the fourth largest parts in the partitions of n into 5 parts.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437810",
+      "pr_number": 437810,
+      "merged_at": "2027-01-02T11:57:54.145005+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a308824-c3.lean",
+          "bytes": 8183,
+          "sha256": "e0b8a9962fe58178f8acea2905b06b7a8829daed2f3a135c0925c6978474fbac"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a309285-c3",
+      "title": "A309285: a(n) is the smallest odd composite k such that prime(n)^((k-1)/2) == 1 (mod k) and q^((k-1)/2) == -1 (mod k) for every prime q < p",
+      "polarity": "proof",
+      "points": 38,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437937",
+      "pr_number": 437937,
+      "merged_at": "2027-01-02T12:24:50.127272+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a309285-c3.lean",
+          "bytes": 12384,
+          "sha256": "678010c487d6d7b5eda74f6433871d42c790560c91702a8c1ecda1840234eba3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a309516-c3",
+      "title": "A309516: Number of odd parts in the partitions of n into 4 parts.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437807",
+      "pr_number": 437807,
+      "merged_at": "2027-01-02T11:57:54.167007+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a309516-c3.lean",
+          "bytes": 7421,
+          "sha256": "3c57c045f744474dca2c2ea555dd2d6c877cb83bfa9f00d0ad53eb1256bdbcf4"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a309518-c3",
+      "title": "A309518: Number of even parts in the partitions of n into 4 parts.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437808",
+      "pr_number": 437808,
+      "merged_at": "2027-01-02T11:57:52.985996+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a309518-c3.lean",
+          "bytes": 8246,
+          "sha256": "f2413fcf4030d61d989adb1faab4babb8e1239616e4da766a7d436d4a5ea9252"
         }
       ]
     },
@@ -312709,6 +313347,28 @@
           "path": "proofs/oeis-a350036.lean",
           "bytes": 4044,
           "sha256": "fa701af5cdf5f97796e284306c0a45df960bf4c530e35eaf5f368dbc56dd850d"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a350407-c3",
+      "title": "A350407: a(n) = [x^n] 1/(1 + x + x^2 + x^3 + x^4)^n.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438009",
+      "pr_number": 438009,
+      "merged_at": "2027-01-02T12:24:54.354209+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T12:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a350407-c3.lean",
+          "bytes": 73161,
+          "sha256": "8c48046fbb7265a1ef74002386568842fed16b63f53fdd9d5d7a2baecd872ecf"
         }
       ]
     },
