@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T08:45:04Z",
+  "fetched_at": "2027-01-02T09:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14603,
+  "count": 14611,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -192043,6 +192043,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2007.06325-c3",
+      "title": "Approximate Vertex Enumeration",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436423",
+      "pr_number": 436423,
+      "merged_at": "2027-01-02T08:45:24.055997+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2007.06325-c3.lean",
+          "bytes": 153827,
+          "sha256": "3cab57e584032d932e0c241145be3ce45cd316fc801803b7dbde46945f75b2f2"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2007.12119",
       "title": "Deformation and Unobstructedness of Determinantal Schemes",
       "polarity": "proof",
@@ -202373,6 +202395,28 @@
           "path": "proofs/mo-121246.lean",
           "bytes": 7939,
           "sha256": "a5b06bf1461f93d04608f155e23d913b883d5a386e077e09b63a7d0f13acfe9b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-121302-c3",
+      "title": "Perturbation analysis for three term recurrences",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436438",
+      "pr_number": 436438,
+      "merged_at": "2027-01-02T08:52:13.686265+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-121302-c3.lean",
+          "bytes": 283825,
+          "sha256": "0d5e3d5b4569e6d66f43f13799e7398d5c287133dcf0890215c7a287ca47dd3b"
         }
       ]
     },
@@ -219567,6 +219611,28 @@
           "path": "proofs/mo-235774.lean",
           "bytes": 2639,
           "sha256": "a77af019e36e29133e63b27da4349765d0d8865e27b675e3cf0c4f46c76152ea"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-235798-c2",
+      "title": "Can one divide by the cardinal of an amorphous set?",
+      "polarity": "disproof",
+      "points": 51,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436481",
+      "pr_number": 436481,
+      "merged_at": "2027-01-02T08:52:17.104374+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-235798-c2.lean",
+          "bytes": 35434,
+          "sha256": "9b63b601ebd60bb19d47db9d94ec7c952d6784642ab8779a224ba764ce250ea7"
         }
       ]
     },
@@ -255223,6 +255289,28 @@
       ]
     },
     {
+      "problem_id": "mo-371845-c3",
+      "title": "Invertibility of neural network as operator on Wasserstein space",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436493",
+      "pr_number": 436493,
+      "merged_at": "2027-01-02T08:55:06.315707+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-371845-c3.lean",
+          "bytes": 151453,
+          "sha256": "a2e95ff91079ce5a531fe85d2dee4bc6023ddcc32d0c3c73f3a20b37f1ac8e6a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-371988",
       "title": "Hessian generating functions",
       "polarity": "proof",
@@ -270351,6 +270439,28 @@
       ]
     },
     {
+      "problem_id": "mo-434028-c3",
+      "title": "Colouring Gaussian integers according to a numeral system based on powers of $-1+i$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436494",
+      "pr_number": 436494,
+      "merged_at": "2027-01-02T08:55:06.44232+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-434028-c3.lean",
+          "bytes": 85312,
+          "sha256": "11b3888044f2e489816659ca81b02f033846246de14ad5a03606f8753b1c1e33"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-434115",
       "title": "The initial sigma-algebra on the dual of a Banach lattice",
       "polarity": "proof",
@@ -278063,6 +278173,28 @@
       ]
     },
     {
+      "problem_id": "mo-469935-c3",
+      "title": "Regularity of solutions to an elliptic boundary value problem",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436399",
+      "pr_number": 436399,
+      "merged_at": "2027-01-02T08:45:23.300957+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-469935-c3.lean",
+          "bytes": 257746,
+          "sha256": "2ce1fc7008d521e51602d459f627d89d4fdc23a4ad0fdd1245c4d07489bf0990"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-470377",
       "title": "When do the different notions of homotopy inside a general simplicial set agree?",
       "polarity": "proof",
@@ -281659,6 +281791,28 @@
           "path": "proofs/mo-482623.lean",
           "bytes": 184,
           "sha256": "eeaee6febf5636448bff6dc0f4f612c9ea3388b388df99c552f1a1a115785509"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-482640-c2",
+      "title": "Conjugacy between piecewise linear circle maps",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436382",
+      "pr_number": 436382,
+      "merged_at": "2027-01-02T08:45:22.397674+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-482640-c2.lean",
+          "bytes": 124383,
+          "sha256": "afbb7a012d01f171602afd02fb62dc7787b0425cd69b84c822d529c3c4ac935f"
         }
       ]
     },
@@ -295583,6 +295737,28 @@
           "path": "proofs/mo-515117.R2.H1.lean",
           "bytes": 7654,
           "sha256": "8297801fc0072d3a1e5cf70379f0226edc7ad460e476d84470a642f54f9f1344"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-515131-c3",
+      "title": "Covering the reals via $\\bf F_\\sigma$-sets in second-order arithmetic",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436407",
+      "pr_number": 436407,
+      "merged_at": "2027-01-02T08:45:23.486992+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-515131-c3.lean",
+          "bytes": 21958,
+          "sha256": "703beee066f2c0148ba7d41d31de9da899c201f66120ff8964ad0dae59b5cdee"
         }
       ]
     },
