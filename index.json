@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T06:45:04Z",
+  "fetched_at": "2027-01-02T07:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14512,
+  "count": 14526,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -204169,6 +204169,28 @@
       ]
     },
     {
+      "problem_id": "mo-136541-c2",
+      "title": "Functions between Markov chains that preserve local harmonicity",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435900",
+      "pr_number": 435900,
+      "merged_at": "2027-01-02T06:50:42.172139+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-136541-c2.lean",
+          "bytes": 1243,
+          "sha256": "0b3460e70e84f396fc223edeba0b51e3a37e2af20df65506d18c837ebb585139"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-136801",
       "title": "On the Haar measure of Grassmanians",
       "polarity": "proof",
@@ -206133,6 +206155,28 @@
       ]
     },
     {
+      "problem_id": "mo-153608-c2",
+      "title": "Formal adjoint of covariant derivative on endomorphism bundle",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435874",
+      "pr_number": 435874,
+      "merged_at": "2027-01-02T06:50:42.583472+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-153608-c2.lean",
+          "bytes": 8014,
+          "sha256": "41767e810c2ad4a52afaa65ecc8e313bb57981cea978306bd309dc318763e39f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-153813",
       "title": "\"Smallest\" event such that probability greater than a given value",
       "polarity": "proof",
@@ -206437,6 +206481,28 @@
           "path": "proofs/mo-157543.lean",
           "bytes": 4178,
           "sha256": "0ccb844c686cb0b34bbecd21b5f9b4a38a0bd405d760aba11d2f9eeb9825e4c1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-157564-c2",
+      "title": "Rearrangements of a power series at the boundary of convergence",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435942",
+      "pr_number": 435942,
+      "merged_at": "2027-01-02T06:53:39.99528+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-157564-c2.lean",
+          "bytes": 15727,
+          "sha256": "df1ccb3d9c27ff8e6b95cfbd3986837bb57601aa24ce4e6e6f056ea38b04081b"
         }
       ]
     },
@@ -210141,6 +210207,28 @@
           "path": "proofs/mo-187583.R1.H1.lean",
           "bytes": 9299,
           "sha256": "695da99f2a24199a80f1dd1f398a9e048a212cb998a4755cc69fd4c7770e24d4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-187801-c2",
+      "title": "Many integral points on quartic models of elliptic curve via differences of squares",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435937",
+      "pr_number": 435937,
+      "merged_at": "2027-01-02T06:53:40.127643+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-187801-c2.lean",
+          "bytes": 12398,
+          "sha256": "2b464913863a4690a814add6003477698f52ce2db767a51adf4d349c5fc08c5a"
         }
       ]
     },
@@ -217803,6 +217891,28 @@
       ]
     },
     {
+      "problem_id": "mo-227986-c2",
+      "title": "$L^\\infty-L^1$ smoothing effect for the heat equation",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435909",
+      "pr_number": 435909,
+      "merged_at": "2027-01-02T06:50:41.706047+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-227986-c2.lean",
+          "bytes": 3898,
+          "sha256": "9a6c21611384df10324bbebc791c9b7cf5d647df03d8a0259707b6063f221997"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-228062",
       "title": "The projection of density $1$ point on a rectifiable set",
       "polarity": "disproof",
@@ -218781,6 +218891,28 @@
           "path": "proofs/mo-234091.lean",
           "bytes": 3713,
           "sha256": "33d73c27e29b732f434781329544e9595900f98adc6e6c662ba6001c89dc91d5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-234100-c2",
+      "title": "the least point on a variety over a finite field",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435889",
+      "pr_number": 435889,
+      "merged_at": "2027-01-02T06:50:42.612182+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-234100-c2.lean",
+          "bytes": 13947,
+          "sha256": "bd1d248c62ffed816fd71d7931d4a2dcdd497453cdf6e4848bbc110229a9362b"
         }
       ]
     },
@@ -222947,6 +223079,28 @@
       ]
     },
     {
+      "problem_id": "mo-248139-c2",
+      "title": "$\\zeta(2n)$ and amoebas",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435888",
+      "pr_number": 435888,
+      "merged_at": "2027-01-02T06:50:41.443345+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-248139-c2.lean",
+          "bytes": 10576,
+          "sha256": "2907ce1e03e2371e40cc88e72fed878352e1354cbc7bb621aac799df609d7be8"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-248173",
       "title": "Inner amenable groups with property (T)",
       "polarity": "proof",
@@ -223509,6 +223663,28 @@
           "path": "proofs/mo-251890.lean",
           "bytes": 4206,
           "sha256": "cd79c850bd867b74c19421ac15a9c67166c3ead44dce7a06ce24f1f95cbec817"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-251895-c2",
+      "title": "Elliptic equation with Laplace-Beltrami boundary condition",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435930",
+      "pr_number": 435930,
+      "merged_at": "2027-01-02T06:53:38.945772+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-251895-c2.lean",
+          "bytes": 5157,
+          "sha256": "5c17cd4d7dbc0fe36e2a34a2db302a3d224f71fda4c3ac0fc32f5e49c51756c8"
         }
       ]
     },
@@ -227299,6 +227475,28 @@
       ]
     },
     {
+      "problem_id": "mo-267651-c2",
+      "title": "Polynomial mapping primes to primes",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435941",
+      "pr_number": 435941,
+      "merged_at": "2027-01-02T06:53:40.146636+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-267651-c2.lean",
+          "bytes": 5028,
+          "sha256": "9e885d6f3e01f74a874a63b88715ac91725d30f54d77a83e3ab55ebc6d83c19c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-267701",
       "title": "The sheaf propagation is open in the zero section",
       "polarity": "proof",
@@ -229673,6 +229871,28 @@
           "path": "proofs/mo-280381.lean",
           "bytes": 807,
           "sha256": "7060d1ce0f9f638b5a588708d3144b686dd1687fbb2a9ec9d657148db91723bd"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-280515-c2",
+      "title": "Universal cubic forms",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435857",
+      "pr_number": 435857,
+      "merged_at": "2027-01-02T06:44:08.380746+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-280515-c2.lean",
+          "bytes": 5978,
+          "sha256": "aad3878d5954951296aca9d9356403479003ddd55cd07c97d37557e1ae1368fc"
         }
       ]
     },
@@ -269809,6 +270029,28 @@
       ]
     },
     {
+      "problem_id": "mo-439170-c2.R1.H3",
+      "title": "Step H3 of Triples of integers a, b and c with a + b = c and specified prime divisors",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435912",
+      "pr_number": 435912,
+      "merged_at": "2027-01-02T06:50:42.921989+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-439170-c2.R1.H3.lean",
+          "bytes": 9473,
+          "sha256": "3bcd8e5b4d445097cf93546db2e2b8133c362afd2aa4be68eecc7028acdb25ea"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-439215",
       "title": "Do Weyl groups generate the exceptional Lie groups as sequences of reflexions in the Weyl chambers?",
       "polarity": "proof",
@@ -270653,6 +270895,28 @@
           "path": "proofs/mo-442036.lean",
           "bytes": 8147,
           "sha256": "46da46f58610c1bd4da1862328a53f0aaf5728ada7788d543d3889ba5d721e21"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-442137-c2",
+      "title": "Adjunctions that are easier to prove in one direction",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435899",
+      "pr_number": 435899,
+      "merged_at": "2027-01-02T06:50:42.575652+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-442137-c2.lean",
+          "bytes": 6656,
+          "sha256": "26f631ebb47acfbfcc924229dd799af1eee671615d864db91bb0b052e069a87e"
         }
       ]
     },
@@ -301319,6 +301583,28 @@
       ]
     },
     {
+      "problem_id": "mse-2076778-c2",
+      "title": "Sequential square plane-tiling patches",
+      "polarity": "proof",
+      "points": 42,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435931",
+      "pr_number": 435931,
+      "merged_at": "2027-01-02T06:53:41.798621+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-2076778-c2.lean",
+          "bytes": 7800,
+          "sha256": "cd5d0d9c9c7aeb2adf6d5b9e179f44d7fc90cdd6d5a573cfd913d40b240f11bf"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-2077302-c3",
       "title": "Property of Solutions to Two Correlated Optimization Problems",
       "polarity": "disproof",
@@ -305229,6 +305515,28 @@
           "path": "proofs/oeis-a026377-c3.lean",
           "bytes": 3812,
           "sha256": "b98b1e7908b748e0d709b7ceb086fccbc839eb6390ac9cf8adb3c988cf4e76f1"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a045626-c2",
+      "title": "A045626: Bends in loxodromic sequence of spheres in which each 5 consecutive spheres are in mutual contact.",
+      "polarity": "proof",
+      "points": 27,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435893",
+      "pr_number": 435893,
+      "merged_at": "2027-01-02T06:50:41.271859+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a045626-c2.lean",
+          "bytes": 6164,
+          "sha256": "071c23a9cfe35702a59ac0f5a9db9b5c8e114381268d216dbcb33168b5f692b1"
         }
       ]
     },
