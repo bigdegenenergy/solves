@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T07:30:05Z",
+  "fetched_at": "2027-01-02T07:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14566,
+  "count": 14585,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -200275,6 +200275,28 @@
       ]
     },
     {
+      "problem_id": "mo-106340-c3",
+      "title": "Finding lattice vector with entries of low height",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436215",
+      "pr_number": 436215,
+      "merged_at": "2027-01-02T07:30:12.035468+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-106340-c3.lean",
+          "bytes": 40367,
+          "sha256": "d6312d989796fc13f7e9139bdd31b01d263fcb67e1e67182e6a2388abff153d6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-106359",
       "title": "Closed form evaluation of the sum of the Legendre symbol over an interval ?",
       "polarity": "proof",
@@ -219985,6 +220007,28 @@
       ]
     },
     {
+      "problem_id": "mo-239284-c2",
+      "title": "Conditions to check whether a prime ramifies in a certain way",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436237",
+      "pr_number": 436237,
+      "merged_at": "2027-01-02T07:30:12.03598+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-239284-c2.lean",
+          "bytes": 10994,
+          "sha256": "60fd3a4a1d8e73213d2b9e32d1b785c831f4d473bd1363edb588ae643d26374f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-239288",
       "title": "Computing the order of elements in a non abelian exterior square of a finite group",
       "polarity": "proof",
@@ -234259,6 +234303,28 @@
       ]
     },
     {
+      "problem_id": "mo-292152-c2",
+      "title": "Tripathi's formulas for Frobenius number in three variables",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436220",
+      "pr_number": 436220,
+      "merged_at": "2027-01-02T07:30:13.963448+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-292152-c2.lean",
+          "bytes": 8755,
+          "sha256": "7529861c6e77a502e646947129b17ec77d44d4fef7bb2f3aa13399fe32072e2d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-292227",
       "title": "Relative formal punctured disc and its \u00e9tale covers",
       "polarity": "disproof",
@@ -238357,6 +238423,28 @@
       ]
     },
     {
+      "problem_id": "mo-30702-c2",
+      "title": "Unprovability of the Steiner-Lehmus theorem",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436213",
+      "pr_number": 436213,
+      "merged_at": "2027-01-02T07:30:13.044962+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-30702-c2.lean",
+          "bytes": 7021,
+          "sha256": "43c8cae4b6b79d88044f0fc7c70f882ece32f34cfa1cbf4a88c48affc39e084e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-307230-c3",
       "title": "PDE satisfied by projection of a function onto a subspace",
       "polarity": "proof",
@@ -238639,6 +238727,28 @@
           "path": "proofs/mo-308419-c3.lean",
           "bytes": 25375,
           "sha256": "020604a04d138018dd193ed62012d40bd1ba33f4a71d77a01ea6e2eb3d6c0ecc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-308475-c2",
+      "title": "Extreme points in $d$-dimensional quadrant hull of $n$ random points in a halfplane",
+      "polarity": "proof",
+      "points": 45,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436175",
+      "pr_number": 436175,
+      "merged_at": "2027-01-02T07:36:39.600839+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-308475-c2.lean",
+          "bytes": 48460,
+          "sha256": "89a73c4b4a6fec7c42060b7e1ba9e8aa04e264e90a97c468c7c23dfc044c826b"
         }
       ]
     },
@@ -240731,6 +240841,28 @@
           "path": "proofs/mo-319950.lean",
           "bytes": 2203,
           "sha256": "99e6a111a1554fb63b3e95599609b7bc20991c0d7f666a85a22f1c82ee72f68f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-320044-c2",
+      "title": "mean distance between subspaces",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436231",
+      "pr_number": 436231,
+      "merged_at": "2027-01-02T07:30:12.523046+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-320044-c2.lean",
+          "bytes": 11541,
+          "sha256": "c320a09fd634ec426c71feb9743f9e688970ee158dc90c1631dcb8b11a9fc087"
         }
       ]
     },
@@ -245251,6 +245383,28 @@
       ]
     },
     {
+      "problem_id": "mo-337793-c2",
+      "title": "The condition on $\\alpha$ that $\\alpha^n$ is convergent modulo 1",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436085",
+      "pr_number": 436085,
+      "merged_at": "2027-01-02T07:36:41.346906+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-337793-c2.lean",
+          "bytes": 11390,
+          "sha256": "8657a5d225d4119cc24a27e673a1eb79ddaf7fae8053bfeca2450740b9f4e0a3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-337798",
       "title": "Cyclic shift acting on finite Grassmannian",
       "polarity": "proof",
@@ -247081,6 +247235,28 @@
       ]
     },
     {
+      "problem_id": "mo-347216-c2",
+      "title": "Solving the inverse of a matrix under a uniform distribution",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436225",
+      "pr_number": 436225,
+      "merged_at": "2027-01-02T07:30:11.927888+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-347216-c2.lean",
+          "bytes": 11268,
+          "sha256": "9d15fb5b9c0782fad5f8f44f3409884609148d9826cf4c8aae6808427c49af64"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-34728",
       "title": "In which non-gorenstein algebras, are all maximal ideals  Gorenstein injective modules?",
       "polarity": "proof",
@@ -247315,6 +247491,28 @@
           "path": "proofs/mo-348209-c2.lean",
           "bytes": 92418,
           "sha256": "1e518eb0d48d28355123383438b3a69a9867d5548ccec934c68e579e1cc1f5d3"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-348254-c2",
+      "title": "A basic question about the Spectral Theorem",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436102",
+      "pr_number": 436102,
+      "merged_at": "2027-01-02T07:36:41.506355+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-348254-c2.lean",
+          "bytes": 14169,
+          "sha256": "5601ce1961f5c5f81e700f614749e3b79e8c087b8905a55e85b2c0264406156f"
         }
       ]
     },
@@ -262381,6 +262579,28 @@
       ]
     },
     {
+      "problem_id": "mo-402350-c2",
+      "title": "Map between irreducible representations in basis given by Young tableaux",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436235",
+      "pr_number": 436235,
+      "merged_at": "2027-01-02T07:30:13.620022+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-402350-c2.lean",
+          "bytes": 4029,
+          "sha256": "22172c75ef075d4e23f6e977c1217741434be5807cb16126bfcad87949bc944f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-402357",
       "title": "Recovering basic information about perfect numbers from a Dirichlet series",
       "polarity": "proof",
@@ -272427,6 +272647,28 @@
       ]
     },
     {
+      "problem_id": "mo-445744-c2",
+      "title": "Truncations of orientals",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436117",
+      "pr_number": 436117,
+      "merged_at": "2027-01-02T07:36:39.508455+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-445744-c2.lean",
+          "bytes": 10337,
+          "sha256": "019e8dc9c83086c2cc1c6395f6bc420d20ec03448691ca09eab0308f2af3e56d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-445969-c3",
       "title": "Dimension of a kernel of a cocycle map",
       "polarity": "proof",
@@ -276467,6 +276709,28 @@
       ]
     },
     {
+      "problem_id": "mo-463724-c2",
+      "title": "Archimedean ordered field in which every function is smooth",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436240",
+      "pr_number": 436240,
+      "merged_at": "2027-01-02T07:30:12.866781+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-463724-c2.lean",
+          "bytes": 8263,
+          "sha256": "678e9f611e330f97c3b457ea1ac074b7127c24d72c179a01d921acd048e83497"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-463740",
       "title": "cocycle datum for principal $G$-bundle over base space Delta set",
       "polarity": "proof",
@@ -279405,6 +279669,28 @@
           "path": "proofs/mo-47657.lean",
           "bytes": 31864,
           "sha256": "cb27a4a03ff03890e5e1460c86c3537bb453729f818e463d09b91d45fea5c1c2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-476684-c2",
+      "title": "Stone\u2013Weierstrass theorem for topological fields",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436271",
+      "pr_number": 436271,
+      "merged_at": "2027-01-02T07:30:12.522743+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-476684-c2.lean",
+          "bytes": 15945,
+          "sha256": "69bb8a96ca62267711cb3de0c6526362fd2e48633565c78ff99ae3802d9c7726"
         }
       ]
     },
@@ -285049,6 +285335,28 @@
           "path": "proofs/mo-491563.R1.H1.R2.H2.R1.H1.R1.H2.lean",
           "bytes": 194,
           "sha256": "cfa9a5825e387bcc2720fdf84d485617cb243dfe905c4e7f28182feae1914627"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-491598-c2",
+      "title": "Extreme points of the unit ball of the James space $J$ and the James tree space $JT$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436279",
+      "pr_number": 436279,
+      "merged_at": "2027-01-02T07:30:11.935973+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-491598-c2.lean",
+          "bytes": 11735,
+          "sha256": "917acd3b4a95385e784f2484acb63dbdaa2fc30079036eaa54962af0be400945"
         }
       ]
     },
@@ -295565,6 +295873,28 @@
       ]
     },
     {
+      "problem_id": "mo-53890-c2",
+      "title": "Radon transform and Log-concavity",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436263",
+      "pr_number": 436263,
+      "merged_at": "2027-01-02T07:30:11.597298+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-53890-c2.lean",
+          "bytes": 6327,
+          "sha256": "2d3604866f00f9231dce40d49ee0e00206491235bd36d5a5650577deebb851d1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-53898",
       "title": "Characteristic classes from moduli of alternating forms",
       "polarity": "proof",
@@ -300043,6 +300373,28 @@
       ]
     },
     {
+      "problem_id": "mse-1141526-c2",
+      "title": "Are all $\\delta$-hyperbolic groups CAT(0)?",
+      "polarity": "proof",
+      "points": 44,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436278",
+      "pr_number": 436278,
+      "merged_at": "2027-01-02T07:30:12.208307+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-1141526-c2.lean",
+          "bytes": 6702,
+          "sha256": "6c51f692e3d79d165db7afd594753eadc893a030d8e754ac5a3c0b84f26e3252"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-1159159.R1.H1",
       "title": "Step H1 of Weakening Goldbach hypothesis by allowing finitely many composites and 1",
       "polarity": "proof",
@@ -302679,6 +303031,28 @@
           "path": "proofs/mse-2751881.R1.H2.R1.H2.R1.H1.lean",
           "bytes": 484983,
           "sha256": "af820c2eee8223e31ef3df828d330e702029ddd40d4995e150024b809d1a647b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-282747-c2",
+      "title": "Characterization of Sequences with Integral Binomial Coefficients",
+      "polarity": "proof",
+      "points": 35,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436264",
+      "pr_number": 436264,
+      "merged_at": "2027-01-02T07:30:12.452994+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-282747-c2.lean",
+          "bytes": 5811,
+          "sha256": "b5121e5ff11e221d2e882ea479e7be6f5909cf9acd341fd1b5e2dafa630f2409"
         }
       ]
     },
@@ -305801,6 +306175,28 @@
           "path": "proofs/mse-604121-c2.lean",
           "bytes": 12463,
           "sha256": "113ff92db069f1f245be2e4514da03f4a9ff743027bf5eca291c0e862dec4327"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-807649-c2",
+      "title": "Why the proof of Catalan's conjecture is not easily generalizable?",
+      "polarity": "proof",
+      "points": 41,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436275",
+      "pr_number": 436275,
+      "merged_at": "2027-01-02T07:30:13.820988+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-807649-c2.lean",
+          "bytes": 5553,
+          "sha256": "135485c2454f9ff939bbb9437da6ba00a7748e4965d194503db5970f09cb6f76"
         }
       ]
     },
@@ -310011,6 +310407,28 @@
           "path": "proofs/oeis-a286940-c2.lean",
           "bytes": 12400,
           "sha256": "c3db89670bc9678d6bf1c7677c5c6cf6953669105b0630c7a2b1026753f2f65b"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a288222-c2",
+      "title": "A288222: Positions of 1 in A288220; complement of A288221.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436071",
+      "pr_number": 436071,
+      "merged_at": "2027-01-02T07:36:39.547018+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:45:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a288222-c2.lean",
+          "bytes": 13322,
+          "sha256": "5d813942e2adf1d0a15acb1dee36fefc4cda0e38905c93b213bf39e24e4643be"
         }
       ]
     },
