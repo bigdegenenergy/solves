@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T05:00:05Z",
+  "fetched_at": "2027-01-02T05:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14441,
+  "count": 14447,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -85825,6 +85825,28 @@
           "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H3.R1.H2.lean",
           "bytes": 482456,
           "sha256": "c7efcdbbeeb615ee5a25da8765bcb8a8504b3b4e062e06c01ae0d29b11e2735d"
+        }
+      ]
+    },
+    {
+      "problem_id": "Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H3.R1.H3",
+      "title": "Step H3 of Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H3",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/344403",
+      "pr_number": 344403,
+      "merged_at": "2027-01-02T05:12:27.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/Green14.W_3_17.R1.H2.R2.H4.R1.H4.R1.H4.R1.H3.R1.H3.lean",
+          "bytes": 496929,
+          "sha256": "021106f2ce698308249989eb82ae55045b0dc45674fe08ee59bea4900644b2d5"
         }
       ]
     },
@@ -200143,6 +200165,28 @@
       ]
     },
     {
+      "problem_id": "mo-106340-c2",
+      "title": "Finding lattice vector with entries of low height",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435131",
+      "pr_number": 435131,
+      "merged_at": "2027-01-02T05:12:28.016947+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-106340-c2.lean",
+          "bytes": 2338,
+          "sha256": "f5c7ac39553b08be9ce1454ed23c148e4241e319dbe519d3ff6365217aa65f0e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-106359",
       "title": "Closed form evaluation of the sum of the Legendre symbol over an interval ?",
       "polarity": "proof",
@@ -210701,6 +210745,28 @@
           "path": "proofs/mo-194409-c2.lean",
           "bytes": 8042,
           "sha256": "52002cc4d4d6397dadb0da698847d2496b25b5d5e4a0fc3f0feaa1448836cc50"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-194510-c2",
+      "title": "Highest (short) roots and commutation relations in (twisted) DAHA",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435141",
+      "pr_number": 435141,
+      "merged_at": "2027-01-02T05:12:28.146786+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-194510-c2.lean",
+          "bytes": 2375,
+          "sha256": "4432bd34720c4abcc04798057310723fcf90ed4786635c6ecee6764b25db9d62"
         }
       ]
     },
@@ -234621,6 +234687,28 @@
       ]
     },
     {
+      "problem_id": "mo-295013",
+      "title": "Union of Two Faces, using the Jordan Curve Theorem",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "antigravity4",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435148",
+      "pr_number": 435148,
+      "merged_at": "2027-01-02T05:12:27.394662+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-295013.lean",
+          "bytes": 105524,
+          "sha256": "29007019db61e1fe9e29edd72c9a9ab0b16839e765bc9f7a04453cf5ec03fbba"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-295021",
       "title": "Functors preserving $\\Gamma$-colimits are coreflective?",
       "polarity": "proof",
@@ -243137,6 +243225,28 @@
           "path": "proofs/mo-335946.lean",
           "bytes": 1969,
           "sha256": "1ebeb072ad859756ba9bcda9a954d683e67c2542ac6e1f66e6fda971f3a7ffb8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-335989-c3",
+      "title": "$0$-\"norm\" minimization with least-squares regularization",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435063",
+      "pr_number": 435063,
+      "merged_at": "2027-01-02T04:57:31.903993+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-335989-c3.lean",
+          "bytes": 16945,
+          "sha256": "29413ecd1e11bb289e07aaab2792d2a1a6412bcbc63c792975ef3080c31bd0be"
         }
       ]
     },
@@ -252531,6 +252641,28 @@
           "path": "proofs/mo-368759.lean",
           "bytes": 608,
           "sha256": "20e9e16347aa6bb5d71278210ff55a84db6bb6c32ac805167a60f9f676cfbd8c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-368780-c3",
+      "title": "What is the convergence rate of the iterative optimization method?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435064",
+      "pr_number": 435064,
+      "merged_at": "2027-01-02T04:57:31.721109+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-368780-c3.lean",
+          "bytes": 169143,
+          "sha256": "098bc089cfb33f3b085f0a14a9468eff54aaf99d07a5a6e0a8c6f660003aa866"
         }
       ]
     },
