@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T14:00:06Z",
+  "fetched_at": "2027-01-02T14:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14678,
+  "count": 14687,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -193605,6 +193605,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2106.03782-c2",
+      "title": "On the elementary theory of graph products of groups",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438320",
+      "pr_number": 438320,
+      "merged_at": "2027-01-02T14:07:55.425593+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2106.03782-c2.lean",
+          "bytes": 14437,
+          "sha256": "a58bfb378245fcdc31d7e60234da9e0be6b06fb924e0382d7dfcb9b18153069f"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2107.09272",
       "title": "Left orderability, foliations, and transverse $(\u03c0_1,\\mathbb{R})$ structures for $3$-manifolds with sphere boundary",
       "polarity": "proof",
@@ -220275,6 +220297,28 @@
       ]
     },
     {
+      "problem_id": "mo-237098-c2",
+      "title": "Rational $d$-simplices",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438315",
+      "pr_number": 438315,
+      "merged_at": "2027-01-02T14:07:54.642466+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-237098-c2.lean",
+          "bytes": 14152,
+          "sha256": "89007da5e8ea46a8057a0ac0ccca8bb68f93ba0e50214d077dacd3343a7b0a14"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-237210.R1.H1",
       "title": "Step H1 of Symplectic invariance of Hodge numbers?",
       "polarity": "proof",
@@ -242073,6 +242117,28 @@
           "path": "proofs/mo-321868.lean",
           "bytes": 3215,
           "sha256": "cdf0f8eb9daecb5509cc831b82949c86b76869bf41a59baeed79258a527258d1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-321900-c3",
+      "title": "self-dual integral transform",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438313",
+      "pr_number": 438313,
+      "merged_at": "2027-01-02T14:07:56.350178+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-321900-c3.lean",
+          "bytes": 150263,
+          "sha256": "6a8442e2c9f712428ff2a7b70a560bf9697b43a5cdff6fe7b3016b8bb39c4206"
         }
       ]
     },
@@ -273611,6 +273677,28 @@
           "path": "proofs/mo-444881.lean",
           "bytes": 7108,
           "sha256": "0965d51825ac4bd50bc7bea2395fe71d16c344929220369e2589d967a3bd25d1"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-445087-c3",
+      "title": "Lifting homology classes to the unit tangent bundle, a la Johnson",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438314",
+      "pr_number": 438314,
+      "merged_at": "2027-01-02T14:07:56.333873+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-445087-c3.lean",
+          "bytes": 273308,
+          "sha256": "dd902c61d74697ceb5818db679dee54108d5c3a9ded5a175292aceb7f6ee7c01"
         }
       ]
     },
@@ -307829,6 +307917,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a005810-c2",
+      "title": "A005810: a(n) = binomial(4n,n).",
+      "polarity": "proof",
+      "points": 27,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438338",
+      "pr_number": 438338,
+      "merged_at": "2027-01-02T14:07:56.530874+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a005810-c2.lean",
+          "bytes": 11533,
+          "sha256": "2f241530b41157d78a44dfb82dc33489bcf5af44bd0eddab8077318a14393156"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a006415",
       "title": "A006415: Number of nonseparable toroidal tree-rooted maps with n + 3 edges and n + 1 vertices.",
       "polarity": "proof",
@@ -308005,6 +308115,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a022292-c2",
+      "title": "A022292: Exactly half of first a(n) terms of Kolakoski sequence A000002 are 1's (not known to be infinite).",
+      "polarity": "proof",
+      "points": 33,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438308",
+      "pr_number": 438308,
+      "merged_at": "2027-01-02T14:07:56.083687+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a022292-c2.lean",
+          "bytes": 13749,
+          "sha256": "83960c5ad251fc5507abbe9aa6cd36364a1f58a026eed61af8a59f1042f178a4"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a023199",
       "title": "A023199: a(n) is the least k with sigma(k) >= n*k.",
       "polarity": "proof",
@@ -308089,6 +308221,28 @@
           "path": "proofs/oeis-a045626-c2.lean",
           "bytes": 6164,
           "sha256": "071c23a9cfe35702a59ac0f5a9db9b5c8e114381268d216dbcb33168b5f692b1"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a046057-c2",
+      "title": "A046057: Smallest order m > 0 for which there are n nonisomorphic finite groups of order m, or 0 if no such order exists.",
+      "polarity": "proof",
+      "points": 53,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438306",
+      "pr_number": 438306,
+      "merged_at": "2027-01-02T14:07:55.780345+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a046057-c2.lean",
+          "bytes": 7517,
+          "sha256": "4e1947e715cf48d986f0993880286a3c72cae665744f1737e95872eb5b112dd0"
         }
       ]
     },
@@ -314117,6 +314271,50 @@
           "path": "proofs/oeis-a386251.lean",
           "bytes": 10092,
           "sha256": "ffaf69f79b23eda63c293f316d042a7373b7b717511624a5e32430120934b783"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a386314-c2",
+      "title": "A386314: a(1) = 1 and thereafter a(n) is the smallest number k of the form 6*x+-1 not already in the sequence but where the reduced Collatz",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438333",
+      "pr_number": 438333,
+      "merged_at": "2027-01-02T14:07:56.847688+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a386314-c2.lean",
+          "bytes": 2055,
+          "sha256": "e1bdd9138d761c599c54f721ae0d6a230cf2e0eb76c88406087e236677df5d5b"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a387201-c2",
+      "title": "A387201: Numbers k such that 32 * 3^k + 1 is prime.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438335",
+      "pr_number": 438335,
+      "merged_at": "2027-01-02T14:07:56.505947+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a387201-c2.lean",
+          "bytes": 3366,
+          "sha256": "583f21aaaeb1d02b4b0f99ecebe3f5ba9e01eee6a936d619cd0fe9c3029a9d0d"
         }
       ]
     },
