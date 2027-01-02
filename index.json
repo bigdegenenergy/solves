@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T07:15:04Z",
+  "fetched_at": "2027-01-02T07:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14543,
+  "count": 14566,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -202791,6 +202791,28 @@
       ]
     },
     {
+      "problem_id": "mo-126366-c2",
+      "title": "At what point does Miller-Rabin become faster than trial division?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436212",
+      "pr_number": 436212,
+      "merged_at": "2027-01-02T07:22:12.372956+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-126366-c2.lean",
+          "bytes": 8366,
+          "sha256": "79123a545a67e7c40e2d99f085dd9eae1427f520e854e62f9d139ffb942404bc"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-126478",
       "title": "Time integral of a diffusion",
       "polarity": "proof",
@@ -204405,6 +204427,28 @@
           "path": "proofs/mo-138538.lean",
           "bytes": 6737,
           "sha256": "c405e7cd92d8bc78a8c2531c8e8647f30975654392f879d62e7e6cd8eb7fcaae"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-138698-c2",
+      "title": "strong order property in continuous logic",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436161",
+      "pr_number": 436161,
+      "merged_at": "2027-01-02T07:22:14.326249+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-138698-c2.lean",
+          "bytes": 35777,
+          "sha256": "d6500028cfc5d3dcd089eae0dbd1685c2bf6c922bbb79fc05453c56843ed7ebb"
         }
       ]
     },
@@ -216483,6 +216527,28 @@
           "path": "proofs/mo-219186.lean",
           "bytes": 2963,
           "sha256": "03874b0e2d6e2d95ec792148f72f98d4e4838d5ad107a11bae40aa4dcb5fcfb9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-219194-c2",
+      "title": "irregular LDPC code construction algorithm",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436164",
+      "pr_number": 436164,
+      "merged_at": "2027-01-02T07:22:12.625644+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-219194-c2.lean",
+          "bytes": 61440,
+          "sha256": "546adccd2a9620e41f99dce3938b212261b75627fa0ab4fe753d6b9ec83affc1"
         }
       ]
     },
@@ -238555,6 +238621,28 @@
       ]
     },
     {
+      "problem_id": "mo-308419-c3",
+      "title": "Modular root of $-1$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436074",
+      "pr_number": 436074,
+      "merged_at": "2027-01-02T07:15:31.892692+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-308419-c3.lean",
+          "bytes": 25375,
+          "sha256": "020604a04d138018dd193ed62012d40bd1ba33f4a71d77a01ea6e2eb3d6c0ecc"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-308539",
       "title": "Central extension of Tarski monsters",
       "polarity": "proof",
@@ -239115,6 +239203,28 @@
           "path": "proofs/mo-311391.lean",
           "bytes": 1661,
           "sha256": "14b596c417983e4ce4d0c484c7d466f554f5f802137caa634f5ed1c108de7d40"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-311566-c2",
+      "title": "Generalization of Newton's identities to Schur functions",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436002",
+      "pr_number": 436002,
+      "merged_at": "2027-01-02T07:15:32.164642+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-311566-c2.lean",
+          "bytes": 9991,
+          "sha256": "02f138c443667f6ba9454aa09429c7a6ace6b0e4ae269da58a8c8df8880ceaa4"
         }
       ]
     },
@@ -240095,6 +240205,28 @@
           "path": "proofs/mo-315990-c3.lean",
           "bytes": 78279,
           "sha256": "916f75c6ddf8901e308f43911ddaa418b05f2eb7f2647cfd27f8d28be1191481"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-316075-c3",
+      "title": "Is a maximal set of rectangles known for which Lebesgue\u2019s Differentiation Theorem holds true?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436126",
+      "pr_number": 436126,
+      "merged_at": "2027-01-02T07:22:12.033726+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-316075-c3.lean",
+          "bytes": 139836,
+          "sha256": "cd96958ab86ba10d50307410dd6abed3bef742fe38b8502a161923da6372e5d5"
         }
       ]
     },
@@ -248267,6 +248399,28 @@
       ]
     },
     {
+      "problem_id": "mo-354011-c2",
+      "title": "Equivalence of the union-closed sets conjecture that is locally weaker of any use?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436084",
+      "pr_number": 436084,
+      "merged_at": "2027-01-02T07:15:32.787569+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-354011-c2.lean",
+          "bytes": 16062,
+          "sha256": "c147e7d2c8b4c6a9a25411c23361ea024f4aa810ba25593b96a5193d68ca438d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-354183",
       "title": "Cohomology with group ring coefficients and compact support",
       "polarity": "proof",
@@ -251175,6 +251329,28 @@
           "path": "proofs/mo-364961.lean",
           "bytes": 10598,
           "sha256": "20c2e9ac3f0adbe7d6c3b945a2a18393a83df94fdb1ca5f494fa19d4f08130f4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-365106-c2",
+      "title": "Which posets can occur from commutative Frobenius algebras?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436099",
+      "pr_number": 436099,
+      "merged_at": "2027-01-02T07:18:41.28367+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-365106-c2.lean",
+          "bytes": 16497,
+          "sha256": "b5bc318f483f6a7b830ccab2539bf9bb06686053d8bfb8c19db7dfb505434f91"
         }
       ]
     },
@@ -261921,6 +262097,28 @@
       ]
     },
     {
+      "problem_id": "mo-401078-c2",
+      "title": "Large prime factors of n\u00b2+1",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436100",
+      "pr_number": 436100,
+      "merged_at": "2027-01-02T07:18:43.052985+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-401078-c2.lean",
+          "bytes": 10201,
+          "sha256": "02a5f5fbb8cbb28ce3b504bcbaf38a43916ca94f76d146ca5578cbbe4bbcf81f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-401099",
       "title": "Do rationally contractible presheaves have rationally contractible injective resolution",
       "polarity": "proof",
@@ -263773,6 +263971,28 @@
           "path": "proofs/mo-405269.lean",
           "bytes": 518170,
           "sha256": "3486fc1fcc4995b8ce8a1316f6936650fad3f3b5b3e8bf80bc32a405b9dcaacc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-405305-c3",
+      "title": "Determine the minimal elements of a Dynkin system generated by a finite set of finite sets",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436048",
+      "pr_number": 436048,
+      "merged_at": "2027-01-02T07:15:29.499513+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-405305-c3.lean",
+          "bytes": 97204,
+          "sha256": "8c474e4e527c719aef915466cfb95dcef65ee9d87bdcc948252ececb367d7b4a"
         }
       ]
     },
@@ -268947,6 +269167,28 @@
       ]
     },
     {
+      "problem_id": "mo-430375-c3",
+      "title": "High-dimensional uniform distribution",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436127",
+      "pr_number": 436127,
+      "merged_at": "2027-01-02T07:22:10.731685+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-430375-c3.lean",
+          "bytes": 163829,
+          "sha256": "d6dd9d6d478e29fbd231860e8449bb795badc8f903e403a60b02e90d0ffad342"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-430441",
       "title": "A minimal semigroup generating subset of the additive reals",
       "polarity": "proof",
@@ -269861,6 +270103,28 @@
           "path": "proofs/mo-436325.lean",
           "bytes": 877,
           "sha256": "4060f086de563ad9b15675b358992843bdfeb61341026cbe28c79811436bcc9b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-436342-c3",
+      "title": "Given $a>0$, find $b>0$ for which $\\|\\langle x\\rangle^{-b}|\\partial_x|^{1/2}f\\|_{L^2}\\lesssim\\|\\partial_x f\\|_{L^2}+\\|\\langle x\\rangle^{-a}f\\|_{L^2}$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436098",
+      "pr_number": 436098,
+      "merged_at": "2027-01-02T07:18:42.937009+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-436342-c3.lean",
+          "bytes": 159398,
+          "sha256": "98392af2fb8605c463d9c1eed76c3388586d680d6c348beb76f2e8a205dfcd76"
         }
       ]
     },
@@ -277771,6 +278035,28 @@
           "path": "proofs/mo-471145.lean",
           "bytes": 862,
           "sha256": "9ed2665e0af9144c1b925a74a1b3976aa69f6ffc1c6398019bf9594812ad841c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-471145-c2",
+      "title": "When is an unbounded averaging operator on $\\mathbb{R}\\to \\mathbb{R}$ closed?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435996",
+      "pr_number": 435996,
+      "merged_at": "2027-01-02T07:15:30.782644+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-471145-c2.lean",
+          "bytes": 4930,
+          "sha256": "e713648edc5c84dc5c7d9a5a784de7d1b6726e8132d47ec3798967e6bede3cd1"
         }
       ]
     },
@@ -292363,6 +292649,28 @@
       ]
     },
     {
+      "problem_id": "mo-509998-c2",
+      "title": "Maximizing the Euler characteristic of a nullbordism",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436073",
+      "pr_number": 436073,
+      "merged_at": "2027-01-02T07:15:33.105776+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-509998-c2.lean",
+          "bytes": 71131,
+          "sha256": "d9bca95311a3e808faef24304b1114d4deba01a15329995946f0a895b8302f9e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-510194",
       "title": "A mysterious statement by Martin and Solovay",
       "polarity": "proof",
@@ -306881,6 +307189,50 @@
       ]
     },
     {
+      "problem_id": "oeis-a138356-c2",
+      "title": "A138356: Moment sequence of t^2 coefficient in det(tI-A) for random matrix A in USp(4).",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436044",
+      "pr_number": 436044,
+      "merged_at": "2027-01-02T07:18:40.889733+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a138356-c2.lean",
+          "bytes": 8593,
+          "sha256": "1cfe67724782c75bdbca161831f8f309dd345459ab02f2fde3c3a9314ccefb83"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a138808-c2",
+      "title": "A138808: Number of integer pairs (x,y), x > 0, y > 0, such that x <= p, y <= q for any factorization n = p*q.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436046",
+      "pr_number": 436046,
+      "merged_at": "2027-01-02T07:18:40.063653+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a138808-c2.lean",
+          "bytes": 5353,
+          "sha256": "95ffc81254fe33198e038c764d061a80c10e829a6e31bf7757c7f218411901ba"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a142240-c2",
       "title": "A142240: A triangular sequence from the pattern in row sums of Pascal's triangle A007318, Eulerian numbers A008292 and A060187: Delta_diago",
       "polarity": "proof",
@@ -307031,6 +307383,28 @@
           "path": "proofs/oeis-a162417.R1.H1.lean",
           "bytes": 5683,
           "sha256": "bbf1d56a9baf63994ac1000cbe89e2832c3618d167b3df570b2c301c212427be"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a163250-c2",
+      "title": "A163250: a(n) = A000045(n+6) - (n^2 + 4*n + 8).",
+      "polarity": "proof",
+      "points": 18,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436033",
+      "pr_number": 436033,
+      "merged_at": "2027-01-02T07:13:45.835139+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a163250-c2.lean",
+          "bytes": 2808,
+          "sha256": "6c08d676d55e547ab081b9972a3315d4477f75e82142e8fdbae98cb8678a2b2b"
         }
       ]
     },
@@ -307511,6 +307885,28 @@
           "path": "proofs/oeis-a196660.R1.H2.R2.H2.R1.H2.R1.H2.lean",
           "bytes": 19740,
           "sha256": "a5f1d62a42cda8228bf76dd21414a0a23f29f21d918144128e884fc9bd98ec40"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a202055-c2",
+      "title": "A202055: Smallest y such that Mordell's elliptic curve x^3-y^2=d (for positive d) has an integral point in the quadratic extension sqrt(A20",
+      "polarity": "disproof",
+      "points": 38,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436153",
+      "pr_number": 436153,
+      "merged_at": "2027-01-02T07:22:16.136779+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a202055-c2.lean",
+          "bytes": 4286,
+          "sha256": "ec28113be666b5f2f3192987f880e0e359452499cdbc0f38eacd6f7a2b418bdb"
         }
       ]
     },
@@ -308063,6 +308459,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a238873-c2",
+      "title": "A238873: Number of superdiagonal partitions: partitions (p1, p2, p3, ...) of n such that pi >= i.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436028",
+      "pr_number": 436028,
+      "merged_at": "2027-01-02T07:12:13.423652+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a238873-c2.lean",
+          "bytes": 13463,
+          "sha256": "eec8e758af6f32278e87bfd0e3ecfcacb991f5cb230d573023a6ac878f5a5445"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a240568.R1.H1.R1.H1",
       "title": "Step H1 of oeis-a240568.R1.H1",
       "polarity": "proof",
@@ -308607,6 +309025,28 @@
           "path": "proofs/oeis-a273309-c2.lean",
           "bytes": 6897,
           "sha256": "256c73778b9bb66f3e116b95070d932a3d98d577d00c4f3d1bfab1c072748944"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a274000-c2",
+      "title": "A274000: Primes p of the form k^2 + 1 that divide 4^k - 1.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436160",
+      "pr_number": 436160,
+      "merged_at": "2027-01-02T07:22:14.25403+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a274000-c2.lean",
+          "bytes": 5533,
+          "sha256": "4fa741f2fdda800bd7272ef7d88d2ae7f29ee8ba255be117559403d8dbfb413a"
         }
       ]
     },
@@ -309355,6 +309795,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a284936-c2",
+      "title": "A284936: Positions of 0 in A284935; complement of A284937.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436176",
+      "pr_number": 436176,
+      "merged_at": "2027-01-02T07:22:14.673643+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a284936-c2.lean",
+          "bytes": 12626,
+          "sha256": "cdfdcc226f3dd72245c812328521ce87bb6e2819c2c046ba4f61cf8450198137"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a285279-c2",
       "title": "A285279: Positions of 1 in A285277; complement of A285278.",
       "polarity": "proof",
@@ -309527,6 +309989,28 @@
           "path": "proofs/oeis-a285902.lean",
           "bytes": 3747,
           "sha256": "4143ab89f449afa9b54c8259524cb413fec5ef0bba829dfe6f7f9f2a0110668f"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a286940-c2",
+      "title": "A286940: Length of the word appended at the n-th step when trying to construct the earliest infinite cubefree word A282317 by appending the",
+      "polarity": "disproof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436055",
+      "pr_number": 436055,
+      "merged_at": "2027-01-02T07:15:31.514985+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a286940-c2.lean",
+          "bytes": 12400,
+          "sha256": "c3db89670bc9678d6bf1c7677c5c6cf6953669105b0630c7a2b1026753f2f65b"
         }
       ]
     },
@@ -310511,6 +310995,28 @@
           "path": "proofs/oeis-a346115.lean",
           "bytes": 6471,
           "sha256": "82c67bd0160749dfc094de1e6215a206cb3c899640407a319380303ac2492a60"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a347186-c2",
+      "title": "A347186: Ziggurat sequence (see Comments lines for definition).",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436043",
+      "pr_number": 436043,
+      "merged_at": "2027-01-02T07:18:39.455646+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a347186-c2.lean",
+          "bytes": 9171,
+          "sha256": "12f7ff4e6f2dd969155ac1c815e82b9665e7c3b128c2f672388bb9945f23a005"
         }
       ]
     },
