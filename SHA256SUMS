@@ -4575,6 +4575,7 @@
 5228ad0b4c441b2af22766e004b6f3a84329959aecdbbab61ab1338c8af6c1aa  proofs/mo-467051.lean
 522aebd76e21417ad23ffda65584ee2cddfd996e261baffa2d711200d1222e33  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R1.H2.lean
 522ce2fc5a2f518e207cfcfd7ae6d3747d86fb85816ac99fa6481a7416253a43  proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R2.H1.R1.H1.lean
+523a5fae5f06c17cee658e301722a6f10bfd6045acadeed3e1ecca78ec53324f  proofs/mo-361276-c3.lean
 523d24c70e1d4190e0abc3f96516913a351daa90126d966bbadac7a5f57487fb  proofs/Bugeaud32.adamczewski_faverjon.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean
 524430d6218527a436753a861d0d308d9a5477424f35b3033ead42c049bbed25  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H3.R1.H3.R1.H2.R1.H1.lean
 524a4d8757823a005298671202c3ce2eb8b7f007b1dcd532b73ddeb314776a38  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H2.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H4.R1.H4.R1.H1.lean
