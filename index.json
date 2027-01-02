@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T16:00:05Z",
+  "fetched_at": "2027-01-02T16:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14713,
+  "count": 14719,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -236621,6 +236621,28 @@
       ]
     },
     {
+      "problem_id": "mo-295591-c2",
+      "title": "Optimal control of SDEs",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438600",
+      "pr_number": 438600,
+      "merged_at": "2027-01-02T15:58:34.199681+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T16:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-295591-c2.lean",
+          "bytes": 3026,
+          "sha256": "989413a8e37cd2e8efef5f61d030104833ba1ca4a1368c33c8334b1adf7a84bc"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-295723",
       "title": "Forcing $A_1x,\\dotsc,A_Kx$ to lie in a proper subspace",
       "polarity": "proof",
@@ -271057,6 +271079,28 @@
       ]
     },
     {
+      "problem_id": "mo-432381-c2",
+      "title": "Lifting the connected-etale sequence of the $p$-torsion of an elliptic curve",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438599",
+      "pr_number": 438599,
+      "merged_at": "2027-01-02T15:58:28.782292+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T16:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-432381-c2.lean",
+          "bytes": 786,
+          "sha256": "c40e071f6add3fbd08f87277ded1f2aa55f6c59006860d5dbd1fcdce66d4a6bb"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-432449",
       "title": "Disintegration of measures: a confusion about an existence proof from a lecture note",
       "polarity": "proof",
@@ -273595,6 +273639,28 @@
       ]
     },
     {
+      "problem_id": "mo-444183-c2",
+      "title": "Must solutions to the time-independent Schrodinger equation that have discrete or negative eigenvalues be square-integrable?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438607",
+      "pr_number": 438607,
+      "merged_at": "2027-01-02T15:58:34.048854+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T16:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-444183-c2.lean",
+          "bytes": 1674,
+          "sha256": "b5f57f747601f5c4b24826a097f8b9a62a915b471b04a9d5a4f594452c5e4dc6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-444289",
       "title": "Filtrations and Koszul algebras",
       "polarity": "proof",
@@ -275385,6 +275451,28 @@
       ]
     },
     {
+      "problem_id": "mo-452562-c2",
+      "title": "On natural examples, how much stronger is this than L\u00f6wenheim\u2013Skolem?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438609",
+      "pr_number": 438609,
+      "merged_at": "2027-01-02T15:58:32.377198+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T16:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-452562-c2.lean",
+          "bytes": 952,
+          "sha256": "49d3df2b15b7729925fa5b401ad9ed70ded0f6c6cca0f5d6f5f885a00a27f49b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-452586",
       "title": "Automorphisms of the injective envelope",
       "polarity": "proof",
@@ -276295,6 +276383,28 @@
           "path": "proofs/mo-458404.lean",
           "bytes": 21196,
           "sha256": "c24617eba18ac8b873ebfb16eaa8521d49b84d529b32e220e29eccb8d257f9d0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-458416-c2",
+      "title": "Rings where all indecomposable modules are projective or injective",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438611",
+      "pr_number": 438611,
+      "merged_at": "2027-01-02T15:58:34.001524+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T16:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-458416-c2.lean",
+          "bytes": 3220,
+          "sha256": "d6033efd08787e2d13f13ce100eeed439a3affbc660b772c4f8471bdac19e797"
         }
       ]
     },
@@ -308023,6 +308133,28 @@
           "path": "proofs/neural-code-six-neurons-7max-9.lean",
           "bytes": 7374,
           "sha256": "e7a176972303ac306dba4fa13a3adb6e578c15593c9df63c5677602f5563b044"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a000111-c3",
+      "title": "A000111: Euler or up/down numbers: e.g.f. sec(x) + tan(x). Also for n >= 2, half the number of alternating permutations on n letters (A0012",
+      "polarity": "proof",
+      "points": 51,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438646",
+      "pr_number": 438646,
+      "merged_at": "2027-01-02T16:04:36.687505+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T16:15:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a000111-c3.lean",
+          "bytes": 76386,
+          "sha256": "6f2f5309ad174c70ef6871dbdf1520963f9afed522a6a71ed71468004c519ee0"
         }
       ]
     },
