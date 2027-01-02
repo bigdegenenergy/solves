@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T07:00:04Z",
+  "fetched_at": "2027-01-02T07:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14526,
+  "count": 14543,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -204649,6 +204649,28 @@
       ]
     },
     {
+      "problem_id": "mo-140312-c3",
+      "title": "Linearly Lindel\u00f6f spaces with Lindel\u00f6f degree of uncountable cofinality",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435969",
+      "pr_number": 435969,
+      "merged_at": "2027-01-02T06:59:51.456094+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-140312-c3.lean",
+          "bytes": 57048,
+          "sha256": "967bbb0968440791393d1dbb735d9dfde75e8ff8af81e9a7431adf31527ce98a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-140365",
       "title": "Is it possible to define Hopf algebra as an object in the category of (associative) algebras?",
       "polarity": "proof",
@@ -211229,6 +211251,28 @@
       ]
     },
     {
+      "problem_id": "mo-195174-c2",
+      "title": "A question related to metric Diophantine approximation",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435946",
+      "pr_number": 435946,
+      "merged_at": "2027-01-02T06:59:51.739452+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-195174-c2.lean",
+          "bytes": 9319,
+          "sha256": "265e27df56d126cc005bdb160dc76d771455ccdb9fb6d876fccdf67cf92bc23b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-195190",
       "title": "\"Prime\" fusion rings",
       "polarity": "proof",
@@ -215043,6 +215087,28 @@
       ]
     },
     {
+      "problem_id": "mo-209974-c3",
+      "title": "Finding singularities from power series",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435966",
+      "pr_number": 435966,
+      "merged_at": "2027-01-02T06:59:52.062747+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-209974-c3.lean",
+          "bytes": 8849,
+          "sha256": "d795d16fefc37f8a280de279bc782945253db9844dd944b0d0554b7b1a44648e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-210037",
       "title": "Approximation to a certain Weyl-sum",
       "polarity": "disproof",
@@ -217913,6 +217979,28 @@
       ]
     },
     {
+      "problem_id": "mo-228056-c2",
+      "title": "$0/1$ programming multiple quadratic constraints",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435997",
+      "pr_number": 435997,
+      "merged_at": "2027-01-02T07:04:09.151264+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-228056-c2.lean",
+          "bytes": 10491,
+          "sha256": "aa4c6323a4797af7e19da00af83b4ca5dd0cdf1f21049c84268d5a1504690fa3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-228062",
       "title": "The projection of density $1$ point on a rectifiable set",
       "polarity": "disproof",
@@ -218695,6 +218783,28 @@
           "path": "proofs/mo-233553-c2.lean",
           "bytes": 2696,
           "sha256": "9220d56d5db665b84c610ba9998fb7c582ee058a482c69d328f9dceeda8382dc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-233553-c3",
+      "title": "Relations between the parameters of the Best Linear Code",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435971",
+      "pr_number": 435971,
+      "merged_at": "2027-01-02T06:59:54.072425+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-233553-c3.lean",
+          "bytes": 53089,
+          "sha256": "d6363fedac608c1a63a5fcc71a83b0659d270f504077285dac54cf5dc7857ff2"
         }
       ]
     },
@@ -219697,6 +219807,28 @@
           "path": "proofs/mo-238147.lean",
           "bytes": 2151,
           "sha256": "df2fae897c0c094b469ee329f1fb5f7e13eda1a76fc273757c3055cc220dc793"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-238590-c3",
+      "title": "Eigenvalues of approximations to product-convolution operators",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435968",
+      "pr_number": 435968,
+      "merged_at": "2027-01-02T06:59:52.472697+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-238590-c3.lean",
+          "bytes": 109725,
+          "sha256": "ca7fbd66c5502104de0eda4bb51247aad7cfc3d0b561ceefcce0287d81201676"
         }
       ]
     },
@@ -235761,6 +235893,28 @@
       ]
     },
     {
+      "problem_id": "mo-297439-c2",
+      "title": "The mapping degree of a map generated by quadratic polynomials",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435978",
+      "pr_number": 435978,
+      "merged_at": "2027-01-02T06:59:55.710379+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-297439-c2.lean",
+          "bytes": 8542,
+          "sha256": "91360482a8bb02108a5be9bf799c30c3d9c3e87693ccd01977550eedd25c256f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-297497",
       "title": "Holonomy of hypercomplex manifold",
       "polarity": "proof",
@@ -235887,6 +236041,28 @@
           "path": "proofs/mo-298336.R1.H1.lean",
           "bytes": 4525,
           "sha256": "e677620c85b453f45983d0d686371b7c02ba9b3bba93d784bf59bc09aa6b5409"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-298511-c2",
+      "title": "Stability of ODEs with exponentials in the vector field",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435991",
+      "pr_number": 435991,
+      "merged_at": "2027-01-02T06:59:55.830149+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-298511-c2.lean",
+          "bytes": 16639,
+          "sha256": "c895194520ef1609fd3e269b16802dc39d6db29ba37c628c3b3af98e94f93836"
         }
       ]
     },
@@ -238071,6 +238247,28 @@
       ]
     },
     {
+      "problem_id": "mo-306911-c3",
+      "title": "Identification of ultrafilters with measures",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435973",
+      "pr_number": 435973,
+      "merged_at": "2027-01-02T06:59:55.544443+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-306911-c3.lean",
+          "bytes": 72474,
+          "sha256": "d80b3084b856ccd9a519e5f40d1c13d8f04a15d06218dd1a99797dedd027e0a2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-306990",
       "title": "What is the mathematical structure of 2d TQFT from the 2d foam category (instead of 2d cobordism category)?",
       "polarity": "proof",
@@ -240137,6 +240335,28 @@
           "path": "proofs/mo-316740.lean",
           "bytes": 110307,
           "sha256": "8b217779a57d3f57cbb3b4cdad1f0e7fc545b3a0dc86504625c43086c67c91df"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-316923-c2",
+      "title": "I want a elaboration of the sketch of proof given in the Serre's Galois Cohomology on the existence of the dualizing module",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435982",
+      "pr_number": 435982,
+      "merged_at": "2027-01-02T07:02:59.0988+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-316923-c2.lean",
+          "bytes": 6499,
+          "sha256": "81e3b691863874f899b935e6cf8ba125b3c3587db2fd381bc0ea53141d67610e"
         }
       ]
     },
@@ -243361,6 +243581,28 @@
           "path": "proofs/mo-333754.lean",
           "bytes": 8206,
           "sha256": "b5de5671584ab5569fbfb80154f414fc896d54515721f2eb0e421f4083353dea"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-333916-c3",
+      "title": "Representation of a finite group over a finite field from rational representations",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435970",
+      "pr_number": 435970,
+      "merged_at": "2027-01-02T06:59:52.01599+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-333916-c3.lean",
+          "bytes": 371614,
+          "sha256": "dd49857eff42cb4166ad12560d98b5c54a16e4e70f09c518883f9faad2232a9b"
         }
       ]
     },
@@ -255221,6 +255463,28 @@
       ]
     },
     {
+      "problem_id": "mo-373923-c3",
+      "title": "Do ideals in regular local rings contain prime ideals of smaller heights?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435974",
+      "pr_number": 435974,
+      "merged_at": "2027-01-02T06:59:52.062747+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-373923-c3.lean",
+          "bytes": 66687,
+          "sha256": "b9ed411ef3951ef965c8dd1f17a348d31b39694b8aba46832f97d28bb00ca06c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-373935.R1.H1",
       "title": "Step H1 of $\\delta$-equidistributed polynomials over finite fields",
       "polarity": "proof",
@@ -256701,6 +256965,28 @@
           "path": "proofs/mo-378330.lean",
           "bytes": 587,
           "sha256": "e4be20bc4f89d6c5ff66a799576af68c1263124599f5bedb2f7894a8c0a1f4c5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-378422-c3",
+      "title": "$C^*$ algebras whose nontrivial projections form a non empty compact connected set",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435975",
+      "pr_number": 435975,
+      "merged_at": "2027-01-02T07:02:23.193625+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-378422-c3.lean",
+          "bytes": 56803,
+          "sha256": "71ced5dc4e5bbdc860ee95e47ea87b862f7abeee07cba89fd5df491b2d72a7c1"
         }
       ]
     },
@@ -265655,6 +265941,28 @@
           "path": "proofs/mo-418720.lean",
           "bytes": 2361,
           "sha256": "63d528ddc0305c6047b2dcb6762313b9d1356c5791a79182d0496dc058a84385"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-418902-c3",
+      "title": "Irreducible group representation(algebraic and topological irreducibility)",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435972",
+      "pr_number": 435972,
+      "merged_at": "2027-01-02T06:59:54.449976+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-418902-c3.lean",
+          "bytes": 80003,
+          "sha256": "661c838ffcbf37e6f9a7685f86b4f0054810492ab6dacbeb895473543fe09ae3"
         }
       ]
     },
@@ -296653,6 +296961,28 @@
       ]
     },
     {
+      "problem_id": "mo-71771-c3",
+      "title": "Can I recognize the quotient of a group by a closed subgroup? (for example the standard representation of S3 in GL(2,C))",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435967",
+      "pr_number": 435967,
+      "merged_at": "2027-01-02T06:59:52.214939+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-71771-c3.lean",
+          "bytes": 153484,
+          "sha256": "302991cd8c289501797b147cc005fbda9be354fe15367bb974466eb73e6788a0"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-71893",
       "title": "cohomological dimension for coarser/finer topologies",
       "polarity": "disproof",
@@ -307885,6 +308215,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a247940-c2",
+      "title": "A247940: Least integer m > n such that m + n divides L(m) + L(n), where L(k) refers to the Lucas number A000032(k).",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435961",
+      "pr_number": 435961,
+      "merged_at": "2027-01-02T06:59:51.566231+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a247940-c2.lean",
+          "bytes": 17915,
+          "sha256": "af26523cc8ec6930cc2b7a3d0d8ac38cb4452ecfd14dc0f9d1a7c0392db9c435"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a248370",
       "title": "A248370: a(n+1) is the smallest prime beyond a(n) such that a(n+1) modulo a(n) is (congruent to) a prime; start with a(0)=1.",
       "polarity": "proof",
@@ -310005,6 +310357,28 @@
           "path": "proofs/oeis-a339415.lean",
           "bytes": 1596,
           "sha256": "fdfaea33a1e941502ac43db4ef985ce4297e834a5b1ec192fccf9e090be4c607"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a339753-c2",
+      "title": "A339753: Base-ten n whose English number-word expression contains a letter making its n-th appearance in the list of consecutive positive i",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436007",
+      "pr_number": 436007,
+      "merged_at": "2027-01-02T07:06:44.969252+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T07:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a339753-c2.lean",
+          "bytes": 19928,
+          "sha256": "955cf31a4cfd222830f119c987558631cac5883a100a3a8cbb6ec493d9e0fec4"
         }
       ]
     },
