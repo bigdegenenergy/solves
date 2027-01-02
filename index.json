@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T04:00:04Z",
+  "fetched_at": "2027-01-02T04:15:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14340,
+  "count": 14341,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -266083,6 +266083,28 @@
           "path": "proofs/mo-430441.lean",
           "bytes": 10407,
           "sha256": "5ce2d41c09c8f61cc7c1b443bebba66d5a3d3a159cb9f6e7cb76cf4103e1666c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-430644-c2",
+      "title": "Dimension of the determinantal variety",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434602",
+      "pr_number": 434602,
+      "merged_at": "2027-01-02T04:01:46.855492+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:15:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-430644-c2.lean",
+          "bytes": 980,
+          "sha256": "d0bad8e0c985389e995ccb217fbf645a0c9b5a6bae09687a9461d9c713b55977"
         }
       ]
     },
