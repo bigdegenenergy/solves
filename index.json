@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T07:45:04Z",
+  "fetched_at": "2027-01-02T08:00:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14585,
+  "count": 14589,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -218523,6 +218523,28 @@
       ]
     },
     {
+      "problem_id": "mo-230947-c3",
+      "title": "Bott-Samelson theorem for simplicial sets",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436305",
+      "pr_number": 436305,
+      "merged_at": "2027-01-02T07:56:51.943552+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-230947-c3.lean",
+          "bytes": 108255,
+          "sha256": "a06ab4c9d9226936ce97e25b142921a4d9f84c9549b1b24b10d87989867c31ab"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-230972",
       "title": "For which fields are the 1-dimensional algebraic groups known?",
       "polarity": "proof",
@@ -221213,6 +221235,28 @@
           "path": "proofs/mo-23969.lean",
           "bytes": 13243,
           "sha256": "7515dc74cf0de50a786fffcec684d35ddc4fc564d4a06a53c92f88ae36f7e51f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-239731-c3",
+      "title": "The average number of a class of reduced, primitive, positive definite binary quadratic forms",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436306",
+      "pr_number": 436306,
+      "merged_at": "2027-01-02T07:56:53.227286+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-239731-c3.lean",
+          "bytes": 131075,
+          "sha256": "15d03873742d5ab9406d5627f9cd02074dc642ed94b7afa6bce8a52ad99517da"
         }
       ]
     },
@@ -282319,6 +282363,28 @@
       ]
     },
     {
+      "problem_id": "mo-485479-c3",
+      "title": "shape deformation for graphs",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436261",
+      "pr_number": 436261,
+      "merged_at": "2027-01-02T07:30:13.740187+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-485479-c3.lean",
+          "bytes": 126827,
+          "sha256": "b85063e008e90e7e7ff8381d4e2d16fecf8f3d9fc91dacd087379c3512b94ff6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-485497",
       "title": "Equivariant K-theory of a contractible variety",
       "polarity": "disproof",
@@ -312027,6 +312093,28 @@
           "path": "proofs/oeis-a381238-c2.lean",
           "bytes": 1560,
           "sha256": "beffef9ff09c8e1a358510eddc194fe20a66c9c73a060b1213266b0bdbc80b42"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a382407-c3",
+      "title": "A382407: a(n) is the number of partitions n = x + y + z of positive integers such that x*y + y*z + x*z is a perfect square.",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436307",
+      "pr_number": 436307,
+      "merged_at": "2027-01-02T07:56:54.393688+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:00:06Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a382407-c3.lean",
+          "bytes": 76480,
+          "sha256": "94bc64408ecb3166ba738f9c95560232b507dd075917541558175d0af7502c1c"
         }
       ]
     },
