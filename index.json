@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T08:15:04Z",
+  "fetched_at": "2027-01-02T08:45:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14594,
+  "count": 14603,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -206937,6 +206937,28 @@
       ]
     },
     {
+      "problem_id": "mo-159296-c2",
+      "title": "square-free parts of values of polynomials",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436345",
+      "pr_number": 436345,
+      "merged_at": "2027-01-02T08:38:18.36283+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-159296-c2.lean",
+          "bytes": 53575,
+          "sha256": "45aafb66b43ae16788f714b3a14fda10b57cbdace213f7e76bee75846d16dcc3"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-159371",
       "title": "adjoint orbit of (twisted) loop group",
       "polarity": "proof",
@@ -221437,6 +221459,28 @@
       ]
     },
     {
+      "problem_id": "mo-240224-c2",
+      "title": "Non-multiplicative Euler-Poincar\u00e9 Characteristics",
+      "polarity": "proof",
+      "points": 45,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436347",
+      "pr_number": 436347,
+      "merged_at": "2027-01-02T08:38:20.287992+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-240224-c2.lean",
+          "bytes": 18416,
+          "sha256": "6844c1bd123158011b120100b2613ae7f998ebef9baab9616f1e4b6e5ecb0605"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-240253-c2",
       "title": "Generating function for numbers divisible by some primes",
       "polarity": "proof",
@@ -223795,6 +223839,28 @@
           "path": "proofs/mo-250410.R1.H1.lean",
           "bytes": 1689,
           "sha256": "e394c9d4b82c9371cee8216e8e2b0a5e7c559b460ab4bc276061dafe27055231"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-250671-c2",
+      "title": "Does anyone know anything about the 2-valuation of the discriminant of a polynomial?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436349",
+      "pr_number": 436349,
+      "merged_at": "2027-01-02T08:38:23.772074+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-250671-c2.lean",
+          "bytes": 42786,
+          "sha256": "cc2856cb7cc146dfafe046a65b5e54eab9101e36622dac8d49862f42654455cd"
         }
       ]
     },
@@ -229789,6 +229855,28 @@
       ]
     },
     {
+      "problem_id": "mo-277956-c2",
+      "title": "At what point does exponential integral coincide with exponential?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436351",
+      "pr_number": 436351,
+      "merged_at": "2027-01-02T08:38:23.269272+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-277956-c2.lean",
+          "bytes": 46841,
+          "sha256": "13b2b4bfc42e947a1937ccdf7f65464eba467fe8525329ea3c9a1d905549508d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-278086",
       "title": "Questions on syzygies and Gorenstein algebras",
       "polarity": "proof",
@@ -234793,6 +234881,28 @@
           "path": "proofs/mo-294004.lean",
           "bytes": 6946,
           "sha256": "56eb196e26e31e6b0ccdbe8c5a8d5548765c0ef9c029a924da95be8cc53d5401"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-294006-c2",
+      "title": "Conditions for the second homotopy group to be Abelian",
+      "polarity": "proof",
+      "points": 48,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436353",
+      "pr_number": 436353,
+      "merged_at": "2027-01-02T08:38:21.837896+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-294006-c2.lean",
+          "bytes": 50225,
+          "sha256": "78e82a970f81bb4f1848a852b6ef0d81c661331cc4e0e9d91f0a625fc8c3504b"
         }
       ]
     },
@@ -243549,6 +243659,28 @@
       ]
     },
     {
+      "problem_id": "mo-332122-c2",
+      "title": "Gagliardo-Nirenberg inequality for periodic functions?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436359",
+      "pr_number": 436359,
+      "merged_at": "2027-01-02T08:38:19.838617+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-332122-c2.lean",
+          "bytes": 27618,
+          "sha256": "09361744ef776d69fed5da7ded60419b180db49de23fe4f7aa7b5097288a7a89"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-332231",
       "title": "What does the Grothendieck topos tell us about the homotopy type of a space?",
       "polarity": "proof",
@@ -248599,6 +248731,28 @@
       ]
     },
     {
+      "problem_id": "mo-353437-c2",
+      "title": "A new \"adversarial\" Wasserstein distance?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436375",
+      "pr_number": 436375,
+      "merged_at": "2027-01-02T08:38:23.397336+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-353437-c2.lean",
+          "bytes": 49357,
+          "sha256": "b638bbd9389676b4e78160898baace9b2a37192c0aa4e59ac020900bfae24916"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-353484",
       "title": "On some characteristics of continuous maps $S^n \\to \\mathbb{R}^n$",
       "polarity": "proof",
@@ -249009,6 +249163,28 @@
           "path": "proofs/mo-355717.lean",
           "bytes": 5607,
           "sha256": "94d526a4e08489ba43463f4b526b31d09650598880e30523ed524801593605cb"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-355729-c2",
+      "title": "Least squares with matrix product constraints",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436376",
+      "pr_number": 436376,
+      "merged_at": "2027-01-02T08:38:20.132155+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-355729-c2.lean",
+          "bytes": 40100,
+          "sha256": "c22723c243e153625a503a8bdc4465e4dcf01717e178614e440ad34e6a82f2d2"
         }
       ]
     },
@@ -261765,6 +261941,28 @@
           "path": "proofs/mo-396199.lean",
           "bytes": 20925,
           "sha256": "ba4938fe1f79ca6db8acda18718e379db30464df79cc36ab1130ee74add773e5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-396240-c2",
+      "title": "Approximation of integral of gaussian function over a parallelepiped",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436378",
+      "pr_number": 436378,
+      "merged_at": "2027-01-02T08:38:21.294329+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T08:45:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-396240-c2.lean",
+          "bytes": 36831,
+          "sha256": "0fe62e9c9b3aa0e4a4a57b3f4dc2965e35501b8a41a6015c7190e57a615ce304"
         }
       ]
     },
