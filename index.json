@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T00:15:05Z",
+  "fetched_at": "2027-01-02T00:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14243,
+  "count": 14258,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -224487,6 +224487,28 @@
       ]
     },
     {
+      "problem_id": "mo-262946-c3",
+      "title": "Base change for the canonical derivation map",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432903",
+      "pr_number": 432903,
+      "merged_at": "2027-01-02T00:13:25.923022+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-262946-c3.lean",
+          "bytes": 7815,
+          "sha256": "1417cf4195433270939db4a03e7fc24493d1e7dd39707ebbeb1cb28c438f95e6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-262993",
       "title": "Free monoid in the \"rank $\\omega$\" case?",
       "polarity": "proof",
@@ -231885,6 +231907,28 @@
       ]
     },
     {
+      "problem_id": "mo-290603-c3",
+      "title": "Orthogonal basis for decomposition of induced representation of derangements",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432902",
+      "pr_number": 432902,
+      "merged_at": "2027-01-02T00:13:24.951707+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-290603-c3.lean",
+          "bytes": 69486,
+          "sha256": "b6a4137cbc1f39abd17e65ab2ff2cff61f6f822d91497a4fb6793ac70d188267"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-290901-c2",
       "title": "How to \"intersect\" or \"refine\" a pair of abstract simplicial complexes",
       "polarity": "proof",
@@ -234147,6 +234191,28 @@
           "path": "proofs/mo-298833.lean",
           "bytes": 7447,
           "sha256": "ee2d467662f5c557f74a6c87d8842257527efc679e252fa3511bee24e332898d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-298885-c3",
+      "title": "On homotopically inverting maps in DG categories",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432904",
+      "pr_number": 432904,
+      "merged_at": "2027-01-02T00:16:45.415939+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-298885-c3.lean",
+          "bytes": 16208,
+          "sha256": "115ec3551365d34ddc2e0f06aac735d55e090e4757e81878ee222c937c3a565e"
         }
       ]
     },
@@ -236501,6 +236567,28 @@
           "path": "proofs/mo-309687.lean",
           "bytes": 2850,
           "sha256": "82a2ad77995e0d43ed1a9cea72bc248bbf63d033b1844c66f91cc001a58e208a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-309838-c3",
+      "title": "Can these two generalizations of Polya Enumeration be combined?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432865",
+      "pr_number": 432865,
+      "merged_at": "2027-01-02T00:13:25.520638+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-309838-c3.lean",
+          "bytes": 32657,
+          "sha256": "047ff15df294b95d594dde3a2ddbaafe00244e4ca82c69fc12999fce8a5d5c5f"
         }
       ]
     },
@@ -241075,6 +241163,28 @@
       ]
     },
     {
+      "problem_id": "mo-334579-c3",
+      "title": "Intersection of sphere with triangle containing moving vertices",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432901",
+      "pr_number": 432901,
+      "merged_at": "2027-01-02T00:13:28.098848+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-334579-c3.lean",
+          "bytes": 95333,
+          "sha256": "a9235c31eb4bfb4ccfd21767162d32ca7a23d0def4dc7867b6e4131fcd35347f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-334609",
       "title": "Show that these K\u00e4hler forms are cohomologous",
       "polarity": "proof",
@@ -241487,6 +241597,28 @@
           "path": "proofs/mo-336405.lean",
           "bytes": 5706,
           "sha256": "908723f2a4fc0a066f17041ca6c313d7c0dad6bc54f33554cffc327522232142"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-336543-c3",
+      "title": "Linear independence of functions",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432864",
+      "pr_number": 432864,
+      "merged_at": "2027-01-02T00:13:23.698979+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-336543-c3.lean",
+          "bytes": 14945,
+          "sha256": "297620bcf4d170d37ffbf6f9a75bfe9b25c3264972a72dc68d812982c056ba9b"
         }
       ]
     },
@@ -244409,6 +244541,28 @@
           "path": "proofs/mo-349233.lean",
           "bytes": 1231,
           "sha256": "ab2d81127cc0ac0fa5ae578c54df0b65174a9885cc7815f9aa69091b999bec20"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-349265-c3",
+      "title": "Iterated removal of singleton Pythagorean triples",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/433021",
+      "pr_number": 433021,
+      "merged_at": "2027-01-02T00:24:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-349265-c3.lean",
+          "bytes": 81129,
+          "sha256": "b532d7ba0cea4c72c5f2526c21163b4b4b2877f3cc2200510ea5a008413d4614"
         }
       ]
     },
@@ -250053,6 +250207,28 @@
       ]
     },
     {
+      "problem_id": "mo-366629-c3",
+      "title": "Expansion of the Riemann-Liouville integral",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/433045",
+      "pr_number": 433045,
+      "merged_at": "2027-01-02T00:24:40.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-366629-c3.lean",
+          "bytes": 45004,
+          "sha256": "48667693746895e1c1e981ac690cf8e45bd8ed788119d9a33ce07a83446e7ec2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-366636",
       "title": "Completion/Compactification of a K\u00e4hler metric on $\\mathbb C^2$",
       "polarity": "proof",
@@ -255311,6 +255487,28 @@
       ]
     },
     {
+      "problem_id": "mo-383627-c3",
+      "title": "Relation between root subgroups and the root system in unitary groups",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432883",
+      "pr_number": 432883,
+      "merged_at": "2027-01-02T00:13:24.322221+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-383627-c3.lean",
+          "bytes": 22791,
+          "sha256": "e0725c577dfb4a52cf902a79a733fb25a6ec8276b744d61cbbd149a5ef99fc87"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-384359",
       "title": "Factorizing classical Eisenstein series",
       "polarity": "proof",
@@ -260361,6 +260559,28 @@
           "path": "proofs/mo-40717.lean",
           "bytes": 178453,
           "sha256": "4b45464c5155d26463e97d47b2a78df2db72f544b8f9daca779378084e8e353e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-407264-c3",
+      "title": "Computing global maximum",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/433046",
+      "pr_number": 433046,
+      "merged_at": "2027-01-02T00:24:36.000Z",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-407264-c3.lean",
+          "bytes": 29069,
+          "sha256": "17720141ae554f5f0415438d35a4734bef1801ecb3cf78e4bfb91976d2b2f676"
         }
       ]
     },
@@ -272281,6 +272501,28 @@
       ]
     },
     {
+      "problem_id": "mo-467195-c3",
+      "title": "A sequence linked to irrationality",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432884",
+      "pr_number": 432884,
+      "merged_at": "2027-01-02T00:13:26.205994+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-467195-c3.lean",
+          "bytes": 32779,
+          "sha256": "5297e82689a705873bb12b5ff13b0c6850da61bbe9be23575bbd08515292c722"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-467292.R1.H1",
       "title": "Step H1 of In how many ways does a Lie algebra decompose as an orthogonal direct sum of Cartans?",
       "polarity": "proof",
@@ -276049,6 +276291,28 @@
           "path": "proofs/mo-481904.lean",
           "bytes": 14833,
           "sha256": "0c0673284a9d89879389e9414685b8dd97a02a6b3ffd8dcf318c9f1966f9b5ce"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-482125-c3",
+      "title": "A distribution defined via an ODE for its Laplace trnsform",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432964",
+      "pr_number": 432964,
+      "merged_at": "2027-01-02T00:19:18.538669+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-482125-c3.lean",
+          "bytes": 15508,
+          "sha256": "87e824cbb7ba26bf66985b2da04b73ebb9b4a06f4c7e5764b545674c4b75a427"
         }
       ]
     },
@@ -290523,6 +290787,28 @@
       ]
     },
     {
+      "problem_id": "mo-57962-c3",
+      "title": "Matrix normalization for constant row and column sums",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432866",
+      "pr_number": 432866,
+      "merged_at": "2027-01-02T00:13:24.17164+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-57962-c3.lean",
+          "bytes": 35330,
+          "sha256": "d4baff36b4b90bdc4fa56c0aeab2745800733d8fc30834daa5303e85772dd086"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-58586",
       "title": "Linear complementarity problem \u2013 tridiagonal and convex case",
       "polarity": "proof",
@@ -300019,6 +300305,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a004001-c3",
+      "title": "A004001: Hofstadter-Conway $10000 sequence: a(n) = a(a(n-1)) + a(n-a(n-1)) with a(1) = a(2) = 1.",
+      "polarity": "proof",
+      "points": 39,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432885",
+      "pr_number": 432885,
+      "merged_at": "2027-01-02T00:13:27.346937+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a004001-c3.lean",
+          "bytes": 5724,
+          "sha256": "238e9f9f701c10e5a60c0def6c00ccd01088e71a7f2887bc4bd4b2f0d14129e7"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a006415",
       "title": "A006415: Number of nonseparable toroidal tree-rooted maps with n + 3 edges and n + 1 vertices.",
       "polarity": "proof",
@@ -301725,6 +302033,28 @@
           "path": "proofs/oeis-a224067-c2.lean",
           "bytes": 3676,
           "sha256": "4ca1c35ded07a37547b53e2243c46661fdd3588a79da422d78881c36b10cedc2"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a224342-c3",
+      "title": "A224342: Apparently solves the identity: find sequence B that represents the numbers of ordered compositions of n using the terms of A, and",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432905",
+      "pr_number": 432905,
+      "merged_at": "2027-01-02T00:13:25.070647+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:30:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a224342-c3.lean",
+          "bytes": 27609,
+          "sha256": "dcbeb3fe69d5d3de6881e12b50edae5f95d12848623a43f187335a1c1d35f7c6"
         }
       ]
     },
