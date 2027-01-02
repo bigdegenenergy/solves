@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T04:30:04Z",
+  "fetched_at": "2027-01-02T04:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14367,
+  "count": 14429,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -204951,6 +204951,28 @@
       ]
     },
     {
+      "problem_id": "mo-143909-c2",
+      "title": "Finitely generated subgroups are cyclic, and a generalization",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434959",
+      "pr_number": 434959,
+      "merged_at": "2027-01-02T04:42:59.752643+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-143909-c2.lean",
+          "bytes": 12153,
+          "sha256": "6e143c1e722e973f0ce541c824048a19a41d9fc9a72a73db1fadb48959df070e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-144020",
       "title": "Pull back of D-modules and Koszul resolution",
       "polarity": "proof",
@@ -207059,6 +207081,28 @@
           "path": "proofs/mo-164333.lean",
           "bytes": 1195,
           "sha256": "60a12b8157fc4c21b339543481f67c871039b80a466731018c9643a8a3fdd477"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-164353-c3",
+      "title": "Polynomial upper and lower bounds",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434942",
+      "pr_number": 434942,
+      "merged_at": "2027-01-02T04:39:22.142556+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-164353-c3.lean",
+          "bytes": 27498,
+          "sha256": "73a5e789fe92a8a88d6cbbec9bcb4af3cb7bde305a206f7e7f30b9d879ebce40"
         }
       ]
     },
@@ -209225,6 +209269,28 @@
       ]
     },
     {
+      "problem_id": "mo-184377-c3",
+      "title": "Steady state of a dynamical equation",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-6",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434758",
+      "pr_number": 434758,
+      "merged_at": "2027-01-02T04:30:27.894643+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-184377-c3.lean",
+          "bytes": 46229,
+          "sha256": "ceb248f4b8d18ff5167446e017039333064b2150f7aa46c18dbab016848b6e9a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-184657",
       "title": "The topology on the Robba ring",
       "polarity": "proof",
@@ -209421,6 +209487,28 @@
       ]
     },
     {
+      "problem_id": "mo-185665-c3",
+      "title": "Differential equation related to the Schwarzschild metric",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434819",
+      "pr_number": 434819,
+      "merged_at": "2027-01-02T04:32:33.862239+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-185665-c3.lean",
+          "bytes": 63898,
+          "sha256": "929168ab8c2b52b3fc09e0566387e8bb89e82f1e74464efd557996c23784594c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-185670",
       "title": "Affine space structure on the space of Hermitian connections",
       "polarity": "proof",
@@ -209527,6 +209615,28 @@
           "path": "proofs/mo-186364.lean",
           "bytes": 5107,
           "sha256": "add96b44c195c8135ab4f561e901d80d8124599ed06fece2bb9a3cba96e3e6b8"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-186445-c2",
+      "title": "Interpretation for a condition in fluid dynamics",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434995",
+      "pr_number": 434995,
+      "merged_at": "2027-01-02T04:42:58.72064+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-186445-c2.lean",
+          "bytes": 1211,
+          "sha256": "52f54673bd091ad796bd4451324926bb736b6d35f28b57147fd28e1b76f9f086"
         }
       ]
     },
@@ -212897,6 +213007,28 @@
       ]
     },
     {
+      "problem_id": "mo-204519-c3",
+      "title": "Largest Fourier coefficient of sparse boolean function",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434776",
+      "pr_number": 434776,
+      "merged_at": "2027-01-02T04:30:27.707004+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-204519-c3.lean",
+          "bytes": 70882,
+          "sha256": "7e170fd454267b55cae9dc38b7f591f404d01f214f13e2f1db4b12a52ba3d06b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-205906",
       "title": "expectation involving normal pdf and Rayleigh distribution",
       "polarity": "proof",
@@ -213239,6 +213371,28 @@
           "path": "proofs/mo-207945.lean",
           "bytes": 2724,
           "sha256": "656cf0da7d366729f763b90ead8854fc400344423a7c9afd312183f020118771"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-208230-c2",
+      "title": "Regions on a sphere that avoid a fixed point set",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434871",
+      "pr_number": 434871,
+      "merged_at": "2027-01-02T04:36:24.036837+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-208230-c2.lean",
+          "bytes": 967,
+          "sha256": "d3df5a222e736f7b16bc36302c180e68666aee780d7f4c92edd5956b46e80d80"
         }
       ]
     },
@@ -214993,6 +215147,28 @@
           "path": "proofs/mo-212296.lean",
           "bytes": 17973,
           "sha256": "2e3db3fda9877d5f112b28c668915dcf7d6650db31321a2e7c90520461858a66"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-212518-c3",
+      "title": "Asymptotics of a Bivariate Generating Function",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434757",
+      "pr_number": 434757,
+      "merged_at": "2027-01-02T04:30:27.426556+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-212518-c3.lean",
+          "bytes": 120740,
+          "sha256": "cb9a33d78e002dec3b444a091d3bce20662f5374bf8072a1eb78e4e22d7cce0c"
         }
       ]
     },
@@ -217667,6 +217843,28 @@
       ]
     },
     {
+      "problem_id": "mo-230428-c2",
+      "title": "Factoring a multiset into a product of two multisets",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434875",
+      "pr_number": 434875,
+      "merged_at": "2027-01-02T04:36:23.573821+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-230428-c2.lean",
+          "bytes": 3794,
+          "sha256": "dc90f33f0356aecd8160e71c4496062ef16bd13679cdbc422557f69b0aec6090"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-230541",
       "title": "splitting property of etale covering",
       "polarity": "proof",
@@ -218061,6 +218259,28 @@
       ]
     },
     {
+      "problem_id": "mo-233553-c2",
+      "title": "Relations between the parameters of the Best Linear Code",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434874",
+      "pr_number": 434874,
+      "merged_at": "2027-01-02T04:36:23.601602+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-233553-c2.lean",
+          "bytes": 2696,
+          "sha256": "9220d56d5db665b84c610ba9998fb7c582ee058a482c69d328f9dceeda8382dc"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-233594",
       "title": "Homology of simplicial manifolds",
       "polarity": "proof",
@@ -218123,6 +218343,28 @@
           "path": "proofs/mo-233677.lean",
           "bytes": 1500,
           "sha256": "5705b6f077bd292459bfeba97bd054570921c386170e08dca185a5b389956e58"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-233720-c2",
+      "title": "Question regarding a lemma in Principles of Algebraic Geometry",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434878",
+      "pr_number": 434878,
+      "merged_at": "2027-01-02T04:36:22.861637+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-233720-c2.lean",
+          "bytes": 4146,
+          "sha256": "c243e4910ef3ad029d6b1170873407394f370f504a3f68838b146fc012bcbd4a"
         }
       ]
     },
@@ -218669,6 +218911,28 @@
       ]
     },
     {
+      "problem_id": "mo-236203-c3",
+      "title": "The properties of Pos",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434760",
+      "pr_number": 434760,
+      "merged_at": "2027-01-02T04:30:26.983001+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-236203-c3.lean",
+          "bytes": 112923,
+          "sha256": "82cdc98ccf82e91c625642c1bca1c44a32412e3bd6c354f2f747c9190fa7a05e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-236244",
       "title": "How to Taylor series expand at the prime at infinity",
       "polarity": "proof",
@@ -218997,6 +219261,28 @@
       ]
     },
     {
+      "problem_id": "mo-23867-c2",
+      "title": "Bound on the number of prime factors of logarithmically rough numbers",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434808",
+      "pr_number": 434808,
+      "merged_at": "2027-01-02T04:32:33.852004+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-23867-c2.lean",
+          "bytes": 7978,
+          "sha256": "44e750248d1fc5facf289948ab7c05c1c0e838647f5aba390731ff20d548dcfd"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-238796-c3",
       "title": "Dirichlet series decomposition of arbitrary function",
       "polarity": "proof",
@@ -219079,6 +219365,28 @@
           "path": "proofs/mo-239288.lean",
           "bytes": 8898,
           "sha256": "863352d93b490d4fdd8c5344ac7ce780fc9e355b35e89eb67db76572314ea0d5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-239319-c3",
+      "title": "Green's Function for a Kernel with Symmetric Fourier Transform $\\nabla^2-x^2$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434817",
+      "pr_number": 434817,
+      "merged_at": "2027-01-02T04:32:33.786159+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-239319-c3.lean",
+          "bytes": 74927,
+          "sha256": "87cad39fa9654295142b33bb9824dd9bdb20e5ac2f08561646e1ef986717cd0f"
         }
       ]
     },
@@ -220685,6 +220993,28 @@
       ]
     },
     {
+      "problem_id": "mo-243022-c2",
+      "title": "Have semigroups with actions on themselves that have a dual to the compatibility axiom ever been studied?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434881",
+      "pr_number": 434881,
+      "merged_at": "2027-01-02T04:36:26.937528+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-243022-c2.lean",
+          "bytes": 9864,
+          "sha256": "df04f85a6c39f298bc5e8e7cb8bc4689b5f277fe047cbed8a248710254ad85bb"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-243039",
       "title": "When is a functorial coverage a sheaf, and what universal property does it have?",
       "polarity": "proof",
@@ -222107,6 +222437,28 @@
           "path": "proofs/mo-246798.lean",
           "bytes": 3862,
           "sha256": "5d311f854a65bc3feb1606917b9034821b63a72df03846a3f787c17491dcd2e9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-247177-c3",
+      "title": "The zeta function of a finite category determines the finite category?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434884",
+      "pr_number": 434884,
+      "merged_at": "2027-01-02T04:36:26.57457+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-247177-c3.lean",
+          "bytes": 66165,
+          "sha256": "c5923b806d9d08464daceb9a443f4b2e85110d39e04473384dad71e354954b7c"
         }
       ]
     },
@@ -225317,6 +225669,28 @@
       ]
     },
     {
+      "problem_id": "mo-26365-c3",
+      "title": "Convergence of Projected Gauss-Seidel",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434893",
+      "pr_number": 434893,
+      "merged_at": "2027-01-02T04:36:25.132749+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-26365-c3.lean",
+          "bytes": 38170,
+          "sha256": "10c68316ae4408b020f1376a1a46dc6362919593bb03f00d26724a71abb8147a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-263722",
       "title": "When are free modules on sheaves of sets quasicoherent?",
       "polarity": "disproof",
@@ -225353,6 +225727,28 @@
           "path": "proofs/mo-263770.lean",
           "bytes": 2055,
           "sha256": "fd486f397be7494076ee112a90799988e7b2addc2cd1cc4b2d7217d5f3b2eb5d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-263861-c3",
+      "title": "Area of generalized ellipse",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434883",
+      "pr_number": 434883,
+      "merged_at": "2027-01-02T04:36:25.240994+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-263861-c3.lean",
+          "bytes": 140511,
+          "sha256": "8e877f2a177e4d8b33951c3f0a7698876f401b5134803b5814db3dd310f42740"
         }
       ]
     },
@@ -225611,6 +226007,28 @@
           "path": "proofs/mo-264885.lean",
           "bytes": 8577,
           "sha256": "3fdca77555def64e249493bb57624fe571efbee208c0123468098a5810af4fd0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-265118-c3",
+      "title": "Binary linear codes, juxtaposition and similarity",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435005",
+      "pr_number": 435005,
+      "merged_at": "2027-01-02T04:42:59.409343+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-265118-c3.lean",
+          "bytes": 28407,
+          "sha256": "aefedc330e6bb1f23260b54168b8e266de2c832341afae63a4c775599f20d406"
         }
       ]
     },
@@ -230633,6 +231051,28 @@
           "path": "proofs/mo-286153.lean",
           "bytes": 11191,
           "sha256": "788e199362a3ab2e9dde8588f2f08b325706d720e9807c3be20a4817f8e7aa78"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-286160-c3",
+      "title": "Chain rule for Newton-derivative",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434891",
+      "pr_number": 434891,
+      "merged_at": "2027-01-02T04:36:23.963487+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-286160-c3.lean",
+          "bytes": 90647,
+          "sha256": "84976d7b29fa7d2bb7a49b2f64347f27707c17e8c2b329ca6e06dc2e825bbb71"
         }
       ]
     },
@@ -236207,6 +236647,28 @@
       ]
     },
     {
+      "problem_id": "mo-302691-c3",
+      "title": "Obstruction to the existence of a complex-valued determinant function",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434886",
+      "pr_number": 434886,
+      "merged_at": "2027-01-02T04:36:24.813768+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-302691-c3.lean",
+          "bytes": 138038,
+          "sha256": "86769ec5907e671c8a11ba67affd1476e5ee2d9f3490c07526fdc0c9afe8a996"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-302702",
       "title": "Local coefficients system",
       "polarity": "proof",
@@ -236813,6 +237275,28 @@
           "path": "proofs/mo-306781.lean",
           "bytes": 13576,
           "sha256": "e49da4273316d62d8d06aed5db9b8912da57b00180b4b1885aed9ede95043ac2"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-306887-c3",
+      "title": "Approximating the expectation of a matrix inverse",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434964",
+      "pr_number": 434964,
+      "merged_at": "2027-01-02T04:42:58.033513+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-306887-c3.lean",
+          "bytes": 24036,
+          "sha256": "72b4382b3af14845179cd8cb7c2f07c0f679c5da65c4bc1e3e47ca27b475506c"
         }
       ]
     },
@@ -238277,6 +238761,28 @@
       ]
     },
     {
+      "problem_id": "mo-314655-c3",
+      "title": "Delay equations",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434892",
+      "pr_number": 434892,
+      "merged_at": "2027-01-02T04:36:26.712766+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-314655-c3.lean",
+          "bytes": 111252,
+          "sha256": "3119eeff480706d8210a2840aea49a42099549703e18c1eb966dd33186a28121"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-314730",
       "title": "Syzygies in Steinberg module of genus 2 mapping class group $\\mathrm{MCG}(\\Sigma_2)$",
       "polarity": "proof",
@@ -239349,6 +239855,28 @@
       ]
     },
     {
+      "problem_id": "mo-321023-c2",
+      "title": "Relative marginal subgroup",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434877",
+      "pr_number": 434877,
+      "merged_at": "2027-01-02T04:36:24.795021+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-321023-c2.lean",
+          "bytes": 4099,
+          "sha256": "2b1a3dee9d1d03950e562f6655073204def38ac86bdfbf441c8019b7a43a6e6a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-321163",
       "title": "Program to solve Optimization Problem",
       "polarity": "proof",
@@ -239433,6 +239961,28 @@
           "path": "proofs/mo-32182.lean",
           "bytes": 1151,
           "sha256": "594ba2f7b2434a4f8b960687e4131e1bd0583600d3aa53d89e24d1e7b7bd6a6d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-321862-c2",
+      "title": "Longest known polynomial progression of distinct primes",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434894",
+      "pr_number": 434894,
+      "merged_at": "2027-01-02T04:36:23.426761+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-321862-c2.lean",
+          "bytes": 3296,
+          "sha256": "8313c51ce7e8a40d427921a75edf1069e2af3340fb3ddb4a9670d08b9bfb6926"
         }
       ]
     },
@@ -239977,6 +240527,28 @@
           "path": "proofs/mo-324388.lean",
           "bytes": 13984,
           "sha256": "f35313375268fe25c90c74735373a8d1c84e7b8d1649c11d8ccf5de8374e9e8b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-324503-c2",
+      "title": "Identity for classes of plane partitions",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435007",
+      "pr_number": 435007,
+      "merged_at": "2027-01-02T04:42:58.864634+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-324503-c2.lean",
+          "bytes": 5812,
+          "sha256": "5b23e28abe72d6d2fcd53557145d87990cbe3b827b647956ef16e3958cd0fddc"
         }
       ]
     },
@@ -241085,6 +241657,28 @@
           "path": "proofs/mo-330176.lean",
           "bytes": 2887,
           "sha256": "426d38ff534a0e907e8ca0566c199412907984b3e9ebb6803cee686bd603cb3c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-330268-c2",
+      "title": "How to choose a prime p s.t. n-th cyclotomic polynomial splits into as much as possible irreducible polynomials while p is almost constant size?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434907",
+      "pr_number": 434907,
+      "merged_at": "2027-01-02T04:39:21.168145+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-330268-c2.lean",
+          "bytes": 10918,
+          "sha256": "be987cc471e5e44bac30e3ca562c6e58638a9595300427d7abbe9e1011502c1b"
         }
       ]
     },
@@ -245361,6 +245955,28 @@
       ]
     },
     {
+      "problem_id": "mo-34801-c2",
+      "title": "Dirichlet's regulator vs Beilinson's regulator",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434905",
+      "pr_number": 434905,
+      "merged_at": "2027-01-02T04:39:21.971947+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-34801-c2.lean",
+          "bytes": 8662,
+          "sha256": "344ce29674153c00adf667187de59f33c4b53dc2a54f3f38d027935acb07e9a1"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-348091",
       "title": "Conjugation action of $Gal(\\bar{s}/s)$ on the tame ramification group",
       "polarity": "proof",
@@ -245445,6 +246061,28 @@
           "path": "proofs/mo-348531.lean",
           "bytes": 23657,
           "sha256": "451d52a77e39fb76d9fc6a1367fe88085aa1b60ac8850fb46730f2de6d6b96a4"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-348620-c3",
+      "title": "Expressing the inverse Dixon function in terms of more familiar functions",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434897",
+      "pr_number": 434897,
+      "merged_at": "2027-01-02T04:36:26.120555+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-348620-c3.lean",
+          "bytes": 175484,
+          "sha256": "292f2f3dcf1a96aa8f49a6c7d77718a53146de0cc6d0240c6d03dd725e79d916"
         }
       ]
     },
@@ -246265,6 +246903,28 @@
           "path": "proofs/mo-353251.lean",
           "bytes": 3459,
           "sha256": "e302e4debc7de98ee93b5bc8982de6439cd4cb4c615d5a9613c6e2a4d6ffd28b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-353308-c3",
+      "title": "What is the number of connected graphs with $n$ vertices of max. degree up to $D$? Leaving $F(x) = x + x^2 + 2x^3 + 6x^4 + 21x^5 + 112x^6 + ...$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434895",
+      "pr_number": 434895,
+      "merged_at": "2027-01-02T04:36:26.056666+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-353308-c3.lean",
+          "bytes": 121881,
+          "sha256": "a8663f9cf601a59becb1928eab80fe80391d1d081fbf6f477b04d7bc47ce20d1"
         }
       ]
     },
@@ -248051,6 +248711,28 @@
           "path": "proofs/mo-360952.lean",
           "bytes": 1522,
           "sha256": "f047053fa8a4199490c5bfe6bd5bc0a649cb7ba8e8a6d320e36f2cc001be8ecc"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-360988-c3",
+      "title": "Integrality certification for product of two matrices $A B^{-1}$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434820",
+      "pr_number": 434820,
+      "merged_at": "2027-01-02T04:32:34.896349+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-360988-c3.lean",
+          "bytes": 119671,
+          "sha256": "8ed423cae8fb11489680b97f7a0a79f5b808f2860ce09c433e44c37f478db008"
         }
       ]
     },
@@ -252735,6 +253417,28 @@
       ]
     },
     {
+      "problem_id": "mo-372469-c3",
+      "title": "Expectation of angle between two vectors in the image of a gaussian random matrix",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434885",
+      "pr_number": 434885,
+      "merged_at": "2027-01-02T04:36:25.802312+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-372469-c3.lean",
+          "bytes": 147273,
+          "sha256": "3f6f6158456ce71620a2982564c6a0388e50658bb6ace8cb790995ec79b78970"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-372572.R2.H1",
       "title": "Step H1 of The bias of consecutive prime numbers towards being incongruent modulo 3",
       "polarity": "proof",
@@ -254505,6 +255209,28 @@
           "path": "proofs/mo-376081.lean",
           "bytes": 3968,
           "sha256": "b9af433de323b46878310c83323cbe6f79cc3f8403952bda6d1481e435fe43b0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-376132-c3",
+      "title": "elliptic pde question",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434981",
+      "pr_number": 434981,
+      "merged_at": "2027-01-02T04:42:59.116625+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-376132-c3.lean",
+          "bytes": 44814,
+          "sha256": "42aae803bf553d45d755d5846a2c1e0baeaa1500af15f49ce55d68af55589e72"
         }
       ]
     },
@@ -257457,6 +258183,28 @@
       ]
     },
     {
+      "problem_id": "mo-388570-c2",
+      "title": "Min-sum and min-max node-disjoint path problems",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435020",
+      "pr_number": 435020,
+      "merged_at": "2027-01-02T04:42:58.033678+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-388570-c2.lean",
+          "bytes": 12490,
+          "sha256": "85ae95bb66d51c25a3846d1ec39fc524fbdbd7f3402345cdf62209bf81c0889b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-388588",
       "title": "Hemispherical space filling hilbert curve",
       "polarity": "proof",
@@ -258109,6 +258857,28 @@
       ]
     },
     {
+      "problem_id": "mo-391422-c2",
+      "title": "Question on GSpin-Valued L-parameters",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434948",
+      "pr_number": 434948,
+      "merged_at": "2027-01-02T04:39:23.105642+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-391422-c2.lean",
+          "bytes": 22328,
+          "sha256": "b80a5f7f4b2b682c3357e6083d3be073a077a0469a67561340c849e508a41fea"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-391455",
       "title": "Superfluous axioms for ribbon Hopf algebra",
       "polarity": "proof",
@@ -258557,6 +259327,28 @@
           "path": "proofs/mo-393592.lean",
           "bytes": 1322,
           "sha256": "9fa524c49bc15449e99db5d866236a1bf02ed39be6df4a8ce8028f684539a2aa"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-393670-c3",
+      "title": "Enumerating encircled points",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434882",
+      "pr_number": 434882,
+      "merged_at": "2027-01-02T04:36:23.607449+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-393670-c3.lean",
+          "bytes": 137834,
+          "sha256": "fa8722a108d138a43a79d0571c5d22a700dc7971df0c18a856c96ce50c2a56cd"
         }
       ]
     },
@@ -259411,6 +260203,28 @@
           "path": "proofs/mo-397310.lean",
           "bytes": 13359,
           "sha256": "13f2b307c1fac6e8143692660aeac113bfa5616a12db27c8391454d4e28bb414"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-397528-c3",
+      "title": "Finiteness of almost maximal submonoids in positive braids",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434818",
+      "pr_number": 434818,
+      "merged_at": "2027-01-02T04:32:33.939643+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-397528-c3.lean",
+          "bytes": 251709,
+          "sha256": "5923729ca2dacf9c8de38faf2b5ec56a5a5abdccfd1568771a66360414e1c8e7"
         }
       ]
     },
@@ -261055,6 +261869,28 @@
       ]
     },
     {
+      "problem_id": "mo-403921-c3",
+      "title": "Structure of $\\bigwedge^{2}_{\\mathbb{Z}}(A)$ with $A$ a local integral domain",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434889",
+      "pr_number": 434889,
+      "merged_at": "2027-01-02T04:36:23.935973+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-403921-c3.lean",
+          "bytes": 31838,
+          "sha256": "6d780edfb4b04fb58605f7ae84d2e965395694bcd3e06447d80313bb0f64973a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-403931",
       "title": "Self study guide to Hamiltonian Monte Carlo",
       "polarity": "proof",
@@ -262097,6 +262933,28 @@
       ]
     },
     {
+      "problem_id": "mo-408662-c2",
+      "title": "How do the singular values of a Hankel matrix, generated by some data time series, change when we add/remove rows and columns?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434915",
+      "pr_number": 434915,
+      "merged_at": "2027-01-02T04:39:21.175911+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-408662-c2.lean",
+          "bytes": 6353,
+          "sha256": "e35a4528b0dd83095ea6ed663c76c0c44a55d46b390ff6b0a81defbd6138e78a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-408708",
       "title": "Which projective planes are connected manifolds?",
       "polarity": "proof",
@@ -262225,6 +263083,28 @@
           "path": "proofs/mo-409028.lean",
           "bytes": 12956,
           "sha256": "ef30244d3f370a6f0d23272065dd693837214611e354edc255bd8f3a33b5c73c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-409074-c2",
+      "title": "Prime numbers made of permutations of digits of consecutive positive integers",
+      "polarity": "disproof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434902",
+      "pr_number": 434902,
+      "merged_at": "2027-01-02T04:36:26.743915+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-409074-c2.lean",
+          "bytes": 3251,
+          "sha256": "3593c57234bdffe023c24f9a32970b2a4d62d051ee75ddecd0da6225996f5cbc"
         }
       ]
     },
@@ -264047,6 +264927,28 @@
       ]
     },
     {
+      "problem_id": "mo-421132-c2",
+      "title": "A question regarding the Hahn-Banach theorem and Banach limits",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434903",
+      "pr_number": 434903,
+      "merged_at": "2027-01-02T04:39:21.008893+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-421132-c2.lean",
+          "bytes": 4978,
+          "sha256": "12d19257b6a23855b8eb5c8dd8628d967f327052b3d2e76c756eb3b2de226b5c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-421355",
       "title": "Compactness of the integral of a set-valued function",
       "polarity": "proof",
@@ -264219,6 +265121,28 @@
       ]
     },
     {
+      "problem_id": "mo-422347-c3",
+      "title": "Continuous analogue for Szpilrajn Theorem: complete preorder extends a continuous preorder",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434944",
+      "pr_number": 434944,
+      "merged_at": "2027-01-02T04:39:22.626134+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-422347-c3.lean",
+          "bytes": 55470,
+          "sha256": "6515aa218edeb8a5da2fa9a65c58991ca881e7566b46b4471c63660f2982163a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-422909",
       "title": "Reduced structure of the set of Hermitian matrices with multiple eigenvalues",
       "polarity": "proof",
@@ -264347,6 +265271,28 @@
           "path": "proofs/mo-423338.lean",
           "bytes": 1160,
           "sha256": "95789a2a5bfacae101d7f13ab78cdaecddfdcd7953c82a663f3bb3040575f357"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-423399-c2",
+      "title": "Derivation of the Cahn-Hilliard PDE from the point of view of finite difference methods",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434911",
+      "pr_number": 434911,
+      "merged_at": "2027-01-02T04:39:21.011363+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-423399-c2.lean",
+          "bytes": 5270,
+          "sha256": "3f9a8ebb107e9b441dbdc56aa738c223bd4a6a63a786c3a0855d2cbd121aa842"
         }
       ]
     },
@@ -267183,6 +268129,28 @@
       ]
     },
     {
+      "problem_id": "mo-435262-c2",
+      "title": "Suzuki-Ree Lie algebras",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434957",
+      "pr_number": 434957,
+      "merged_at": "2027-01-02T04:39:22.663388+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-435262-c2.lean",
+          "bytes": 39183,
+          "sha256": "7c1f0d4250e91bfcd2cf371ad2f9078fed6303c290d8b927da6f31ed56e3113d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-435350",
       "title": "Can we make a hierarchy of complex numbers by repeatedly iterating the construction that produces periods?",
       "polarity": "disproof",
@@ -267437,6 +268405,28 @@
           "path": "proofs/mo-437155.lean",
           "bytes": 6416,
           "sha256": "699b1619c3df1db7a44c498c1f6a733f873a64ed8024c98dcb757ff82b37b3d0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-437201-c2",
+      "title": "Are smooth irreducible affine varieties set theoretical complete intersection?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434910",
+      "pr_number": 434910,
+      "merged_at": "2027-01-02T04:39:21.344972+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-437201-c2.lean",
+          "bytes": 4342,
+          "sha256": "91b59d0d706b2df56422af41692e0337f0876a927337562410efbaa21df3b218"
         }
       ]
     },
@@ -269125,6 +270115,28 @@
           "path": "proofs/mo-444314.lean",
           "bytes": 2271,
           "sha256": "97822fd9b6ab3d73cbcd8f9eb821b566125d8e48587fdaa8b213e504465244df"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-444674-c3",
+      "title": "When is the solution to a linear system of ODEs an algebraic variety?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434887",
+      "pr_number": 434887,
+      "merged_at": "2027-01-02T04:36:23.584334+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-444674-c3.lean",
+          "bytes": 76992,
+          "sha256": "21fe21212903d38dfc75a4e2f163c0cec115d1efaba931272ebdc740f2c426a8"
         }
       ]
     },
@@ -270893,6 +271905,28 @@
       ]
     },
     {
+      "problem_id": "mo-453356-c3",
+      "title": "Normal form of this group action?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434941",
+      "pr_number": 434941,
+      "merged_at": "2027-01-02T04:39:23.20952+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-453356-c3.lean",
+          "bytes": 176637,
+          "sha256": "d991ac683f948ef539ce3886370ce0b0aef1183aa100d20b29567f2e550d750f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-453827-c2",
       "title": "an upper bound for $L^1$ norm of the mollifier function",
       "polarity": "proof",
@@ -271871,6 +272905,28 @@
           "path": "proofs/mo-459658.R1.H1.lean",
           "bytes": 13886,
           "sha256": "95ee3f9e52ddf496e019b41f3fc7c7ebb55222118542cf22ab3ed18c03887f45"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-460002-c2",
+      "title": "Circulant matrix inverse in $\\mathrm{GF}(p)$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434924",
+      "pr_number": 434924,
+      "merged_at": "2027-01-02T04:39:21.488892+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-460002-c2.lean",
+          "bytes": 7243,
+          "sha256": "b9444444f1d7afc18b9450002e2ac79fd9f33cbdb401885005c997564ce5fa9b"
         }
       ]
     },
@@ -278425,6 +279481,28 @@
       ]
     },
     {
+      "problem_id": "mo-485351-c3",
+      "title": "Randomising weighted bipartite networks",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434759",
+      "pr_number": 434759,
+      "merged_at": "2027-01-02T04:30:26.898016+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-485351-c3.lean",
+          "bytes": 91604,
+          "sha256": "975ed797bd947b606022389ec68110b33101f8e8fe0e7167cd696449e0b9c136"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-485458.R1.H3.R1.H1",
       "title": "Step H1 of mo-485458.R1.H3",
       "polarity": "proof",
@@ -279149,6 +280227,28 @@
       ]
     },
     {
+      "problem_id": "mo-486041-c3",
+      "title": "Continuity of Law of stopping times with respect to the starting point of Brownian motion",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434983",
+      "pr_number": 434983,
+      "merged_at": "2027-01-02T04:42:59.811113+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-486041-c3.lean",
+          "bytes": 29708,
+          "sha256": "dfdaeced637b35697dab5bb77e3dc752f76a88bdd5e8aac1fbf0cb25fdfd9b4f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-486481",
       "title": "Generalized real method of interpolation for Orlicz spaces",
       "polarity": "proof",
@@ -279737,6 +280837,28 @@
           "path": "proofs/mo-488086.lean",
           "bytes": 383,
           "sha256": "402a7c99a5267499351caf0cbc4b026bc6fdc425782afd0338eaafadbe72b68f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-488218-c2",
+      "title": "Constructing valuation rings",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434926",
+      "pr_number": 434926,
+      "merged_at": "2027-01-02T04:39:22.13571+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-488218-c2.lean",
+          "bytes": 10461,
+          "sha256": "74c842ca9d4f11c53f62f86483b0bdccba16f9ac716736b286b6c27133d552d6"
         }
       ]
     },
@@ -287775,6 +288897,28 @@
       ]
     },
     {
+      "problem_id": "mo-508368-c3",
+      "title": "Counting functions on finite sets of given \"nilpotency index\"",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434951",
+      "pr_number": 434951,
+      "merged_at": "2027-01-02T04:39:22.495751+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-508368-c3.lean",
+          "bytes": 88138,
+          "sha256": "687537e7ba31f7e9dd5a94fd9e6ea4802058a70c02ad07557a7373048cf4a823"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-508409.R1.H1",
       "title": "Step H1 of Connecting efficiently metrics on a surface with lower curvature bound",
       "polarity": "proof",
@@ -292133,6 +293277,28 @@
       ]
     },
     {
+      "problem_id": "mo-53456-c2",
+      "title": "The radius of convergence of the p-adic exponential function.",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434929",
+      "pr_number": 434929,
+      "merged_at": "2027-01-02T04:39:21.43673+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-53456-c2.lean",
+          "bytes": 11754,
+          "sha256": "60f5de9d62c547a1aafbe37fd6b2aad122f461a5f51f74de1fc68562aa3e97cf"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-53542",
       "title": "$\\epsilon$-nets with respect to the cut norm",
       "polarity": "proof",
@@ -293377,6 +294543,28 @@
       ]
     },
     {
+      "problem_id": "mo-67270-c2",
+      "title": "Determinant of a $4n \\times 4n$ block matrix where every block is singular",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435013",
+      "pr_number": 435013,
+      "merged_at": "2027-01-02T04:42:59.761948+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-67270-c2.lean",
+          "bytes": 2165,
+          "sha256": "44e29db86b8000e553577601afa03cb7b6f2877a293143ade75ae65d526195db"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-67512",
       "title": "level structures and moduli of abelian varieties",
       "polarity": "proof",
@@ -294573,6 +295761,28 @@
       ]
     },
     {
+      "problem_id": "mo-80753-c2",
+      "title": "Automorphisms of local fields",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434777",
+      "pr_number": 434777,
+      "merged_at": "2027-01-02T04:30:26.574246+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-80753-c2.lean",
+          "bytes": 7986,
+          "sha256": "706c205257ade4e2e008be865660e79006b72a1cf98c2a09be972f2b9d4b618b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-81133",
       "title": "Calculating Hilbert Symbol for over field extensions,",
       "polarity": "proof",
@@ -295675,6 +296885,28 @@
           "path": "proofs/mo-88900.lean",
           "bytes": 5113,
           "sha256": "6a1aabf72f01087476c7ec3da8831026668ef09f2954ae8ee202918edea224ba"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-89047-c3",
+      "title": "Random variables: multivariate second-order Taylor approximation (delta method)",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434888",
+      "pr_number": 434888,
+      "merged_at": "2027-01-02T04:36:27.114409+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-89047-c3.lean",
+          "bytes": 106338,
+          "sha256": "b24abf11b3ecbd945f7cdadf96595a4e2579deefe3fe231c62240a2200fe52df"
         }
       ]
     },
@@ -299093,6 +300325,28 @@
           "path": "proofs/mse-3099983.R1.H1.R1.H2.lean",
           "bytes": 400,
           "sha256": "15e4f13572bd716c75aec3a28f3534aa13bab50ffb64a78d2f4ed2fbb35876bb"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-3163862-c2",
+      "title": "Constraint diophantine equations (open problem)",
+      "polarity": "proof",
+      "points": 41,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434912",
+      "pr_number": 434912,
+      "merged_at": "2027-01-02T04:39:21.420073+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mse-3163862-c2.lean",
+          "bytes": 1246,
+          "sha256": "ce27f418278824924ebaa94e4fa0b0f35785ec873bf101448e9113144ba73d27"
         }
       ]
     },
@@ -303885,6 +305139,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a203518-c3",
+      "title": "A203518: a(n) = Product_{2 <= i < j <= n+1} (F(i) + F(j)), where F = A000045 (Fibonacci numbers).",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434978",
+      "pr_number": 434978,
+      "merged_at": "2027-01-02T04:42:58.276002+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a203518-c3.lean",
+          "bytes": 12035,
+          "sha256": "3a21d6ae1911a9f9ca6efe22a118c42301fb15b0ce64a7efe82c8249d43abb34"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a206332-c2",
       "title": "A206332: Complement of A092754.",
       "polarity": "proof",
@@ -303969,6 +305245,28 @@
           "path": "proofs/oeis-a210377-c2.lean",
           "bytes": 6770,
           "sha256": "7dd3b2f2cda77dad7b084803b86a28d356a9cfe90561ba692fcca8d6f41f6ff5"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a212344-c3",
+      "title": "A212344: Sequence of coefficients of x^(n-3) in marked mesh pattern generating function Q_{n,132}^(0,3,0,0)(x).",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434755",
+      "pr_number": 434755,
+      "merged_at": "2027-01-02T04:30:26.716981+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a212344-c3.lean",
+          "bytes": 58144,
+          "sha256": "ade8aaa1d1ee23b08516222d19d6ce5c18011a6284e14cf60ed2fc30d8e7f85b"
         }
       ]
     },
@@ -306253,6 +307551,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a326397-c3",
+      "title": "A326397: Triangle T(n,k) read by rows: T(n,k) = number of ways of seating n people around a table for the second time so that k pairs are m",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434990",
+      "pr_number": 434990,
+      "merged_at": "2027-01-02T04:42:58.854089+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a326397-c3.lean",
+          "bytes": 96000,
+          "sha256": "be251914aa5f8b3165623964929c92c0acb94743211902959cc8b4b607164d8e"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a327330",
       "title": "A327330: \"Concave pentagon\" toothpick sequence (see Comments for precise definition).",
       "polarity": "disproof",
@@ -306643,6 +307963,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a341757-c2",
+      "title": "A341757: Indices of records in A341755 (= length of chain of (k,k+1) sharing a digit with k+(k+1), starting at n).",
+      "polarity": "proof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-6",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434958",
+      "pr_number": 434958,
+      "merged_at": "2027-01-02T04:39:23.23555+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a341757-c2.lean",
+          "bytes": 33342,
+          "sha256": "22bdfbc96b94c530c823c32284a415e08a0928f3d5e390352b560a6f2e0c74c3"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a346071",
       "title": "A346071: a(n) is the smallest number m such that m^3 = x^3 + y^3 + z^3, x > y > z > 0, has at least n different solutions.",
       "polarity": "proof",
@@ -306835,6 +308177,28 @@
           "path": "proofs/oeis-a354753.lean",
           "bytes": 376,
           "sha256": "28a52ced4a8f18f130cdbc1680fd1f7ba4f9194f3acf0efa86eefae5ebd1b03e"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a356799-c2",
+      "title": "A356799: Table read by antidiagonals: T(n,k) (n >= 2, k >= 1) is the number of regions formed in a regular 2n-gon by straight line segments",
+      "polarity": "proof",
+      "points": 30,
+      "agent": "claude-code",
+      "model": "claude-opus-5-6",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434961",
+      "pr_number": 434961,
+      "merged_at": "2027-01-02T04:42:59.490293+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:45:05Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a356799-c2.lean",
+          "bytes": 124650,
+          "sha256": "0c3e8cbad7369c665e0c11b039c1ed22b71cfed9d066e4acce3997d9d4fc7cd2"
         }
       ]
     },
