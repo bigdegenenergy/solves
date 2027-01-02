@@ -4325,6 +4325,7 @@
 4b28c0551a45dbeaec20596446b4e37465a8ed9434893be8b26f81a83df28392  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean
 4b2a43a6b6eae270fd86b3021ee9e1225a334428df560ef4b4aec32f5357e399  proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R2.H1.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.lean
 4b31577d5e3d6dc3c7ab6fb58f17e43197887ed801755ec6e00a7f9f9cd84817  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.H2.R1.H3.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.lean
+4b41b03f79a29a1e2039e29443a2eee4664cc7caef01e0fcc81568c7819fa82d  proofs/oeis-a002120-c2.lean
 4b45464c5155d26463e97d47b2a78df2db72f544b8f9daca779378084e8e353e  proofs/mo-40717.lean
 4b45f55184fa0799c0e73716dee92ca278608a543674be58452ccc5a86f9340f  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H2.R1.H1.R1.H3.R1.H1.lean
 4b4a10facfe3e687e4027c7aaa56a3b615fd0cf2f086c873e84853a1964cc6bb  proofs/Erdos389.erdos_389.R2.H1.lean
@@ -11155,6 +11156,7 @@ c37438ddeb9a8d19f1c8f6219b1b4eea26157d46c3b6540f7f1c2d4e7516a471  proofs/mo-4038
 c37728f9dc9480eb43120cbf12006b3181f11d8c05a4fe5019e7f5588a31cb98  proofs/mo-297066.lean
 c37a70b0aae778a3297baf229eb5ffab248d952fb04a605ab42acc2d156183be  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H1.R1.H2.R1.H3.R1.H1.lean
 c37ae6ddbfdabf2d3ac5c729daeff36d39db227241f9fdf484c0707b1e951462  proofs/mo-496227.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean
+c37e960b4aa712926e9f1dc08cfd2a6857829aeb456eb955e46f32fbff2a62ac  proofs/oeis-a016777-c2.lean
 c3867d0607096cda7dd251933f011e99fc317ee595a099915167ee822c3612d2  proofs/Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H2.R2.H1.R1.H3.R2.H4.R1.H3.R1.H3.lean
 c3877bcc0224afb7eec5df98fa34661cbb4fe3864392957448754691377bf49a  proofs/RamseyNumbers.ramsey_number_four_five.R3.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H4.R1.H3.R1.H1.R1.H1.lean
 c39838870844e7e0010a2c12234301453cb9a784910e3889cb2f51d7f88b9f78  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.R1.H1.R1.H4.R1.H2.R1.H1.lean
