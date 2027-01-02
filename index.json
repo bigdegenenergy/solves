@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T13:30:06Z",
+  "fetched_at": "2027-01-02T14:00:06Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14672,
+  "count": 14678,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -192153,6 +192153,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2006.08171-c2",
+      "title": "On the convergence of series of dependent random variables",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438267",
+      "pr_number": 438267,
+      "merged_at": "2027-01-02T13:53:11.605335+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:00:06Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2006.08171-c2.lean",
+          "bytes": 2235,
+          "sha256": "868fc40caabff957483a240650544e580cf6d529ba636d87c99e7c283f5f160b"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2006.10209",
       "title": "A Combinatorial Formula for Kazhdan-Lusztig Polynomials of Sparse Paving Matroids",
       "polarity": "proof",
@@ -246483,6 +246505,28 @@
       ]
     },
     {
+      "problem_id": "mo-33796-c2",
+      "title": "Existence of a pseudo-polynomial time algorithm for a counting problem.",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438258",
+      "pr_number": 438258,
+      "merged_at": "2027-01-02T13:49:29.466751+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-33796-c2.lean",
+          "bytes": 2804,
+          "sha256": "b6f97034045fcb10847912999642c688bbdafd3b320ef252ec310d9ee01b5405"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-338041",
       "title": "Marginal surfaces in spacetimes",
       "polarity": "proof",
@@ -251329,6 +251373,28 @@
           "path": "proofs/mo-361513.lean",
           "bytes": 7004,
           "sha256": "bf3fe4a4f31e201634e57c3d4cfbd2148425e1157726ac676358038b6d79e2a7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-361517-c2",
+      "title": "Schrodinger operator with matrix potential",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438259",
+      "pr_number": 438259,
+      "merged_at": "2027-01-02T13:49:29.589231+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-361517-c2.lean",
+          "bytes": 3411,
+          "sha256": "10294ae79e3391c944327d828fc75743c3076767077e5e2f782b05879a2368ae"
         }
       ]
     },
@@ -262493,6 +262559,28 @@
           "path": "proofs/mo-396018.R1.H3.R1.H2.R1.H4.R1.H1.R1.H3.R1.H3.lean",
           "bytes": 377343,
           "sha256": "e3a6a0ca05b2bfa487006efbe1cd7ae6f87c9f52cc256393b0e8540fd107f6eb"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-396066-c2",
+      "title": "Image of the pure braid group under the Artin presentation into the automorphism group of the nilpotent quotient of a free group?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438260",
+      "pr_number": 438260,
+      "merged_at": "2027-01-02T13:49:30.968186+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-396066-c2.lean",
+          "bytes": 2396,
+          "sha256": "05843a19d3ee0861a7b09b7cb417205486ddfd9d79600a83f419fe6473db58d1"
         }
       ]
     },
@@ -292595,6 +292683,28 @@
       ]
     },
     {
+      "problem_id": "mo-507706-c2",
+      "title": "Algebraic encoding of graph 3 coloring to surprisingly fast groebner basis",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438263",
+      "pr_number": 438263,
+      "merged_at": "2027-01-02T13:53:11.708879+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:00:06Z",
+      "files": [
+        {
+          "path": "proofs/mo-507706-c2.lean",
+          "bytes": 5004,
+          "sha256": "479d9b98bfd37d707651496a8d2b8e9651f12446a644da38b24a2b1ee403d4df"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-508012",
       "title": "Representation of symplectic group built from symplectic subspaces and orthogonal direct sums",
       "polarity": "proof",
@@ -307759,6 +307869,28 @@
           "path": "proofs/oeis-a006415-c2.lean",
           "bytes": 5106,
           "sha256": "50075b179abf076acd004a8f4fbc4846390e18033a05a49fed5682332e36502e"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a007508-c2",
+      "title": "A007508: Number of twin prime pairs below 10^n.",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/438268",
+      "pr_number": 438268,
+      "merged_at": "2027-01-02T13:53:12.204115+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T14:00:06Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a007508-c2.lean",
+          "bytes": 4097,
+          "sha256": "d90a8660e0b1db33010da80c57864b6d30c57f27ccfcbce66bf173a1b637ea31"
         }
       ]
     },
