@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T04:15:06Z",
+  "fetched_at": "2027-01-02T04:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14341,
+  "count": 14367,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -193517,6 +193517,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2110.02654-c3",
+      "title": "A dual version of Huppert's rho-sigma conjecture for character codegrees",
+      "polarity": "disproof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434705",
+      "pr_number": 434705,
+      "merged_at": "2027-01-02T04:25:19.22664+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2110.02654-c3.lean",
+          "bytes": 56117,
+          "sha256": "f87a25e9c5af85c6939bcd8b6bd929aa879a30545a6c67ab17a78da6585a85f4"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2110.04225",
       "title": "The Chen-Yang volume conjecture for knots in handlebodies",
       "polarity": "proof",
@@ -194915,6 +194937,28 @@
           "path": "proofs/arxiv-2311.01234.lean",
           "bytes": 4322,
           "sha256": "113c7b015eec02f83d625283e3b6f53d54234bdd4388c279167f5b642d4202af"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2311.03234-c2",
+      "title": "Combinatorics of nondeterministic walks",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434681",
+      "pr_number": 434681,
+      "merged_at": "2027-01-02T04:22:13.310638+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2311.03234-c2.lean",
+          "bytes": 50352,
+          "sha256": "1aa6c6ae7094e510495e4d6dbb6f52ed906612c5ea97c2b70bba0ec142fdb1c9"
         }
       ]
     },
@@ -202855,6 +202899,28 @@
       ]
     },
     {
+      "problem_id": "mo-129276-c3",
+      "title": "On dyadic cubes",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434656",
+      "pr_number": 434656,
+      "merged_at": "2027-01-02T04:22:12.165621+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-129276-c3.lean",
+          "bytes": 27470,
+          "sha256": "d477f24502c0ce2a289834d94d5ca64afb277039d52afccda124c5e6ba857558"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-129392-c2",
       "title": "unitary equivalence",
       "polarity": "proof",
@@ -210571,6 +210637,28 @@
       ]
     },
     {
+      "problem_id": "mo-194963-c3",
+      "title": "Signatures of latin squares: what about the extremal cases?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434706",
+      "pr_number": 434706,
+      "merged_at": "2027-01-02T04:25:18.819441+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-194963-c3.lean",
+          "bytes": 99241,
+          "sha256": "d10af550604d72934a955c163c3d40aa9e1b0cbcd3a48009615296fd45b85f4e"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-195001",
       "title": "Alexander polynomial in branched covers",
       "polarity": "proof",
@@ -214471,6 +214559,28 @@
       ]
     },
     {
+      "problem_id": "mo-210153-c3",
+      "title": "Discrete optimization problem",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434655",
+      "pr_number": 434655,
+      "merged_at": "2027-01-02T04:22:12.444495+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-210153-c3.lean",
+          "bytes": 62744,
+          "sha256": "29fb6919db48db086174d46a6ca53e9cdfac4e52777cadaa5b13de879cf25625"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-210236-c2",
       "title": "inequality in a shape of inclusion exclusion formula",
       "polarity": "proof",
@@ -215497,6 +215607,28 @@
           "path": "proofs/mo-217681.lean",
           "bytes": 11177,
           "sha256": "ea9e8212dff82df73429e7ee221d77b0bed249a2be388f252fccbc6d3fe21ac0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-218180-c3",
+      "title": "About optimizing a convex function on a hypercube",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434658",
+      "pr_number": 434658,
+      "merged_at": "2027-01-02T04:22:12.557062+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-218180-c3.lean",
+          "bytes": 38915,
+          "sha256": "c7396c6693af741f33ab77c9fca9197eeb066f71fdc443d9d84590570dfee322"
         }
       ]
     },
@@ -217643,6 +217775,28 @@
       ]
     },
     {
+      "problem_id": "mo-231671-c3",
+      "title": "Generating uniquely $k$-optimal point sets",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434756",
+      "pr_number": 434756,
+      "merged_at": "2027-01-02T04:25:20.903728+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-231671-c3.lean",
+          "bytes": 190820,
+          "sha256": "d75e1796b7cdf96cd16ca808610571d5cb10822dd217400b1c71f36487d87e4b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-231719-c2",
       "title": "Combination of Generating Functions",
       "polarity": "disproof",
@@ -218839,6 +218993,28 @@
           "path": "proofs/mo-238147.lean",
           "bytes": 2151,
           "sha256": "df2fae897c0c094b469ee329f1fb5f7e13eda1a76fc273757c3055cc220dc793"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-238796-c3",
+      "title": "Dirichlet series decomposition of arbitrary function",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434659",
+      "pr_number": 434659,
+      "merged_at": "2027-01-02T04:22:12.957787+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-238796-c3.lean",
+          "bytes": 10831,
+          "sha256": "10c679403853e7161e78164d39be6bde026077f7317eb238c832187e05e45325"
         }
       ]
     },
@@ -221931,6 +222107,28 @@
           "path": "proofs/mo-246798.lean",
           "bytes": 3862,
           "sha256": "5d311f854a65bc3feb1606917b9034821b63a72df03846a3f787c17491dcd2e9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-247468-c3",
+      "title": "How well does an estimator perform on another dataset?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434738",
+      "pr_number": 434738,
+      "merged_at": "2027-01-02T04:25:19.19588+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-247468-c3.lean",
+          "bytes": 60723,
+          "sha256": "942858ac937a6ee7c8195198cdbcc4f48ba5a5055ba9df761d7defe375ac3277"
         }
       ]
     },
@@ -225499,6 +225697,28 @@
           "path": "proofs/mo-265361.lean",
           "bytes": 2007,
           "sha256": "8316e2314c5c6c85640b3d709627583b8817b98e9d71da85daf031d8e752e7b7"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-265382-c3",
+      "title": "Monogenic orders in number fields",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434653",
+      "pr_number": 434653,
+      "merged_at": "2027-01-02T04:22:13.427476+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-265382-c3.lean",
+          "bytes": 66874,
+          "sha256": "5379bf850edd02537e47a9dc4382b096f6b49e62fc34932b0fb842a0acfe1322"
         }
       ]
     },
@@ -236619,6 +236839,28 @@
       ]
     },
     {
+      "problem_id": "mo-307230-c3",
+      "title": "PDE satisfied by projection of a function onto a subspace",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434716",
+      "pr_number": 434716,
+      "merged_at": "2027-01-02T04:25:19.329646+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-307230-c3.lean",
+          "bytes": 19995,
+          "sha256": "ccccfefdb8ab1b2fc28eb4da51888c7ae80c1bb2c914d36d7357c3a5951215a0"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-307301.R1.H1",
       "title": "Step H1 of Does a map which preserve harmonic forms preserve co-closed forms (locally)?",
       "polarity": "proof",
@@ -239305,6 +239547,28 @@
       ]
     },
     {
+      "problem_id": "mo-322484-c3",
+      "title": "Switching oriented paths in a graph",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434741",
+      "pr_number": 434741,
+      "merged_at": "2027-01-02T04:25:22.439901+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-322484-c3.lean",
+          "bytes": 72956,
+          "sha256": "6bec2c5ac2eee2150eb6d8f9fe6f39c966640947b0bc92b5a92a7efde90dba60"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-322561",
       "title": "Explicit Enriques involutions on the Fermat quartic surface",
       "polarity": "proof",
@@ -240559,6 +240823,28 @@
           "path": "proofs/mo-327215.lean",
           "bytes": 34939,
           "sha256": "1a8ec6b331c4e27ac7ed5e643860765dfc6eb62ed6bd1ee4469da8868c8e971b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-327844-c3",
+      "title": "Space of algebraic closures of $\\mathbb{Q}$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434736",
+      "pr_number": 434736,
+      "merged_at": "2027-01-02T04:25:19.538659+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-327844-c3.lean",
+          "bytes": 43543,
+          "sha256": "a8e6e343d4290343ac80ed38eed78280540f871bfa081caae784b2d61c756040"
         }
       ]
     },
@@ -244923,6 +245209,28 @@
       ]
     },
     {
+      "problem_id": "mo-347601-c3",
+      "title": "Finding roots of this polynomial",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434754",
+      "pr_number": 434754,
+      "merged_at": "2027-01-02T04:25:22.08798+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-347601-c3.lean",
+          "bytes": 66455,
+          "sha256": "9267ff4a6d8bbb59d43553e8a9dc87b7cae9863d82cb1b25b9c57763dd230511"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-347647",
       "title": "Bimodule resolutions",
       "polarity": "proof",
@@ -245671,6 +245979,28 @@
           "path": "proofs/mo-352357.lean",
           "bytes": 2212,
           "sha256": "b9da923bd70ba0bc8f1bd2b0e186684465d151e7776089371e9cd3c4b803d960"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-352463-c3",
+      "title": "The Octahedral Axiom in group theory",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434739",
+      "pr_number": 434739,
+      "merged_at": "2027-01-02T04:25:18.623641+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-352463-c3.lean",
+          "bytes": 77359,
+          "sha256": "56305010c3a0d3139631bdd55a0403e1d72b1e31bd38b0edc8357780023a4a45"
         }
       ]
     },
@@ -262007,6 +262337,28 @@
       ]
     },
     {
+      "problem_id": "mo-410566-c3",
+      "title": "Matrix-free linear solve for nullspace",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434651",
+      "pr_number": 434651,
+      "merged_at": "2027-01-02T04:22:12.24864+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-410566-c3.lean",
+          "bytes": 31676,
+          "sha256": "9a94f4113a3461b3ae97d4150314db2b666569460ef5727ba385cf8031de3a9f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-410792",
       "title": "Exponential map and Lie correspondence within a Hopf algebra setting",
       "polarity": "proof",
@@ -266545,6 +266897,28 @@
       ]
     },
     {
+      "problem_id": "mo-433119-c2",
+      "title": "On the elementary proof of Dirichlet theorem on arithmetic progressions",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434647",
+      "pr_number": 434647,
+      "merged_at": "2027-01-02T04:22:12.348646+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-433119-c2.lean",
+          "bytes": 2756,
+          "sha256": "574fb7b7560cef42d09d5b63e4e35e12405a8973fd99c05f3238f288e29bebe2"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-433179",
       "title": "Question about a paper by Franca and LeClair in analytic number theory",
       "polarity": "proof",
@@ -269083,6 +269457,28 @@
       ]
     },
     {
+      "problem_id": "mo-445969-c3",
+      "title": "Dimension of a kernel of a cocycle map",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434740",
+      "pr_number": 434740,
+      "merged_at": "2027-01-02T04:25:21.956402+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-445969-c3.lean",
+          "bytes": 191975,
+          "sha256": "bb00a7b4544f126a09fa3d1b36dca1e0a7dcd57add63e64f741a5a4de4f86da0"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-446095",
       "title": "The dual of elements $E$, $F$, and $H$ of $U_h(\\mathfrak{sl}_2)$ corresponds to which element of $F_h(\\mathrm{SL}_2)$ by isomorphism?",
       "polarity": "proof",
@@ -269533,6 +269929,28 @@
           "path": "proofs/mo-448003.lean",
           "bytes": 16809,
           "sha256": "88b8a2b398af91ea4780561aabd0515200bc93a9c23dbd86c3459f00be55da22"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-44807-c3",
+      "title": "Invariant Subvarieties of Variety of Quiver Representations",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434737",
+      "pr_number": 434737,
+      "merged_at": "2027-01-02T04:25:18.694462+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-44807-c3.lean",
+          "bytes": 37290,
+          "sha256": "38bb6165413d4f6e7fababce458c54d171bf7ededc19217d61e38538a07b3b2c"
         }
       ]
     },
@@ -274951,6 +275369,28 @@
       ]
     },
     {
+      "problem_id": "mo-472734-c2",
+      "title": "Distribution of smallest discriminant of number fields of degree $n$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434648",
+      "pr_number": 434648,
+      "merged_at": "2027-01-02T04:22:12.606992+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-472734-c2.lean",
+          "bytes": 2314,
+          "sha256": "3ed54efebb7caba1a925e91161830c6ae064f5f7153a6c2304b547d0113dc091"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-472913.R1.H1",
       "title": "Step H1 of If all max area planar sections of a solid are centrally symmetric, will the solid as whole be centrally symmetric?",
       "polarity": "proof",
@@ -275927,6 +276367,28 @@
           "path": "proofs/mo-477164.lean",
           "bytes": 2681,
           "sha256": "63e90ebd50e26eedded6ac92c474fa3790220f30bd06d49a327a826aa2cda1f0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-477204-c2",
+      "title": "Do the denominators of A006571(n)/A366450(n) have a Dirichlet generating function? Because they partially match A071974(n) and A056622(n)?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434646",
+      "pr_number": 434646,
+      "merged_at": "2027-01-02T04:22:12.456657+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-477204-c2.lean",
+          "bytes": 1025,
+          "sha256": "257f8279dea23961621ef9ac430b26388e51261de23baa86217142a246065588"
         }
       ]
     },
@@ -298195,6 +298657,28 @@
       ]
     },
     {
+      "problem_id": "mse-2077302-c3",
+      "title": "Property of Solutions to Two Correlated Optimization Problems",
+      "polarity": "disproof",
+      "points": 41,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434657",
+      "pr_number": 434657,
+      "merged_at": "2027-01-02T04:22:12.777218+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mse-2077302-c3.lean",
+          "bytes": 13854,
+          "sha256": "d6177b7bb0145698ad15516b99f1c3e09ea9b5631dc63b253b67a6d105245a18"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-2378141",
       "title": "A characterization of the \"Direct Integral\" construction in terms of the properties it satisfies?",
       "polarity": "proof",
@@ -302417,6 +302901,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a097933-c3",
+      "title": "A097933: Primes p that divide 3^((p-1)/2) - 1.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434652",
+      "pr_number": 434652,
+      "merged_at": "2027-01-02T04:22:13.036646+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a097933-c3.lean",
+          "bytes": 551521,
+          "sha256": "7eefe4e9b85c4fcc3b96036c13a56a3fca43d40e8b5c2f701be6f7caaee59f9d"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a098301-c2",
       "title": "A098301: Member r=16 of the family of Chebyshev sequences S_r(n) defined in A092184.",
       "polarity": "proof",
@@ -302721,6 +303227,28 @@
           "path": "proofs/oeis-a131649.lean",
           "bytes": 757,
           "sha256": "110649059755968ebab14c31a4551ac72f2695237e3d01925a2424b25d0061c0"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a132827-c3",
+      "title": "A132827: Table based upon insertion points of n into sequence A132828 and having a specific formula.",
+      "polarity": "proof",
+      "points": 32,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434735",
+      "pr_number": 434735,
+      "merged_at": "2027-01-02T04:25:18.700176+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a132827-c3.lean",
+          "bytes": 51710,
+          "sha256": "1e3219f227bab7c41fb0a2cca6e8a086f8208abf1e5e4ac27a2e988967c4caec"
         }
       ]
     },
@@ -305373,6 +305901,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a289027-c3",
+      "title": "A289027: Positions of 1 in A289025; complement of A289026.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434650",
+      "pr_number": 434650,
+      "merged_at": "2027-01-02T04:22:13.561644+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a289027-c3.lean",
+          "bytes": 26668,
+          "sha256": "f455590ac1da57974f1892f80ec03efd0b49693a6cce712ee06e8d94b436b8de"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a289129-c2",
       "title": "A289129: Positions of 0 in A289128; complement of A289130.",
       "polarity": "disproof",
@@ -305523,6 +306073,28 @@
           "path": "proofs/oeis-a301757.lean",
           "bytes": 85644,
           "sha256": "88838ada781c53efe6dcb62114d94b64d1e78e172907e734feb0da16384b96ce"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a302689-c3",
+      "title": "A302689: a(n) = 4 + 2^n - 4*n.",
+      "polarity": "proof",
+      "points": 23,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434654",
+      "pr_number": 434654,
+      "merged_at": "2027-01-02T04:22:12.829848+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T04:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a302689-c3.lean",
+          "bytes": 8828,
+          "sha256": "75279a814ebe0456293b50eac33523ffc35d81655d2bd5ed4ec8307276a4422e"
         }
       ]
     },
