@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T10:45:04Z",
+  "fetched_at": "2027-01-02T11:00:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14633,
+  "count": 14636,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -217849,6 +217849,28 @@
       ]
     },
     {
+      "problem_id": "mo-224329-c2",
+      "title": "Unit in cyclotomic field",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437321",
+      "pr_number": 437321,
+      "merged_at": "2027-01-02T10:52:53.51+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T11:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-224329-c2.lean",
+          "bytes": 6919,
+          "sha256": "84ae2287c57afded43dbe532428137fc05820f6da45a3c371ee4febc15140411"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-224435",
       "title": "Definitions of negative order Sobolev spaces",
       "polarity": "disproof",
@@ -248621,6 +248643,28 @@
           "path": "proofs/mo-351847.lean",
           "bytes": 5187,
           "sha256": "9193a766afd6cf7a322b6503e06e478670e2f047eba7d33290eb1f8492370f5e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-352099-c2",
+      "title": "An extension of Erdos' distinct distances problem based on circles of various radii",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437319",
+      "pr_number": 437319,
+      "merged_at": "2027-01-02T10:52:52.800994+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T11:00:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-352099-c2.lean",
+          "bytes": 12417,
+          "sha256": "713418d181554305d89247a710257e3833c5e5b270e99179f1ec54a647df2fa2"
         }
       ]
     },
@@ -311749,6 +311793,28 @@
           "path": "proofs/oeis-a301757.lean",
           "bytes": 85644,
           "sha256": "88838ada781c53efe6dcb62114d94b64d1e78e172907e734feb0da16384b96ce"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a302393-c3",
+      "title": "A302393: Number of even parts in the partitions of 3n into 3 parts.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437326",
+      "pr_number": 437326,
+      "merged_at": "2027-01-02T10:52:52.158995+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T11:00:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a302393-c3.lean",
+          "bytes": 8667,
+          "sha256": "f0e4c2ecaefc39fe4ac617a7c856c0f7cacd6b8652e2be95c8110816f347fd88"
         }
       ]
     },
