@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T06:15:04Z",
+  "fetched_at": "2027-01-02T06:30:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14479,
+  "count": 14487,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -191473,6 +191473,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1907.09722-c2",
+      "title": "An analogue of chromatic bases and $p$-positivity of skew Schur $Q$-functions",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435498",
+      "pr_number": 435498,
+      "merged_at": "2027-01-02T06:18:55.802776+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1907.09722-c2.lean",
+          "bytes": 5147,
+          "sha256": "0405455f314077b79f9ed2fa4a0f9b3069aa35da025e1f5608fee698bf402e9e"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1908.04125.R2.H1",
       "title": "Step H1 of The Existence of Minimal Logarithmic Signatures for some Finite Simple Unitary Groups",
       "polarity": "proof",
@@ -202765,6 +202787,28 @@
           "path": "proofs/mo-126478.lean",
           "bytes": 3693,
           "sha256": "603a1892921b24424bfbea91e36296980ddf4b0501437eb78af3abc1bc74cbdf"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-126697-c2",
+      "title": "trivial deformation of a smooth affine scheme over complete DVR",
+      "polarity": "proof",
+      "points": 47,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435659",
+      "pr_number": 435659,
+      "merged_at": "2027-01-02T06:25:24.62926+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-126697-c2.lean",
+          "bytes": 52515,
+          "sha256": "ad09ac0fd7e62b9515468d30c8198bd44bebf354710c512b734e691e6dce3307"
         }
       ]
     },
@@ -236631,6 +236675,28 @@
       ]
     },
     {
+      "problem_id": "mo-300957-c3",
+      "title": "Random contractions and contractions on the space of measures",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435563",
+      "pr_number": 435563,
+      "merged_at": "2027-01-02T06:11:33.43899+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-300957-c3.lean",
+          "bytes": 46431,
+          "sha256": "a882a978ab82308695a7eb93d12645ae217759955d640a425276cf73fcf8e892"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-301151",
       "title": "Relation between Beauville-Bogomolov form and Intersection Product on Hilbert scheme of K3 surfaces",
       "polarity": "proof",
@@ -261677,6 +261743,28 @@
       ]
     },
     {
+      "problem_id": "mo-403198-c2",
+      "title": "Primes in arithmetic progression",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435651",
+      "pr_number": 435651,
+      "merged_at": "2027-01-02T06:25:26.053415+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-403198-c2.lean",
+          "bytes": 1516,
+          "sha256": "f1414b0900bf4c9a330c0351893c6ebe64681b9366348206451e3a854f3de8fe"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-40326",
       "title": "What is the right notion of equivariant Cech cohomology?",
       "polarity": "proof",
@@ -281211,6 +281299,28 @@
           "path": "proofs/mo-486529.lean",
           "bytes": 4116,
           "sha256": "f336a8b2625a19a15a863ffc54457f79af0518b921a57ea9353fd098fab29ceb"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-486532",
+      "title": "What is the status of Mahler\u2019s open problems (from 1946) about the irreducibility of star bodies?",
+      "polarity": "proof",
+      "points": 4,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368009",
+      "pr_number": 368009,
+      "merged_at": "2026-12-26T00:15:16.363423+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-486532.lean",
+          "bytes": 142512,
+          "sha256": "12e4d727b59433c8079aaf2c98040d91026858734cacd8802ed57a95f2184a17"
         }
       ]
     },
@@ -300791,6 +300901,28 @@
       ]
     },
     {
+      "problem_id": "mse-1731766-c2",
+      "title": "A question about lonely runner conjecture",
+      "polarity": "proof",
+      "points": 28,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435657",
+      "pr_number": 435657,
+      "merged_at": "2027-01-02T06:25:23.786474+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mse-1731766-c2.lean",
+          "bytes": 4936,
+          "sha256": "ba10086bd8d78acaf1b855fde4bef7d9ec5ccb7b9537931cac982cc9c22bccfe"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-1803721.R1.H2.R2.H1",
       "title": "Step H1 of mse-1803721.R1.H2",
       "polarity": "proof",
@@ -300897,6 +301029,28 @@
           "path": "proofs/mse-2077302-c3.lean",
           "bytes": 13854,
           "sha256": "d6177b7bb0145698ad15516b99f1c3e09ea9b5631dc63b253b67a6d105245a18"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-2347403-c2",
+      "title": "On an inequality for a sequence involving twin primes, on assumption of the Twin Prime conjecture",
+      "polarity": "proof",
+      "points": 41,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435658",
+      "pr_number": 435658,
+      "merged_at": "2027-01-02T06:25:21.033431+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mse-2347403-c2.lean",
+          "bytes": 5300,
+          "sha256": "aa722f658e0c6c6b49843f064cbd4bb245f7a50d680e675763a3c7bde1e005aa"
         }
       ]
     },
@@ -302327,6 +302481,28 @@
           "path": "proofs/mse-3257373.R2.H1.lean",
           "bytes": 2218,
           "sha256": "659716b1f7d73bcdf48bdbd52ab5e3fb6a8f45427f461e29e0216d4fd5a2249a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-3268475-c2",
+      "title": "Collatz conjecture, Tao-Collatz remainder and mod n.",
+      "polarity": "proof",
+      "points": 41,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435655",
+      "pr_number": 435655,
+      "merged_at": "2027-01-02T06:25:22.127636+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:30:05Z",
+      "files": [
+        {
+          "path": "proofs/mse-3268475-c2.lean",
+          "bytes": 3743,
+          "sha256": "11989fad4e6619efdabe6b7c6a3b52d431a191bfc23613ce328d61db59d0d3ae"
         }
       ]
     },
