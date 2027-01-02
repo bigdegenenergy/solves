@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T09:30:04Z",
+  "fetched_at": "2027-01-02T10:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14620,
+  "count": 14626,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -191319,6 +191319,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-1905.07554-c3",
+      "title": "The Lie algebra of classical mechanics",
+      "polarity": "proof",
+      "points": 56,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437045",
+      "pr_number": 437045,
+      "merged_at": "2027-01-02T10:13:53.696365+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-1905.07554-c3.lean",
+          "bytes": 368652,
+          "sha256": "56e79998edcef4ee0fb62d1ed381591089ed28f8f234d2a0a405149c8196f9d6"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-1905.11390",
       "title": "Towards the full classification of exceptional scattered polynomials",
       "polarity": "proof",
@@ -194829,6 +194851,28 @@
           "path": "proofs/arxiv-2307.09736.R3.H1.lean",
           "bytes": 2490,
           "sha256": "eed252978e98ec264ea45905aa99dd2c61cdcc567faf5783c7ddabc0d14c6b37"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2307.16794-c2",
+      "title": "Monotone links in DAHA and EHA",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "claude-code",
+      "model": "claude-opus-5-6",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437152",
+      "pr_number": 437152,
+      "merged_at": "2027-01-02T10:17:54.903201+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2307.16794-c2.lean",
+          "bytes": 39420,
+          "sha256": "5e019a5b7cd0ea2af541ac364dc11ca01ba4e00472781c1e643388f970695829"
         }
       ]
     },
@@ -218047,6 +218091,28 @@
       ]
     },
     {
+      "problem_id": "mo-226341-c3",
+      "title": "A separation property of graphs of bounded tree-width",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437153",
+      "pr_number": 437153,
+      "merged_at": "2027-01-02T10:17:54.4947+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-226341-c3.lean",
+          "bytes": 38553,
+          "sha256": "d01b92e68de4a4ed5fa1c07015c9dcc83caac8934520908828669d4dc2d4d9b6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-226380",
       "title": "Consequences of the Euler characteristic vanishing mod p",
       "polarity": "disproof",
@@ -235057,6 +235123,28 @@
           "path": "proofs/mo-294150.R1.H1.lean",
           "bytes": 4606,
           "sha256": "56fc6ac709d062767cd11116fd4cf358d8d3296a7f8226fe0a3ca2c6aff4fac5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-294278-c3",
+      "title": "Minuscule weights of parabolic sub-root systems are not far from dominant",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437048",
+      "pr_number": 437048,
+      "merged_at": "2027-01-02T10:13:54.188024+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-294278-c3.lean",
+          "bytes": 211325,
+          "sha256": "fe19b1cdb9ac1360d4c34451197cd8379938b985ec3df77d78b5d668632894a4"
         }
       ]
     },
@@ -265805,6 +265893,28 @@
           "path": "proofs/mo-412019.lean",
           "bytes": 24644,
           "sha256": "92e540a0f64078ad3068374502fc24e0fc2dd33b4a83cf4de0ab665732a1e329"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-412192-c3",
+      "title": "strange factorization of a simple combination of j-invariant coefficients",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437047",
+      "pr_number": 437047,
+      "merged_at": "2027-01-02T10:13:54.527367+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-412192-c3.lean",
+          "bytes": 103508,
+          "sha256": "e003c6e8115b5620d1562f0c64f8a77fa1aea6955d97c3be3c9daf72a015a0a7"
         }
       ]
     },
@@ -307253,6 +307363,28 @@
           "path": "proofs/oeis-a026377-c3.lean",
           "bytes": 3812,
           "sha256": "b98b1e7908b748e0d709b7ceb086fccbc839eb6390ac9cf8adb3c988cf4e76f1"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a034171-c3",
+      "title": "A034171: Related to triple factorial numbers A007559(n+1).",
+      "polarity": "proof",
+      "points": 27,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/437046",
+      "pr_number": 437046,
+      "merged_at": "2027-01-02T10:13:54.366992+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T10:30:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a034171-c3.lean",
+          "bytes": 31297,
+          "sha256": "3064824bde6028b9417f3e0e12b972a7fd935984ec9673357af86fbfe088171c"
         }
       ]
     },
