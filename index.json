@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T02:45:05Z",
+  "fetched_at": "2027-01-02T03:15:07Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14313,
+  "count": 14322,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -199793,6 +199793,28 @@
       ]
     },
     {
+      "problem_id": "mo-103200-c3",
+      "title": "Is there a difference between a Picard stack and a stack of symmetric monoidal categories?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434145",
+      "pr_number": 434145,
+      "merged_at": "2027-01-02T03:00:24.343032+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-103200-c3.lean",
+          "bytes": 11579,
+          "sha256": "8f98b0b4531c5b5ea641705564a11e6b2113b4d6451ddb6f64021d295d086eee"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-103275",
       "title": "Does this series stopping times marching forward?",
       "polarity": "proof",
@@ -212589,6 +212611,28 @@
       ]
     },
     {
+      "problem_id": "mo-203822-c3",
+      "title": "Solving complicated equation involving integral of error functions",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434147",
+      "pr_number": 434147,
+      "merged_at": "2027-01-02T03:00:25.224679+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-203822-c3.lean",
+          "bytes": 76392,
+          "sha256": "509db3bec901a5d897400ab8fa703e97340db21bc7f5d05fcbb65847e796ca84"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-204074",
       "title": "Permutation-invariant matrix representation",
       "polarity": "proof",
@@ -216283,6 +216327,28 @@
           "path": "proofs/mo-223486.lean",
           "bytes": 5078,
           "sha256": "3ac51b67e613d966ccbae348fdbe639cde7c9daed49b71b29eca980c06090a2c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-223661-c3",
+      "title": "Recurrence Formula for Zernike polynomials",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434146",
+      "pr_number": 434146,
+      "merged_at": "2027-01-02T03:00:24.464628+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-223661-c3.lean",
+          "bytes": 65939,
+          "sha256": "74993ecac4a04d9d42b118aedaf0dbdc1583e4cfdd6fa32ac36800bc4f7dad8b"
         }
       ]
     },
@@ -238163,6 +238229,28 @@
       ]
     },
     {
+      "problem_id": "mo-315990-c3",
+      "title": "Proving infinitely many primes using algebraic geometry ideas",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434179",
+      "pr_number": 434179,
+      "merged_at": "2027-01-02T03:06:51.509081+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-315990-c3.lean",
+          "bytes": 78279,
+          "sha256": "916f75c6ddf8901e308f43911ddaa418b05f2eb7f2647cfd27f8d28be1191481"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-316087",
       "title": "Strict units in A-infinity algebras",
       "polarity": "proof",
@@ -240821,6 +240909,28 @@
           "path": "proofs/mo-331481.R1.H2.R2.H1.lean",
           "bytes": 6220,
           "sha256": "ea290624516ef3f60420c977c4181dea150caa47b30339aff5faeb5c3b3f0ee5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-331760-c3",
+      "title": "Proving coincidence in Euclidean geometry by using finitely many constellations",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434176",
+      "pr_number": 434176,
+      "merged_at": "2027-01-02T03:06:50.970295+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-331760-c3.lean",
+          "bytes": 87350,
+          "sha256": "02b7147f7484f74b21c49fce9bebcce57cfef332a58f69581e8c9aa3dee4996a"
         }
       ]
     },
@@ -247351,6 +247461,28 @@
           "path": "proofs/mo-360355.lean",
           "bytes": 3915,
           "sha256": "3a9157c5bffa3693167010c264a8ed8569bdd401be0fbf265f8e14e0add8cd0d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-360524-c3",
+      "title": "How does Conway's proposed compromise for constructing the real numbers in ONAG actually work?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434149",
+      "pr_number": 434149,
+      "merged_at": "2027-01-02T03:00:23.716861+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-360524-c3.lean",
+          "bytes": 23992,
+          "sha256": "1a383bf98813b4e686756bf220347eab99251e22d958e11a198e1ffa3d7f8e84"
         }
       ]
     },
@@ -278817,6 +278949,28 @@
       ]
     },
     {
+      "problem_id": "mo-487944-c2",
+      "title": "Derivative of exponential of time-dependent bounded operator",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434148",
+      "pr_number": 434148,
+      "merged_at": "2027-01-02T03:00:25.926358+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-487944-c2.lean",
+          "bytes": 11438,
+          "sha256": "5d6025f2f60bf9c313a1e28cb26d52194cf9d861acc533651d268ac566832fe9"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-488016",
       "title": "Second Quantization with Coulomb potential",
       "polarity": "proof",
@@ -281155,6 +281309,28 @@
           "path": "proofs/mo-492272.lean",
           "bytes": 113026,
           "sha256": "6e6249537d75e6d6988a4ecaf7667e564b3735f58c8fe917491f8c4b2ed73b90"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-492357-c3",
+      "title": "Nonnegative submartingales: convergence to infinity in probability",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434175",
+      "pr_number": 434175,
+      "merged_at": "2027-01-02T03:00:24.759717+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-492357-c3.lean",
+          "bytes": 97885,
+          "sha256": "d930b01df2f5a7c3d41ddb54d6daf5d00bdcfc8c1ed6afa28e568858f7aa3d3f"
         }
       ]
     },
@@ -294509,6 +294685,28 @@
           "path": "proofs/mo-87098.lean",
           "bytes": 1061,
           "sha256": "ae6ff54f96066868bf04c9762d899cd33f53a3f5601b278df144468800d63c5a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-87099-c3",
+      "title": "Singular vectors of $AB^{\\top} $ versus $B^{\\top} A$",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434150",
+      "pr_number": 434150,
+      "merged_at": "2027-01-02T03:00:24.614999+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T03:15:07Z",
+      "files": [
+        {
+          "path": "proofs/mo-87099-c3.lean",
+          "bytes": 82863,
+          "sha256": "a455209e0d2f445bc26914f461ddcb5b94d6688c4c4a2c371fb87956f60c1ef5"
         }
       ]
     },
