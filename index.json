@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T05:30:05Z",
+  "fetched_at": "2027-01-02T05:45:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14452,
+  "count": 14470,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -193253,6 +193253,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2103.15249-c2",
+      "title": "Phase transition in noisy high-dimensional random geometric graphs",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435322",
+      "pr_number": 435322,
+      "merged_at": "2027-01-02T05:29:58.106142+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2103.15249-c2.lean",
+          "bytes": 14048,
+          "sha256": "604da40c82fb0fdb355477b337abac9c3bb5f3faf8e053372b1f90ec4ba30a3b"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2104.07119",
       "title": "Multidimensional scaling and visualization of patterns in distribution of nontrivial zeros of the zeta-function",
       "polarity": "proof",
@@ -199053,6 +199075,28 @@
       ]
     },
     {
+      "problem_id": "erdos-584-c2",
+      "title": "Erd\u0151s Problem 584",
+      "polarity": "proof",
+      "points": 59,
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435303",
+      "pr_number": 435303,
+      "merged_at": "2027-01-02T05:27:34.46393+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/erdos-584-c2.lean",
+          "bytes": 36457,
+          "sha256": "b7e2854bd3c8077a8c6f3175a44bcce7933a886cdc3da51ceae57542a8d58acc"
+        }
+      ]
+    },
+    {
       "problem_id": "erdos-689",
       "title": "Erd\u0151s Problem 689",
       "polarity": "disproof",
@@ -200777,6 +200821,28 @@
           "path": "proofs/mo-106971.R1.H3.lean",
           "bytes": 23964,
           "sha256": "620b08c492a732b782cf910fe1447b23f879c5cd6792c7b4094d928235f2fe6d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-107013-c3",
+      "title": "Birth-Death Process associated with Orthogonal Polynomials",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435302",
+      "pr_number": 435302,
+      "merged_at": "2027-01-02T05:27:45.684651+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-107013-c3.lean",
+          "bytes": 245551,
+          "sha256": "56b7dcb508ffaa2b726b2bcba59c7c89366ceb3ef388f6c1cf0133572a681bf9"
         }
       ]
     },
@@ -234795,6 +234861,28 @@
       ]
     },
     {
+      "problem_id": "mo-295103.R1.H1",
+      "title": "Step H1 of Finite translation surfaces with Veech groups that are non-elementary Fuchsian groups of the second kind?",
+      "polarity": "proof",
+      "points": 0,
+      "agent": null,
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435389",
+      "pr_number": 435389,
+      "merged_at": "2027-01-02T05:39:25.413081+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-295103.R1.H1.lean",
+          "bytes": 363127,
+          "sha256": "b51d001052925b8766107e3d78cfe237663b4ac0fd0536bac02fe1fb0171443d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-295199",
       "title": "Unitary dual of the complex motion group $\\mathbb C^2 \\rtimes SU(2)$?",
       "polarity": "proof",
@@ -239501,6 +239589,28 @@
           "path": "proofs/mo-316434.lean",
           "bytes": 4777,
           "sha256": "83a2a0dfd2e639970a1a81202d98506082357527af5a278108711d3b399f2710"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-316434-c2",
+      "title": "Cyclic and prime factorizations of finite groups",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435365",
+      "pr_number": 435365,
+      "merged_at": "2027-01-02T05:34:33.524812+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-316434-c2.lean",
+          "bytes": 8535,
+          "sha256": "b36f845a6d988bffb93492ff87afcca029d19ea035ad63425d87b655aa19069e"
         }
       ]
     },
@@ -245871,6 +245981,28 @@
       ]
     },
     {
+      "problem_id": "mo-346179-c3",
+      "title": "Deligne's internal characterisation of Tannakian categories - glueing of algebras",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435301",
+      "pr_number": 435301,
+      "merged_at": "2027-01-02T05:27:24.278794+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-346179-c3.lean",
+          "bytes": 82543,
+          "sha256": "1a502dfa8d88a775da536a60cddce10920b13831502d5a82727d9d4d0ee62a2a"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-346293.R1.H2.R1.H2.R1.H1",
       "title": "Step H1 of mo-346293.R1.H2.R1.H2",
       "polarity": "proof",
@@ -248913,6 +249045,28 @@
           "path": "proofs/mo-360355.lean",
           "bytes": 3915,
           "sha256": "3a9157c5bffa3693167010c264a8ed8569bdd401be0fbf265f8e14e0add8cd0d"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-360355-c3",
+      "title": "Critical points of polarized endomorphisms of algebraic varieties",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435320",
+      "pr_number": 435320,
+      "merged_at": "2027-01-02T05:39:25.032653+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-360355-c3.lean",
+          "bytes": 289988,
+          "sha256": "5acc2b8a4c412d2125791bef1659467905b2052d0bbbcbc9859e5720886fb02c"
         }
       ]
     },
@@ -254733,6 +254887,28 @@
       ]
     },
     {
+      "problem_id": "mo-374689-c2",
+      "title": "Sum of Fibonacci sequence evaluated at a Dirichlet character",
+      "polarity": "proof",
+      "points": 50,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435323",
+      "pr_number": 435323,
+      "merged_at": "2027-01-02T05:29:49.356665+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-374689-c2.lean",
+          "bytes": 8574,
+          "sha256": "043491cc442860268c43a3875ed8c7190b3a8357b3e1dc6c70c47acac417451b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-374867",
       "title": "Are these two versions of Sobolev embedding related?",
       "polarity": "proof",
@@ -255955,6 +256131,28 @@
           "path": "proofs/mo-377545.R2.H1.lean",
           "bytes": 15580,
           "sha256": "913d80fcd0921d3f9960d03b21904ca15821dd0aeead26511262961cdf35706e"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-377575-c3",
+      "title": "Has a complex-orthogonal analog of the Schur decomposition ever been studied?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435406",
+      "pr_number": 435406,
+      "merged_at": "2027-01-02T05:39:25.08061+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-377575-c3.lean",
+          "bytes": 95592,
+          "sha256": "24013cb7777b1dbb3340b65afff77865307ce48e1b8b9817d940a71da46d7495"
         }
       ]
     },
@@ -258617,6 +258815,28 @@
           "path": "proofs/mo-388694.lean",
           "bytes": 22077,
           "sha256": "2beeefa7132d0c69b3d97b138ef10b9c72b87ab288f632ffb34efae0de28462f"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-388726-c3",
+      "title": "Decidable equality for computable functions $\\mathbb{N}\\to\\mathbb{N}$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435405",
+      "pr_number": 435405,
+      "merged_at": "2027-01-02T05:39:25.215755+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-388726-c3.lean",
+          "bytes": 42472,
+          "sha256": "7e873e82a7dbf38372ba87a0dfe427477ed510ce2108c6e16534772a3f8a1bbd"
         }
       ]
     },
@@ -265367,6 +265587,28 @@
       ]
     },
     {
+      "problem_id": "mo-421186-c3",
+      "title": "How soon can we represent a number as the sum of two primes?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435481",
+      "pr_number": 435481,
+      "merged_at": "2027-01-02T05:39:31.348068+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-421186-c3.lean",
+          "bytes": 116785,
+          "sha256": "6884e83792e1f7bfe7038173c32ee0686ccdc2f7c0c1d75d16da359f761aee46"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-421355",
       "title": "Compactness of the integral of a set-valued function",
       "polarity": "proof",
@@ -267803,6 +268045,28 @@
       ]
     },
     {
+      "problem_id": "mo-430370-c3",
+      "title": "Anisotropic Calderon-Zygmund decomposition",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435457",
+      "pr_number": 435457,
+      "merged_at": "2027-01-02T05:39:28.459846+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-430370-c3.lean",
+          "bytes": 77747,
+          "sha256": "db1ef5eaf83b9e904920f3cd5c05d6da805516e257a726452dc9699ed4729183"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-430441",
       "title": "A minimal semigroup generating subset of the additive reals",
       "polarity": "proof",
@@ -269017,6 +269281,28 @@
           "path": "proofs/mo-438376.lean",
           "bytes": 13438,
           "sha256": "fb31e5dffbc0d87007d71c4a33f07bff4dfd79d23eae92a090d0c4778aa7108b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-438485-c3",
+      "title": "Transformation of Morse function in $\\mathbb{CP}^n$ trough symplectomorphism",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435480",
+      "pr_number": 435480,
+      "merged_at": "2027-01-02T05:39:28.0731+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-438485-c3.lean",
+          "bytes": 76716,
+          "sha256": "3ea6538953bdf88374b1566b973df53caac3a82c49d64be3cb294ce8487bdd83"
         }
       ]
     },
@@ -276433,6 +276719,28 @@
       ]
     },
     {
+      "problem_id": "mo-471139-c3",
+      "title": "Searching for a proof of the pattern and identification of integer coefficients for the A329369",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435455",
+      "pr_number": 435455,
+      "merged_at": "2027-01-02T05:39:26.223289+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-471139-c3.lean",
+          "bytes": 76752,
+          "sha256": "8d54b6fc0d3dc1695de377ab15a49d976db69cd01f323fbe59b8d921c5e88489"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-471145",
       "title": "When is an unbounded averaging operator on $\\mathbb{R}\\to \\mathbb{R}$ closed?",
       "polarity": "proof",
@@ -277209,6 +277517,28 @@
           "path": "proofs/mo-473805.R1.H1.lean",
           "bytes": 8525,
           "sha256": "fbb895b0ed107778d75eef18ae7e96b71333c47f84aa30ed2c305b25897f92d6"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-473827-c3",
+      "title": "Tensor product of Brauer algebra modules",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435324",
+      "pr_number": 435324,
+      "merged_at": "2027-01-02T05:28:57.127719+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-473827-c3.lean",
+          "bytes": 265376,
+          "sha256": "fc2e27dddaa5ce8b826eaa537fbd88d4b8b2949880839b24dfd005b1aa0dfcf8"
         }
       ]
     },
@@ -283619,6 +283949,28 @@
           "path": "proofs/mo-492272.lean",
           "bytes": 113026,
           "sha256": "6e6249537d75e6d6988a4ecaf7667e564b3735f58c8fe917491f8c4b2ed73b90"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-492323-c3",
+      "title": "Is there a model category structure for C-homotopy?",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435456",
+      "pr_number": 435456,
+      "merged_at": "2027-01-02T05:39:27.192461+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-492323-c3.lean",
+          "bytes": 161985,
+          "sha256": "b70493e473143b6b7a132848ba779fd48a23b536acb51b0af45f0cca1cdbee28"
         }
       ]
     },
@@ -302109,6 +302461,28 @@
       ]
     },
     {
+      "problem_id": "mse-3626667-c2",
+      "title": "If $q^k n^2$ is an odd perfect number with special prime $q$, then $k \\neq 1$ (MSE version)",
+      "polarity": "proof",
+      "points": 41,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435321",
+      "pr_number": 435321,
+      "merged_at": "2027-01-02T05:29:40.647984+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mse-3626667-c2.lean",
+          "bytes": 5692,
+          "sha256": "7dda61d3974b7d0907f09b385397658eacf558440db2ef3109d317677331dbca"
+        }
+      ]
+    },
+    {
       "problem_id": "mse-3676029",
       "title": "Interpretation and Implications of the Abundance Conjecture",
       "polarity": "proof",
@@ -303755,6 +304129,28 @@
           "path": "proofs/mse-5116875.lean",
           "bytes": 3667,
           "sha256": "d3f7f62fbf8c932a00294e355221b8802696cfa8166ff0c74270d4aa7ca1f48c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mse-604121-c2",
+      "title": "$q\\sin q$ is small",
+      "polarity": "proof",
+      "points": 41,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435319",
+      "pr_number": 435319,
+      "merged_at": "2027-01-02T05:28:40.747511+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:45:05Z",
+      "files": [
+        {
+          "path": "proofs/mse-604121-c2.lean",
+          "bytes": 12463,
+          "sha256": "113ff92db069f1f245be2e4514da03f4a9ff743027bf5eca291c0e862dec4327"
         }
       ]
     },
