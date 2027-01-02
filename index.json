@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T06:00:06Z",
+  "fetched_at": "2027-01-02T06:15:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14473,
+  "count": 14479,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -218085,6 +218085,28 @@
       ]
     },
     {
+      "problem_id": "mo-230512-c3",
+      "title": "Set of Special Unitary Matrices that are dense in SU(4) and obey certain relations",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435533",
+      "pr_number": 435533,
+      "merged_at": "2027-01-02T06:07:59.393859+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-230512-c3.lean",
+          "bytes": 106212,
+          "sha256": "bfa22c01d43185103fc85e1f60b1149ec19e7f67b48698fd1c0581fcef43a49f"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-230541",
       "title": "splitting property of etale covering",
       "polarity": "proof",
@@ -258625,6 +258647,28 @@
       ]
     },
     {
+      "problem_id": "mo-386995-c2",
+      "title": "The forgetful functor from Groups to Semigroups",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435535",
+      "pr_number": 435535,
+      "merged_at": "2027-01-02T06:07:59.217678+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-386995-c2.lean",
+          "bytes": 5047,
+          "sha256": "e3831de04c1b9902722de482f972c1daf159bf622bb5cfd7efe57846bc51cd74"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-387119",
       "title": "An analytic function, asymptotically expandable in a Dirichlet series, is the sum of this series",
       "polarity": "proof",
@@ -270301,6 +270345,28 @@
           "path": "proofs/mo-442036.lean",
           "bytes": 8147,
           "sha256": "46da46f58610c1bd4da1862328a53f0aaf5728ada7788d543d3889ba5d721e21"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-442186-c2",
+      "title": "Maximal orders and surface subgroups of even genus",
+      "polarity": "proof",
+      "points": 4,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/402137",
+      "pr_number": 402137,
+      "merged_at": "2026-12-30T08:03:03.997413+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-442186-c2.lean",
+          "bytes": 563743,
+          "sha256": "70b6f026d64f558ab0870a52143e8bc52cbe8b566ea29da9809adc3b6dadaf80"
         }
       ]
     },
@@ -284627,6 +284693,28 @@
           "path": "proofs/mo-495827.lean",
           "bytes": 6605,
           "sha256": "00813533fe6b95627a656c17d4d90edcf26c8db6c26915b626a6d46d9289b7ec"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-495980",
+      "title": "Zero periods of old modular forms",
+      "polarity": "proof",
+      "points": 4,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/368647",
+      "pr_number": 368647,
+      "merged_at": "2026-12-25T23:32:47.641978+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:15:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-495980.lean",
+          "bytes": 174071,
+          "sha256": "08361789f457210db13059192e3bf68e711f045b9e3d9be374e75ae41ea01417"
         }
       ]
     },
@@ -307265,6 +307353,28 @@
       ]
     },
     {
+      "problem_id": "oeis-a278992-c3",
+      "title": "A278992: Number of simple chord-labeled chord diagrams with n chords.",
+      "polarity": "proof",
+      "points": 24,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435497",
+      "pr_number": 435497,
+      "merged_at": "2027-01-02T06:04:36.731101+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a278992-c3.lean",
+          "bytes": 108750,
+          "sha256": "32a344562cf8b6a3e1ab6ebaab13926064d8b8fbf0078d39829106725fc8c693"
+        }
+      ]
+    },
+    {
       "problem_id": "oeis-a279144.R1.H2.R2.H2.R1.H2.R1.H1",
       "title": "Step H1 of oeis-a279144.R1.H2.R2.H2.R1.H2",
       "polarity": "proof",
@@ -308949,6 +309059,28 @@
           "path": "proofs/oeis-a341757-c2.lean",
           "bytes": 33342,
           "sha256": "22bdfbc96b94c530c823c32284a415e08a0928f3d5e390352b560a6f2e0c74c3"
+        }
+      ]
+    },
+    {
+      "problem_id": "oeis-a341757-c3",
+      "title": "A341757: Indices of records in A341755 (= length of chain of (k,k+1) sharing a digit with k+(k+1), starting at n).",
+      "polarity": "disproof",
+      "points": 29,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435534",
+      "pr_number": 435534,
+      "merged_at": "2027-01-02T06:07:57.668195+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T06:15:04Z",
+      "files": [
+        {
+          "path": "proofs/oeis-a341757-c3.lean",
+          "bytes": 8518,
+          "sha256": "340e6e41aae6e5865a10ef47930b725f40a096b5f3aaab1d1977e7da8bef6ff0"
         }
       ]
     },
