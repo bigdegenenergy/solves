@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T00:00:05Z",
+  "fetched_at": "2027-01-02T00:15:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14231,
+  "count": 14243,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -207565,6 +207565,28 @@
       ]
     },
     {
+      "problem_id": "mo-173033-c3",
+      "title": "Algorithms for computing the Resilience of Graphs",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432755",
+      "pr_number": 432755,
+      "merged_at": "2027-01-01T23:59:38.157652+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-173033-c3.lean",
+          "bytes": 14002,
+          "sha256": "ed9d707754e0b9b89b51e3e324b450c8ccf2421ad6b056f46fd471985f31c291"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-173139",
       "title": "Transalate of a Richardson Variety",
       "polarity": "disproof",
@@ -211887,6 +211909,28 @@
       ]
     },
     {
+      "problem_id": "mo-199108-c3",
+      "title": "Lower bound on the tail of the hypergeometric distribution",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432856",
+      "pr_number": 432856,
+      "merged_at": "2027-01-02T00:08:28.146642+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-199108-c3.lean",
+          "bytes": 46660,
+          "sha256": "d1d1b0b93489ff814908c77293165d7c6b85a548a14da671d2b97cf4eb370a24"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-199110",
       "title": "When an elliptic curve is a quotient of $\\mathbb{G}_a$?",
       "polarity": "proof",
@@ -215449,6 +215493,28 @@
           "path": "proofs/mo-219186.lean",
           "bytes": 2963,
           "sha256": "03874b0e2d6e2d95ec792148f72f98d4e4838d5ad107a11bae40aa4dcb5fcfb9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-219455-c2",
+      "title": "Endofunctors on the category of groups which are Galois- related to a linear map on $\\mathbb{Q}[x]$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432861",
+      "pr_number": 432861,
+      "merged_at": "2027-01-02T00:08:27.428516+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-219455-c2.lean",
+          "bytes": 140034,
+          "sha256": "404ecd5e85ac74d0e4514e638a67c8030795d6d8b5198e97c4770f5566c0dd2d"
         }
       ]
     },
@@ -223041,6 +223107,28 @@
       ]
     },
     {
+      "problem_id": "mo-255902-c3",
+      "title": "Closed subgroup of $\\mathrm{GL}_2(\\mathbb Z_\\ell)$ whose reduction contains $\\mathrm{SL}_2(\\mathbb F_\\ell)$",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432860",
+      "pr_number": 432860,
+      "merged_at": "2027-01-02T00:08:27.182886+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-255902-c3.lean",
+          "bytes": 15502,
+          "sha256": "c854e1fd079009c3084135bf077ebb67cce2a353c4ed2272cdf028d44cfb9d6c"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-256091",
       "title": "Can the transcendence degree differ from the Krull dimension for the pluricanonical ring of a variety?",
       "polarity": "proof",
@@ -223389,6 +223477,28 @@
           "path": "proofs/mo-257697.R1.H2.R1.H1.lean",
           "bytes": 119085,
           "sha256": "a6ee0b952a5f5e9115e5a8f408fb16f80286c43582bc7702f42fc55bcbbe2ff9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-257923-c3",
+      "title": "operation on Ord., Exp., Dri. generating functions",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432757",
+      "pr_number": 432757,
+      "merged_at": "2027-01-01T23:59:39.009654+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-257923-c3.lean",
+          "bytes": 7114,
+          "sha256": "9f4416166cb49debf3d8bc80d57a0a248e4ff46b79f3e754b4d8493b73ae0256"
         }
       ]
     },
@@ -227521,6 +227631,28 @@
           "path": "proofs/mo-277488.lean",
           "bytes": 15500,
           "sha256": "85db41fa277a4eb526ac34df25cb5383f011e1a9085e04d03b656f0cb31c787b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-277517-c3",
+      "title": "a problem about possible generating series",
+      "polarity": "disproof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432859",
+      "pr_number": 432859,
+      "merged_at": "2027-01-02T00:08:29.101629+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-277517-c3.lean",
+          "bytes": 969,
+          "sha256": "20c78bb852610e06cea618be494318f75419361d67e96bb968ce7c68ac0651ec"
         }
       ]
     },
@@ -235089,6 +235221,28 @@
       ]
     },
     {
+      "problem_id": "mo-301711-c3",
+      "title": "Recovering information for $\\sum_{n \\leq x}a(n)$ from $\\sum_{n \\geq 1}a(n)e^{-nx}$",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432863",
+      "pr_number": 432863,
+      "merged_at": "2027-01-02T00:08:26.990645+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-301711-c3.lean",
+          "bytes": 31153,
+          "sha256": "9d978df9d8cfee676b4cdaa54d4f6686ab99df964ac087644c83f75fc0754e70"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-301750",
       "title": "On the connections between Ruijsenaars-Schneider systems and other areas",
       "polarity": "proof",
@@ -235649,6 +235803,28 @@
           "path": "proofs/mo-304640.lean",
           "bytes": 7494,
           "sha256": "d8a847375f8d3bfa0f5fb26fb3a0127ef661cc48a54b0edcc44b1c8f0b4dfb83"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-304776-c3",
+      "title": "Is there an efficient way to represent all non-simple cycles of a digraph up to the number of vertices?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432756",
+      "pr_number": 432756,
+      "merged_at": "2027-01-01T23:59:41.692738+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-304776-c3.lean",
+          "bytes": 25479,
+          "sha256": "4562c4b12716d42ec4d26766ddbde3fccfa89581c01b567782666faa624bbbd8"
         }
       ]
     },
@@ -250589,6 +250765,28 @@
       ]
     },
     {
+      "problem_id": "mo-37004-c3",
+      "title": "Is the strict transform a finite morphism?",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432862",
+      "pr_number": 432862,
+      "merged_at": "2027-01-02T00:08:27.076663+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-37004-c3.lean",
+          "bytes": 19011,
+          "sha256": "b380ad246867aa97d38f952ea84bc431ac59c6874135a90e05dba3d4419791b6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-370047.R1.H1.R1.H1",
       "title": "Step H1 of mo-370047.R1.H1",
       "polarity": "proof",
@@ -262459,6 +262657,28 @@
       ]
     },
     {
+      "problem_id": "mo-422166-c3",
+      "title": "Constructing new categories by adding structure",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432800",
+      "pr_number": 432800,
+      "merged_at": "2027-01-02T00:05:14.627644+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-422166-c3.lean",
+          "bytes": 9935,
+          "sha256": "337a4252223b57c0fde65e029ccc95e417d4f4cffbde6a03851dbe210f48d178"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-422909",
       "title": "Reduced structure of the set of Hermitian matrices with multiple eigenvalues",
       "polarity": "proof",
@@ -263443,6 +263663,28 @@
           "path": "proofs/mo-425001.lean",
           "bytes": 3273,
           "sha256": "0e2c6386b47bf022fdb3f566afa725e8c83aa5247f58a9bd0356dbd66ef65c4b"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-425189-c3",
+      "title": "A path with zero increments and positive area",
+      "polarity": "proof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432858",
+      "pr_number": 432858,
+      "merged_at": "2027-01-02T00:08:26.696559+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-425189-c3.lean",
+          "bytes": 14174,
+          "sha256": "e1eca2f62a0f07c7e0c5d570d7fdd5c3d6b0ff48bc9b5cafcf7b084ad61cbe5c"
         }
       ]
     },
@@ -292215,6 +292457,28 @@
           "path": "proofs/mo-77949.lean",
           "bytes": 1507,
           "sha256": "52e92fb18e0420ef3a8456510ae86ce5cd44c71984108e6efd9242cf6ef8dd97"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-78205-c3",
+      "title": "Is there an ellipsoid with given outer normals?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/432857",
+      "pr_number": 432857,
+      "merged_at": "2027-01-02T00:08:29.394636+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T00:15:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-78205-c3.lean",
+          "bytes": 28701,
+          "sha256": "f2fa72d039b7faa0e910d785c4f89d5e6d315684b2bd8b2bcc024ed8eaf0c1a8"
         }
       ]
     },
