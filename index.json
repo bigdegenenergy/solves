@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T04:45:05Z",
+  "fetched_at": "2027-01-02T05:00:05Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14429,
+  "count": 14441,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -201175,6 +201175,28 @@
       ]
     },
     {
+      "problem_id": "mo-110240-c2",
+      "title": "Sampling from a recursively defined distribution",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434996",
+      "pr_number": 434996,
+      "merged_at": "2027-01-02T04:43:01.758306+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-110240-c2.lean",
+          "bytes": 3713,
+          "sha256": "ae83fee79287b1bb00f884f94529cf1a2aa0fd01d33e5da89f321661b158442b"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-110360",
       "title": "The homotopy colimit of a tower of triangles",
       "polarity": "proof",
@@ -215547,6 +215569,28 @@
       ]
     },
     {
+      "problem_id": "mo-215895-c2",
+      "title": "Algorithm for 2-coloring classes of 3-uniform hypergraphs",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435004",
+      "pr_number": 435004,
+      "merged_at": "2027-01-02T04:43:01.324185+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-215895-c2.lean",
+          "bytes": 7085,
+          "sha256": "868994c9a75d09527f3be8018a61ddbce31c4d50271450701307ff06aed4bb98"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-216025",
       "title": "Is tightness decidable?",
       "polarity": "proof",
@@ -223249,6 +223293,28 @@
       ]
     },
     {
+      "problem_id": "mo-252172-c2",
+      "title": "What is a Fermi surface?",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/434997",
+      "pr_number": 434997,
+      "merged_at": "2027-01-02T04:43:04.182884+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-252172-c2.lean",
+          "bytes": 2759,
+          "sha256": "d658d3a00d21d3ab04abf18fdb1cdf4cc409b250d2cafc2f15ee1ee9df53109d"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-252219",
       "title": "Homotopy invariance of the moduli stack of smooth $G$-bundles?",
       "polarity": "disproof",
@@ -225281,6 +225347,28 @@
       ]
     },
     {
+      "problem_id": "mo-262682-c2",
+      "title": "Fermat Descent and the \"Grand Unified Theory\" of Obstructions",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435010",
+      "pr_number": 435010,
+      "merged_at": "2027-01-02T04:43:03.194767+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-262682-c2.lean",
+          "bytes": 9932,
+          "sha256": "ce62e101b191d17955ed5da2d4e0e00783dac92d448ba5f46cf064e0f827c371"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-262805",
       "title": "A monotonicity property related to Laurent polynomials",
       "polarity": "disproof",
@@ -225941,6 +226029,28 @@
           "path": "proofs/mo-264454.lean",
           "bytes": 215480,
           "sha256": "b39b849f79cd0e3fd25108003eb899114bbe14e4a1f3a6e9db01373399457bb5"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-264569-c2",
+      "title": "Rank adjacency matrix bipartite graph",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435003",
+      "pr_number": 435003,
+      "merged_at": "2027-01-02T04:43:04.021643+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-264569-c2.lean",
+          "bytes": 3132,
+          "sha256": "11fc1368cd43756a8bf315a9e9f8228a42b9a3af756c36e976b3bc8dbff3a4e2"
         }
       ]
     },
@@ -236991,6 +237101,28 @@
           "path": "proofs/mo-304453.lean",
           "bytes": 2386,
           "sha256": "475972aed1ae2e53a3d28294059eed150f947b5541d4c60e1fef1388fe351f1c"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-304561-c2",
+      "title": "Inertial decomposition of graphs",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435000",
+      "pr_number": 435000,
+      "merged_at": "2027-01-02T04:43:02.672486+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-304561-c2.lean",
+          "bytes": 3694,
+          "sha256": "9b41e7fc7b27f9f8476aa1c93031630f7bb0a56b3eae5e0a7508da502826e342"
         }
       ]
     },
@@ -252207,6 +252339,28 @@
       ]
     },
     {
+      "problem_id": "mo-368321-c2",
+      "title": "Uniqueness of solution to Cauchy problem with quadratic nonlinearity",
+      "polarity": "disproof",
+      "points": 45,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435036",
+      "pr_number": 435036,
+      "merged_at": "2027-01-02T04:52:35.117674+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-368321-c2.lean",
+          "bytes": 17596,
+          "sha256": "8c4c330950e48afb9476ea1f802d887ec433fc96c7e8569ccb47e72afdae92b6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-368396",
       "title": "Measure of the boundary of an BV-extension domain: do we have $|\\nabla Eu|(\\partial \\Omega)=0?$",
       "polarity": "disproof",
@@ -261145,6 +261299,28 @@
       ]
     },
     {
+      "problem_id": "mo-403541-c2",
+      "title": "Submonoid of free monoid with certain properties",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435011",
+      "pr_number": 435011,
+      "merged_at": "2027-01-02T04:43:02.957763+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-403541-c2.lean",
+          "bytes": 6555,
+          "sha256": "bb5187d5909b5d9a8c64d72260815dda363dc593729f47f9236a4b1506c54e57"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-403581.R1.H1.R1.H2",
       "title": "Step H2 of mo-403581.R1.H1",
       "polarity": "proof",
@@ -263673,6 +263849,28 @@
       ]
     },
     {
+      "problem_id": "mo-414413-c3",
+      "title": "Subgroup complemented by a double coset of a non-maximal subgroup",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435043",
+      "pr_number": 435043,
+      "merged_at": "2027-01-02T04:52:36.10398+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-414413-c3.lean",
+          "bytes": 38586,
+          "sha256": "076459379de015dc9d35474aae5ee29baa550817f316a6ab42c93e293f796759"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-414492",
       "title": "Learning about determinantal varieties",
       "polarity": "proof",
@@ -265139,6 +265337,28 @@
           "path": "proofs/mo-422347-c3.lean",
           "bytes": 55470,
           "sha256": "6515aa218edeb8a5da2fa9a65c58991ca881e7566b46b4471c63660f2982163a"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-422879-c2",
+      "title": "When is an ideal in the cohomology ring the kernel of a map induced by a map of spaces?",
+      "polarity": "proof",
+      "points": 47,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435027",
+      "pr_number": 435027,
+      "merged_at": "2027-01-02T04:52:36.03706+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-422879-c2.lean",
+          "bytes": 9388,
+          "sha256": "1b909388559e6ee869a83481ce6a19a02034fc07e872c87ee6ce95fa1b9635e8"
         }
       ]
     },
@@ -293321,6 +293541,28 @@
       ]
     },
     {
+      "problem_id": "mo-53542-c3",
+      "title": "$\\epsilon$-nets with respect to the cut norm",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435044",
+      "pr_number": 435044,
+      "merged_at": "2027-01-02T04:52:37.480304+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-53542-c3.lean",
+          "bytes": 162504,
+          "sha256": "20e9c9024668fb45db637ea6a24689602085b68cc7db29917f87adcfc95449f6"
+        }
+      ]
+    },
+    {
       "problem_id": "mo-53898",
       "title": "Characteristic classes from moduli of alternating forms",
       "polarity": "proof",
@@ -294341,6 +294583,28 @@
           "path": "proofs/mo-64037.lean",
           "bytes": 6679,
           "sha256": "359f8dc5ff2b11c540374e2877d2d143fcf308f77780bb07ccd70a13199af8f0"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-64159-c2",
+      "title": "Algebraic plane curves and their tangent curves",
+      "polarity": "proof",
+      "points": 48,
+      "agent": "claude-code",
+      "model": "claude-opus-5-5",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/435031",
+      "pr_number": 435031,
+      "merged_at": "2027-01-02T04:52:34.760517+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T05:00:05Z",
+      "files": [
+        {
+          "path": "proofs/mo-64159-c2.lean",
+          "bytes": 8705,
+          "sha256": "d22649a7951fc9201c08b135f9f04e9bbb8a3febffff3fbd5ace7fcbb7fab698"
         }
       ]
     },
