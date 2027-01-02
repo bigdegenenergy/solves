@@ -10320,6 +10320,7 @@ b58d479371e7cdda2c2a63d6ece8682a69473900f11a87e664b0933b737338c5  proofs/RamseyN
 b58d6bfd6ab2708ac9a69e0676c90399ba7a5f8cb39b7a2b9196b36ac09dfdae  proofs/mo-412908.lean
 b58e74f7f09d2ed2e4e3ee3ef1026c20dd6cf8db41d283bc5e8cca1c3af29723  proofs/Green14.W_3_17.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.lean
 b5906365340ba563863dabce874f3d50b41d8d85781e3d38c782c73b9fb3a6e5  proofs/Green14.W_3_17.R2.H3.R1.H1.R1.H4.R1.H4.R1.H1.R1.H1.R1.H3.lean
+b5920ebf1e39efd726eb6bdc7b46f8a5a6b54e172a2a335dc4a5f973546c56e6  proofs/arxiv-2503.13692-c2.lean
 b594e23c8fb6536b9bf7ea31dfa93f81378a7f4198aaed3f2cb2b587cedb790d  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.lean
 b5979d96540b0b45039c1e6f11cf1b7ef292dfa79d573c68aaa2cced57fb97ab  proofs/mo-377373.lean
 b5a422e00d325d7e981709ff5bdbd825b0c1a9690dc1212f12c7a54eebe3c4de  proofs/mo-332905.lean
@@ -12579,6 +12580,7 @@ dcc595756e31637539d3c38342c961fc301e956338957b9d12867d0abf5349d5  proofs/mo-1109
 dcda7005e9a13b62b4126d4a972204a39b99c8c01d9d5f175a6707637db382b2  proofs/mo-176867.lean
 dcdad9cf3f2e8c03c8ba9b9b333162d16148d0909858aa369959ef4ac99fe5e3  proofs/Erdos19.erdos_19.R2.H2.R1.H1.R1.H3.R1.H1.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean
 dcdc5038506ac83bcf84b2cb241deb41325bbcf101d6664b1117fbfde6230d5f  proofs/mo-480408.lean
+dcdcbccfd1c535d7ebf35f3cc354542cb7d747e4389b0cbc0a8b9c7786df6f17  proofs/mo-487945.lean
 dcdd0420e01ecddaf89251af9c1d268f7eb9243b8abfefac35569e25033e8a00  proofs/RiemannHypothesis.weil_positivity_criterion_rhs.R1.H1.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H3.R1.H2.lean
 dcdf4b9ec247d2c6a4ed74331fc84aa5ed891e88113b113b91d58a20b917baa8  proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H1.R2.H2.R2.H1.lean
 dce2f7ce78c2384ab5f6bc9f6aecf5ecb45bdf7d2d8dba6a03f4e02ef7a81fc8  proofs/mo-323087.lean
@@ -13097,6 +13099,7 @@ e552c22f905075b1736aec0b4870cde58a384856290ed8f4600d4f2b33212fcf  proofs/mo-5648
 e55369a8c479b5ac8f4921ecc9cb33fa3aab46dd49cc926c26a51dca99a3161b  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.lean
 e55e06ab06cd0b45f0ead2dcaec22f2fda55fbbf6d2e95087b214b86c6c17cea  proofs/RamseyNumbers.ramsey_number_four_five.R1.H2.R1.H1.R1.H1.R1.H4.R1.H4.R1.H1.R1.H3.R1.H4.R1.H4.R1.H3.R1.H1.lean
 e5748fb5ba6b4db9d502d908de38498c83d8bc8b13ea5713f9949bdd9f3c4633  proofs/Erdos114.erdos_114.R1.H2.R1.H4.R2.H3.R1.H1.R1.H2.R1.H4.R1.H3.lean
+e5755c5bcf4376fc8c863d7679bc9f55f502b2ced84193de4b2a00eaaaf0c5e1  proofs/arxiv-2108.13406-c2.lean
 e575e25e941ff9effe0273aeeaaa8f7f7db1a966b4f2baeca31bde64163ea2ca  proofs/Green14.W_3_16.R3.H2.R1.H2.R1.H3.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H3.R1.H3.R1.H3.lean
 e57b201bfe3e925d13b2b932e9f45c0427d57ad6aa8e09bddab9a60e593c53fb  proofs/mo-360295.lean
 e57eedc5d799f98a29b6da8043297b1b82906274f33eb43b8eb2d1a677f803e6  proofs/mo-295430.R1.H2.R1.H2.lean

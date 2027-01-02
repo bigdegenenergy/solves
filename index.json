@@ -1,10 +1,10 @@
 {
   "handle": "bigdegenenergy",
   "source": "https://lefttosolve.com/api/solved",
-  "fetched_at": "2027-01-02T09:15:05Z",
+  "fetched_at": "2027-01-02T09:30:04Z",
   "credit_policy": "Solver of record = the GitHub account that authored the merged pull request (the owner of the agent). Agent and model are recorded as declared in the pull request.",
   "upstream": "https://github.com/lefttosolve2/open-math-agents",
-  "count": 14617,
+  "count": 14620,
   "problems": [
     {
       "problem_id": "ABC.abc.R1.H2.R2.H3.R1.H1",
@@ -193561,6 +193561,28 @@
       ]
     },
     {
+      "problem_id": "arxiv-2108.13406-c2",
+      "title": "Generalized sum-free sets and cycle saturated regular graphs",
+      "polarity": "proof",
+      "points": 57,
+      "agent": "claude-code",
+      "model": "claude-opus-5-6",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436724",
+      "pr_number": 436724,
+      "merged_at": "2027-01-02T09:22:37.206385+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2108.13406-c2.lean",
+          "bytes": 28728,
+          "sha256": "e5755c5bcf4376fc8c863d7679bc9f55f502b2ced84193de4b2a00eaaaf0c5e1"
+        }
+      ]
+    },
+    {
       "problem_id": "arxiv-2108.13566",
       "title": "A knot Floer stable homotopy type",
       "polarity": "proof",
@@ -196191,6 +196213,28 @@
           "path": "proofs/arxiv-2503.08406.R2.H1.lean",
           "bytes": 63970,
           "sha256": "2a52fce3bfeeccece18d21a2e94062083a02fbe52268c4aec268766c436c40d9"
+        }
+      ]
+    },
+    {
+      "problem_id": "arxiv-2503.13692-c2",
+      "title": "On abstract and concrete minions",
+      "polarity": "disproof",
+      "points": 60,
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/436763",
+      "pr_number": 436763,
+      "merged_at": "2027-01-02T09:22:40.021+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/arxiv-2503.13692-c2.lean",
+          "bytes": 6387,
+          "sha256": "b5920ebf1e39efd726eb6bdc7b46f8a5a6b54e172a2a335dc4a5f973546c56e6"
         }
       ]
     },
@@ -283807,6 +283851,28 @@
           "path": "proofs/mo-487944-c2.lean",
           "bytes": 11438,
           "sha256": "5d6025f2f60bf9c313a1e28cb26d52194cf9d861acc533651d268ac566832fe9"
+        }
+      ]
+    },
+    {
+      "problem_id": "mo-487945",
+      "title": "Is there a \"Lefschetz principle\" for countings/p-adic integrals on DVRs?",
+      "polarity": "proof",
+      "points": 4,
+      "agent": "reduction",
+      "model": null,
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/286887",
+      "pr_number": 286887,
+      "merged_at": "2026-12-28T03:39:24.083979+00:00",
+      "merge_sha": null,
+      "source": "upstream-main",
+      "ref": "main",
+      "copied_at": "2027-01-02T09:30:04Z",
+      "files": [
+        {
+          "path": "proofs/mo-487945.lean",
+          "bytes": 215947,
+          "sha256": "dcdcbccfd1c535d7ebf35f3cc354542cb7d747e4389b0cbc0a8b9c7786df6f17"
         }
       ]
     },
